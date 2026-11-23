@@ -1,0 +1,204 @@
+{
+  "status": "completed",
+  "finished_at_utc": "2026-11-18T05:54:59.678739+00:00",
+  "protocol_sha256": "ddc19bf367ae8903c503e36fcdafc858e594b50e3c0adfb0e61667a4a3eee2bf",
+  "input_audit_passed": true,
+  "training_seeds": [
+    11,
+    23,
+    47
+  ],
+  "elapsed_training_selection_and_evaluation_seconds": 2.6995491099951323,
+  "cuda": {
+    "device": "cuda:0",
+    "name": "NVIDIA GeForce RTX 4090",
+    "total_memory_bytes": 25243287552,
+    "compute_capability": [
+      8,
+      9
+    ],
+    "visible_device_count": 1,
+    "cuda_visible_devices_environment": "0",
+    "initial_mem_get_info": {
+      "free_bytes": 24721883136,
+      "total_bytes": 25243287552
+    },
+    "allocator_fraction_cap": 0.1,
+    "allocator_cap_is_not_a_total_process_or_CUDA_context_memory_cap": true,
+    "uuid": "17efcaaf-1dc1-b5c9-4f42-afd38d41107e"
+  },
+  "selected_models": [
+    {
+      "seed": 11,
+      "selected_epoch": 44,
+      "best_validation_nll": 2.0422121369047086,
+      "epochs_run": 59,
+      "stopped_by_patience": true,
+      "training_and_validation_wall_seconds": 0.7740898560150526,
+      "parameter_count": 15452,
+      "cuda_peak_allocated_bytes": 68654592,
+      "cuda_peak_reserved_bytes": 69206016,
+      "cuda_memory_before_training": {
+        "free_bytes": 24721883136,
+        "total_bytes": 25243287552
+      },
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/best_validation_checkpoint.pt",
+      "checkpoint_sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+      "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/selected_validation_logits.npz",
+      "validation_logits_sha256": "3d9583742554d0812360aa25abe1774a8ec2d32fc35f9874cab6e061840bd056",
+      "test_evaluation_passes": 0
+    },
+    {
+      "seed": 23,
+      "selected_epoch": 61,
+      "best_validation_nll": 2.034891891343987,
+      "epochs_run": 76,
+      "stopped_by_patience": true,
+      "training_and_validation_wall_seconds": 0.8757798239821568,
+      "parameter_count": 15452,
+      "cuda_peak_allocated_bytes": 68654592,
+      "cuda_peak_reserved_bytes": 69206016,
+      "cuda_memory_before_training": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/best_validation_checkpoint.pt",
+      "checkpoint_sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+      "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/selected_validation_logits.npz",
+      "validation_logits_sha256": "dbc9e9fda471d78c319ff1c98df9c5cda9f91149df533585879a741d0f15a6b4",
+      "test_evaluation_passes": 0
+    },
+    {
+      "seed": 47,
+      "selected_epoch": 75,
+      "best_validation_nll": 2.0347240965056668,
+      "epochs_run": 90,
+      "stopped_by_patience": true,
+      "training_and_validation_wall_seconds": 1.00755232598749,
+      "parameter_count": 15452,
+      "cuda_peak_allocated_bytes": 68654592,
+      "cuda_peak_reserved_bytes": 69206016,
+      "cuda_memory_before_training": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/best_validation_checkpoint.pt",
+      "checkpoint_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+      "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/selected_validation_logits.npz",
+      "validation_logits_sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+      "test_evaluation_passes": 0
+    }
+  ],
+  "test_evaluation_receipts": [
+    {
+      "seed": 11,
+      "test_passes": 1,
+      "test_samples": 245,
+      "test_inference_wall_seconds": 0.0004799659946002066,
+      "cuda_memory_before_test": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "selected_checkpoint_sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+      "checkpoint_chosen_without_test_metric": true
+    },
+    {
+      "seed": 23,
+      "test_passes": 1,
+      "test_samples": 245,
+      "test_inference_wall_seconds": 0.00046844800817780197,
+      "cuda_memory_before_test": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "selected_checkpoint_sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+      "checkpoint_chosen_without_test_metric": true
+    },
+    {
+      "seed": 47,
+      "test_passes": 1,
+      "test_samples": 245,
+      "test_inference_wall_seconds": 0.0004499770002439618,
+      "cuda_memory_before_test": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "selected_checkpoint_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+      "checkpoint_chosen_without_test_metric": true
+    }
+  ],
+  "aggregate": [
+    {
+      "split": "validation",
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "n_seeds": 3,
+      "interpretation": "initialization/training-order variation on one fixed data split; not a confidence interval",
+      "metrics": {
+        "balanced_accuracy_observed_classes": {
+          "mean": 0.3794109990538561,
+          "sample_sd": 0.013324084367510536
+        },
+        "macro_f1_observed_classes": {
+          "mean": 0.369964437125385,
+          "sample_sd": 0.012560863368660637
+        },
+        "macro_f1_fixed_28_zero_for_unsupported": {
+          "mean": 0.369964437125385,
+          "sample_sd": 0.012560863368660637
+        },
+        "nll_all_28_classes": {
+          "mean": 2.0372760415847875,
+          "sample_sd": 0.004275607153662753
+        },
+        "accuracy": {
+          "mean": 0.3788968824940048,
+          "sample_sd": 0.014537596706213593
+        }
+      }
+    },
+    {
+      "split": "test",
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "n_seeds": 3,
+      "interpretation": "initialization/training-order variation on one fixed data split; not a confidence interval",
+      "metrics": {
+        "balanced_accuracy_observed_classes": {
+          "mean": 0.39016439909297046,
+          "sample_sd": 0.020876403563828787
+        },
+        "macro_f1_observed_classes": {
+          "mean": 0.3778180049627728,
+          "sample_sd": 0.012238170358249477
+        },
+        "macro_f1_fixed_28_zero_for_unsupported": {
+          "mean": 0.3778180049627728,
+          "sample_sd": 0.012238170358249477
+        },
+        "nll_all_28_classes": {
+          "mean": 1.8755176618009717,
+          "sample_sd": 0.01214766454281549
+        },
+        "accuracy": {
+          "mean": 0.40952380952380957,
+          "sample_sd": 0.012469593727771004
+        }
+      }
+    }
+  ],
+  "scope": "more flexible full-feature capacity/engineering reference; not a representation upper bound or mechanism-method validation",
+  "limitations": [
+    "same fixed data split and 5-hour mean features as earlier baselines",
+    "three model initializations are not three independent data splits",
+    "early-stop checkpoint selection uses validation only",
+    "single mode, single magnitude, explicitly excluded incomplete windows",
+    "CUDA allocator cap does not include all driver/context memory"
+  ]
+}

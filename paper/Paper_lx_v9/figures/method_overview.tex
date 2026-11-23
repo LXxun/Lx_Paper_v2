@@ -1,0 +1,101 @@
+% Native vector architecture at final manuscript size.
+\begin{figure}[t]
+\centering
+\begingroup
+\definecolor{archink}{HTML}{233B50}
+\definecolor{archblue}{HTML}{315F87}
+\definecolor{archteal}{HTML}{287D79}
+\definecolor{archline}{HTML}{B7C5D0}
+\definecolor{archgray}{HTML}{657482}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,>=Stealth,
+  every node/.style={font=\fontsize{9}{11}\selectfont,text=archink},
+  flow/.style={->,draw=archblue,line width=0.8pt,rounded corners=3pt},
+  train/.style={->,draw=archgray,line width=0.65pt,rounded corners=2pt},
+  card/.style={draw=archline,fill=white,line width=0.6pt,rounded corners=3pt},
+  title/.style={font=\fontsize{10}{12}\selectfont\bfseries,align=center},
+  note/.style={font=\fontsize{8.5}{10}\selectfont,align=center},
+  paneltitle/.style={font=\fontsize{10.5}{12}\selectfont\bfseries,anchor=west},
+  edgelabel/.style={font=\fontsize{8.5}{10}\selectfont,fill=archblue!3,inner sep=2pt}
+]
+% Offline and online zones.
+\path[draw=archline,fill=black!2,rounded corners=5pt,line width=0.6pt]
+  (0,8.0) rectangle (16.2,10.5);
+\path[draw=archblue!35,fill=archblue!3,rounded corners=5pt,line width=0.6pt]
+  (0,0.7) rectangle (16.2,7.65);
+\node[paneltitle] at (0.3,10.2) {01\quad OFFLINE PREPARATION};
+\node[note,anchor=east,text=archgray] at (15.9,10.2) {Complete historical training data};
+\node[paneltitle] at (0.3,7.35) {02\quad ONLINE EVIDENCE ACQUISITION};
+\node[note,anchor=east,text=archgray] at (15.9,7.35) {Only observed query values are available};
+% Historical runs branch to separate fitting paths.
+\path[card] (0.35,8.7) rectangle (3.3,9.85);
+\node[title] at (1.825,9.53) {Historical runs};
+\node[align=center] at (1.825,9.06) {Labeled data $\mathcal D_{\mathrm{tr}}$};
+\path[card] (4.1,8.7) rectangle (9.4,9.85);
+\node[title] at (6.75,9.53) {Model and reference bank};
+\node[align=center] at (6.75,9.06) {Frozen Gaussian diagnostic model\\Five-fold reference fits and likelihoods};
+\path[card,draw=archteal!65] (10.2,8.7) rectangle (15.85,9.85);
+\node[title,text=archteal] at (13.025,9.53) {Gate supervision (CCG-G)};
+\node[align=center] at (13.025,9.06) {Nested held-out states and gains\\Gain MSE $\longrightarrow$ seven-feature gate};
+\draw[train] (3.3,9.2)--(4.1,9.2);
+\fill[archgray] (3.65,9.2) circle (1.2pt);
+\draw[train] (3.65,9.2)--(3.65,9.98)--(13.025,9.98)--(13.025,9.85);
+\draw[archline,line width=0.5pt] (0.35,8.52)--(15.85,8.52);
+\node[note] at (8.1,8.25) {\textbf{Frozen for acquisition:}\quad diagnostic parameters\quad /\quad reference bank\quad /\quad gate parameters};
+% Observed state, with a schematic channel mask.
+\path[card] (0.35,3.0) rectangle (3.3,5.0);
+\node[title] at (1.825,4.66) {Observed query};
+\node at (1.825,4.22) {$s=(S,x_S,q)$};
+\foreach \i in {0,...,7} {
+  \path[draw=archline,fill=black!5,line width=0.4pt]
+    ({0.65+0.3*\i},3.71) rectangle ++(0.25,0.25);
+}
+\foreach \i in {0,2,5} {
+  \path[draw=archblue,fill=archblue,line width=0.4pt]
+    ({0.65+0.3*\i},3.71) rectangle ++(0.25,0.25);
+}
+\node[note] at (1.825,3.34) {Observed / unread};
+\draw[flow] (1.825,5.0)--(1.825,6.92)--(13.025,6.92)--(13.025,6.65);
+\draw[flow] (6.75,6.92)--(6.75,6.65);
+\fill[archblue] (6.75,6.92) circle (1.25pt);
+% Parallel estimation of conditional gains and outer class weights.
+\path[card,draw=archblue!65] (4.1,4.55) rectangle (9.4,6.65);
+\path[fill=archblue,rounded corners=3pt] (4.1,6.1) rectangle (9.4,6.65);
+\path[fill=archblue] (4.1,6.1) rectangle (9.4,6.35);
+\node[title,text=white] at (6.75,6.37) {1\quad Contextual gain};
+\node at (6.75,5.79) {Context kernel $\longrightarrow$ ESS shrinkage};
+\node at (6.75,5.35) {OOF likelihoods + current $q$};
+\node at (6.75,4.89) {Class-wise gain table\quad $H(s)$};
+\path[card,draw=archteal!65] (10.2,4.55) rectangle (15.85,6.65);
+\path[fill=archteal,rounded corners=3pt] (10.2,6.1) rectangle (15.85,6.65);
+\path[fill=archteal] (10.2,6.1) rectangle (15.85,6.35);
+\node[title,text=white] at (13.025,6.37) {2\quad Acquisition weights};
+\node at (13.025,5.87) {\textbf{CCG:}\quad $r=q$};
+\node[text=archteal] at (13.025,5.46) {\textbf{CCG-G:}\quad $r=(1-\alpha(s))q+\alpha(s)p^{\mathrm{NN}}$};
+\node[note] at (13.025,4.94) {Observed neighbors + frozen gate};
+% Merge H and r, select a channel, and update the unchanged diagnostic model.
+\path[card,draw=archblue!65] (4.1,1.95) rectangle (9.4,3.65);
+\node[title] at (6.75,3.32) {3\quad Candidate scoring};
+\node at (6.75,2.81) {$\widehat G_j(s)=r(s)^{\top}H_{:j}(s)$};
+\node[note] at (6.75,2.28) {Unread candidates $j\notin S$};
+\draw[flow] (6.75,4.55)--node[edgelabel,left] {$H$}(6.75,3.65);
+\draw[flow,draw=archteal] (13.025,4.55)--(13.025,4.1)--node[edgelabel,above,text=archteal] {$r$}(8.6,4.1)--(8.6,3.65);
+\path[card,draw=archblue!65] (10.2,1.95) rectangle (13.3,3.65);
+\node[title] at (11.75,3.32) {4\quad Acquisition};
+\node at (11.75,2.79) {$\displaystyle j^*=\argmax_{j\notin S}\widehat G_j$};
+\node[note] at (11.75,2.28) {Read; update $q$};
+\draw[flow] (9.4,2.8)--(10.2,2.8);
+\path[card] (13.95,2.13) rectangle (15.85,3.47);
+\node[title] at (14.9,3.12) {Diagnosis};
+\node at (14.9,2.66) {$q$ at $|S|=B$};
+\draw[flow] (13.3,2.8)--(13.95,2.8);
+\draw[flow] (11.75,1.95)--(11.75,1.22)--(1.825,1.22)--(1.825,3.0);
+\node[edgelabel] at (6.75,1.22) {Same diagnostic update; repeat while $|S|<B$};
+% Auxiliary stopping evaluation is separate from the acquisition loop.
+\draw[archgray,densely dashed,line width=0.55pt] (0.35,0.35)--(1.0,0.35);
+\node[note,anchor=west,text=archgray] at (1.15,0.35) {\textbf{Auxiliary stopping analysis:} selected-gain calibration, evaluated at matched mean reading cost.};
+\end{tikzpicture}
+\endgroup
+\caption{Overall architecture of cross-fitted contextual gain (CCG) and its gain-supervised weighting extension (CCG-G). Historical runs supply the frozen diagnostic model and OOF reference bank; separate nested exclusions provide the outcomes used to fit the gate. Online, the observed state feeds two parallel branches: a class-conditional gain table $H$ and acquisition weights $r$; their aggregation ranks the unread channels. CCG uses $r=q$, whereas CCG-G adds the teal-highlighted learned mixture without changing $H$ or the diagnostic update. Stopping calibration is evaluated separately as an auxiliary analysis.}
+\label{fig:overview}
+\end{figure}

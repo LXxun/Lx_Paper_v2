@@ -1,0 +1,431 @@
+{
+  "schema_version": "native_workorder_auxiliary_profile_v1",
+  "created_at_utc": "2026-11-18T04:43:50.789380+00:00",
+  "source": "data/real_workorders/records.jsonl",
+  "source_sha256": "6f273444d01cb7f7482dcf10f9d83e83f6194070213ddab66d38943f504354bf",
+  "scope": "Auxiliary descriptive analysis for the SCI study; all 64907 native records, without generated facts or training targets.",
+  "interpretation": [
+    "Record counts are not counts of independent physical failures. Aggregate records remain aggregate records.",
+    "Blank fields mean not recorded in the mapped field; availability counts separate absent source columns from recorded empty values.",
+    "Historical cause_category and Why fields are author-recorded text, not independently verified physical root-cause labels.",
+    "Source_category is retained separately because it is a business category, not interchangeable with cause_category.",
+    "All flag and validation-field counts describe existing text or recording, not successful execution, test outcomes, or causal validity.",
+    "Why1 copying is exact equality after removing Unicode whitespace, with both fields nonempty; denominator is explicitly reported.",
+    "Dates are source-recorded parsed dates; incomplete dates are not imputed. Equipment keys are labels, not resolved physical assets."
+  ],
+  "overall": {
+    "records": 64907,
+    "record_type_counts": {
+      "aggregate_record": 26029,
+      "maintenance_record": 15553,
+      "work_order": 23325
+    },
+    "date_status_counts": {
+      "invalid": 67,
+      "missing": 2,
+      "parsed": 55502,
+      "partial": 9336
+    },
+    "quality_flag_counts": {
+      "action_text_placeholder": 2,
+      "aggregate_not_single_failure_event": 26029,
+      "cause_category_explicit_unknown": 53,
+      "cumulative_count_missing_or_invalid": 34,
+      "cumulative_minutes_missing_or_invalid": 7,
+      "date_invalid": 67,
+      "date_missing": 2,
+      "date_partial": 9336,
+      "exact_other_fields_repeated_different_source_record": 18,
+      "missing_action_text": 4252,
+      "missing_cause_category": 21841,
+      "missing_equipment": 1,
+      "missing_process_text": 2430,
+      "missing_symptom": 2487,
+      "process_text_placeholder": 33,
+      "source_root_cause_unknown_indicator_recorded": 49,
+      "text_contains_pending_cue": 996,
+      "text_contains_unknown_cue": 204,
+      "why1_repeats_symptom_whitespace_normalized": 14236
+    },
+    "empty_text_counts": {
+      "symptom": 2487,
+      "process_text": 44012,
+      "action_text": 27577,
+      "cause_category": 63423,
+      "result_text": 64907
+    },
+    "field_status_counts": {
+      "action_text": {
+        "missing": 27577,
+        "placeholder": 2,
+        "present": 37328
+      },
+      "cause_category": {
+        "explicit_unknown": 53,
+        "missing": 63423,
+        "present": 1431
+      },
+      "process_text": {
+        "missing": 44012,
+        "placeholder": 33,
+        "present": 20862
+      },
+      "result_text": {
+        "missing": 64907
+      },
+      "symptom": {
+        "missing": 2487,
+        "present": 62420
+      }
+    },
+    "source_field_available_counts": {
+      "symptom": 64907,
+      "process_text": 23325,
+      "action_text": 41582,
+      "cause_category": 23325,
+      "result_text": 0
+    },
+    "cause_category_counts": {
+      "其他因素": 696,
+      "刀具": 12,
+      "备件": 5,
+      "备件短缺": 1,
+      "备件质量": 9,
+      "操作不当": 5,
+      "未找到原因": 53,
+      "毛胚问题": 1,
+      "温度湿度变化": 6,
+      "环境介质": 44,
+      "磨损老化": 515,
+      "自然损耗": 101,
+      "设计缺陷": 36
+    },
+    "source_category_counts": {
+      "1设备故障": 29246,
+      "2电脑死机": 518,
+      "3异常待料": 466,
+      "4参数补偿": 409,
+      "5通讯异常": 311,
+      "6可疑品推出": 2975,
+      "7更换耗材": 2083,
+      "8点胶异常": 168,
+      "清单板": 1,
+      "点检": 2
+    },
+    "validation_field_nonempty_counts": {
+      "功能验证": 762,
+      "是否没有找到问题的根本原因？": 49,
+      "质量验证": 447
+    },
+    "why_position_status_counts": {
+      "1": {
+        "explicit_unknown": 6,
+        "missing": 2425,
+        "placeholder": 33,
+        "present": 20861
+      },
+      "2": {
+        "explicit_unknown": 53,
+        "missing": 9004,
+        "placeholder": 33,
+        "present": 14235
+      },
+      "3": {
+        "explicit_unknown": 27,
+        "missing": 17288,
+        "present": 6010
+      },
+      "4": {
+        "explicit_unknown": 8,
+        "missing": 20778,
+        "present": 2539
+      },
+      "5": {
+        "explicit_unknown": 5,
+        "missing": 22620,
+        "present": 700
+      }
+    },
+    "why_position_nonempty_counts": {
+      "1": 20900,
+      "2": 14321,
+      "3": 6037,
+      "4": 2547,
+      "5": 705
+    },
+    "why1_symptom_both_nonempty": 20889,
+    "why1_equals_symptom_ignoring_whitespace": 14236,
+    "why1_repeat_flag_count": 14236,
+    "distinct_equipment_label_keys": 1579,
+    "recorded_date_min": "2013-01-08T09:00:00",
+    "recorded_date_max": "2023-02-19",
+    "why1_repeat_fraction_among_nonempty_pairs": 0.6815070132605677
+  },
+  "by_dataset": {
+    "saic": {
+      "records": 23325,
+      "record_type_counts": {
+        "work_order": 23325
+      },
+      "date_status_counts": {
+        "parsed": 23325
+      },
+      "quality_flag_counts": {
+        "cause_category_explicit_unknown": 53,
+        "missing_cause_category": 21841,
+        "missing_process_text": 2430,
+        "missing_symptom": 2433,
+        "process_text_placeholder": 33,
+        "source_root_cause_unknown_indicator_recorded": 49,
+        "text_contains_pending_cue": 159,
+        "text_contains_unknown_cue": 192,
+        "why1_repeats_symptom_whitespace_normalized": 14236
+      },
+      "empty_text_counts": {
+        "symptom": 2433,
+        "process_text": 2430,
+        "action_text": 23325,
+        "cause_category": 21841,
+        "result_text": 23325
+      },
+      "field_status_counts": {
+        "action_text": {
+          "missing": 23325
+        },
+        "cause_category": {
+          "explicit_unknown": 53,
+          "missing": 21841,
+          "present": 1431
+        },
+        "process_text": {
+          "missing": 2430,
+          "placeholder": 33,
+          "present": 20862
+        },
+        "result_text": {
+          "missing": 23325
+        },
+        "symptom": {
+          "missing": 2433,
+          "present": 20892
+        }
+      },
+      "source_field_available_counts": {
+        "symptom": 23325,
+        "process_text": 23325,
+        "action_text": 0,
+        "cause_category": 23325,
+        "result_text": 0
+      },
+      "cause_category_counts": {
+        "其他因素": 696,
+        "刀具": 12,
+        "备件": 5,
+        "备件短缺": 1,
+        "备件质量": 9,
+        "操作不当": 5,
+        "未找到原因": 53,
+        "毛胚问题": 1,
+        "温度湿度变化": 6,
+        "环境介质": 44,
+        "磨损老化": 515,
+        "自然损耗": 101,
+        "设计缺陷": 36
+      },
+      "source_category_counts": {},
+      "validation_field_nonempty_counts": {
+        "功能验证": 762,
+        "是否没有找到问题的根本原因？": 49,
+        "质量验证": 447
+      },
+      "why_position_status_counts": {
+        "1": {
+          "explicit_unknown": 6,
+          "missing": 2425,
+          "placeholder": 33,
+          "present": 20861
+        },
+        "2": {
+          "explicit_unknown": 53,
+          "missing": 9004,
+          "placeholder": 33,
+          "present": 14235
+        },
+        "3": {
+          "explicit_unknown": 27,
+          "missing": 17288,
+          "present": 6010
+        },
+        "4": {
+          "explicit_unknown": 8,
+          "missing": 20778,
+          "present": 2539
+        },
+        "5": {
+          "explicit_unknown": 5,
+          "missing": 22620,
+          "present": 700
+        }
+      },
+      "why_position_nonempty_counts": {
+        "1": 20900,
+        "2": 14321,
+        "3": 6037,
+        "4": 2547,
+        "5": 705
+      },
+      "why1_symptom_both_nonempty": 20889,
+      "why1_equals_symptom_ignoring_whitespace": 14236,
+      "why1_repeat_flag_count": 14236,
+      "distinct_equipment_label_keys": 524,
+      "recorded_date_min": "2013-01-08T09:00:00",
+      "recorded_date_max": "2021-08-02T04:24:46",
+      "why1_repeat_fraction_among_nonempty_pairs": 0.6815070132605677
+    },
+    "baolong": {
+      "records": 36515,
+      "record_type_counts": {
+        "aggregate_record": 26029,
+        "maintenance_record": 10486
+      },
+      "date_status_counts": {
+        "invalid": 67,
+        "missing": 2,
+        "parsed": 27110,
+        "partial": 9336
+      },
+      "quality_flag_counts": {
+        "aggregate_not_single_failure_event": 26029,
+        "cumulative_count_missing_or_invalid": 34,
+        "cumulative_minutes_missing_or_invalid": 7,
+        "date_invalid": 67,
+        "date_missing": 2,
+        "date_partial": 9336,
+        "exact_other_fields_repeated_different_source_record": 18,
+        "missing_action_text": 4239,
+        "missing_equipment": 1,
+        "missing_symptom": 53,
+        "text_contains_pending_cue": 90,
+        "text_contains_unknown_cue": 2
+      },
+      "empty_text_counts": {
+        "symptom": 53,
+        "process_text": 36515,
+        "action_text": 4239,
+        "cause_category": 36515,
+        "result_text": 36515
+      },
+      "field_status_counts": {
+        "action_text": {
+          "missing": 4239,
+          "present": 32276
+        },
+        "cause_category": {
+          "missing": 36515
+        },
+        "process_text": {
+          "missing": 36515
+        },
+        "result_text": {
+          "missing": 36515
+        },
+        "symptom": {
+          "missing": 53,
+          "present": 36462
+        }
+      },
+      "source_field_available_counts": {
+        "symptom": 36515,
+        "process_text": 0,
+        "action_text": 36515,
+        "cause_category": 0,
+        "result_text": 0
+      },
+      "cause_category_counts": {},
+      "source_category_counts": {
+        "1设备故障": 29246,
+        "2电脑死机": 518,
+        "3异常待料": 466,
+        "4参数补偿": 409,
+        "5通讯异常": 311,
+        "6可疑品推出": 2975,
+        "7更换耗材": 2083,
+        "8点胶异常": 168,
+        "清单板": 1,
+        "点检": 2
+      },
+      "validation_field_nonempty_counts": {},
+      "why_position_status_counts": {},
+      "why_position_nonempty_counts": {},
+      "why1_symptom_both_nonempty": 0,
+      "why1_equals_symptom_ignoring_whitespace": 0,
+      "why1_repeat_flag_count": 0,
+      "distinct_equipment_label_keys": 949,
+      "recorded_date_min": "2020-02-21",
+      "recorded_date_max": "2021-12-30",
+      "why1_repeat_fraction_among_nonempty_pairs": null
+    },
+    "comac": {
+      "records": 5067,
+      "record_type_counts": {
+        "maintenance_record": 5067
+      },
+      "date_status_counts": {
+        "parsed": 5067
+      },
+      "quality_flag_counts": {
+        "action_text_placeholder": 2,
+        "missing_action_text": 13,
+        "missing_symptom": 1,
+        "text_contains_pending_cue": 747,
+        "text_contains_unknown_cue": 10
+      },
+      "empty_text_counts": {
+        "symptom": 1,
+        "process_text": 5067,
+        "action_text": 13,
+        "cause_category": 5067,
+        "result_text": 5067
+      },
+      "field_status_counts": {
+        "action_text": {
+          "missing": 13,
+          "placeholder": 2,
+          "present": 5052
+        },
+        "cause_category": {
+          "missing": 5067
+        },
+        "process_text": {
+          "missing": 5067
+        },
+        "result_text": {
+          "missing": 5067
+        },
+        "symptom": {
+          "missing": 1,
+          "present": 5066
+        }
+      },
+      "source_field_available_counts": {
+        "symptom": 5067,
+        "process_text": 0,
+        "action_text": 5067,
+        "cause_category": 0,
+        "result_text": 0
+      },
+      "cause_category_counts": {},
+      "source_category_counts": {},
+      "validation_field_nonempty_counts": {},
+      "why_position_status_counts": {},
+      "why_position_nonempty_counts": {},
+      "why1_symptom_both_nonempty": 0,
+      "why1_equals_symptom_ignoring_whitespace": 0,
+      "why1_repeat_flag_count": 0,
+      "distinct_equipment_label_keys": 106,
+      "recorded_date_min": "2018-03-19",
+      "recorded_date_max": "2023-02-19",
+      "why1_repeat_fraction_among_nonempty_pairs": null
+    }
+  }
+}

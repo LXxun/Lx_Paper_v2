@@ -1,0 +1,4217 @@
+{
+  "context_sha256": "2d2cc7c6827e68dc5717e2bf4bf9afd03e96d1b9bbb7f7a67bb56a9baa342cba",
+  "fault_id": 18,
+  "condition": "mode1_mag50",
+  "branches": [
+    {
+      "path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50",
+      "exists": true,
+      "runs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "enumeration_complete": true
+    },
+    {
+      "path": "Mode1/SingleFault/SimulationStopped/IDV18/Mode1_IDVInfo_18_50",
+      "exists": false,
+      "runs": [],
+      "enumeration_complete": true
+    }
+  ],
+  "measurement_labels_verified": [
+    "A Feed",
+    "D Feed",
+    "E Feed",
+    "A and C Feed",
+    "Recycle Flow",
+    "Reactor Feed Rate",
+    "Reactor Pressure",
+    "Reactor Level",
+    "Reactor Temperature",
+    "Purge Rate",
+    "Product Sep Temp",
+    "Product Sep Level",
+    "Product Sep Pressure",
+    "Product Sep Underflow",
+    "Stripper Level",
+    "Stripper Pressure",
+    "Stripper Underflow",
+    "Stripper Temp",
+    "Stripper Steam Flow",
+    "Compressor Work",
+    "Reactor Coolant Temp",
+    "Separator Coolant Temp",
+    "Component A to Reactor",
+    "Component B to Reactor",
+    "Component C to Reactor",
+    "Component D to Reactor",
+    "Component E to Reactor",
+    "Component F to Reactor",
+    "Component A in Purge",
+    "Component B in Purge",
+    "Component C in Purge",
+    "Component D in Purge",
+    "Component E in Purge",
+    "Component F in Purge",
+    "Component G in Purge",
+    "Component H in Purge",
+    "Component D in Product",
+    "Component E in Product",
+    "Component F in Product",
+    "Component G in Product",
+    "Component H in Product"
+  ],
+  "records": [
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 1,
+      "seed": 678954,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run1",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.33248773858445
+        ],
+        "meanProduction": [
+          22.888522561079473
+        ],
+        "meanQuality": [
+          53.78858150723538
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          678954.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 2,
+      "seed": 1214578,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run2",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.14824698088418
+        ],
+        "meanProduction": [
+          22.892707213506934
+        ],
+        "meanQuality": [
+          53.79283652101075
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          1214578.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 3,
+      "seed": 672776,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run3",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.38478711764502
+        ],
+        "meanProduction": [
+          22.88829808325622
+        ],
+        "meanQuality": [
+          53.799041821016786
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          672776.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 4,
+      "seed": 387636,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run4",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.13588309578647
+        ],
+        "meanProduction": [
+          22.887945497212453
+        ],
+        "meanQuality": [
+          53.79737306659607
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          387636.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 5,
+      "seed": 449050,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run5",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.23745370978007
+        ],
+        "meanProduction": [
+          22.891969796974063
+        ],
+        "meanQuality": [
+          53.79956653835004
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          449050.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 6,
+      "seed": 141126,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run6",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.4390807127492
+        ],
+        "meanProduction": [
+          22.8926028381253
+        ],
+        "meanQuality": [
+          53.79378405311701
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          141126.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 7,
+      "seed": 1099222,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run7",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.4207600226475
+        ],
+        "meanProduction": [
+          22.889157178227567
+        ],
+        "meanQuality": [
+          53.80049202566794
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          1099222.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 8,
+      "seed": 1227341,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run8",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.36835894196633
+        ],
+        "meanProduction": [
+          22.892669434234577
+        ],
+        "meanQuality": [
+          53.80111132747558
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          1227341.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 9,
+      "seed": 716630,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run9",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.49693442226986
+        ],
+        "meanProduction": [
+          22.88988293086732
+        ],
+        "meanQuality": [
+          53.80044587774938
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          716630.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 10,
+      "seed": 906760,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run10",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.32964232663667
+        ],
+        "meanProduction": [
+          22.89162567532653
+        ],
+        "meanQuality": [
+          53.79746864895697
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          906760.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 11,
+      "seed": 486603,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run11",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.42472480645245
+        ],
+        "meanProduction": [
+          22.891343132598927
+        ],
+        "meanQuality": [
+          53.80877157092925
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          486603.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 12,
+      "seed": 303460,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run12",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.54259788244838
+        ],
+        "meanProduction": [
+          22.88826985824233
+        ],
+        "meanQuality": [
+          53.79346843103388
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          303460.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 13,
+      "seed": 405229,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run13",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.47876361849714
+        ],
+        "meanProduction": [
+          22.8905234190767
+        ],
+        "meanQuality": [
+          53.80147717681825
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          405229.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 14,
+      "seed": 783657,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run14",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          113.99567492800894
+        ],
+        "meanProduction": [
+          22.8896888562987
+        ],
+        "meanQuality": [
+          53.79789968978024
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          783657.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 15,
+      "seed": 1000866,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run15",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.38903071681939
+        ],
+        "meanProduction": [
+          22.893132215181055
+        ],
+        "meanQuality": [
+          53.79596313983104
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          1000866.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 16,
+      "seed": 331440,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run16",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.42075550395843
+        ],
+        "meanProduction": [
+          22.890907526509185
+        ],
+        "meanQuality": [
+          53.79903740651358
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          331440.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 17,
+      "seed": 386446,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run17",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.4380324270593
+        ],
+        "meanProduction": [
+          22.88979138383498
+        ],
+        "meanQuality": [
+          53.79915901713167
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          386446.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 18,
+      "seed": 651592,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run18",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.37847841202296
+        ],
+        "meanProduction": [
+          22.890623526110698
+        ],
+        "meanQuality": [
+          53.79622814796637
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          651592.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 19,
+      "seed": 871133,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run19",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.41514209272098
+        ],
+        "meanProduction": [
+          22.888808012244404
+        ],
+        "meanQuality": [
+          53.80309828044358
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          871133.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    },
+    {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "fault_id": 18,
+      "run_id": 20,
+      "seed": 405814,
+      "source_path": "/Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run20",
+      "termination_branch": "SimulationCompleted",
+      "source_attrs_reference_only": {
+        "meanOpCost": [
+          114.15939981961859
+        ],
+        "meanProduction": [
+          22.88874744800875
+        ],
+        "meanQuality": [
+          53.79497828308144
+        ],
+        "modeAtInit": [
+          1.0
+        ],
+        "seed": [
+          405814.0
+        ],
+        "simTerminatedSuccessfully": [
+          1
+        ],
+        "tRampSetpoint": [
+          0.0
+        ]
+      },
+      "source_attrs_nonfinite_encoding": "Reference-only NaN/+Infinity/-Infinity stored as explicit strings; seed/mode, fault metadata, and process values are not converted.",
+      "source_processdata_shape": [
+        2000,
+        54
+      ],
+      "idv_init_reference_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          30.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "setpoint_init_reference_only": [
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          22.89,
+          50.0,
+          50.0,
+          65.0,
+          2800.0,
+          53.8,
+          63.137,
+          51.0,
+          122.9,
+          1.0,
+          1.0,
+          100.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "fault_magnitude_onset_metadata_match": true,
+      "has_complete_requested_window_by_shape": true,
+      "processdata_values_read": false
+    }
+  ],
+  "enumerated_run_keys": [
+    {
+      "run_id": 1,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run1",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 2,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run2",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 3,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run3",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 4,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run4",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 5,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run5",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 6,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run6",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 7,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run7",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 8,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run8",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 9,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run9",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 10,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run10",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 11,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run11",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 12,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run12",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 13,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run13",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 14,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run14",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 15,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run15",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 16,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run16",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 17,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run17",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 18,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run18",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 19,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run19",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 20,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run20",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 21,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run21",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 22,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run22",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 23,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run23",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 24,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run24",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 25,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run25",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 26,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run26",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 27,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run27",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 28,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run28",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 29,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run29",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 30,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run30",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 31,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run31",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 32,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run32",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 33,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run33",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 34,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run34",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 35,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run35",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 36,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run36",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 37,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run37",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 38,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run38",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 39,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run39",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 40,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run40",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 41,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run41",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 42,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run42",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 43,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run43",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 44,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run44",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 45,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run45",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 46,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run46",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 47,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run47",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 48,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run48",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 49,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run49",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 50,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run50",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 51,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run51",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 52,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run52",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 53,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run53",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 54,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run54",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 55,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run55",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 56,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run56",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 57,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run57",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 58,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run58",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 59,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run59",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 60,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run60",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 61,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run61",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 62,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run62",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 63,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run63",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 64,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run64",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 65,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run65",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 66,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run66",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 67,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run67",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 68,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run68",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 69,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run69",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 70,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run70",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 71,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run71",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 72,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run72",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 73,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run73",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 74,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run74",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 75,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run75",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 76,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run76",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 77,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run77",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 78,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run78",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 79,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run79",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 80,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run80",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 81,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run81",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 82,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run82",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 83,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run83",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 84,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run84",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 85,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run85",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 86,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run86",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 87,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run87",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 88,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run88",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 89,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run89",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 90,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run90",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 91,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run91",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 92,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run92",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 93,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run93",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 94,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run94",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 95,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run95",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 96,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run96",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 97,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run97",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 98,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run98",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 99,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run99",
+      "termination_branch": "SimulationCompleted"
+    },
+    {
+      "run_id": 100,
+      "source_path": "Mode1/SingleFault/SimulationCompleted/IDV18/Mode1_IDVInfo_18_50/Run100",
+      "termination_branch": "SimulationCompleted"
+    }
+  ],
+  "enumeration_complete": true,
+  "enumeration_method": "full_group_key_iteration",
+  "enumerated_record_count": 100,
+  "available_records_lower_bound": 100,
+  "direct_prefix_run_ids_verified": null,
+  "metadata_records_read": 20,
+  "metadata_scan_complete": false,
+  "prefix_stopped_after_target_seed_eligible": true,
+  "forbidden_numeric_seed_set_sha256": "4bc6947a9f34c8b6f38ad14f8cc62a389b1fe8a964b1acf537203df57af9d945",
+  "processdata_values_read": false
+}

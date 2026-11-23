@@ -1,0 +1,25 @@
+{"finished": "R0_gaussian_cooler", "bac": 0.9081456408052153, "nll": 66.00752991942208, "seconds": 0.02085567801259458}
+{"finished": "R0_gaussian_valve", "bac": 0.15136363636363637, "nll": 36.03188967837859, "seconds": 0.018262739991769195}
+{"finished": "R0_gaussian_pump", "bac": 0.26645071403692094, "nll": 21.572143480696145, "seconds": 0.014063761016586795}
+{"finished": "R0_gaussian_accumulator", "bac": 0.18747681505034447, "nll": 73.98818903483682, "seconds": 0.0173344420036301}
+{"finished": "R0_lda_cooler", "bac": 0.9797725481768035, "nll": 2.4509410881317906, "seconds": 0.025968456990085542}
+{"finished": "R0_lda_valve", "bac": 0.31474025974025976, "nll": 3.2343074150823816, "seconds": 0.023533778003184125}
+{"finished": "R0_lda_pump", "bac": 0.9931034482758619, "nll": 0.01389618119707044, "seconds": 0.021562829992035404}
+{"finished": "R0_lda_accumulator", "bac": 0.5169018282988871, "nll": 1.9169537801094598, "seconds": 0.022464666981250048}
+{"finished": "R0_rf_cooler", "bac": 0.736933519593094, "nll": 0.8232605119762001, "seconds": 1.218553797021741}
+{"finished": "R0_rf_valve", "bac": 0.5053246753246753, "nll": 1.225440523060084, "seconds": 1.417059205006808}
+{"finished": "R0_rf_pump", "bac": 0.9519236701995323, "nll": 0.250705912002446, "seconds": 1.3664627149992157}
+{"finished": "R0_rf_accumulator", "bac": 0.5804186539480657, "nll": 4.2831913137476505, "seconds": 1.5023004119866528}
+{"finished": "R1_gaussian_cooler", "bac": 0.9027774195859303, "nll": 153.99008338322736, "seconds": 0.03551417199196294}
+{"finished": "R1_gaussian_valve", "bac": 0.4901623376623377, "nll": 205.89219721262256, "seconds": 0.06093049299670383}
+{"finished": "R1_gaussian_pump", "bac": 0.2959461611185749, "nll": 411.516375585159, "seconds": 0.02956545099732466}
+{"finished": "R1_gaussian_accumulator", "bac": 0.28225357710651827, "nll": 370.0287342010521, "seconds": 0.036288870993303135}
+{"finished": "R1_lda_cooler", "bac": 0.9819969195501109, "nll": 3.507161863646934, "seconds": 0.0514215049915947}
+{"finished": "R1_lda_valve", "bac": 1.0, "nll": 0.00028187866679357733, "seconds": 0.05232819099910557}
+{"finished": "R1_lda_pump", "bac": 0.9988505747126437, "nll": 0.0007290192193566365, "seconds": 0.0482406240189448}
+{"finished": "R1_lda_accumulator", "bac": 0.8408270402755698, "nll": 0.9974541404640361, "seconds": 0.052495451003778726}
+{"finished": "R1_rf_cooler", "bac": 0.740923418582993, "nll": 1.437007715494786, "seconds": 1.6144876700127497}
+{"finished": "R1_rf_valve", "bac": 0.8993506493506493, "nll": 0.44068831034808076, "seconds": 1.985515915992437}
+{"finished": "R1_rf_pump", "bac": 0.9722913867741454, "nll": 0.16738878648055547, "seconds": 1.8874905859993305}
+{"finished": "R1_rf_accumulator", "bac": 0.7877931240063593, "nll": 0.8666334356589147, "seconds": 2.239311015000567}
+{"status": "complete", "seconds": 13.875437356007751, "results": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/results/diagnostic_v1", "equal_task_aggregates": [{"representation": "R0", "model": "gaussian", "mean_oof_bac": 0.3783592015640293, "mean_oof_nll_nats": 49.39993802833341, "mean_fold_train_bac": 0.6035642146665977, "mean_fold_train_nll_nats": 5.96776805380579, "elapsed_seconds": 0.07051662102458067}, {"representation": "R0", "model": "lda", "mean_oof_bac": 0.701129521122953, "mean_oof_nll_nats": 1.9040246161301757, "mean_fold_train_bac": 0.9029201820742144, "mean_fold_train_nll_nats": 0.2570747030124689, "elapsed_seconds": 0.09352973196655512}, {"representation": "R0", "model": "rf", "mean_oof_bac": 0.6936501297663419, "mean_oof_nll_nats": 1.645649565196595, "mean_fold_train_bac": 0.999620268743538, "mean_fold_train_nll_nats": 0.032121541878507964, "elapsed_seconds": 5.5043761290144175}, {"representation": "R1", "model": "gaussian", "mean_oof_bac": 0.4927848738683403, "mean_oof_nll_nats": 285.3568475955152, "mean_fold_train_bac": 0.7190519997184712, "mean_fold_train_nll_nats": 20.2561791456601, "elapsed_seconds": 0.16229898697929457}, {"representation": "R1", "model": "lda", "mean_oof_bac": 0.9554186336345811, "mean_oof_nll_nats": 1.12640672549928, "mean_fold_train_bac": 0.9945285492712431, "mean_fold_train_nll_nats": 0.021345332888028572, "elapsed_seconds": 0.2044857710134238}, {"representation": "R1", "model": "rf", "mean_oof_bac": 0.8500896446785368, "mean_oof_nll_nats": 0.7279295619955843, "mean_fold_train_bac": 0.9997821297704929, "mean_fold_train_nll_nats": 0.018953900063423013, "elapsed_seconds": 7.726805187005084}]}

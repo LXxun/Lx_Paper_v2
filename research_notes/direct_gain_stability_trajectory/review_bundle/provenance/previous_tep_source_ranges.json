@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "manifests": [
+    {
+      "path": "data/tep/mode1_confirmation_v2/run_manifest.jsonl",
+      "records": 560,
+      "min_run": 81,
+      "max_run": 100
+    },
+    {
+      "path": "data/tep/mode1_confirmation_exp014/run_manifest.jsonl",
+      "records": 560,
+      "min_run": 121,
+      "max_run": 140
+    },
+    {
+      "path": "data/tep/mode1_confirmation_v1/run_manifest.jsonl",
+      "records": 560,
+      "min_run": 61,
+      "max_run": 80
+    },
+    {
+      "path": "data/tep/mode1_confirmation_exp013/run_manifest.jsonl",
+      "records": 560,
+      "min_run": 101,
+      "max_run": 120
+    },
+    {
+      "path": "data/tep/mode1_minimal_v1/run_manifest.jsonl",
+      "records": 1680,
+      "min_run": 1,
+      "max_run": 60
+    }
+  ]
+}

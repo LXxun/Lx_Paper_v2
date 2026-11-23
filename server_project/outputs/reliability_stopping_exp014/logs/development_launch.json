@@ -1,0 +1,21 @@
+{
+  "pid": 171691,
+  "launched_utc": "2026-11-18T09:32:17.704891+00:00",
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "-B",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_stopping_exp014.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014/experiment",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_stopping_exp014/protocol.md",
+    "--pre-evaluation-lock",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014/frozen_before_new_data.json",
+    "--phase",
+    "development",
+    "--device",
+    "cuda:0"
+  ]
+}

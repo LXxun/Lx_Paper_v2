@@ -1,0 +1,13 @@
+﻿condition,method,max_abs_score_difference,argmax_changed_states,max_abs_state_regret_difference,regret_difference_from_saved_npz,rmse_difference_from_saved_npz,saved_npz_regret_minus_old_summary,saved_npz_rmse_minus_old_summary
+g2026111801_clean,global_oof,2.220446049250313e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111801_clean,context_k8,7.771561172376096e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111801_perturbed,global_oof,2.220446049250313e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111801_perturbed,context_k8,7.771561172376096e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111802_clean,global_oof,2.220446049250313e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111802_clean,context_k8,6.661338147750939e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111802_perturbed,global_oof,3.3306690738754696e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111802_perturbed,context_k8,5.551115123125783e-16,0,0.0,0.0,0.0,0.0,-2.7755575615628914e-17
+g2026111803_clean,global_oof,2.220446049250313e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111803_clean,context_k8,4.440892098500626e-16,0,0.0,0.0,6.938893903907228e-18,0.0,0.0
+g2026111803_perturbed,global_oof,2.220446049250313e-16,0,0.0,0.0,0.0,0.0,0.0
+g2026111803_perturbed,context_k8,5.273559366969494e-16,0,0.0,0.0,0.0,0.0,0.0

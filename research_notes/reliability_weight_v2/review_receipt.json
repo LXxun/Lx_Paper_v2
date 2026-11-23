@@ -1,0 +1,68 @@
+{
+  "checked_utc": "2026-11-18T08:00:11.651679+00:00",
+  "visual_qa": {
+    "results/scm/scm_gate_vs_q_paired_regret.png": {
+      "sha256": "e9e98b86d9688372ac7b008144db10e6a80ab3fa9f9cf075f8fd849f2da55a81",
+      "visual_qa": "passed"
+    },
+    "results/scm/scm_weight_accuracy_and_regret.png": {
+      "sha256": "37f05740a5d72a6997927fdb6398cea0ceb6b6982be3981da35ac84fe8a37816",
+      "visual_qa": "passed"
+    },
+    "results/tep/confirmation_v2_bac_budget.png": {
+      "sha256": "fb1f81e89f3adc191ac288d5e0c3ac28f9e9d028d0ea253142ef526fd4caa483",
+      "visual_qa": "passed"
+    },
+    "results/tep/confirmation_v2_nll_budget.png": {
+      "sha256": "ebe6e656412ff915b5c13bef584e7344a2f0c98e238511f92cd63c24bcb399eb",
+      "visual_qa": "passed"
+    },
+    "results/tep/confirmation_v2_stopping_cost.png": {
+      "sha256": "b31d728a2fd9b03819d2802ebb1c47029c33d70a0f814183c2a84e02aebd0059",
+      "visual_qa": "passed"
+    }
+  },
+  "scientific_review": {
+    "manual_table_displayed_values_checked": 66,
+    "G11_to_G14_interpretation": "passed",
+    "all_paired_intervals_in_narrative": "matched_formal_reports",
+    "new_run_counts_and_source_disjointness": "matched_input_audit"
+  },
+  "reports_recompute": {
+    "scm": {
+      "conditions": 6,
+      "all_saved_state_metrics_reproduced": true,
+      "all_summary_strata_reproduced": true,
+      "original_bootstrap_draws_and_intervals_reproduced": true,
+      "fixed_H_error_identity_verified_per_state_and_candidate": true,
+      "posthoc_state_method_rows": 13440,
+      "posthoc_candidate_method_rows": 120960,
+      "source_files_unchanged": true
+    },
+    "tep": {
+      "all_metrics_recomputed": true,
+      "all_paired_intervals_match_saved_draws": true,
+      "all_stopping_per_run_values_recomputed": true,
+      "all_stopping_intervals_match_saved_draws": true,
+      "calibration_objectives_recomputed": true,
+      "all_full41_endpoints_match": true
+    }
+  },
+  "reviewers": [
+    "root",
+    "reliability_design_review",
+    "reliability_literature"
+  ],
+  "local_snapshot_check_only": {
+    "scm": "passed",
+    "tep": "passed",
+    "checked_utc": "2026-11-18T08:06:41.969776+00:00"
+  },
+  "stopping_diagnostic_review": {
+    "late_states": 4480,
+    "crossing_states": 314,
+    "affected_runs": 104,
+    "checked_against_formal_summary": true,
+    "G14_interpretation": "passed"
+  }
+}

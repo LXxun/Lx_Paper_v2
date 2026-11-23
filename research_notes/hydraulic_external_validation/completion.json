@@ -1,0 +1,115 @@
+{
+  "experiment_id": "HYD-001",
+  "status": "completed_training_only_pilot",
+  "completed_utc": "2026-11-19T05:03:13.038345+00:00",
+  "server_root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation",
+  "n_cycles": 2205,
+  "physical_channels": 14,
+  "statistics_per_channel": 4,
+  "split_summary": {
+    "train": {
+      "cycles": 1360,
+      "groups": 78,
+      "labels": {
+        "cooler": {
+          "3": 440,
+          "20": 450,
+          "100": 470
+        },
+        "valve": {
+          "73": 220,
+          "80": 220,
+          "90": 220,
+          "100": 700
+        },
+        "pump": {
+          "0": 770,
+          "1": 290,
+          "2": 300
+        },
+        "accumulator": {
+          "90": 510,
+          "100": 240,
+          "115": 240,
+          "130": 370
+        }
+      },
+      "stable_flag": {
+        "0": 750,
+        "1": 610
+      }
+    },
+    "validation": {
+      "cycles": 422,
+      "groups": 53,
+      "labels": {
+        "cooler": {
+          "3": 145,
+          "20": 143,
+          "100": 134
+        },
+        "valve": {
+          "73": 70,
+          "80": 70,
+          "90": 70,
+          "100": 212
+        },
+        "pump": {
+          "0": 217,
+          "1": 104,
+          "2": 101
+        },
+        "accumulator": {
+          "90": 144,
+          "100": 81,
+          "115": 77,
+          "130": 120
+        }
+      },
+      "stable_flag": {
+        "0": 350,
+        "1": 72
+      }
+    },
+    "test": {
+      "cycles": 423,
+      "groups": 63,
+      "labels": {
+        "cooler": {
+          "3": 147,
+          "20": 139,
+          "100": 137
+        },
+        "valve": {
+          "73": 70,
+          "80": 70,
+          "90": 70,
+          "100": 213
+        },
+        "pump": {
+          "0": 234,
+          "1": 98,
+          "2": 91
+        },
+        "accumulator": {
+          "90": 154,
+          "100": 78,
+          "115": 82,
+          "130": 109
+        }
+      },
+      "stable_flag": {
+        "0": 349,
+        "1": 74
+      }
+    }
+  },
+  "pilot_total_seconds": 62.27046695997706,
+  "integration_status": "passed",
+  "artifact_verification_status": "passed",
+  "validation_evaluated": false,
+  "test_evaluated": false,
+  "paper_v5_changed": false,
+  "dime_task_started": false,
+  "remaining_gate": "await user instruction before formal validation or final test evaluation"
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-19T06:54:33.559508+00:00",
+  "seed": 2026111906,
+  "sources_per_class": 4,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "device": "cuda:0",
+  "threads": 2,
+  "gpu_memory_fraction": 0.3,
+  "development_numeric_reads": false,
+  "test_numeric_reads": false,
+  "diagnostic_models_fitted": 0,
+  "source_preservation_manifest_sha256": "817081877a160f31280e89025cad83bd404107556f1b9906021efcd77d4cc951"
+}

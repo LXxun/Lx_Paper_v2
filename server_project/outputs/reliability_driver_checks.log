@@ -1,0 +1,17 @@
+test_all_methods_share_full_gaussian_endpoint (__main__.ReliabilityDriverTests.test_all_methods_share_full_gaussian_endpoint) ... ok
+test_all_nine_methods_have_valid_distinct_action_paths (__main__.ReliabilityDriverTests.test_all_nine_methods_have_valid_distinct_action_paths) ... ok
+test_identical_paired_bootstrap_is_exactly_zero (__main__.ReliabilityDriverTests.test_identical_paired_bootstrap_is_exactly_zero) ... ok
+test_knn_and_ccg_torch_match_numpy (__main__.ReliabilityDriverTests.test_knn_and_ccg_torch_match_numpy) ... /home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+ok
+test_knn_never_receives_hidden_values (__main__.ReliabilityDriverTests.test_knn_never_receives_hidden_values) ... ok
+test_knn_nonempty_context_matches_explicit_neighbor_formula (__main__.ReliabilityDriverTests.test_knn_nonempty_context_matches_explicit_neighbor_formula) ... ok
+test_knn_zero_context_is_uniform_all_reference_formula (__main__.ReliabilityDriverTests.test_knn_zero_context_is_uniform_all_reference_formula) ... ok
+test_original_posterior_matches_existing_baseline_at_every_budget (__main__.ReliabilityDriverTests.test_original_posterior_matches_existing_baseline_at_every_budget) ... ok
+test_query_labels_and_row_identifiers_do_not_drive_actions (__main__.ReliabilityDriverTests.test_query_labels_and_row_identifiers_do_not_drive_actions) ... ok
+test_stopping_probe_uses_expected_number_of_already_read_features (__main__.ReliabilityDriverTests.test_stopping_probe_uses_expected_number_of_already_read_features) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.158s
+
+OK

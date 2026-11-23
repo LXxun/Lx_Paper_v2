@@ -1,0 +1,348 @@
+{
+  "utc": "2026-11-18T12:31:25.755628+00:00",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\HONOR\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "compute_device": "local CPU only",
+    "server_connection": false,
+    "new_training": false,
+    "new_packages_installed": false,
+    "numpy": {
+      "version": "2.5.5",
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\Paper_lx_v2\\.build\\python_libs\\numpy\\__init__.py"
+    },
+    "scipy": {
+      "available": false,
+      "reason": "No module named 'scipy'"
+    },
+    "matplotlib": {
+      "version": "3.11.2",
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\Paper_lx_v2\\.build\\python_libs\\matplotlib\\__init__.py"
+    }
+  },
+  "core_script_comparisons": [
+    {
+      "experiment": "EXP-007",
+      "filename": "validate_shared_state_gain.py",
+      "expected_sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "hashes": {
+        "outputs/sci_minimal/scripts/validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+        "outputs/sci_minimal/results/reliability_confirmation_v1_snapshot/scripts/validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-007",
+      "filename": "scm_generate.py",
+      "expected_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "hashes": {
+        "outputs/sci_minimal/scripts/scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+        "outputs/sci_minimal/results/reliability_confirmation_v1_snapshot/scripts/scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-007",
+      "filename": "reliability_core.py",
+      "expected_sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "hashes": {
+        "outputs/sci_minimal/scripts/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+        "outputs/sci_minimal/results/reliability_confirmation_v1_snapshot/scripts/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-007",
+      "filename": "run_reliability_v1.py",
+      "expected_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "hashes": {
+        "outputs/sci_minimal/scripts/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+        "outputs/sci_minimal/results/reliability_confirmation_v1_snapshot/scripts/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "run_decision_exp012.py",
+      "expected_sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "hashes": {
+        "outputs/sci_minimal/scripts/run_decision_exp012.py": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/run_decision_exp012.py": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_decision_exp012.py": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "reliability_decision_core.py",
+      "expected_sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "hashes": {
+        "outputs/sci_minimal/scripts/reliability_decision_core.py": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/reliability_decision_core.py": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_decision_core.py": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "reliability_weight_core.py",
+      "expected_sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "hashes": {
+        "outputs/sci_minimal/scripts/reliability_weight_core.py": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/reliability_weight_core.py": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_weight_core.py": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "reliability_core.py",
+      "expected_sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "hashes": {
+        "outputs/sci_minimal/scripts/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "validate_shared_state_gain.py",
+      "expected_sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "hashes": {
+        "outputs/sci_minimal/scripts/validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "scm_generate.py",
+      "expected_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "hashes": {
+        "outputs/sci_minimal/scripts/scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "run_reliability_v1.py",
+      "expected_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "hashes": {
+        "outputs/sci_minimal/scripts/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "tep_baselines.py",
+      "expected_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "hashes": {
+        "outputs/sci_minimal/scripts/tep_baselines.py": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/tep_baselines.py": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/tep_baselines.py": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "test_decision_core.py",
+      "expected_sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "hashes": {
+        "outputs/sci_minimal/scripts/test_decision_core.py": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/test_decision_core.py": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/test_decision_core.py": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "filename": "test_decision_driver.py",
+      "expected_sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "hashes": {
+        "outputs/sci_minimal/scripts/test_decision_driver.py": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/scripts/test_decision_driver.py": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/test_decision_driver.py": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a"
+      },
+      "all_match": true
+    }
+  ],
+  "protocol_comparisons": [
+    {
+      "experiment": "EXP-007",
+      "expected_sha256": "7eca6b0916715647362471ce22652a920b8969ea1bb68f395d049e6b8fd66697",
+      "hashes": {
+        "research_notes/reliability_confirmation_v1/scm_protocol.md": "7eca6b0916715647362471ce22652a920b8969ea1bb68f395d049e6b8fd66697",
+        "outputs/sci_minimal/results/reliability_confirmation_v1_snapshot/outputs/reliability_confirmation_v1/scm/protocol_frozen_before_run.md": "7eca6b0916715647362471ce22652a920b8969ea1bb68f395d049e6b8fd66697"
+      },
+      "all_match": true
+    },
+    {
+      "experiment": "EXP-012",
+      "expected_sha256": "259eb49fe4b53532c2926ae560164ebdd3b97ef8fe17e10fe5ba5012bee5bf98",
+      "hashes": {
+        "research_notes/reliability_decision_exp012/protocol.md": "259eb49fe4b53532c2926ae560164ebdd3b97ef8fe17e10fe5ba5012bee5bf98",
+        "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/protocol_frozen_before_run.md": "259eb49fe4b53532c2926ae560164ebdd3b97ef8fe17e10fe5ba5012bee5bf98"
+      },
+      "all_match": true
+    }
+  ],
+  "tep_training_fit_lock_verification": [
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/audit.json",
+      "expected_sha256": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+      "actual_sha256": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+      "matches": true
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/fit_diagnostics.json",
+      "expected_sha256": "7257df55ef46280addc0cf81e36e9640d38d2384151310a8f09ea249cabd10fd",
+      "actual_sha256": "7257df55ef46280addc0cf81e36e9640d38d2384151310a8f09ea249cabd10fd",
+      "matches": true
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/legacy_model.json",
+      "expected_sha256": "5c1156dfeb471bccec27e678270738d658755544587386b37dc1617104312144",
+      "actual_sha256": "5c1156dfeb471bccec27e678270738d658755544587386b37dc1617104312144",
+      "matches": true
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/model.json",
+      "expected_sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+      "actual_sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+      "matches": true
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz",
+      "expected_sha256": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+      "actual_sha256": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+      "matches": true
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/states.npz",
+      "expected_sha256": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+      "actual_sha256": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+      "matches": true
+    }
+  ],
+  "all_checks_passed": true,
+  "configuration_exp007": {
+    "version": "shared_state_mechanism_gain_v1",
+    "started_utc": "2026-11-18T07:03:08.848472Z",
+    "graph_seeds": [
+      2026111801,
+      2026111802,
+      2026111803
+    ],
+    "train_per_class": 120,
+    "normal_train_runs": 120,
+    "state_runs_per_class": 40,
+    "states_per_source_run": 2,
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "fixed_diagnostic_member": 0,
+    "h": 0.5,
+    "kappa": 8.0,
+    "knn_k": 40,
+    "comparison_coordinates": "KNN distances and posterior mean separation use full-training mean/std; native likelihoods unchanged",
+    "folds": 5,
+    "state_namespace": 306,
+    "mask_namespace": 307,
+    "oof_namespace": 308,
+    "mc_namespace": 309,
+    "methods": [
+      "ccg",
+      "oof_global",
+      "insample_contextual",
+      "plugin_eig",
+      "knn_empirical_gain",
+      "posterior_mean_separation"
+    ],
+    "high_confidence_wrong": "max q>=0.8 and argmax q != known generated label, analysis only",
+    "negative_gain_tolerance": 0.002,
+    "oracle_tolerance_nats": 0.002,
+    "source_sha256": {
+      "validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9"
+    },
+    "protocol_sha256": "7eca6b0916715647362471ce22652a920b8969ea1bb68f395d049e6b8fd66697",
+    "environment": {
+      "python": "3.13.9",
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "device_for_empirical_scores": "cuda:0",
+      "oracle_device": "CPU float64",
+      "torch": "2.10.0+cu128",
+      "cuda_runtime": "12.8"
+    }
+  },
+  "configuration_exp012": {
+    "version": "decision_exp012_v1",
+    "started_utc": "2026-11-18T08:28:04.919496Z",
+    "primary": "joint_gate",
+    "methods": [
+      "q",
+      "neighbor",
+      "legacy_gate",
+      "nll_gate",
+      "rank_gate",
+      "level_gate",
+      "joint_gate",
+      "joint_global"
+    ],
+    "scm_methods": [
+      "q",
+      "neighbor",
+      "legacy_gate",
+      "nll_gate",
+      "rank_gate",
+      "level_gate",
+      "joint_gate",
+      "joint_global",
+      "true_weight_probe"
+    ],
+    "training_seed": 2026111809,
+    "bootstrap_seed": 2026111812,
+    "bootstrap_resamples": 2000,
+    "h": 0.5,
+    "kappa": 8,
+    "negative_tolerance": 0.002,
+    "scope": "SCM reused states plus TEP validation only; no selection and no new independent confirmation",
+    "environment": {
+      "python": "3.13.9",
+      "numpy": "2.3.5",
+      "device": "cuda:0",
+      "threads": 2,
+      "scipy": "1.16.3",
+      "threadpools_at_start": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 2,
+          "prefix": "libscipy_openblas",
+          "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+          "version": "0.3.30",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ],
+      "torch": "2.10.0+cu128",
+      "cuda_runtime": "12.8",
+      "cuda_memory_free_before_bytes": 24721883136
+    }
+  },
+  "interpretation": "Local frozen snapshots only. Existing live scripts match their archived execution-time hashes. The current remote server has not been inspected."
+}

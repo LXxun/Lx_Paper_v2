@@ -1,0 +1,14 @@
+test_all_methods_share_full_endpoint_and_aligned_realized_gain (test_decision_driver.DecisionDriverTests.test_all_methods_share_full_endpoint_and_aligned_realized_gain) ... ok
+test_hidden_query_values_rejected_by_score_interface (test_decision_driver.DecisionDriverTests.test_hidden_query_values_rejected_by_score_interface) ... ok
+test_identical_tep_trajectories_have_zero_paired_intervals (test_decision_driver.DecisionDriverTests.test_identical_tep_trajectories_have_zero_paired_intervals) ... ok
+test_joint_stop_regret_distinguishes_wrong_stop_bad_continue_bad_action (test_decision_driver.DecisionDriverTests.test_joint_stop_regret_distinguishes_wrong_stop_bad_continue_bad_action) ... ok
+test_labels_and_source_ids_cannot_change_acquisition (test_decision_driver.DecisionDriverTests.test_labels_and_source_ids_cannot_change_acquisition) ... ok
+test_q_matches_original_scores_and_sequential_updates (test_decision_driver.DecisionDriverTests.test_q_matches_original_scores_and_sequential_updates) ... ok
+test_scm_bootstrap_retains_both_states_and_conditional_denominator (test_decision_driver.DecisionDriverTests.test_scm_bootstrap_retains_both_states_and_conditional_denominator) ... ok
+test_source_gate_prevents_evaluation_before_training_lock (test_decision_driver.DecisionDriverTests.test_source_gate_prevents_evaluation_before_training_lock) ... ok
+test_stopping_boundaries_and_all_read16_degenerate_mixture (test_decision_driver.DecisionDriverTests.test_stopping_boundaries_and_all_read16_degenerate_mixture) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.351s
+
+OK

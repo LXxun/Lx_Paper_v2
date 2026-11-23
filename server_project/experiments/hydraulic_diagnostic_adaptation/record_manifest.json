@@ -1,0 +1,392 @@
+{
+  "experiment": "HYD-002",
+  "utc": "2026-11-19T05:20:12.717301+00:00",
+  "scope": "authoritative server artifacts excluding transfer bundles",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 8426,
+      "sha256": "a923cd5cc4778549def0f7689bd8830550b505c48e280398d6cd25ea3afe701e"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 317,
+      "sha256": "2d8f840308dadd876b7d44dae45e51119459295e31d1c0db3cdc2cda92a250f5"
+    },
+    {
+      "path": "configs/protocol.json",
+      "bytes": 2855,
+      "sha256": "3143d55e8d97c4701c81bcc1719f27a98300bc7728e03d27c2f8152664724a8f"
+    },
+    {
+      "path": "data/train_temporal.npz",
+      "bytes": 1916257,
+      "sha256": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e"
+    },
+    {
+      "path": "logs/audit_inputs.log",
+      "bytes": 2081,
+      "sha256": "9468173f40afa11bada1be33e70a7156c7b54ee8d4a2ad04d7d98ccf9333cdca"
+    },
+    {
+      "path": "logs/build_record.log",
+      "bytes": 120,
+      "sha256": "a8b1e74207b6837b5a42616e57d487b505344c28986cd64bf61d0c94aa93ea3a"
+    },
+    {
+      "path": "logs/cuda_probe.log",
+      "bytes": 404,
+      "sha256": "c66a19214b269df8994b7992916db8b64e1930fe8426c73accf9ffc406669ea0"
+    },
+    {
+      "path": "logs/prepare_train_features.log",
+      "bytes": 4354,
+      "sha256": "e7d78ec4ada8d4b47da7fbd12529431db5a70e6c9b28d8d0abe68a40d12b0005"
+    },
+    {
+      "path": "logs/run_diagnostic.log",
+      "bytes": 4519,
+      "sha256": "e37cf27c869a3cc43c192273ed35df68dc0b370a5e2d708bac0025f290c47d52"
+    },
+    {
+      "path": "logs/verify_results.log",
+      "bytes": 274,
+      "sha256": "585461e315c7c39dc7e414715087ea6848a26774a7b712ea6e38a7d0fb2b218a"
+    },
+    {
+      "path": "provenance/code_frozen_before_run.json",
+      "bytes": 401,
+      "sha256": "7bb9c26c3b2e2a9ccb0a2d682f1c97ff7253f700a2ff12c174da6efd67176346"
+    },
+    {
+      "path": "provenance/cuda_probe.json",
+      "bytes": 258,
+      "sha256": "6701235db37b89d3d0287875837474e3d6bed1d3159115f1621a587948be09b6"
+    },
+    {
+      "path": "provenance/protected_local_inputs.json",
+      "bytes": 20552,
+      "sha256": "741b963451112ecf7355d007d8a263aa70b74e2a4ff8d2bbdec7b3d3ef75b09f"
+    },
+    {
+      "path": "provenance/source_preservation_before.json",
+      "bytes": 22155,
+      "sha256": "c7c83236bc6aeedf89468b143fd8caaed48909325f2190465424c5714aabc333"
+    },
+    {
+      "path": "provenance/train_feature_audit.json",
+      "bytes": 3095,
+      "sha256": "3e6c4d20bb1cdd6a9cb22c87be1a952fbe72f00a1c44bec14e8e7d4b7c53c6ec"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_accumulator.json",
+      "bytes": 11726,
+      "sha256": "f4ede58819ba9ec004c1b474a667f09c755bb74892bb8b77891939de620a86bc"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_accumulator.npz",
+      "bytes": 198911,
+      "sha256": "4af2f10f90c0f517708dcd6e74bb8a5853a38983e4a5fa36058540c3f9e115a0"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_cooler.json",
+      "bytes": 9843,
+      "sha256": "a54348595cac018e93e59311d9eb524452e7bce737592e826ee72c55b1aae853"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_cooler.npz",
+      "bytes": 114731,
+      "sha256": "0525c613f73fdf4d0cfea2a2e7759fc359b08449185c02301143878367cf3c5e"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_pump.json",
+      "bytes": 9956,
+      "sha256": "ab8c6f819821165a5ca8b5b3725ac869ae9f4b8a87d871536654f150b945c478"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_pump.npz",
+      "bytes": 152777,
+      "sha256": "005f8c5c90723c794d117511e91fc2142f884725128568da288a76d7f707ed64"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_valve.json",
+      "bytes": 11693,
+      "sha256": "59fd54bac2ee00fceadb7a4dabf7cce510dac56d91283c33d1900542a2aa7bdd"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_gaussian_valve.npz",
+      "bytes": 208594,
+      "sha256": "a5cc357e8677632674e0198ad2477e992a15f93558c133d7ceffb510599c2d96"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_accumulator.json",
+      "bytes": 11557,
+      "sha256": "c11a097c0ea94e163402d9d91c18d2208d6b80ec13107237b2436f8907909226"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_accumulator.npz",
+      "bytes": 216632,
+      "sha256": "5814b31ac031946284f8478abeaab897d15b0cd4d094fa8ca2a9981bbe1c4d20"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_cooler.json",
+      "bytes": 9654,
+      "sha256": "f33b9270a05c3b98ba07703323e27e0ad0afc42d4af1134babf5d31cfa348251"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_cooler.npz",
+      "bytes": 115510,
+      "sha256": "4060f3b92aca5ffa77e497673828014d8ae97c39601faf05e3a97cbd568d6404"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_pump.json",
+      "bytes": 9462,
+      "sha256": "68fabad6ae733d6884b024cae2900ba6a47bc481ec6ceb1810c1162745cdc29c"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_pump.npz",
+      "bytes": 153313,
+      "sha256": "fcee3912b6d8440e16a5763eb440efdf1a5ea416aed12aa6207b0e43028a574a"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_valve.json",
+      "bytes": 11598,
+      "sha256": "ccc9d63b209dfed8614977acbdbe27635648642de81905d01e256feddfbdde5e"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_lda_valve.npz",
+      "bytes": 217522,
+      "sha256": "e56fcb7e91eb40678401d8b7411d17ec9bcebf6a8721c90377b6f0673073046a"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_accumulator.json",
+      "bytes": 14725,
+      "sha256": "7b696c8c8ee04f4ae124606a80b0a56441fb5af399bfa06b82df4fd1f64db35e"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_accumulator.npz",
+      "bytes": 117399,
+      "sha256": "3cb9c7b6e0cd57e94e278bea925217f3d4a8f36605e205174d23f2ec791d63ab"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_cooler.json",
+      "bytes": 12963,
+      "sha256": "a1af34ccc38974b9361f00fa4c41385edbf982c9a32a4e4e1f760927b8eff4a9"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_cooler.npz",
+      "bytes": 34996,
+      "sha256": "dd2566dc7cf4a244ce93628ea283604e867b7ac0ce48ed47c69d9c64a532e7cf"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_pump.json",
+      "bytes": 13014,
+      "sha256": "81028fe2a8e16e129a93bc9d15e2d4dec334c12d83296372c163c5117e221f24"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_pump.npz",
+      "bytes": 82647,
+      "sha256": "d9242c13858f1fceeb72ca6fe77a6fce07e82cbe885a908af6f85046df5dbe54"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_valve.json",
+      "bytes": 14793,
+      "sha256": "3a0fa8b213e65bf808c312d17cf167931517aa69b0e4907ebd3203d9f70614bb"
+    },
+    {
+      "path": "results/diagnostic_v1/R0_rf_valve.npz",
+      "bytes": 143595,
+      "sha256": "18115685735ed279c82c945bce7f67b37c73a4ee20772c5eae63cde5d110cd66"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_accumulator.json",
+      "bytes": 11706,
+      "sha256": "ff7fefb399d70ae821b7bacca094f43fc175b1104a60b7ecf39e14e3854d0b3c"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_accumulator.npz",
+      "bytes": 190104,
+      "sha256": "5b1ff04ad381be5d300855486bd3683232345cc0fa9b72fe5976d7ca7617436f"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_cooler.json",
+      "bytes": 9850,
+      "sha256": "8fb08b12e702922d62fb12bbafacfc24806b0656878cb897ae5f387aa993eb3d"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_cooler.npz",
+      "bytes": 126808,
+      "sha256": "195575029f23cc9a698dfdcd9108604306ab02b32014df7257504118181090e8"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_pump.json",
+      "bytes": 9934,
+      "sha256": "3e6ab10f70867d04407a7a2388481d9e8284feff372944010dd409271a3788c3"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_pump.npz",
+      "bytes": 138280,
+      "sha256": "d7eeca7b6664584b15c7ac4c8adedcf14369b845beaae0665f09e87f61e1340e"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_valve.json",
+      "bytes": 11687,
+      "sha256": "b1c209debf906e47351915d8c109b6d632935f77fc413af97c844e7f95312da2"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_gaussian_valve.npz",
+      "bytes": 189974,
+      "sha256": "e34b706f371fc9ac2b606bab24b7db00cc328981608a1e181b18cd3d8053141c"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_accumulator.json",
+      "bytes": 11485,
+      "sha256": "2251c42ca329f13da6a721103393fb27d847338d64303eeac8f0270c472a3f39"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_accumulator.npz",
+      "bytes": 221100,
+      "sha256": "fb98746e89eabfba009047db28c72cf8eb47227b69b01e7e9743ce0efbef9a93"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_cooler.json",
+      "bytes": 9358,
+      "sha256": "8403536af7b66c2746a55b7ca2c0f92e2efdb42551eb3534f045427e3e54c418"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_cooler.npz",
+      "bytes": 127437,
+      "sha256": "0a1506606fd2cc2f4e32dcb83692129f8190aaf564d85f25c492ba2075069e4c"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_pump.json",
+      "bytes": 9314,
+      "sha256": "51015d672f22561361e80354ad003a11aeced8956aa4f956eff7d22c67ca8c5b"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_pump.npz",
+      "bytes": 136321,
+      "sha256": "aa79f90ab3dd9fc4277753199157cf8fcf0990f6c4b14b6d1ec69797a8a65735"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_valve.json",
+      "bytes": 10846,
+      "sha256": "bb34ad4404808755f14993cbc1f4be07e77a3ecccb490ef322e179859394fbcd"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_lda_valve.npz",
+      "bytes": 180732,
+      "sha256": "67aa6aec2c3155005533433e23e210ea22a23816bdfb64e56201dbe9782e7512"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_accumulator.json",
+      "bytes": 14726,
+      "sha256": "66a4835255f67c011297d3e3244d83e20b36e6a5c3e7743ac71cc5809cd835eb"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_accumulator.npz",
+      "bytes": 145026,
+      "sha256": "353953a7baf39306c269ecc7cb96bb4d3742bee4e98c3d1c6f5f665a5c0396d8"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_cooler.json",
+      "bytes": 13004,
+      "sha256": "ed0230a61659a6dba5cf814a3be38c03233c12eb748214ed8063d04d3d96253f"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_cooler.npz",
+      "bytes": 49325,
+      "sha256": "b0c24e8ab5c8d66f2f8a11b31c47a9e9b9370f9361b7bd800852a0204d8f5909"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_pump.json",
+      "bytes": 12957,
+      "sha256": "8df27bb1d5633bddf8d9c11b29ab0283dadda8dc844e43c5224723e2470a3369"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_pump.npz",
+      "bytes": 87186,
+      "sha256": "5d2412c4e4ae65208211429af34c83a0e32ddc796ab980aafa88958c961628c3"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_valve.json",
+      "bytes": 14654,
+      "sha256": "fed773824d1a3d558f42f4eb918521366d0b370fce85ca23abe556cb7844e4b4"
+    },
+    {
+      "path": "results/diagnostic_v1/R1_rf_valve.npz",
+      "bytes": 114132,
+      "sha256": "9e5f4d3301791fe27230688a6f3366e062dd50e854cdb32e74d160cbdb889448"
+    },
+    {
+      "path": "results/diagnostic_v1/artifact_hashes.json",
+      "bytes": 4748,
+      "sha256": "627b6b2285606a1efdbc0f5b91c72a19377a89185ee0a7718c0b0371889a80e8"
+    },
+    {
+      "path": "results/diagnostic_v1/bootstrap_draws.npz",
+      "bytes": 78591,
+      "sha256": "cf639a3757cf52f798735921aa62dbca2f0eab14e9edeb6a0d6faf4445a23346"
+    },
+    {
+      "path": "results/diagnostic_v1/started.json",
+      "bytes": 1996,
+      "sha256": "5d123abc42a2b9d9ef4cb6e4d0318bdd41de49148f79c419210db53ca9f5b56e"
+    },
+    {
+      "path": "results/diagnostic_v1/summary.json",
+      "bytes": 362637,
+      "sha256": "c2b49ca5e86782bf486e617f197693d800813542981cc62f8716411ea9e8440c"
+    },
+    {
+      "path": "results/input_audit.json",
+      "bytes": 25824,
+      "sha256": "dd521ed1a4006a5425a8731d1c6ef592c0f507636b719c99ba35b6b2ebdc0e79"
+    },
+    {
+      "path": "results/main_diagnostic_table.csv",
+      "bytes": 2358,
+      "sha256": "c21150e35e6fb235a24e2992ed1df2c2a8d54a777c188921e1c5f44167826c26"
+    },
+    {
+      "path": "results/paired_contrasts.csv",
+      "bytes": 6990,
+      "sha256": "84536189f5563f1bb8f00ef3e347bbb8fd47cde506ad483a9574eae7dd8d4035"
+    },
+    {
+      "path": "results/pilot_vs_full_training_oof.json",
+      "bytes": 1082,
+      "sha256": "33525be1e8384adc9a17cc947adbb86dcd3a1ee53887bdccaddf0e18e33e4c06"
+    },
+    {
+      "path": "results/verification.json",
+      "bytes": 440324,
+      "sha256": "15b8112351f283f4c5b0c8ad47611809074098587a0f8b96b7d189154e47e1a9"
+    },
+    {
+      "path": "scripts/audit_inputs.py",
+      "bytes": 13375,
+      "sha256": "67859a15e6317589aabe1c58daf5c097f9be9ebe5fadd69b17905debba424d77"
+    },
+    {
+      "path": "scripts/build_record.py",
+      "bytes": 11288,
+      "sha256": "d58010054bf33bb032c5174631df8656e258a2973ae769d70e1462ee5a5e6c20"
+    },
+    {
+      "path": "scripts/prepare_train_features.py",
+      "bytes": 4377,
+      "sha256": "609f3d6d7db0d060abb98356ae8e39d5dbfc1c7b2026bda4d668fbb496210c59"
+    },
+    {
+      "path": "scripts/run_diagnostic.py",
+      "bytes": 19749,
+      "sha256": "73f96d25b17da7f61b2e960a63f6207bc262694da006e23949345687206bb6ac"
+    },
+    {
+      "path": "scripts/verify_results.py",
+      "bytes": 17281,
+      "sha256": "8581ebfc7aded59798e1b86c18b315206dc92ae6d9e64bd5a7fbc8167c4864ae"
+    }
+  ]
+}

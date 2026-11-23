@@ -1,0 +1,31 @@
+{
+  "reviewer": "reliability_design_review",
+  "reviewed_at_utc": "2026-11-18T09:04:53.797084+00:00",
+  "status": "passed",
+  "scope": "四张正式 PNG 实际视觉检查及中文报告与图表/独立复算摘要一致性审阅；未改冻结输出。",
+  "visual_qa": {
+    "png_count": 4,
+    "titles_axis_labels_legends_colorbars_and_ci_endpoints_complete": true,
+    "clipping_or_overlap_requiring_revision": false,
+    "figure_changes_required": false
+  },
+  "scientific_consistency": [
+    "六条件 RMSE/regret 双热图完整呈现九方法，与4/6及5/6点估计计数一致。",
+    "预设三perturbed等图宏均值：joint相对q的regret降低40.40%，配对CI完全小于0；相对q的RMSE差CI跨0，报告未混淆两个终点。",
+    "相对同池NLL，宏RMSE降低55.98%且配对CI完全小于0，宏regret差CI跨0；图中比较符号与报告一致。",
+    "joint相对常数混合宏regret降低41.91%，CI完全小于0，支持固定三图扰动条件平均意义下的状态权重作用；不能写作新图外推。",
+    "TEP joint与q主BAC/AUC相同，NLL仅微小差异；相对NLL的AUC/BAC8/NLL8配对区间均跨0，报告未宣称超过q。",
+    "停止核算为21条运行多读113次、112次精确零记录增量，其余一次1.51152065086535e-7 nats；全28fault统一计数且明确各自路径非同状态因果差分。",
+    "停止同成本BAC的CI跨0；NLL差为正且CI高于0，图/表比较方向正确。本轮停止描述性分析不替代EXP014。"
+  ],
+  "outstanding_required_changes": [],
+  "artifact_sha256": {
+    "research_notes/reliability_confirmation_exp013/results/scm_gain_error_and_selection.png": "76d6c21dc964ee97d7597e1e4fff850ab06310c48b64c9da8c613c44be02e1a5",
+    "research_notes/reliability_confirmation_exp013/results/scm_perturbed_macro_intervals.png": "162dbac72b2d257a3f4be21e7b65e059991edeca7c25d0748a8f85a30e70d24b",
+    "research_notes/reliability_confirmation_exp013/results/tep_confirmation_budget_curves.png": "60894d2e152e50e0cd24e2f2d4f7fd0293c248237916b03a3cddc6a531b6db23",
+    "research_notes/reliability_confirmation_exp013/results/tep_confirmation_stopping_diagnostic.png": "f3e5aa281e91059d96d78a1aeee6d672ed460ad78a5d6a6c9e9a619ff994af6b",
+    "research_notes/reliability_confirmation_exp013/results/report_zh.md": "86c5ae5717d05f26dfa1bf07598bd90fdac51ade5c6eb80b0660bd683c610129",
+    "research_notes/reliability_confirmation_exp013/results/recomputed_summary.json": "b5ebea7c8c9d31c71ff02f9f5af39ed66002dbdc4d2e80aefcfb50978e0de307",
+    "research_notes/reliability_confirmation_exp013/results/stopping_path_accounting.json": "e6c1d3458b71aa0405eabb0b6458d7bbcf311bbac4caf5bcf84afdcdccf18b43"
+  }
+}

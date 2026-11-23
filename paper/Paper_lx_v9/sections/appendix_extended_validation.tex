@@ -1,0 +1,112 @@
+\section{Stable regression and complete acquisition trajectories}
+\label{app:stable-regression}
+
+The strengthened direct-regression study retains the original 8,099 training states, diagnostic models, reference bank, candidate masks, class-balanced state weights, signed targets, and fixed loss scale. The only training alternatives are the four learning-rate/dropout configurations specified in Section~\ref{sec:implementation}. Seeds 2026112311--2026112315 are used for each configuration. Every epoch is followed by evaluation of the dropout-free training objective and development candidate MSE over $t<16$. A relative improvement of $10^{-5}$ resets the patience counter; the exact lowest development MSE determines the saved checkpoint. The configuration is selected by the mean of the five checkpoint development MSEs, with configuration order breaking a tie. No source from Run101--120 or Run141--160 enters this choice.
+
+\input{tables/tab_stable_training}
+
+All 20 fits terminate through the prespecified patience rule, after 104--124 epochs. The selected learning-rate-$10^{-3}$, dropout-0.3 configuration saves checkpoints at epochs 4--10 but continues training for another 100 epochs in every seed. Figure~\ref{fig:stable-training} shows that continued reduction of training error does not give a corresponding development improvement. The 20-fit training stage takes 126.75 seconds. These records establish execution of the fixed training protocol and expose its generalization behavior; the stopping rule is not an optimization certificate.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_stable_training.pdf}
+\caption{Unsmoothed training and development candidate-MSE histories for the five seeds of the selected stable-regression configuration. Development outcomes select checkpoints and the configuration; they do not serve as independent confirmation. Values are in original nats-squared units, with dropout disabled for objective evaluation.}
+\label{fig:stable-training}
+\end{figure}
+
+Table~\ref{tab:stable-cohorts} separates the reused Run101--120 evaluation cohort from the new, same-condition Run141--160 confirmation cohort. The 278 development runs yield CCG and stable-regression candidate MSEs of 0.388291 and 0.396164 nats$^2$, and selected realized gains of 0.308571 and 0.253879 nats, respectively. Those development values are descriptive because the same runs determine the checkpoints and configuration. On each 560-run evaluation cohort, every regressor is deployed independently. The reported mean and standard deviation summarize model metrics rather than an ensemble policy.
+
+\input{tables/tab_stable_cohorts}
+
+Shared-state masks use the previously frozen masks for the development and reused evaluation cohorts. Run141--160 uses label- and value-independent masks generated with seed 2026112302. The evaluated budgets are $\{0,1,2,4,8,12,16\}$; the main shared-state range is $t<16$. Bootstrap seed 2026112303 generates 2,000 class-stratified paired source draws, with all budgets of each source retained together. The source-plus-seed interval additionally resamples five model indices for the five-model mean. Its variability does not turn five fits into five independent evaluation datasets. Complete trajectories save all 17 posteriors from zero to 16 reads, whereas each policy's intermediate masks follow its own acquisitions.
+
+At the separate terminal grid point $t=16$, new-confirmation candidate MSE is 0.085181 for CCG and 0.085261 for the stable-regression mean. These values concern an additional candidate read beyond the trajectory cap. The new-confirmation 560-run trajectories take 3.068 seconds for CCG and 0.235--0.237 seconds per stable regressor in the recorded implementation. These batch timings include different initialization and cache effects and are reported as implementation costs, not isolated per-request latency measurements.
+
+\FloatBarrier
+\section{Exploratory model-matching and reference-support analysis}
+\label{app:mechanism-analysis}
+
+This analysis reuses previously evaluated cohorts and freezes the underlying diagnostic fits. It includes 1,668 TEP development states, 3,360 Run141--160 states, 2,532 development and 2,538 test states per hydraulic task, and 320 states per SCM mechanism--quality condition. Thus, the 27,228 task-state records are clustered repeated measurements, not independent observations. The principal TEP range is $t\in\{0,1,2,4,8,12\}$; hydraulic low-budget summaries use $t=0,1,2,3$, with $t=7,13$ retained as auxiliary states. Eight fixed permutation templates assign hydraulic masks by a source-identity hash independently of labels or signal values. All methods at a state share the observed values, posterior, candidate mask, and outcome target.
+
+\paragraph{Controlled scoring changes.}
+The deployment-likelihood control replaces only the reference candidate likelihoods used to form the gain table. The diagnostic posterior in the denominator, outer class weights, context kernel, bandwidth, and shrinkage rules remain fixed. OOF and deployment likelihoods differ in both fitting samples and fitted parameters, so this contrast tests reference-model matching rather than cross-fitting in isolation. Further controls replace outer $q$ by the original kNN empirical frequencies $r_c=m_c/k_s$, where $m_c$ counts class-$c$ references among $k_s$ neighbors; the empty state uses the entire reference bank. These frequencies have no class-frequency correction or pseudocount and differ from the CCG-G distribution in Eq.~\eqref{eq:neighbor_distribution}. Other controls compare $\kappa=8$ with $\kappa=0$. No resulting full acquisition path is generated in this shared-state analysis. At $t=0$, CCG, Global OOF, and zero-shrinkage contextual gain coincide; deployment likelihoods combined with the empirical outer distribution reproduce kNN. These identities are independently checked.
+
+\input{tables/tab_mechanism_probes}
+
+With candidate error $e_{uj}=\widehat g_{uj}-\Delta_{uj}$ and its within-state mean $\bar e_u$, the decomposition
+\begin{equation}
+\frac{1}{|U_u|}\sum_{j\in U_u}e_{uj}^{2}
+=\bar e_u^{2}+\frac{1}{|U_u|}\sum_{j\in U_u}(e_{uj}-\bar e_u)^{2}
+\label{eq:mechanism-error-decomposition}
+\end{equation}
+is verified for every state. The terms distinguish common level error from centered candidate error; the latter is not itself a ranking loss. Figure~\ref{fig:controlled-estimation} complements the main-text selection comparisons with changes in candidate MSE.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_controlled_estimation.pdf}
+\caption{Exploratory candidate-estimation changes under controlled scoring substitutions on shared states. Each contrast retains the same diagnostic states and outcome table. Intervals use paired source-run resampling for TEP and synchronized proxy-group resampling for the four hydraulic tasks. The plotted candidate MSE already includes the centered-error component; the two quantities must not be added. Each panel retains its own scale, and changes in estimation are assessed separately from the selected action.}
+\label{fig:controlled-estimation}
+\end{figure}
+
+\paragraph{Reference subsets and effective support.}
+Reference proportions of 25\% and 50\% use five prespecified nested subset seeds, with the full bank retained as one deterministic control. Hydraulic subsets sample whole training proxy groups and follow a fixed completion order to retain all task classes; TEP and SCM subsets sample within class. Diagnostic models, OOF fits, preprocessing, distance variances, $h=0.5$, $k=40$, and $\kappa=8$ remain fixed. This measures reference-retrieval support, not diagnostic training-data efficiency. Table~\ref{tab:reference-support} and Figure~\ref{fig:reference-support} retain the nonmonotone cooler behavior alongside the adverse subset effects in other tasks. The subset error decomposition uses population variance across subset seeds: mean squared error equals the squared error of the mean prediction plus prediction variance. The former still contains realized-outcome noise.
+
+\input{tables/tab_reference_support}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_reference_support.pdf}
+\caption{Sensitivity to the number and composition of retrieved reference rows with the diagnostic model held fixed. Within each panel and method, candidate MSE is divided by that method's full-reference MSE. Reduced reference proportions use five subset seeds: points are means and bars are between-subset standard deviations, not bootstrap intervals. The complete bank is a single deterministic control. Hydraulic subsets preserve whole proxy groups, so actual row counts can differ from nominal fractions. No reference proportion is selected from these evaluated cohorts.}
+\label{fig:reference-support}
+\end{figure}
+
+ESS strata use the pre-shrinkage classwise ESS averaged under current $q$, with fixed boundaries below 8, 8--40, and at least 40. Budget-by-ESS strata are also retained. In the six-budget hydraulic test states, the lowest stratum covers only 0.67--1.02\% of states and five or six proxy groups per task. The corresponding TEP stratum contains 76 states from 53 sources and 19 classes, but only 31 of 2,000 draws retain every represented class. Those sparse-stratum intervals cannot establish a stable low-support effect. The broader hydraulic $t<4$ comparison instead shows that $\kappa=8$ increases four-task mean MSE by 2.74846 nats$^2$ and decreases selected gain by 0.023997 nats relative to $\kappa=0$, with paired intervals excluding zero (Table~\ref{tab:mechanism-probes}).
+
+Calibration summaries use the same source- and class-balanced weights as the gain metrics. Ten-bin ECE, the confidence--accuracy gap, and entropy normalized by $\log C$ describe the diagnostic posterior. Additional strata use fixed confidence boundaries $0.5$, $0.8$, and $0.95$, or the true-class conditional candidate Mahalanobis squared distance per dimension. Correctness and true-class distances are post hoc explanatory quantities, not policy inputs. Bootstrap draws preserve source clusters and are synchronized across hydraulic tasks; effective replicate counts and represented-class coverage accompany sparse strata.
+
+\paragraph{Ideal outer-probability probe.}
+Only the SCM permits replacing the outer weights by the true conditional class posterior while retaining the fixed diagnostic update. In the equal-mechanism perturbed summary, the oracle-regret change is $-0.007631$ nats (95\% interval: $-0.011476$ to $-0.004731$; Figure~\ref{fig:true-outer-probe}). This tests the role of class weighting without learning a deployable replacement and is separate from the CCG-G confirmation. Existing oracle-precision checks are retained. A further hydraulic integration audit compares 8,192 versus 16,384 Sobol points and an independent scramble on 96 fixed probe states; neither precision change alters the selected candidate in those probes.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.94\linewidth]{fig_true_outer_probe.pdf}
+\caption{SCM-only substitution of the true conditional class probabilities into the outer gain aggregation. Other scoring quantities and the diagnostic update remain fixed. Clean and perturbed summaries average the three mechanisms equally and use paired source resampling. This idealized probe examines class-weight reliability, not the performance of an additional trained gate.}
+\label{fig:true-outer-probe}
+\end{figure}
+
+\FloatBarrier
+\section{New-condition source audits and complete results}
+\label{app:new-conditions}
+
+The two prespecified conditions come from the official expanded TEP simulator source. Before signal scoring, actual simulator seeds are checked against all six original/same-condition manifests, including previously excluded requested runs. Each condition then selects 20 metadata-readable, source-disjoint records per fault in ascending run-index order. For three mode~2 fault groups whose HDF5 directories cannot be enumerated, direct run-path probes use the same ascending rule with a run-index ceiling of 200, checking both termination branches and recording all access failures. Fourteen unreadable metadata records are excluded before the 560-record mode~2 selection. This technical access criterion does not use signal values or policy outcomes.
+
+Window extraction aligns the physical times $30.00,30.05,\ldots,34.95$ hours with an absolute timestamp tolerance of $10^{-8}$. Files beginning at 0 and 0.05 hours require zero-based row intervals $[600,700)$ and $[599,699)$, respectively. An initial fixed-row extraction exposed this time-origin difference; timestamp alignment was corrected and bound to the frozen protocol before any policy scoring. Mode~1/50\% retains all 560 selected records. Mode~2/100\% excludes fault~15 Run19, fault~18 Run11, and fault~28 Run22 for timestamp-grid mismatch, leaving 557 records without replacements. The three affected classes have 19 runs each and the other 25 classes have 20. Both retained cohorts have zero actual-seed overlap with older sources and with one another.
+
+All methods retain the original mode~1/100\% fitted diagnostic parameters and reference bank. Shared masks use eight nested permutation templates, assigned by a deterministic hash of mask seed 2026112341 and actual source seed; the assignment uses no label, value, or prediction. Seven budgets $\{0,1,2,4,8,12,16\}$ yield 3,920 and 3,899 states, with 3,360 and 3,342 states in the decision range $t<16$. Bootstrap seed 2026112342 generates 2,000 paired class-stratified source draws and additional model-seed resampling. No model or acquisition parameter is fitted on either new condition.
+
+\input{tables/tab_condition_details}
+
+Figure~\ref{fig:condition-curves} retains complete BAC/NLL trajectories for both conditions. The frozen full-41-channel diagnostic endpoints lie outside the 16-read policy comparison: mode~1/50\% gives BAC 19.1071\% and NLL 939.6943 nats, whereas mode~2/100\% gives BAC 3.5714\% and NLL 1,134,324.92 nats. These endpoints help distinguish poor transfer of the diagnostic model from differences between acquisition rules.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_condition_curves.pdf}
+\caption{Complete acquisition trajectories under the two prespecified new TEP conditions, using the frozen mode~1/100\% models. Curves summarize 560 mode~1/50\% sources and 557 mode~2/100\% sources separately. Shading shows pointwise paired source intervals, with additional model-seed resampling for the five-model regression mean. BAC balances classes; NLL averages sources.}
+\label{fig:condition-curves}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_condition_shared.pdf}
+\caption{Shared-state candidate estimation and selected realized gain in the new conditions, restricted to the evaluated decision budgets $t<16$. Methods share observation masks, posteriors, legal candidates, and realized outcomes. Candidate MSE uses a logarithmic vertical scale; selected gains retain their signed nats values. Bands use paired source intervals and additional seed resampling for the regression mean. Posterior separation has no candidate-MSE entry because its score is not a gain estimate.}
+\label{fig:condition-shared}
+\end{figure}
+
+At the same shared states, the large mode~2 gain errors and losses are reproduced by independent calculations. The precision audit propagates float64 reconstruction bounds through differences, standard deviations, and bootstrap summaries; BAC and BAC-AUC verification tolerances remain unchanged. Values or interval endpoints within numerical resolution are marked in the archived precision-audit records rather than interpreted as resolved nonzero improvements. This numerical check does not replace sampling uncertainty. The separate $t=16$ estimates remain supplemental and are not included in decision-range averages.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_condition_deployment.pdf}
+\caption{Deployment-likelihood CCG minus original CCG along autonomous new-condition trajectories. Only the reference candidate-likelihood backend is replaced; the remaining scoring rules and diagnostic parameters stay fixed, while subsequent states may diverge as choices differ. Bands are paired source 95\% intervals. The two conditions are reported separately, without selecting the favorable condition or budget.}
+\label{fig:condition-deployment}
+\end{figure}

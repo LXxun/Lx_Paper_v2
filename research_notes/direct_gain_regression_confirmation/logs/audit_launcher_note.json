@@ -1,0 +1,11 @@
+{
+  "audit_status": "PASS",
+  "elapsed_seconds": 0.34033224600716494,
+  "launcher_issue": "tee opened before the audit created logs/; its log open failed. Audit itself completed PASS and full audit/boundary.json is preserved. No audit rerun.",
+  "captured_stdout": {
+    "status": "PASS",
+    "n_sources": 560,
+    "raw_windows_verified": 560,
+    "protected_input_count": 901
+  }
+}

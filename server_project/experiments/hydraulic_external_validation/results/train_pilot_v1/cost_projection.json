@@ -1,0 +1,41 @@
+{
+  "basis": "observed CPU wall time on reduced training banks; extrapolation is approximate",
+  "assumptions": [
+    "Full curves have 14 decisions versus 4 in the pilot.",
+    "Empirical-reference scorer time scales approximately with reference size.",
+    "Plug-in sample count stays fixed at its numerical lock.",
+    "No extra fit is needed: full-training diagnostic/OOF banks are saved.",
+    "Actual posterior concentration and candidate pruning may alter runtime.",
+    "No final evaluation was run to produce this estimate."
+  ],
+  "n_validation": 422,
+  "n_test": 423,
+  "seconds_per_query_14_reads": {
+    "cooler/ccg": 0.02649003736326105,
+    "cooler/oof_global": 0.02345014115753863,
+    "cooler/knn_empirical_gain": 0.0057024149164635815,
+    "cooler/plugin_eig": 0.42000539174963103,
+    "cooler/posterior_mean_separation": 0.0002803968145599356,
+    "valve/ccg": 0.028783601387532,
+    "valve/oof_global": 0.02564797314562237,
+    "valve/knn_empirical_gain": 0.006503560661031598,
+    "valve/plugin_eig": 0.652411081583826,
+    "valve/posterior_mean_separation": 0.0002863411258052414,
+    "pump/ccg": 0.026215404807721814,
+    "pump/oof_global": 0.022997041147832933,
+    "pump/knn_empirical_gain": 0.0057800714688339425,
+    "pump/plugin_eig": 0.4094363835592958,
+    "pump/posterior_mean_separation": 0.00027862377161606367,
+    "accumulator/ccg": 0.028828145125509744,
+    "accumulator/oof_global": 0.025571973736160197,
+    "accumulator/knn_empirical_gain": 0.006426321953014413,
+    "accumulator/plugin_eig": 0.6213095465221461,
+    "accumulator/posterior_mean_separation": 0.0002889407520948831
+  },
+  "projected_seconds": {
+    "validation": 986.0846117402879,
+    "test": 988.4213051330373
+  },
+  "model_and_oof_fit_total_seconds": 0.2903692640247755,
+  "numeric_audit_total_seconds": 29.728292974003125
+}

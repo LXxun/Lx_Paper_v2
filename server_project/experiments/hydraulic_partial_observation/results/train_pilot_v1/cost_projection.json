@@ -1,0 +1,41 @@
+{
+  "basis": "Observed all-14-channel rollout wall time on 24 queries/task, 1030-row reference",
+  "full_training_reference_rows": 1360,
+  "measured_reference_rows": 1030,
+  "projected_counts": {
+    "validation": 422,
+    "test": 423
+  },
+  "seconds_per_query_all_14_reads": {
+    "cooler/ccg": 0.05492490586403888,
+    "cooler/oof_global": 0.04028234273797311,
+    "cooler/knn_empirical_gain": 0.018856563948962873,
+    "cooler/plugin_eig": 0.2650444384586687,
+    "cooler/posterior_mean_separation": 0.0019276269170707867,
+    "valve/ccg": 0.061397739765094904,
+    "valve/oof_global": 0.049840083838746406,
+    "valve/knn_empirical_gain": 0.020816362679191538,
+    "valve/plugin_eig": 0.4040388287915751,
+    "valve/posterior_mean_separation": 0.0016099524170082684,
+    "pump/ccg": 0.05082342831742299,
+    "pump/oof_global": 0.037820203249846834,
+    "pump/knn_empirical_gain": 0.019906310317698794,
+    "pump/plugin_eig": 0.257925138042386,
+    "pump/posterior_mean_separation": 0.0016277779989953463,
+    "accumulator/ccg": 0.05800832295131005,
+    "accumulator/oof_global": 0.04387565881522858,
+    "accumulator/knn_empirical_gain": 0.021902540819583805,
+    "accumulator/plugin_eig": 0.37320617558361846,
+    "accumulator/posterior_mean_separation": 0.0024054584998035957
+  },
+  "projected_seconds": {
+    "validation": 753.793220926003,
+    "test": 755.5794607860172
+  },
+  "assumptions": [
+    "Empirical scorer cost approximately proportional to reference row count.",
+    "Same numerical Q and CPU thread limit; warm-cache pilot and future cache coverage may differ.",
+    "New observed-mask diversity and posterior concentration can change actual costs.",
+    "No validation or test prediction was used to produce this projection."
+  ]
+}

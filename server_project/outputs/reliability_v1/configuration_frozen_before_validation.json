@@ -1,0 +1,62 @@
+{
+  "version": "reliability_v1",
+  "frozen_utc": "2026-11-18T06:32:42.390446Z",
+  "code_sha256": {
+    "run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+    "reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "tep_baselines.py": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834"
+  },
+  "protocol_sha256": "0b0425d78975b348e2b812b547c1b8876667fb29a363b13d2d6087de75edda00",
+  "input_sha256": {
+    "baseline_arrays.npz": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+    "run_manifest.jsonl": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+    "extraction_summary.json": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+    "protocol_frozen_before_extraction.json": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de"
+  },
+  "h_grid": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "knn_grid": [
+    10,
+    20,
+    40
+  ],
+  "kappa": 8.0,
+  "n_folds": 5,
+  "seed": 20261118,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    41
+  ],
+  "device": "cuda:0",
+  "dtype": "float64",
+  "batch_size": 16,
+  "plugin_batch_size": 4,
+  "baselines": [
+    "posterior_mean_separation",
+    "mean_separation_fixed",
+    "posterior_fisher",
+    "plugin_eig",
+    "oof_global",
+    "oof_fixed",
+    "insample_contextual",
+    "knn_empirical_gain"
+  ],
+  "rollout_steps": 16,
+  "tail": "ascending unread indices, sequentially accumulated and checked against direct full endpoint",
+  "knn_empirical_gain": {
+    "provenance": "AACO-inspired; not official AACO reproduction",
+    "reference_likelihood": "full-training Gaussian, in-sample",
+    "distance": "mean squared L2 over observed full-training standardized features",
+    "weights": "uniform over all-class nearest neighbors; no posterior class weighting",
+    "empty_state": "all training rows, uniform",
+    "tie_break": "stable training-row index"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-23T05:34:30.962902+00:00",
+  "figure_count": 5,
+  "input_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/analysis/mechanisms/completion.json": "2592e2edd9a6f23945112a9af77a03f0e5f72a85930f6156673e2f0c0a786bbb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/analysis/mechanisms/metrics.csv": "2d4927f87b213360a99f179eb10ede8f3ea0fa5f7b5dff99ea8beab032650740",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/analysis/mechanisms/paired_comparisons.csv": "a6263c275b453bb2bf1d956c5de9d731a9531d1d40841116e15ab21bae388985",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/analysis/mechanisms/support_mean_sd.csv": "636e24feabc35af01887d197904464ab8c7719602ed00fc9357be119af5b0bcb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/results/hydraulic_trajectory_summary.csv": "a130ebfd56d7c79a513d3b41125497d09c14c06169e98acfae29d1652fe1a120",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/results/hydraulic_budget_gap_contributions.csv": "cda600f271bf98edf7c11b7c958d4b0336d769b975e39cf9ed81353ae7c9f410",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/build_figures.py": "dac5999584a312894eaa9be561617bd22d538358f19abd3afc6dea86b56ff81d"
+  },
+  "output_sha256": {
+    "controlled_estimation_changes.png": "04c2d210500281cdabe8fabead203f81e9769bf53cb3cde76b76755073e4c3d2",
+    "controlled_selection_changes.svg": "5049423c5d053d812fb4a985b1d1c85a1883ce1247c1c15fb2cb5a994ec6052f",
+    "CAPTIONS.md": "d0ea84b1a6df10f3b5f2ccfa26b6576bea137a2d4cc379ec5b19ab585cd9fcef",
+    "hydraulic_budget_gap_attribution.pdf": "0af357658a0a26ad7c34662387b9e3dbf02a56bb30a43c481966f0f70f89e6d6",
+    "scm_true_outer_probability_probe.pdf": "c3527b3bc0945293783c64dc700274b854184bc1eb33997ddad7b77bcf9e1795",
+    "controlled_estimation_changes.pdf": "f9b64d6d135bd7e3218a93e8c0f2ac39b68a15aa6bdb151adf1abf147a79086f",
+    "reference_support_sensitivity.svg": "0e5bdc062c95c20af2678fc0ad35c20b5301e73db99d35d1ee0e5b0f17db3dc7",
+    "controlled_selection_changes.pdf": "760b3cabe508526e6a7d5a5bb85126b051fc448b59910def855f8d9949d9f2e3",
+    "captions.json": "0fbb6156b064049b902c1827fc20ec9713f42594cc530d58a186f2c0d1e18a36",
+    "figure_values.json": "7baf2c59e6bda7cefe2a6c75ec873185e3317ba5faea39e5837620d6454cbe6e",
+    "hydraulic_budget_gap_attribution.png": "7b65c943dc4356fa90ec0ab665b7fd0c2935138b269a828fb6c3195485bfbb1a",
+    "scm_true_outer_probability_probe.svg": "8234e9262973b3dbea9b91939f6493a74ded60c3a04138102655538f6993645b",
+    "reference_support_sensitivity.png": "3b9115d9c74dd1531589964882b15ec0020a245a4c550f056a4e7cfd2c5ee59a",
+    "controlled_selection_changes.png": "5481061539af5d860a0ad3d0e042767b673c78f8c5c057b602d0c2554f95fe21",
+    "controlled_estimation_changes.svg": "311bb48f297614f57a7b76315cc9f8d9ed4f17f46110a02a4ce72ce79e6ab081",
+    "hydraulic_budget_gap_attribution.svg": "39a64cc111b6a6e8241f88e7f511fbffc8fd881447a72b2b8544e1c845e285c7",
+    "scm_true_outer_probability_probe.png": "dd7e66b7c8c5946913becb85f0d59f91ce2f195d69fad4d7f44de0447353c9f3",
+    "reference_support_sensitivity.pdf": "af2191b131ad85c606ba3d293e05c541154033129103935ce466bc78b7d82d38"
+  },
+  "numerical_execution": "authorized server only",
+  "raw_results_modified": false
+}

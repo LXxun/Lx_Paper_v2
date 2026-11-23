@@ -1,0 +1,499 @@
+#!/usr/bin/env python3
+"""Audit then extract two predeclared official TEP conditions, without training.
+
+Audit reads HDF5 metadata, channel names, and fault/setpoint configuration only.
+It NEVER indexes processdata values. The frozen selection is made before window
+eligibility is considered. Extraction requires an external frozen protocol that
+binds the selection JSONL hashes; incomplete selected windows are not replaced.
+All execution is restricted to the Linux lx_project workspace.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ProcessPoolExecutor, as_completed
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import platform
+import re
+import time
+import urllib.request
+
+
+METADATA_URL = 'https://api.figshare.com/v2/articles/13385936/versions/1'
+CONDITIONS = [('mode1_mag50', 1, 50), ('mode2_mag100', 2, 100)]
+ROOT_PREFIX = Path('/home/ubuntu/lx_project')
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as f:
+        for block in iter(lambda: f.read(1024 * 1024), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def bytes_sha(value):
+    return hashlib.sha256(value).hexdigest()
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
+def encoded(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + '\n').encode('utf-8')
+
+
+def preserve_bytes(path, value):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        if path.read_bytes() != value:
+            raise ValueError(f'Existing artifact differs; preserve it and use a new root: {path}')
+        return
+    with path.open('xb') as f:
+        f.write(value)
+
+
+def preserve_json(path, value):
+    preserve_bytes(path, encoded(value))
+
+
+def write_jsonl(path, records):
+    preserve_bytes(path, ''.join(json.dumps(r, ensure_ascii=False, allow_nan=False) + '\n' for r in records).encode('utf-8'))
+
+
+def load_legacy(path):
+    spec = importlib.util.spec_from_file_location('tep_range_readonly', str(path))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def download_once(url, path):
+    path = Path(path)
+    if path.exists():
+        return path.read_bytes()
+    req = urllib.request.Request(url, headers={'User-Agent': 'TEP-condition-confirmation/1.0'})
+    with urllib.request.urlopen(req, timeout=120) as response:
+        data = response.read()
+    preserve_bytes(path, data)
+    return data
+
+
+def official_sources(root):
+    directory = root / 'data' / 'official_metadata'
+    meta_path = directory / 'figshare_metadata.json'
+    meta = json.loads(download_once(METADATA_URL, meta_path))
+    if int(meta['id']) != 13385936 or int(meta['version']) != 1:
+        raise ValueError('Wrong official dataset/version')
+    files = {f['name']: f for f in meta['files']}
+    readme = files['Readme.html']
+    readme_path = directory / 'Readme.html'
+    body = download_once(readme['download_url'], readme_path)
+    if hashlib.md5(body).hexdigest() != readme['computed_md5']:
+        raise ValueError('Official Readme MD5 mismatch')
+    source = {}
+    for name, mode, magnitude in CONDITIONS:
+        f = files[f'TEP_Mode{mode}.h5']
+        source[name] = {'condition': name, 'mode': mode, 'magnitude_percent': magnitude,
+                        'url': f['download_url'], 'size': int(f['size']),
+                        'file_name': f['name'], 'file_id': int(f['id']),
+                        'published_full_file_md5': f['computed_md5'],
+                        'full_file_md5_verified': False}
+    preserve_json(directory / 'download_receipt.json', {
+        'metadata_url': METADATA_URL, 'metadata_sha256': sha(meta_path),
+        'readme_url': readme['download_url'], 'readme_sha256': sha(readme_path),
+        'readme_published_md5_verified': True, 'sources': source})
+    return source, sha(meta_path)
+
+
+def previous_sources(project):
+    manifests = sorted((project / 'data' / 'tep').rglob('run_manifest.jsonl'))
+    fresh = project / 'experiments/direct_gain_stability_trajectory/data/fresh_source/run_manifest.jsonl'
+    if not fresh.exists():
+        raise FileNotFoundError(f'DGR-004 Run141-160 manifest is required: {fresh}')
+    manifests.append(fresh)
+    if len(manifests) < 2:
+        raise ValueError('Missing historical TEP manifests')
+    seeds, original_labels, files = set(), None, []
+    for path in manifests:
+        count = 0
+        for line in path.read_text(encoding='utf-8').splitlines():
+            if not line.strip():
+                continue
+            row = json.loads(line)
+            if 'seed' not in row:
+                raise ValueError(f'Manifest row has no actual seed: {path}')
+            seeds.add(int(row['seed']))
+            count += 1
+            labels = row.get('measurement_labels')
+            if labels is not None:
+                if len(labels) != 41:
+                    raise ValueError(f'Unexpected legacy channel count in {path}')
+                if original_labels is not None and labels != original_labels:
+                    raise ValueError('Historical channel-label mismatch')
+                original_labels = labels
+        files.append({'path': str(path), 'sha256': sha(path), 'records': count})
+    if original_labels is None:
+        raise ValueError('No verified original 41-channel label list in source manifests')
+    bank = project / 'outputs/reliability_v1/reference_bank.npz'
+    if not bank.exists():
+        raise FileNotFoundError(bank)
+    return seeds, original_labels, {'manifests': files, 'unique_numeric_seeds': len(seeds),
+        'all_manifest_rows_including_excluded_count_as_previous_sources': True,
+        'frozen_reference_bank_path': str(bank), 'frozen_reference_bank_sha256': sha(bank),
+        'reference_bank_loaded_or_refitted': False, 'original_measurement_labels': original_labels}
+
+
+def scalar_int(value, name, np):
+    a = np.asarray(value).reshape(-1)
+    if a.size != 1 or not np.isfinite(a[0]) or float(a[0]) != int(a[0]):
+        raise ValueError(f'Invalid scalar integer {name}: {value}')
+    return int(a[0])
+
+
+def range_reader(module, source, cache, max_mb):
+    return module.HTTPRangeFile(source['url'], source['size'], cache,
+                                block_size=65536, max_bytes=max_mb * 1024 * 1024)
+
+
+def corrected_receipt(remote, source, **extra):
+    # Legacy receipt hardcodes Mode1's MD5: replace it with the actual file metadata.
+    receipt = remote.receipt()
+    receipt['published_full_file_md5'] = source['published_full_file_md5']
+    receipt['full_file_md5_verified'] = False
+    receipt.update(extra)
+    return receipt
+
+
+def audit_fault(job):
+    root, legacy, source, fault, original_labels, max_mb, context_sha = job
+    root = Path(root)
+    out = root / 'data' / source['condition'] / 'audit'
+    path = out / f'fault{fault:02d}.json'
+    if path.exists():
+        result = read_json(path)
+        if result['context_sha256'] != context_sha:
+            raise ValueError(f'Cached audit context differs: {path}')
+        return result
+    m = load_legacy(legacy)
+    np = m.np
+    remote = range_reader(m, source, root / 'data/http_cache', max_mb)
+    rows, branches = [], []
+    try:
+        with m.h5py.File(remote, 'r') as h5:
+            labels = [v.decode() if isinstance(v, bytes) else str(v) for v in h5['Processdata_Labels'][()]]
+            if len(labels) != 54 or labels[0] != 'Time' or labels[1:42] != original_labels:
+                raise ValueError(f'{source["condition"]}: labels do not match frozen diagnosis inputs')
+            mode = source['mode']
+            for status in ('SimulationCompleted', 'SimulationStopped'):
+                group_path = f'Mode{mode}/SingleFault/{status}/IDV{fault}/Mode{mode}_IDVInfo_{fault}_{source["magnitude_percent"]}'
+                if group_path not in h5:
+                    branches.append({'path': group_path, 'exists': False, 'runs': []})
+                    continue
+                group = h5[group_path]
+                names = list(group.keys())
+                if any(re.fullmatch(r'Run\d+', k) is None for k in names):
+                    raise ValueError(f'Unexpected keys in {group_path}: {names}')
+                ordered = sorted(names, key=lambda x: int(x[3:]))
+                branches.append({'path': group_path, 'exists': True, 'runs': [int(k[3:]) for k in ordered]})
+                for name in ordered:
+                    run = group[name]
+                    attrs = dict(run.attrs)
+                    seed = scalar_int(attrs['seed'], 'seed', np)
+                    actual_mode = scalar_int(attrs['modeAtInit'], 'modeAtInit', np)
+                    if actual_mode != mode:
+                        raise ValueError(f'Unexpected modeAtInit: {run.name}')
+                    pd_shape = list(run['processdata'].shape)  # No processdata indexing in audit.
+                    if len(pd_shape) != 2 or pd_shape[1] != 54:
+                        raise ValueError(f'Unexpected processdata shape: {run.name}')
+                    idv = run['idv_init'][()]
+                    expected = np.zeros((3, 28), dtype=np.float64)
+                    expected[1, fault - 1] = source['magnitude_percent'] / 100.0
+                    expected[2, fault - 1] = 30.0
+                    idv_valid = idv.shape == expected.shape and bool(np.array_equal(idv, expected))
+                    rows.append({'condition': source['condition'], 'mode': mode,
+                        'magnitude_percent': source['magnitude_percent'], 'fault_id': fault,
+                        'run_id': int(name[3:]), 'seed': seed, 'source_path': run.name,
+                        'termination_branch': status, 'source_attrs_reference_only': m.jsonable(attrs),
+                        'source_processdata_shape': pd_shape,
+                        'idv_init_reference_only': m.jsonable(idv),
+                        'setpoint_init_reference_only': m.jsonable(run['setpoint_init'][()]),
+                        'fault_magnitude_onset_metadata_match': idv_valid,
+                        'has_complete_requested_window_by_shape': pd_shape[0] >= 700,
+                        'processdata_values_read': False})
+            ids = [r['run_id'] for r in rows]
+            if len(ids) != len(set(ids)):
+                raise ValueError(f'Duplicate RunID across termination branches: fault{fault}')
+        result = {'context_sha256': context_sha, 'fault_id': fault,
+            'condition': source['condition'], 'branches': branches,
+            'measurement_labels_verified': labels[1:42],
+            'records': sorted(rows, key=lambda r: r['run_id']),
+            'processdata_values_read': False}
+        preserve_json(path, result)
+        print(f'AUDIT {source["condition"]} IDV{fault}: {len(rows)} records', flush=True)
+        return result
+    finally:
+        receipt = out / f'receipt_fault{fault:02d}_{time.time_ns()}.json'
+        preserve_json(receipt, corrected_receipt(remote, source, phase='metadata_audit',
+                                               processdata_values_read=False))
+        remote.close()
+
+
+def audit(args, source, oldseeds, labels, provenance, legacy):
+    root = args.root
+    context = {'version': 'condition_extraction_v1', 'conditions': source,
+        'per_class': args.per_class, 'official_metadata_sha256': sha(root / 'data/official_metadata/figshare_metadata.json'),
+        'previous_sources': provenance, 'legacy_range_module_path': str(legacy),
+        'legacy_range_module_sha256': sha(legacy), 'extractor_sha256': sha(__file__),
+        'selection_rule': 'fault ascending, then RunID ascending; first per_class records excluding all historical numeric seeds and already selected numeric seeds in this condition; selection ignores processdata shape and values',
+        'selected_incomplete_windows': 'exclude after selection; never replenish',
+        'no_candidate_condition_or_model_performance_search': True}
+    context_sha = bytes_sha(encoded(context))
+    preserve_json(root / 'data/audit_context.json', context)
+    jobs = [(str(root), str(legacy), source[name], fault, labels, args.max_mb_per_job, context_sha)
+            for name, _, _ in CONDITIONS for fault in range(1, 29)]
+    results = []
+    with ProcessPoolExecutor(max_workers=args.workers) as pool:
+        for future in as_completed([pool.submit(audit_fault, job) for job in jobs]):
+            results.append(future.result())
+    report = {'status': 'AUDIT_COMPLETE', 'context_sha256': context_sha,
+        'processdata_values_read': False, 'conditions': {},
+        'selection_uses_window_completeness': False,
+        'substitution_for_seed_reuse_or_incomplete_window': False,
+        'formal_extraction_requires_external_frozen_protocol': True}
+    for name, _, _ in CONDITIONS:
+        selected, allrows, counts, within = [], [], [], set()
+        for item in sorted((r for r in results if r['condition'] == name), key=lambda r: r['fault_id']):
+            chosen, old_count, duplicate_count = [], 0, 0
+            for row in item['records']:
+                row = dict(row)
+                row['overlaps_previous_numeric_seed'] = row['seed'] in oldseeds
+                row['selected'] = False
+                if row['overlaps_previous_numeric_seed']:
+                    old_count += 1
+                elif row['seed'] in within:
+                    duplicate_count += 1
+                elif len(chosen) < args.per_class:
+                    row['selected'] = True
+                    row['selection_rank_within_class'] = len(chosen) + 1
+                    within.add(row['seed'])
+                    chosen.append(row)
+                allrows.append(row)
+            selected.extend(chosen)
+            counts.append({'fault_id': item['fault_id'], 'available_records': len(item['records']),
+                'old_numeric_seed_records': old_count, 'already_selected_seed_records': duplicate_count,
+                'selected': len(chosen), 'requested': args.per_class,
+                'selected_incomplete_window_by_shape': sum(not r['has_complete_requested_window_by_shape'] for r in chosen),
+                'selected_fault_metadata_mismatch': sum(not r['fault_magnitude_onset_metadata_match'] for r in chosen),
+                'selected_run_ids': [r['run_id'] for r in chosen]})
+        directory = root / 'data' / name
+        write_jsonl(directory / 'inventory_manifest.jsonl', allrows)
+        selection_path = directory / 'selection_manifest.jsonl'
+        write_jsonl(selection_path, selected)
+        sufficient = all(c['selected'] == args.per_class for c in counts)
+        metadata_match = all(r['fault_magnitude_onset_metadata_match'] for r in selected)
+        result = {'source': source[name], 'counts_by_fault': counts, 'total_inventory': len(allrows),
+            'total_selected': len(selected), 'requested_per_class': args.per_class,
+            'selection_manifest_sha256': sha(selection_path),
+            'inventory_manifest_sha256': sha(directory / 'inventory_manifest.jsonl'),
+            'selection_complete_all_28_classes': sufficient,
+            'selected_fault_metadata_all_match': metadata_match,
+            'ready_for_protocol_freeze': sufficient and metadata_match,
+            'selected_seeds_disjoint_from_all_previous_manifests': not bool(within & oldseeds),
+            'old_seed_reuse_records': sum(c['old_numeric_seed_records'] for c in counts),
+            'source_file_full_md5_verified': False}
+        preserve_json(directory / 'audit_summary.json', result)
+        report['conditions'][name] = result
+    report['status'] = ('READY_FOR_PROTOCOL_FREEZE' if all(c['ready_for_protocol_freeze'] for c in report['conditions'].values())
+                        else 'BLOCKED_SELECTION_OR_METADATA_REQUIRES_REVIEW')
+    preserve_json(root / 'data/audit_report.json', report)
+    print(json.dumps(report, ensure_ascii=False, indent=2), flush=True)
+
+
+def extract_chunk(job):
+    root, legacy, source, selected, labels, max_mb, selection_sha = job
+    root = Path(root)
+    directory = root / 'data' / source['condition']
+    m = load_legacy(legacy)
+    np = m.np
+    remote = range_reader(m, source, root / 'data/http_cache', max_mb)
+    result = []
+    try:
+        with m.h5py.File(remote, 'r') as h5:
+            actual_labels = [v.decode() if isinstance(v, bytes) else str(v) for v in h5['Processdata_Labels'][()]]
+            if actual_labels[1:42] != labels:
+                raise ValueError('Extract-time channel-label mismatch')
+            for selected_row in selected:
+                row = dict(selected_row)
+                stem = f'fault{row["fault_id"]:02d}_run{row["run_id"]:04d}'
+                meta_path = directory / 'runs' / (stem + '.json')
+                npz_path = directory / 'runs' / (stem + '.npz')
+                if meta_path.exists():
+                    previous = read_json(meta_path)
+                    if previous['selection_manifest_sha256'] != selection_sha:
+                        raise ValueError('Cached extraction differs from frozen selection')
+                    if previous['status'] == 'included' and sha(npz_path) != previous['npz_sha256']:
+                        raise ValueError('Existing extracted array hash mismatch')
+                    result.append(previous)
+                    continue
+                run = h5[row['source_path']]
+                if scalar_int(run.attrs['seed'], 'seed', np) != row['seed']:
+                    raise ValueError('Source identity changed since metadata audit')
+                if scalar_int(run.attrs['modeAtInit'], 'modeAtInit', np) != source['mode']:
+                    raise ValueError('Source mode changed since metadata audit')
+                if not np.array_equal(run['idv_init'][()], np.asarray(row['idv_init_reference_only'])):
+                    raise ValueError('Fault metadata changed since audit')
+                pd = run['processdata']
+                if list(pd.shape) != row['source_processdata_shape']:
+                    raise ValueError('Source shape changed since audit')
+                row.update(selection_manifest_sha256=selection_sha,
+                    fixed_window_hours=[30.0, 35.0], fixed_window_end_exclusive=True,
+                    raw_row_interval_zero_based=[600, 700],
+                    measurement_column_indices_zero_based=list(range(1, 42)),
+                    measurement_labels=labels, acquisition_unit='one measured channel over the complete fixed five-hour window')
+                if pd.shape[0] < 700:
+                    row.update(status='excluded', reason='run_ended_before_complete_fixed_window', processdata_values_read=False)
+                else:
+                    block = pd[600:700, :42]
+                    row['processdata_values_read'] = True
+                    if block.shape != (100, 42) or not np.allclose(block[:, 0], np.arange(600, 700) * .05, rtol=0, atol=1e-8):
+                        row.update(status='excluded', reason='fixed_timestamp_grid_mismatch')
+                    elif not np.isfinite(block).all():
+                        row.update(status='excluded', reason='nonfinite_fixed_window_values')
+                    else:
+                        values = block[:, 1:42].copy()
+                        means = values.mean(axis=0)
+                        npz_path.parent.mkdir(parents=True, exist_ok=True)
+                        if npz_path.exists():
+                            raise ValueError(f'Orphan array preserved; inspect before resuming: {npz_path}')
+                        with npz_path.open('xb') as f:
+                            np.savez_compressed(f, time_hours=block[:, 0], measurements=values,
+                                                mean_measurements=means)
+                        row.update(status='included', npz_file=f'runs/{stem}.npz',
+                            npz_sha256=sha(npz_path), included_time_points=100,
+                            measurements_float64_c_order_sha256=bytes_sha(values.tobytes()))
+                preserve_json(meta_path, row)
+                result.append(row)
+                print(f'EXTRACT {source["condition"]} {stem}: {row["status"]}', flush=True)
+        return result
+    finally:
+        receipt = directory / 'receipts' / f'extract_{selected[0]["fault_id"]:02d}_{selected[0]["run_id"]:04d}_{time.time_ns()}.json'
+        preserve_json(receipt, corrected_receipt(remote, source, phase='frozen_window_extraction',
+                                               selection_manifest_sha256=selection_sha))
+        remote.close()
+
+
+def extract(args, source, labels, provenance, legacy):
+    root = args.root
+    if args.protocol is None:
+        raise ValueError('--extract requires --protocol binding both selection_manifest_sha256 hashes')
+    protocol = read_json(args.protocol)
+    if protocol.get('status') != 'frozen':
+        raise ValueError('Protocol must have status=frozen')
+    context = read_json(root / 'data/audit_context.json')
+    report = read_json(root / 'data/audit_report.json')
+    if report['status'] != 'READY_FOR_PROTOCOL_FREEZE':
+        raise ValueError('Metadata/selection audit is not ready; no silent source replacement')
+    if context['previous_sources'] != provenance or context['legacy_range_module_sha256'] != sha(legacy):
+        raise ValueError('Frozen original inputs changed since audit')
+    if context['conditions'] != source:
+        raise ValueError('Official source metadata changed since audit')
+    required = protocol.get('condition_selection_sha256', {})
+    jobs = []
+    for name, _, _ in CONDITIONS:
+        path = root / 'data' / name / 'selection_manifest.jsonl'
+        expected_sha = report['conditions'][name]['selection_manifest_sha256']
+        if sha(path) != expected_sha or required.get(name) != expected_sha:
+            raise ValueError(f'Protocol does not bind frozen selection for {name}')
+        rows = [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+        for fault in range(1, 29):
+            group = [r for r in rows if r['fault_id'] == fault]
+            for begin in range(0, len(group), args.run_chunk_size):
+                jobs.append((str(root), str(legacy), source[name], group[begin:begin + args.run_chunk_size],
+                             labels, args.max_mb_per_job, expected_sha))
+    preserve_json(root / 'data/extraction_authorization.json', {
+        'protocol_path': str(args.protocol.resolve()), 'protocol_sha256': sha(args.protocol),
+        'selection_hashes': required, 'extractor_sha256': sha(__file__),
+        'model_parameters_fitted_or_updated': False, 'window_eligibility_replenishment': False})
+    records = []
+    with ProcessPoolExecutor(max_workers=args.workers) as pool:
+        for future in as_completed([pool.submit(extract_chunk, job) for job in jobs]):
+            records.extend(future.result())
+    np = load_legacy(legacy).np
+    summary = {'status': 'COMPLETE', 'conditions': {}, 'new_model_fit': False}
+    # Read parameters solely to check the frozen input dimensionality; do not modify them.
+    bank_path = Path(provenance['frozen_reference_bank_path'])
+    with np.load(bank_path, allow_pickle=False) as bank:
+        if bank['means'].shape != (28, 41) or bank['scaler_mean'].shape != (41,) or bank['scaler_scale'].shape != (41,):
+            raise ValueError('Frozen model/reference dimensions differ from 28 classes and 41 channels')
+    for name, _, _ in CONDITIONS:
+        directory = root / 'data' / name
+        rows = sorted((r for r in records if r['condition'] == name), key=lambda r: (r['fault_id'], r['run_id']))
+        included = [r for r in rows if r['status'] == 'included']
+        X = np.stack([np.load(directory / r['npz_file'], allow_pickle=False)['mean_measurements'] for r in included]) if included else np.empty((0, 41))
+        arrays = {'Xnative': X, 'y': np.asarray([r['fault_id'] - 1 for r in included], dtype=np.int64),
+            'seed': np.asarray([r['seed'] for r in included], dtype=np.int64),
+            'run_id': np.asarray([r['run_id'] for r in included], dtype=np.int64),
+            'fault_id': np.asarray([r['fault_id'] for r in included], dtype=np.int64)}
+        target = directory / 'baseline_arrays.npz'
+        if target.exists():
+            with np.load(target, allow_pickle=False) as old:
+                if set(old.files) != set(arrays) or any(not np.array_equal(old[k], v) for k, v in arrays.items()):
+                    raise ValueError('Existing aggregate arrays differ')
+        else:
+            with target.open('xb') as f:
+                np.savez_compressed(f, **arrays)
+        write_jsonl(directory / 'run_manifest.jsonl', rows)
+        receipts = sorted((directory / 'audit').glob('receipt_*.json')) + sorted((directory / 'receipts').glob('*.json'))
+        item = {'selected': len(rows), 'included': len(included), 'excluded': [r for r in rows if r['status'] != 'included'],
+            'class_counts': np.bincount(arrays['y'], minlength=28).tolist(),
+            'baseline_arrays_sha256': sha(target), 'run_manifest_sha256': sha(directory / 'run_manifest.jsonl'),
+            'selection_manifest_sha256': required[name], 'receipt_sha256': {str(p.relative_to(root)): sha(p) for p in receipts},
+            'features': '41 native-unit channel means from fixed [30,35) h; original training scaler must be reused downstream',
+            'selected_incomplete_records_not_replaced': True}
+        preserve_json(directory / 'extraction_summary.json', item)
+        summary['conditions'][name] = item
+    if sha(bank_path) != provenance['frozen_reference_bank_sha256']:
+        raise ValueError('Frozen reference bank changed during extraction')
+    preserve_json(root / 'data/extraction_complete.json', summary)
+    print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--root', required=True, type=Path)
+    parser.add_argument('--project-root', required=True, type=Path)
+    action = parser.add_mutually_exclusive_group(required=True)
+    action.add_argument('--audit-only', action='store_true')
+    action.add_argument('--extract', action='store_true')
+    parser.add_argument('--protocol', type=Path)
+    parser.add_argument('--range-module', type=Path)
+    parser.add_argument('--per-class', type=int, default=20)
+    parser.add_argument('--workers', type=int, default=8)
+    parser.add_argument('--run-chunk-size', type=int, default=5)
+    parser.add_argument('--max-mb-per-job', type=int, default=256)
+    args = parser.parse_args()
+    args.root = args.root.resolve()
+    args.project_root = args.project_root.resolve()
+    if platform.system() != 'Linux' or not args.root.is_relative_to(ROOT_PREFIX) or not args.project_root.is_relative_to(ROOT_PREFIX):
+        raise ValueError('Run only on the authorized Linux server inside /home/ubuntu/lx_project')
+    if args.root == args.project_root or args.per_class <= 0 or args.workers < 1 or args.run_chunk_size < 1:
+        raise ValueError('Use a distinct experiment root and positive sampling/scheduling values')
+    legacy = (args.range_module or args.project_root / 'scripts/tep_range_subset.py').resolve()
+    if not legacy.exists():
+        raise FileNotFoundError(legacy)
+    args.root.mkdir(parents=True, exist_ok=True)
+    source, _ = official_sources(args.root)
+    oldseeds, labels, provenance = previous_sources(args.project_root)
+    if args.audit_only:
+        audit(args, source, oldseeds, labels, provenance, legacy)
+    else:
+        extract(args, source, labels, provenance, legacy)
+
+
+if __name__ == '__main__':
+    main()

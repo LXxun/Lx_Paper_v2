@@ -1,0 +1,132 @@
+\section{Additional baseline and external-validation details}
+\label{app:external-validation}
+
+\subsection{Hydraulic channels, labels, and frozen allocation}
+\label{app:hydraulic_data}
+
+The physical channels are PS1--PS6 (pressure) and EPS1 (motor power), sampled at 100~Hz; FS1--FS2 (flow), sampled at 10~Hz; and TS1--TS4 (temperature) and VS1 (vibration), sampled at 1~Hz. A 60-second cycle therefore supplies 6,000, 600, or 60 points per channel. CE, CP, and SE are derived series and are not independent paid channels. All 2,205 cycles are retained, with one sample per original row. No exact duplicate complete physical-channel cycles were found.
+
+Table~\ref{tab:hydraulic_split} gives the task labels and frozen sample counts. Cooler and valve labels are percentages, accumulator labels are pressures in bar, and pump labels 0/1/2 denote no/weak/severe leakage; the observed levels are treated as classes. The split uses seed 2026111901 and only labels, the stability flag, group identity, and counts; model performance does not select the allocation. Training/development/test contain 750/350/349 cycles with stability flag 0 and 610/72/74 with flag 1. The latter indicates that static conditions might not yet have been reached. Proxy groups are maximal contiguous unchanged four-component settings, with the stability flag excluded from their definition. The training groups remain intact in the five reference folds (seed 2026111902). Consequently, the four tasks share both cycle identities and group boundaries.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Hydraulic label counts in the fixed allocation. Counts follow the label order in the second column; the four tasks use the same cycles.}
+\label{tab:hydraulic_split}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Task & Original labels & Training & Development & Final test \\
+\midrule
+Cooler & 3 / 20 / 100 & 440 / 450 / 470 & 145 / 143 / 134 & 147 / 139 / 137 \\
+Valve & 73 / 80 / 90 / 100 & 220 / 220 / 220 / 700 & 70 / 70 / 70 / 212 & 70 / 70 / 70 / 213 \\
+Pump & 0 / 1 / 2 & 770 / 290 / 300 & 217 / 104 / 101 & 234 / 98 / 91 \\
+Accumulator & 90 / 100 / 115 / 130 & 510 / 240 / 240 / 370 & 144 / 81 / 77 / 120 & 154 / 78 / 82 / 109 \\
+\midrule
+Cycles & & 1,360 & 422 & 423 \\
+Proxy groups & & 78 & 53 & 63 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Hydraulic development and complete-information checks}
+\label{app:hydraulic_auxiliary}
+
+Diagnostic adaptation used the original training groups only. Two fixed representations were compared: four whole-cycle statistics per channel, and those statistics augmented by six segment means and standard deviations. Each was evaluated with diagonal Gaussian, shrinkage LDA, and a fixed random forest in grouped five-fold prediction. The forest uses 200 trees, minimum leaf size two, balanced class weights, and seed 2026112001. The resulting mean full-information BAC values were 37.84\%, 70.11\%, and 69.37\% for the four-statistic representation, and 49.28\%, 95.54\%, and 85.01\% for the 16-statistic representation, respectively. This training-only evidence motivated the 16-statistic conditional-LDA backend. Feature extraction, fitted diagnostic parameters, reference pools, and acquisition settings were then fixed for development and final-test evaluation.
+
+Table~\ref{tab:hydraulic_development} reports the complete five-method development comparison. The within-development CCG-minus-Global OOF contrast is $+0.7343$ percentage points, with a paired 95\% interval of $[+0.2450,+1.2925]$. These 422 cycles remain separate from the 423 final-test cycles in Section~\ref{sec:results_hydraulic}; no cross-cohort paired contrast is formed. The final-test NLL curves are shown in Figure~\ref{fig:hydraulic_nll_appendix}; task-specific primary contrasts appear in the main-text Figure~\ref{fig:hydraulic-contrast}.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Hydraulic development low-budget BAC-AUC (\%), using integer budgets 0--4 and normalization by four. The final column gives the equal-task mean.}
+\label{tab:hydraulic_development}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Cooler & Valve & Pump & Accumulator & Mean \\
+\midrule
+CCG & 88.9056 & 90.6250 & 89.4616 & 55.0615 & 81.0134 \\
+Global OOF & 89.0206 & 90.6103 & 89.5016 & 51.9839 & 80.2791 \\
+kNN empirical gain & 91.6379 & 90.6250 & 89.0950 & 62.0908 & 83.3622 \\
+Plug-in EIG & 91.6092 & 90.6250 & 89.8562 & 68.5246 & 85.1538 \\
+Posterior separation & 91.6667 & 83.3773 & 89.0962 & 57.8559 & 80.4990 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All methods reach the same posterior after all 14 physical channels have been read. The final-test full-information BAC values for cooler, valve, pump, and accumulator are 100.0000\%, 100.0000\%, 99.6337\%, and 89.8282\%, with NLL values approximately 0, $8.29\times10^{-7}$, 0.09015, and 0.34213 nats. These common endpoints verify the shared diagnostic backend rather than an acquisition advantage. Independent marginal/conditional Gaussian checks, posterior chain-rule checks, and unread-value isolation checks preceded formal evaluation. The final-test artifact audit reproduced 7,048 recorded checks, including common endpoints and paired bootstrap statistics.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_hydraulic_nll.pdf}
+\caption{Hydraulic final-test NLL trajectories for the same 423 cycles and five frozen policies as the main BAC comparison. The shaded range marks the primary budgets 0--4. The vertical scale is symmetric logarithmic, with a linear region up to 0.1 nats; zero and near-zero losses are retained.}
+\label{fig:hydraulic_nll_appendix}
+\end{figure}
+
+
+
+\subsection{Initial direct-regression training and separate development results}
+\label{app:dgr_development}
+
+The official DIME source was archived at commit \texttt{06ba70f7bcd54dbd8ccd64bed398dfef90d09da5} of \url{https://github.com/suinleelab/DIME}, retaining its Apache-2.0 license. The adaptation uses the two-layer ROSMAP value-network architecture but freezes the diagnostic model, adds $q$ to the masked inputs, permits signed outputs, and learns every legal candidate from the existing fixed state pool. The original state weights and target scale are retained, including states at $t=16$. Train/holdout source identities and simulator seeds are disjoint; saved outer-fold and fold-pair fits are checked against their source data before evaluation. This section preserves the initial single-model results; Appendix~\ref{app:stable-regression} gives the subsequent multi-seed, development-selected comparison used in the main text.
+
+Training completes 12,800 optimizer steps over 200 epochs. The dropout-free weighted training MSE falls from 0.40286253 to its minimum of 0.26225223 nats$^2$ at epoch 197; epoch 200 gives 0.26315211. Figure~\ref{fig:dgr_training_appendix} reports this fitting trajectory. Over training states with $t<16$, direct-regression MSE is 0.29614283 versus 0.37357937 for CCG. Table~\ref{tab:dgr_development} shows that this in-sample advantage does not persist on the 278 development runs. The regressor-minus-CCG MSE difference is $+0.01791845$ nats$^2$ (95\% interval $[+0.01088484,+0.02531478]$), or $+4.6147\%$ relative to CCG; the selected-gain difference is $-0.03469541$ nats ($[-0.05913281,-0.01001957]$). Both CCG-minus-Global OOF development intervals include zero. This development cohort had previously supported acquisition hyperparameter choices and is reported as exploratory development evidence, separately from the source-disjoint evaluation comparison.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Direct-regression comparison on 278 TEP development runs, restricted to the 1,668 shared states with $t<16$. These are separate from the Run101--120 evaluation results.}
+\label{tab:dgr_development}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & MSE (nats$^2$) & RMSE (nats) & Selected gain (nats) \\
+\midrule
+Direct gain regression & 0.40620948 & 0.63734565 & 0.27387598 \\
+CCG & 0.38829103 & 0.62313003 & 0.30857140 \\
+Global OOF & 0.38864995 & 0.62341796 & 0.31435923 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.88\linewidth]{fig_direct_gain_training.pdf}
+\caption{Initial direct-regression training objective over the fixed 8,099-state training pool. Evaluation of each epoch's objective disables dropout; the lowest training objective selects epoch 197 before any development predictions are evaluated. The curve measures fitting, not holdout performance.}
+\label{fig:dgr_training_appendix}
+\end{figure}
+
+\subsection{Evaluation-cohort confidence strata and terminal-grid states}
+\label{app:dgr_strata}
+
+The initial evaluation masks sample $t$ of the 41 channels without replacement using seed 2026111908, in run-major and budget-major order. They are frozen before scoring and do not depend on labels, channel values, or policies. These masks need not be nested across budgets. Bootstrap seed 2026111909 generates the 2,000 shared class-stratified source-run draws. Table~\ref{tab:direct-gain-confirmation} and Figure~\ref{fig:direct-gain-combined} retain the original three-method comparison on the separate, source-disjoint Run101--120 evaluation cohort, which had previously been used for other policy evaluations. The initial primary contrast is regression-minus-CCG candidate MSE at $t<16$; its 4.30\% relative difference refers specifically to this original single-model comparison.
+
+\input{tables/tab_direct_gain_confirmation}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_direct_gain_combined.pdf}
+\caption{Initial single-model candidate estimation and selection on the separate, source-disjoint TEP evaluation cohort of 560 Run101--120 sources. Panels (a)--(b) show absolute candidate MSE and selected realized gain; shaded bands are pointwise 95\% intervals. Panels (c)--(d) show regression-minus-baseline differences with pointwise 95\% error bars; negative MSE differences and positive selected-gain differences favor regression. All intervals use 2,000 paired source-run bootstrap samples stratified by fault class, with fitted models fixed. All methods share masks, posteriors, and legal candidates. This comparison precedes the strengthened regression study in Section~\ref{sec:results_dgr}.}
+\label{fig:direct-gain-combined}
+\end{figure}
+
+Table~\ref{tab:dgr_confidence} partitions the 3,360 decision states by maximum posterior probability. Each stratum conditions the original state weights on membership; classes are not rebalanced within a stratum. Direct regression has a larger candidate MSE than CCG in each reported stratum, although selected-gain behavior varies: the regressor-minus-CCG gain differences are $-0.01837$ nats ($[-0.03582,-0.00017]$), $-0.18173$ ($[-0.30504,-0.05743]$), and $-0.00911$ ($[-0.03268,+0.01147]$) in the low-, middle-, and high-confidence strata. These auxiliary intervals describe heterogeneity under the frozen model.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Exploratory strata of the TEP evaluation cohort for direct regression minus CCG. Coverage lists states/runs/classes; MSE differences and paired 95\% intervals are in nats$^2$.}
+\label{tab:dgr_confidence}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Maximum posterior & Coverage & MSE difference & 95\% interval \\
+\midrule
+$<0.5$ & 2,748 / 560 / 28 & $+0.0154503$ & $[+0.0075777,+0.0253863]$ \\
+$[0.5,0.95)$ & 154 / 108 / 20 & $+0.0518077$ & $[+0.0126732,+0.0935108]$ \\
+$\geq0.95$ & 458 / 160 / 15 & $+0.0047114$ & $[+0.0011530,+0.0105151]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 560 evaluation states at $t=16$ evaluate candidates beyond the 16-read cap. Their MSEs are 0.09739801, 0.09600035, and 0.09682877 nats$^2$ for the initial direct regressor, CCG, and Global OOF, respectively. The regressor-minus-CCG MSE difference is $+0.00139766$, with an interval from $-0.00046220$ to $+0.00313828$. Its selected-gain difference is $-0.00896613$ nats, with an interval from $-0.04899782$ to $+0.03083187$. Both intervals include zero. The all-budget MSEs, including this estimator-only grid point, are 0.33950279, 0.32588641, and 0.32659667 nats$^2$ in the same method order. They are supplemental estimation summaries; the initial comparison's primary decision range remains $t<16$.
+
+

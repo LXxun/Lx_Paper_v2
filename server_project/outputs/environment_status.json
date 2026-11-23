@@ -1,0 +1,12 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "python_executable": "/home/ubuntu/anaconda3/bin/python3",
+  "gpu_models": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "nvidia_smi_returncode": 18,
+  "nvidia_smi_output": "Failed to initialize NVML: Driver/library version mismatch\nNVML library version: 595.99\n",
+  "kernel_driver": "NVRM version: NVIDIA UNIX x86_64 Kernel Module  595.91.07  Wed Jul 29 02:50:21 UTC 2026\nGCC version:  gcc version 12.3.0 (Ubuntu 12.3.0-1ubuntu1~22.04.3) \n",
+  "torch_in_current_base_environment": false,
+  "environment_modified": false
+}

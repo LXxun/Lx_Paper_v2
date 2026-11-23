@@ -1,0 +1,95 @@
+{
+  "version": "tep_mlp_capacity_reference_v1",
+  "not_a_mechanism_method": true,
+  "input": "same frozen 41 channel means from [30,35) h; budget=41",
+  "requested_source_positions": 1680,
+  "classes": 28,
+  "training_seeds": [
+    11,
+    23,
+    47
+  ],
+  "architecture": {
+    "input": 41,
+    "hidden": [
+      128,
+      64
+    ],
+    "activation": "GELU",
+    "dropout": 0.1,
+    "output": 28
+  },
+  "training": {
+    "loss": "ordinary unweighted CrossEntropyLoss",
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128,
+    "max_epochs": 100,
+    "early_stop": "validation NLL only",
+    "patience": 15,
+    "minimum_improvement": 1e-06,
+    "scheduler": null,
+    "amp": false,
+    "dtype": "float32",
+    "sequential_seeds": true,
+    "num_workers": 0,
+    "torch_num_threads": 2
+  },
+  "standardization": "StandardScaler fit only on training samples; same input convention as logistic baseline",
+  "test_policy": "train and select ALL three validation checkpoints first; lock their hashes; one test pass per seed; never select best test seed",
+  "metrics_source": "same tep_baselines.metrics function, including supported-class versus fixed-28 coverage distinctions",
+  "determinism": {
+    "use_deterministic_algorithms": true,
+    "cudnn_benchmark": false,
+    "tf32": false,
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "cross_version_or_hardware_bitwise_reproducibility_not_guaranteed": true
+  },
+  "inputs": {
+    "baseline_arrays.npz": {
+      "sha256": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+      "bytes": 521488
+    },
+    "run_manifest.jsonl": {
+      "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "bytes": 4707285
+    },
+    "extraction_summary.json": {
+      "sha256": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+      "bytes": 5278
+    },
+    "protocol_frozen_before_extraction.json": {
+      "sha256": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de",
+      "bytes": 2677
+    }
+  },
+  "script_sha256": "5d61264667c03b036b158bcd5df9194aea5b592c9ff606394ef466fa860b69cd",
+  "shared_baseline_script_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+  "environment": {
+    "project_root": "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "sys_prefix": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch",
+    "sys_base_prefix": "/home/ubuntu/anaconda3",
+    "python_executable": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "sklearn": "1.7.2",
+    "torch": "2.10.0+cu128",
+    "torch_compiled_cuda": "12.8",
+    "cudnn": 91002
+  },
+  "device": {
+    "device": "cuda:0",
+    "name": "NVIDIA GeForce RTX 4090",
+    "total_memory_bytes": 25243287552,
+    "compute_capability": [
+      8,
+      9
+    ],
+    "visible_device_count": 1,
+    "cuda_visible_devices_environment": "0",
+    "allocator_fraction_cap": 0.1,
+    "allocator_cap_is_not_a_total_process_or_CUDA_context_memory_cap": true,
+    "uuid": "17efcaaf-1dc1-b5c9-4f42-afd38d41107e"
+  }
+}

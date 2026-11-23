@@ -1,0 +1,65 @@
+{"environment": "3.15.1", "hdf5": "1.14.5", "header": {"ok": true, "value": {"source_url": "https://ndownloader.figshare.com/files/26003162", "status": 206, "content_range": "bytes 0-63/23897125720", "etag": "\"-mYbG0sAAAAAAgAAAAAAAAA\"", "last_modified": "Sat, 10 Jun 2023 08:45:51 GMT", "first_64_bytes_hex": "894844460d0a1a0a000000000008080004001000000000000000000000000000ffffffffffffffff5833619005000000ffffffffffffffff0000000000000000", "first_64_bytes_sha256": "85dff1c66e55ce14deb4bcb01ada06d5b7ad9667969edf7ff3000d13eb01fb0e", "hdf5_signature_at_zero": true, "superblock_version_byte": 0, "published_md5": "72ee75fdf6da8e59327f04fd4fd49662", "etag_is_not_assumed_to_be_file_md5": true}, "seconds": 1.3518286519683897}}
+range 1: 3038445568-3038511103; transferred=65536
+range 2: 3038511104-3038576639; transferred=131072
+range 3: 2728919040-2728984575; transferred=196608
+range 4: 2936012800-2936078335; transferred=262144
+range 5: 2928803840-2928869375; transferred=327680
+range 6: 2930245632-2930311167; transferred=393216
+{"reader": "existing_cache", "path": "Mode2/SingleFault/SimulationCompleted/IDV18/Mode2_IDVInfo_18_100", "len_group": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "list_group_keys": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "keys_without_length_hint": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "lowlevel_links_iterate": {"ok": false, "value": null, "error": "Link iteration failed (bad symbol table node signature)"}}
+{"reader": "existing_cache", "path": "Mode2/SingleFault/SimulationStopped/IDV18/Mode2_IDVInfo_18_100", "open": {"ok": false, "error_type": "KeyError", "error": "'Unable to synchronously open object (component not found)'"}}
+range 7: 6858997760-6859063295; transferred=458752
+range 8: 6549405696-6549471231; transferred=524288
+range 9: 6756499456-6756564991; transferred=589824
+range 10: 6749290496-6749356031; transferred=655360
+range 11: 6750797824-6750863359; transferred=720896
+{"reader": "existing_cache", "path": "Mode2/SingleFault/SimulationCompleted/IDV28/Mode2_IDVInfo_28_100", "len_group": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "list_group_keys": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "keys_without_length_hint": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "lowlevel_links_iterate": {"ok": false, "value": null, "error": "Link iteration failed (bad symbol table node signature)"}}
+{"reader": "existing_cache", "path": "Mode2/SingleFault/SimulationStopped/IDV28/Mode2_IDVInfo_28_100", "open": {"ok": false, "error_type": "KeyError", "error": "'Unable to synchronously open object (component not found)'"}}
+range 1: 0-65535; transferred=65536
+range 2: 6547963904-6548029439; transferred=131072
+range 3: 4390649856-4390715391; transferred=196608
+range 4: 2727477248-2727542783; transferred=262144
+range 5: 13486456832-13486522367; transferred=327680
+range 6: 2964783104-2964848639; transferred=393216
+range 7: 2741829632-2741895167; transferred=458752
+range 8: 3038445568-3038511103; transferred=524288
+range 9: 3038511104-3038576639; transferred=589824
+range 10: 2728919040-2728984575; transferred=655360
+range 11: 2936012800-2936078335; transferred=720896
+range 12: 2928803840-2928869375; transferred=786432
+range 13: 2930245632-2930311167; transferred=851968
+{"reader": "fresh_ranges", "path": "Mode2/SingleFault/SimulationCompleted/IDV18/Mode2_IDVInfo_18_100", "len_group": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "list_group_keys": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "keys_without_length_hint": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "lowlevel_links_iterate": {"ok": false, "value": null, "error": "Link iteration failed (bad symbol table node signature)"}}
+range 14: 1087635456-1087700991; transferred=917504
+{"reader": "fresh_ranges", "path": "Mode2/SingleFault/SimulationStopped/IDV18/Mode2_IDVInfo_18_100", "open": {"ok": false, "error_type": "KeyError", "error": "'Unable to synchronously open object (component not found)'"}}
+range 15: 7492075520-7492141055; transferred=983040
+range 16: 19214434304-19214499839; transferred=1048576
+range 17: 6785269760-6785335295; transferred=1114112
+range 18: 6562381824-6562447359; transferred=1179648
+range 19: 6569525248-6569590783; transferred=1245184
+range 20: 6576734208-6576799743; transferred=1310720
+range 21: 6583943168-6584008703; transferred=1376256
+range 22: 6591086592-6591152127; transferred=1441792
+range 23: 6598295552-6598361087; transferred=1507328
+range 24: 6605504512-6605570047; transferred=1572864
+range 25: 6612713472-6612779007; transferred=1638400
+range 26: 6619856896-6619922431; transferred=1703936
+range 27: 6627065856-6627131391; transferred=1769472
+range 28: 6634274816-6634340351; transferred=1835008
+range 29: 6641483776-6641549311; transferred=1900544
+range 30: 6648627200-6648692735; transferred=1966080
+range 31: 6655836160-6655901695; transferred=2031616
+range 32: 6663045120-6663110655; transferred=2097152
+range 33: 6670188544-6670254079; transferred=2162688
+range 34: 6677397504-6677463039; transferred=2228224
+range 35: 6684606464-6684671999; transferred=2293760
+range 36: 6691815424-6691880959; transferred=2359296
+range 37: 6698958848-6699024383; transferred=2424832
+range 38: 6706167808-6706233343; transferred=2490368
+range 39: 6713376768-6713442303; transferred=2555904
+range 40: 6858997760-6859063295; transferred=2621440
+range 41: 6549405696-6549471231; transferred=2686976
+range 42: 6756499456-6756564991; transferred=2752512
+range 43: 6749290496-6749356031; transferred=2818048
+range 44: 6750797824-6750863359; transferred=2883584
+{"reader": "fresh_ranges", "path": "Mode2/SingleFault/SimulationCompleted/IDV28/Mode2_IDVInfo_28_100", "len_group": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "list_group_keys": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "keys_without_length_hint": {"ok": false, "value": null, "error": "Unable to get group info (bad symbol table node signature)"}, "lowlevel_links_iterate": {"ok": false, "value": null, "error": "Link iteration failed (bad symbol table node signature)"}}
+{"reader": "fresh_ranges", "path": "Mode2/SingleFault/SimulationStopped/IDV28/Mode2_IDVInfo_28_100", "open": {"ok": false, "error_type": "KeyError", "error": "'Unable to synchronously open object (component not found)'"}}
+{"output": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/diagnostics/metadata_debug_03", "status": "DEBUG_COMPLETE", "processdata_values_read": false}

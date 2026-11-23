@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-23T06:03:41.761365+00:00",
+  "protected_files": 2219,
+  "old_TEP_manifest_inventory": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp013/run_manifest.jsonl",
+      "sha256": "f36129a8bb91bdb5de7d699b463ca93cc25ebd6382d86deab30e872ada1d30ea",
+      "records": 560,
+      "conditions": [
+        [
+          1,
+          100
+        ]
+      ],
+      "min_run": 101,
+      "max_run": 120
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp014/run_manifest.jsonl",
+      "sha256": "c67dd5cf5c768c71cf00b265acb1e6c36954946e77f396d8b8cf91a3cc27d192",
+      "records": 560,
+      "conditions": [
+        [
+          1,
+          100
+        ]
+      ],
+      "min_run": 121,
+      "max_run": 140
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1/run_manifest.jsonl",
+      "sha256": "cf967fc4c0711b891dc279340c935fc891b08e0bbdf2273a4bcbeb7ebe13ad18",
+      "records": 560,
+      "conditions": [
+        [
+          1,
+          100
+        ]
+      ],
+      "min_run": 61,
+      "max_run": 80
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v2/run_manifest.jsonl",
+      "sha256": "d79633d3c4cf35c0f2a45b967c0633585310c34513e54592d85a2d75acbda08f",
+      "records": 560,
+      "conditions": [
+        [
+          1,
+          100
+        ]
+      ],
+      "min_run": 81,
+      "max_run": 100
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/run_manifest.jsonl",
+      "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "records": 1680,
+      "conditions": [
+        [
+          1,
+          100
+        ]
+      ],
+      "min_run": 1,
+      "max_run": 60
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/fresh_source/run_manifest.jsonl",
+      "sha256": "df0156f52c00ca382a879d03c239e59dc393f0aa3d3088e36b08078058a04d3c",
+      "records": 560,
+      "conditions": [
+        [
+          1,
+          100
+        ]
+      ],
+      "min_run": 141,
+      "max_run": 160
+    }
+  ],
+  "hydraulic_source_audit": {
+    "original_cycles": 2205,
+    "training": 1360,
+    "development": 422,
+    "test": 423,
+    "new_unused_cycles": 0,
+    "source": "same hydraulic test rig; no independent machine ID; labels indicate component conditions, not changing imposed cycle load"
+  },
+  "condition_candidates": [
+    {
+      "name": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "reason": "Prespecified midpoint severity to test fault-amplitude transfer with the same production mode"
+    },
+    {
+      "name": "mode2_mag100",
+      "mode": 2,
+      "magnitude_percent": 100,
+      "reason": "First official production mode not present in training; same fault magnitude"
+    }
+  ],
+  "condition_selection": "Metadata and source identity only; no target model evaluation used",
+  "deferred": "CCG-G; no gate expansion, no retraining, no parameter search"
+}

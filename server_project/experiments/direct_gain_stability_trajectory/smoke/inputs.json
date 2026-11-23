@@ -1,0 +1,45 @@
+{
+  "input_fingerprint": "41041465ac927d1cd8181705384e51900d336f554d72246a88b1c8be75c696c3",
+  "files_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/evaluate_trajectories.py": "49d84fec3d01d54dd37edbc657a003b706a922ab01d4b330263c44bb866eeb10",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/direct_gain_model.py": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/checkpoints/best_training.pt": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd"
+  },
+  "method_names": [
+    "CCG",
+    "Global_OOF",
+    "DGR_original"
+  ],
+  "cohort": "training_smoke",
+  "n_sources": 8,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch_version": "2.10.0+cu128",
+  "numpy_version": "2.3.5",
+  "checkpoints": {
+    "DGR_original": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/checkpoints/best_training.pt",
+      "sha256": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd",
+      "s2": 0.4013049101207052,
+      "seed": 2026111906,
+      "epoch": 197,
+      "network_configuration": {
+        "input": 110,
+        "hidden": [
+          128,
+          128
+        ],
+        "activations": "ReLU",
+        "dropout": 0.3,
+        "output": 41,
+        "output_activation": "none",
+        "dtype": "float32"
+      }
+    }
+  },
+  "score_precision": "float64 CCG/Global; float32 network",
+  "model_seed_role": "repeated training fits; same evaluation sources",
+  "utc": "2026-11-23T04:42:11.789058+00:00"
+}

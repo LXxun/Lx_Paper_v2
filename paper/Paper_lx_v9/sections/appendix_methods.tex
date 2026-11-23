@@ -1,0 +1,94 @@
+\section{Model fitting and training details}
+\label{app:method_details}
+
+\subsection{TEP likelihoods and reference coordinates}
+\label{app:diagnostic_details}
+
+Each Tennessee Eastman Process (TEP) run is represented by 41 channel means over the specified measurement window. Centering and scaling parameters are estimated from the training runs. The diagnostic Gaussian uses class-wise sample means and maximum-likelihood variances. For a standardized channel $j$, its class variance is
+\begin{equation}
+\sigma_{cj}^{2}=\max\!\left\{
+ \operatorname{Var}_{i:y_i=c}(x_{ij}),\,
+ 0.01\operatorname{Var}_{i}(x_{ij}),\,10^{-8}\right\}.
+\label{eq:tep_variance_floor}
+\end{equation}
+Every held-out likelihood fit recomputes the scaler and variance floor using only its fitting runs. At deployment, context distances use full-training standardized values and the full-training class variances. Although individual held-out likelihoods use fold-specific coordinates, the associated density-coordinate constants are class independent and cancel between the terms of Eq.~\eqref{eq:conditional_gain_table}.
+
+\subsection{Controlled mechanisms and fitted diagnostic models}
+\label{app:scm_diagnostics}
+
+The controlled structural causal model (SCM) instances G1, G2, and G3 use graph seeds 2026111801, 2026111802, and 2026111803. They have the same lower-triangular lag topology and seed-specific coefficient perturbations. With zero-based node indices, $A_{uv}$ is the effect of node $v$ at the preceding time on node $u$ at the current time. The base diagonal is
+\[
+(0.52,0.56,0.49,0.59,0.63,0.61,0.65,0.60,0.68,0.64,0.66,0.70),
+\]
+and its 17 off-diagonal entries are listed as $(u,v,A^{\mathrm{base}}_{uv})$:
+\[
+\begin{gathered}
+(4,0,0.36),\ (4,1,0.30),\ (5,1,0.35),\ (5,2,0.32),\\
+(6,2,0.38),\ (6,3,0.28),\ (7,0,0.31),\ (7,3,-0.34),\\
+(8,4,0.34),\ (8,5,0.25),\ (9,5,0.29),\ (9,6,0.35),\\
+(10,6,0.30),\ (10,7,0.32),\ (11,8,0.24),\ (11,9,0.27),\ (11,10,-0.22).
+\end{gathered}
+\]
+For each graph, independent $\operatorname{Uniform}(-0.025,0.025)$ perturbations are first added to the 12 diagonal entries. Independent $\operatorname{Uniform}(0.95,1.05)$ multipliers are then applied to the listed off-diagonal entries in order. For graph seed $g$, the NumPy default generator receives the single unsigned 64-bit seed returned by \texttt{SeedSequence([g, 901])}.
+
+The clean fitting mask equals the support of the generated matrix, with coefficient values still estimated from training trajectories. To obtain a perturbed mask, links are uniformly deleted without replacement from the 17 true off-diagonal positions and added from the 49 absent strict-lower-triangle positions. Candidate positions are ordered by child and then parent, and deletion draws precede addition draws. The configured deletion and addition fractions, 0.25 and 0.10, yield four deletions and five additions after rounding. All 12 self-lags are retained. The predetermined member-0 mask uses \texttt{SeedSequence([g, 902, 0])} with the same unsigned 64-bit conversion. These masks change the prior structure allowed during diagnostic fitting; they do not change the generating dynamics or the paired observations.
+
+The SCM diagnostic model has 12 channel features and four fault classes. Transition coefficients are fitted by zero-intercept ridge regression on independent normal training trajectories and pre-onset transitions of fault-training trajectories, subject to the selected graph mask. The regression penalty is 0.001. If the estimated spectral radius is at least 0.98, the transition matrix is rescaled to spectral radius 0.98. A class-specific additive fault input is fitted only at that class's candidate source node. Finite-horizon propagation supplies the class feature mean. The diagonal feature variance is the mean squared training residual about this predicted mean, floored at $10^{-4}$; the residual is not recentered to remove mechanism bias.
+
+Each graph-quality condition uses the predetermined first run-bootstrap member as one fixed diagnostic model. The posterior still changes after every channel acquisition, but the fitted parameters do not change and no committee average is used. The five outer fits and ten inner fold-pair fits exclude complete held-out fault trajectories, including pre-onset segments. The 120 independent normal training trajectories are background fitting data shared across these fits. Likelihood evaluation and class-variance context distances use native SCM units. Neighborhood lookup separately standardizes its eligible reference pool, following the same distance convention as TEP.
+
+\subsection{Training states, ablations, and optimization}
+\label{app:gate_training_details}
+
+The deployment reference bank contains all 1,157 TEP training runs. One fixed random mask is generated for each run at every budget in $\{0,1,2,4,8,12,16\}$, yielding 8,099 gate-training states. Each SCM condition uses 480 fault-training runs and budgets $\{0,1,2,4,8\}$, yielding 2,400 states. Masks sample channels uniformly without replacement and independently of their values. TEP uses mask seed 2026111809; each SCM seed is derived from this integer, its graph seed, and the quality-condition index. The original five-fold allocation is retained for nested fitting. For a state derived from source run $i$ with class $y_i$ and $L$ states per run, its training weight is $\omega_u=1/(C N_{y_i}L)$, where $N_{y_i}$ is the number of training runs in that class.
+
+The same state weights determine gate-feature means and standard deviations. Any feature standard deviation no greater than $10^{-12}$ is replaced by one. All four sigmoid gates share these standardized features, the same state pool, and the same slope penalty. The joint gate uses Eq.~\eqref{eq:gain_training_objective}; the centered-only and level-only gates use $R/s_\Delta^2$ and $Z/s_\Delta^2$, respectively. The class-NLL gate instead minimizes
+\begin{equation}
+-\sum_u\omega_u\log\!\left[(1-\alpha_u)q_{u,y_u}
+                     +\alpha_u p^{\mathrm{NN}}_{u,y_u}\right]
+  +\frac{0.01}{2}\|\beta\|_2^2.
+\label{eq:nll_gate_ablation}
+\end{equation}
+Here $\alpha_u=\alpha_\beta(s_u)$ and $q_{u,y_u}$ is the outer-fold diagnostic probability of the source class. A constant-mixture ablation minimizes the same full candidate MSE as the joint gate over a state-independent $\alpha\in[0,1]$. Because the score is affine in $\alpha$, the objective is quadratic and its clipped one-dimensional optimum is computed in closed form. These comparisons vary the outer class weights only.
+
+Every sigmoid fit in the original objective comparison starts from zero intercept and zero slopes, corresponding to $\alpha=0.5$. L-BFGS-B uses analytic gradients, a maximum of 500 iterations, function tolerance $10^{-12}$, gradient tolerance $10^{-8}$, and at most 40 line-search steps. Termination records and fitted parameters are saved before evaluation inputs are opened. This optimization does not refit the deployment diagnostic model or reference bank. The frozen bandwidth and neighborhood size originate from the earlier development comparison over $h\in\{0.5,1,2\}$ and $k\in\{10,20,40\}$, which selected $h=0.5$ and $k=40$ using validation acquisition performance. The later gate experiments and independent confirmation retain those values.
+
+\subsection{Numerical implementation and recorded checks}
+\label{app:implementation}
+
+Posterior normalization and mixture denominators are evaluated with log-sum-exp operations. The stored reference likelihood tensor has shape $N\times C\times D$. At each state, the implementation computes observed-coordinate distances, forms class-wise weights, and reduces the reference increments into a $C\times D$ gain table. The GPU implementation caches the reference tensors and processes batches of 16 states in double precision. An independent NumPy implementation checks numerical agreement. Neighbor lookup uses stable distance sorting, and the trained seven-feature gate produces one scalar mixing coefficient.
+
+Saved training artifacts include source rows, fold assignments, observation masks, neighbor identities, candidate targets, and the parameters of outer and inner diagnostic fits. The recorded checks cover whole-fold exclusion, posterior reproduction, agreement between implementations of \ccg, unread-value isolation, the MSE decomposition and analytic gradients, and the common full-channel endpoint. TEP adaptive acquisition is evaluated through 16 reads. For the 41-channel endpoint check, the remaining channels are appended in index order; these appended reads are not adaptive selections.
+
+\section{Auxiliary stopping protocol}
+\label{app:stopping_calibration}
+
+\subsection{Selected-candidate gain calibration}
+\label{app:stopping_fit}
+
+The stopping study calibrates scores along frozen \ccg\ and \ccgg\ acquisition paths. The development set contains 278 TEP runs excluded from diagnostic fitting and reference construction but previously used for hyperparameter development. All prefixes with $t\in\{1,\ldots,15\}$ are retained for each path, giving 4,170 states even if a zero-threshold policy would have stopped earlier. Let $M_t$ and $M_t^{(2)}$ be the largest and second-largest candidate scores, and let $\Delta_t$ be the realized log-score increment of the candidate selected by $M_t$. The five calibration inputs are
+\begin{equation}
+\psi_t=\left[M_t,\ M_t-M_t^{(2)},\
+ \mathcal H(q_t)/\log C,\
+ \|q_t-p_t^{\mathrm{NN}}\|_1/2,\ t/D\right]^{\top}.
+\label{eq:stopping_features}
+\end{equation}
+The target is the selected candidate's overestimation, $b_t=M_t-\Delta_t$. It is not the gain of a different candidate chosen with retrospective knowledge of its outcome.
+
+The standardized calibration features are denoted by $\widetilde\psi_u$. For this regression, $\omega_u$ denotes the normalized development weights that balance classes, runs, and states. Define the training-target scale $s_b=\max\{\sqrt{\sum_u\omega_u\Delta_u^2},10^{-4}\}$. Ridge regression fits
+\begin{equation}
+\min_{\gamma_0,\gamma}\ 
+\sum_u\omega_u\left[b_u/s_b-\gamma_0-\gamma^{\top}\widetilde\psi_u\right]^2
+  +\lambda\|\gamma\|_2^2,
+\qquad
+\widehat M_u=M_u-s_b(\gamma_0+\gamma^{\top}\widetilde\psi_u).
+\label{eq:stopping_ridge}
+\end{equation}
+The intercept is unpenalized, and negative corrected gains are retained. Five stratified source-run folds keep all 15 states of a run together. Each fold fits its feature scales, target scale, and regression using only its fitting runs. The penalty is selected from $\{0.001,0.01,0.1,1\}$ by out-of-fold selected-gain MSE, with exact ties favoring the larger penalty, and the chosen model is refitted on all development runs. There is one state calibration model for each acquisition path and an affine ablation using $M_t$ alone on the \ccgg\ path.
+
+\subsection{Frozen threshold policies and cost matching}
+\label{app:stopping_thresholds}
+
+A threshold policy stops at the first $t\geq1$ for which its continuation score is no greater than the threshold, with a maximum of 16 reads. To match a target development mean cost $B$, adjacent threshold policies with costs $c_a\geq B\geq c_b$ are mixed. The probability of choosing the second policy is $(c_a-B)/(c_a-c_b)$ when the two costs differ. One threshold is selected for the whole run. Evaluation uses the exact mixture of the resulting per-run outcomes, rather than mixing diagnostic probabilities or making a new randomized decision at every state.
+
+Calibrated policies use the selected regression's out-of-fold score paths to determine this mixture. Raw-gain and posterior-confidence controls use the same cost-calibration procedure. Thresholds and mixture probabilities are frozen before confirmation. Matching development cost does not force the refitted model or an independent evaluation cohort to have the same mean cost; the result analysis therefore compares policies at their observed confirmation cost. The protocol isolates the usefulness of calibrated scores for stopping while leaving acquisition ranking and diagnostic updates unchanged.

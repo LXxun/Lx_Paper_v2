@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T04:58:16.428830+00:00",
+  "input_fingerprint": "f87bdd9167dba501f6ddba3232f82e206cdce0e4803955b35624d31adf5a15c4",
+  "npz_sha256": "02fc7f494ccb198cf697a13b634bd674a22dc0d2fdcfae6c6fc0d9af8a35bc6e",
+  "method": "DGR_original",
+  "n_sources": 560,
+  "reading_limit": 16,
+  "scoring_seconds": 0.046663573710247874,
+  "wall_seconds": 0.2787516009993851,
+  "peak_allocated_bytes": 48079360,
+  "peak_reserved_bytes": 383778816,
+  "checks": {
+    "unread_input_isolation": true,
+    "legal_actions": true,
+    "max_selected_gain_identity_error": 1.9984014443252818e-15,
+    "max_observed_posterior_error": 1.0913936421275139e-11,
+    "max_full_endpoint_error": 2.1827872842550278e-11,
+    "tie_break": "smallest channel index",
+    "labels_seen_by_policy": false
+  },
+  "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+}

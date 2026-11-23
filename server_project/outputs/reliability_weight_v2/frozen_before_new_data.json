@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-18T07:31:58.369402+00:00",
+  "primary_method": "gate",
+  "only_change": "outer class probabilities; original conditional gains and diagnostic updates fixed",
+  "new_data": "Mode1 Run81-100, 28x20, reject overlap with all prior2240 actual seeds",
+  "fallback": "Run101-200 ascending per fault only if missing or repeated actual seed",
+  "training": "old training only; OOF calibration; no validation/test selection",
+  "evaluation": "all new eligible rows confirmation_v2",
+  "no_retraining_diagnostic_or_reference_bank": true
+}

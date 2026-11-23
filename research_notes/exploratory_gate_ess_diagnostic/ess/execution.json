@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-11-18T12:31:29.485149+00:00",
+  "elapsed_seconds": 8.766025799995987,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+  "device": "local CPU NumPy float64; no GPU or server",
+  "bootstrap_seed": 2026111816,
+  "draws": 2000,
+  "exploratory": true,
+  "frozen_source_hash_checks": {
+    "validate_shared_state_gain.py": true,
+    "scm_generate.py": true,
+    "reliability_core.py": true,
+    "run_reliability_v1.py": true
+  },
+  "protected_input_count": 35,
+  "all_input_hashes_unchanged": true,
+  "script_sha256": "3b913c1324e466bc4f5a3286743941bbf70dc584984fd80692767ff2adf90904",
+  "command": "$env:PYTHONPATH='Paper_lx_v2/.build/python_libs'; & 'C:/Users/HONOR/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -B research_notes/exploratory_gate_ess_diagnostic/ess/run_ess_ablation.py",
+  "notes": "All method scores share the frozen CPU implementation; original GPU-saved scores are preserved for reproduction diagnostics. Source clusters are sampled within class, then filtered by fixed strata."
+}

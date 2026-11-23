@@ -1,0 +1,12 @@
+{
+  "reason": "Increase HTTP download concurrency only; preserve all completed source windows and verified cache blocks",
+  "old_worker_count": 2,
+  "new_worker_count": 8,
+  "terminated_own_pids": [
+    194381,
+    194382,
+    194379
+  ],
+  "existing_run_metadata": 21,
+  "time": 1795409168.0212867
+}

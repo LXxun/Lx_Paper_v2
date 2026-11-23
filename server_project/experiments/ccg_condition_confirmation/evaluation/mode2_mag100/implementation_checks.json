@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "training_only_states": 12,
+  "frozen_score_max_absolute_errors": {
+    "CCG": 1.1102230246251565e-16,
+    "Global_OOF": 1.1102230246251565e-16,
+    "Plug_in_EIG": 1.1102230246251565e-16,
+    "kNN": 1.6653345369377348e-15,
+    "Posterior_separation": 0.0,
+    "CCG_deploy": 2.220446049250313e-16
+  },
+  "DGR_unread_input_mutation_invariance": true,
+  "candidate_mask": true,
+  "CCG_deploy_only_reference_likelihood_changes": true,
+  "CCG_deploy_denominator": "Original query logq; original outer q, context distances, bandwidth and ESS rule retained",
+  "original_knn_source": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_reliability_v1.py",
+  "original_knn_source_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+  "input_fingerprint": "1af451676c6a18e1da3b30895c6f0042e078431fc26a8a818e8d6c45903cc061"
+}

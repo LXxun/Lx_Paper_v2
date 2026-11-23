@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-003",
+  "inspected_pngs": {
+    "figures/confirmation_budget_curves.png": "4156f2fbaf450df3ecbeccf7aa771a69be621709d5da11f59b5992b9ec879bdd",
+    "figures/paired_budget_differences.png": "bdfef52654ed4ef4a1f9421490b218d246eb96d2d1cb140ad7a9b51b369fe129"
+  },
+  "legend_position": "above panels",
+  "text_overlap": false,
+  "data_clipping": false,
+  "minimum_font_pt": 8.5,
+  "canvas_inches": [
+    7.0,
+    2.9
+  ],
+  "series_encoding": "Okabe-Ito color plus marker/line style",
+  "vector_pdf_svg_available": true,
+  "inspection": "Root agent visually inspected both actual server-rendered PNGs; labels, directions, confidence intervals and zero reference are legible; t16 is excluded from decision plots."
+}

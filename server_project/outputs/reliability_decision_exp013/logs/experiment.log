@@ -1,0 +1,16 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"stage": "scm_confirmation", "graph_seed": 2026111801, "quality": "clean"}
+{"stage": "scm_confirmation", "graph_seed": 2026111801, "quality": "perturbed"}
+{"stage": "scm_confirmation", "graph_seed": 2026111802, "quality": "clean"}
+{"stage": "scm_confirmation", "graph_seed": 2026111802, "quality": "perturbed"}
+{"stage": "scm_confirmation", "graph_seed": 2026111803, "quality": "clean"}
+{"stage": "scm_confirmation", "graph_seed": 2026111803, "quality": "perturbed"}
+{"stage": "tep_confirmation", "method": "q", "seconds": 5.7439346270111855}
+{"stage": "tep_confirmation", "method": "neighbor", "seconds": 3.601729966001585}
+{"stage": "tep_confirmation", "method": "legacy_gate", "seconds": 3.601781753997784}
+{"stage": "tep_confirmation", "method": "nll_gate", "seconds": 3.602273677010089}
+{"stage": "tep_confirmation", "method": "rank_gate", "seconds": 3.6052529320004396}
+{"stage": "tep_confirmation", "method": "level_gate", "seconds": 3.6060120399924926}
+{"stage": "tep_confirmation", "method": "joint_gate", "seconds": 3.6072207159886602}
+{"stage": "tep_confirmation", "method": "joint_global", "seconds": 3.606572108983528}

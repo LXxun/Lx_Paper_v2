@@ -1,0 +1,85 @@
+{
+  "fit_id": "lambda_0_init_0.5",
+  "lambda": 0.0,
+  "initial_alpha": 0.5,
+  "initial_slopes": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "success": true,
+  "finite": true,
+  "eligible_for_selection": true,
+  "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "status": 0,
+  "iterations": 35,
+  "function_evaluations": 40,
+  "gradient_evaluations": 40,
+  "options": {
+    "maxiter": 500,
+    "ftol": 1e-12,
+    "gtol": 1e-08,
+    "maxls": 40
+  },
+  "initial_metrics": {
+    "data_mse": 66.43206013721085,
+    "normalized_data_mse": 165.54011292119327,
+    "regularization_penalty": 0.0,
+    "total_objective": 165.54011292119327,
+    "gradient_inf_norm": 773.4355653341332,
+    "intercept": 0.0,
+    "slope_l2_norm": 0.0,
+    "alpha_min": 0.5,
+    "alpha_weighted_mean": 0.49999999999999967,
+    "alpha_max": 0.5
+  },
+  "final_metrics": {
+    "data_mse": 0.3382414245058553,
+    "normalized_data_mse": 0.8428539396742454,
+    "regularization_penalty": 0.0,
+    "total_objective": 0.8428539396742454,
+    "gradient_inf_norm": 2.0226697312423325e-09,
+    "intercept": -271.60037728358964,
+    "slope_l2_norm": 361.9101258866455,
+    "alpha_min": 0.0,
+    "alpha_weighted_mean": 0.005746058331538838,
+    "alpha_max": 1.0
+  },
+  "parameters": {
+    "intercept": -271.60037728358964,
+    "slopes": [
+      47.064086368334074,
+      264.99632136854757,
+      -240.37873689031548,
+      18.234932589380087,
+      -13.75859588129456,
+      10.288337617532534,
+      11.456958045624575
+    ]
+  },
+  "alpha_distribution": {
+    "min": 0.0,
+    "max": 1.0,
+    "weighted_mean": 0.005746058331538838,
+    "unweighted_mean": 0.005432937698692979,
+    "weighted_quantiles": {
+      "0.01": 0.0,
+      "0.05": 1.8638826751354355e-272,
+      "0.1": 2.2393036649324616e-171,
+      "0.25": 3.4234965342001446e-132,
+      "0.5": 1.2836764061268982e-101,
+      "0.75": 3.899518739194934e-84,
+      "0.9": 4.033685455933564e-66,
+      "0.95": 4.142268044676769e-53,
+      "0.99": 3.6779570537128494e-22
+    },
+    "weighted_fraction_below_1e-5": 0.9937617042401765,
+    "weighted_fraction_above_0.01": 0.005745889494991988,
+    "weighted_fraction_above_0.1": 0.005745889494991988
+  },
+  "runtime_seconds": 0.10066110000479966
+}

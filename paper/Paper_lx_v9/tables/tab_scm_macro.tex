@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Outer-weight comparison on new trajectories from the three fixed perturbed SCMs; CCG-G reduces regret relative to CCG. Entries are equal-graph means with 95\% intervals.}
+\label{tab:scm-macro}
+\begin{tabular}{lrr}
+\toprule
+Outer-weight rule & Candidate RMSE$\downarrow$ & Selection regret$\downarrow$ \\
+\midrule
+CCG & 0.1625 [0.1395, 0.1825] & 0.0128 [0.0096, 0.0166] \\
+NLL gate & 0.3329 [0.1984, 0.4689] & 0.0077 [0.0055, 0.0104] \\
+Global gain mixture & 0.1592 [0.1373, 0.1790] & 0.0131 [0.0099, 0.0169] \\
+CCG-G & 0.1465 [0.0993, 0.1915] & 0.0076 [0.0054, 0.0104] \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize Intervals use the saved paired source-run bootstrap, with independent graph substreams. Each graph's RMSE is computed before averaging; graph-level intervals are not averaged. Inference is conditional on these three fixed mechanisms.\end{minipage}
+\end{table}

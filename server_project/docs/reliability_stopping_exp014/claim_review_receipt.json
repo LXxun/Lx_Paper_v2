@@ -1,0 +1,944 @@
+{
+  "version": "exp014_independent_claim_review_v1",
+  "completed_utc": "2026-11-18T09:43:29.833092+00:00",
+  "reviewer": "reliability_literature",
+  "status": "passed_no_required_numeric_or_interpretation_corrections",
+  "scope": "Read-only review of downloaded independently recomputed report. CSV/JSON and claims cross-checked; conservation and histogram identities independently recomputed. This is not a second local raw-NPZ bootstrap rerun; the independent report performed that on server.",
+  "checks": {
+    "deployment.csv": {
+      "rows": 228,
+      "numeric_cells_verified": 2274
+    },
+    "matched_comparisons.csv": {
+      "rows": 180,
+      "numeric_cells_verified": 3060
+    },
+    "winner_gain_diagnostics.csv": {
+      "rows": 15,
+      "numeric_cells_verified": 195
+    },
+    "refit_cost_drift.csv": {
+      "rows": 42,
+      "numeric_cells_verified": 126
+    },
+    "usage_conservation": {
+      "rows": 228,
+      "cost_and_logscore_telescoping_identities": 456,
+      "count_order_checks": 228
+    },
+    "histograms": {
+      "policies": 126,
+      "scope": "seven families x six budgets x three conditions",
+      "rows": 2016,
+      "identities": 378
+    },
+    "report_key_table": {
+      "exact_formatted_rows_verified": 18,
+      "numeric_cells": 144,
+      "bac_unit": "percentage points"
+    }
+  },
+  "csv_json_numeric_cells_verified": 5655,
+  "primary": {
+    "condition": "clean",
+    "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+    "target_policy": "joint_calibrated_B8",
+    "comparator": "joint_raw_gain",
+    "budget": 8,
+    "target_cost": 7.416071428571429,
+    "low_policy": "joint_raw_gain_B4",
+    "high_policy": "joint_raw_gain_B8",
+    "probability_high": 0.8689342403628119,
+    "bac_difference": -0.000996922578555215,
+    "bac_low": -0.010979628013822252,
+    "bac_high": 0.008928827430840025,
+    "matched_bac": 0.4545683511499838,
+    "target_bac": 0.45357142857142857,
+    "nll_difference": -0.01117437271454369,
+    "nll_low": -0.024565234105776195,
+    "nll_high": 0.0030693104969897324,
+    "matched_nll": 1.7301219229142633,
+    "target_nll": 1.7189475501997196,
+    "cost_difference": 0.0,
+    "cost_low": 0.0,
+    "cost_high": 0.0,
+    "matched_cost": 7.416071428571429
+  },
+  "matched_b8_controls": [
+    {
+      "condition": "clean",
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_raw_gain",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "low_policy": "joint_raw_gain_B4",
+      "high_policy": "joint_raw_gain_B8",
+      "probability_high": 0.8689342403628119,
+      "bac_difference": -0.000996922578555215,
+      "bac_low": -0.010979628013822252,
+      "bac_high": 0.008928827430840025,
+      "matched_bac": 0.4545683511499838,
+      "target_bac": 0.45357142857142857,
+      "nll_difference": -0.01117437271454369,
+      "nll_low": -0.024565234105776195,
+      "nll_high": 0.0030693104969897324,
+      "matched_nll": 1.7301219229142633,
+      "target_nll": 1.7189475501997196,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.416071428571429
+    },
+    {
+      "condition": "clean",
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_confidence",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "low_policy": "joint_confidence_B8",
+      "high_policy": "joint_confidence_B12",
+      "probability_high": 0.03886551770932282,
+      "bac_difference": 0.06837485217998174,
+      "bac_low": 0.04436934806863749,
+      "bac_high": 0.09384006547707319,
+      "matched_bac": 0.38519657639144683,
+      "target_bac": 0.45357142857142857,
+      "nll_difference": -0.297554030566221,
+      "nll_low": -0.3611448862667785,
+      "nll_high": -0.23570721601695013,
+      "matched_nll": 2.0165015807659405,
+      "target_nll": 1.7189475501997196,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.4160714285714295
+    },
+    {
+      "condition": "clean",
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "low_policy": "joint_gate_fixed_7",
+      "high_policy": "joint_gate_fixed_9",
+      "probability_high": 0.20803571428571432,
+      "bac_difference": -0.0017857142857143349,
+      "bac_low": -0.015215680803571427,
+      "bac_high": 0.011796157525510186,
+      "matched_bac": 0.4553571428571429,
+      "target_bac": 0.45357142857142857,
+      "nll_difference": 0.004886967572429457,
+      "nll_low": -0.028425705590265034,
+      "nll_high": 0.03575533949256544,
+      "matched_nll": 1.71406058262729,
+      "target_nll": 1.7189475501997196,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.416071428571428
+    },
+    {
+      "condition": "clean",
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_affine",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "low_policy": "joint_affine_B4",
+      "high_policy": "joint_affine_B8",
+      "probability_high": 0.9124226558781533,
+      "bac_difference": 0.0030368192017407036,
+      "bac_low": -0.005389366601249855,
+      "bac_high": 0.011883996158626065,
+      "matched_bac": 0.45053460936968787,
+      "target_bac": 0.45357142857142857,
+      "nll_difference": -0.0033857158168979495,
+      "nll_low": -0.015237988086487585,
+      "nll_high": 0.009501331653616317,
+      "matched_nll": 1.7223332660166175,
+      "target_nll": 1.7189475501997196,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.416071428571429
+    },
+    {
+      "condition": "clean",
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_calibrated",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "low_policy": "q_calibrated_B8",
+      "high_policy": "q_calibrated_B12",
+      "probability_high": 0.0020845741512805537,
+      "bac_difference": 0.0017633795626648685,
+      "bac_low": -0.00012060164129037293,
+      "bac_high": 0.005400794394092488,
+      "matched_bac": 0.4518080490087637,
+      "target_bac": 0.45357142857142857,
+      "nll_difference": -0.0007066564643667395,
+      "nll_low": -0.002078637431552227,
+      "nll_high": 0.00013703997724978098,
+      "matched_nll": 1.7196542066640863,
+      "target_nll": 1.7189475501997196,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.416071428571428
+    },
+    {
+      "condition": "clean",
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_raw_gain",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "low_policy": "q_raw_gain_B4",
+      "high_policy": "q_raw_gain_B8",
+      "probability_high": 0.8689342403628119,
+      "bac_difference": -0.000996922578555215,
+      "bac_low": -0.010979628013822252,
+      "bac_high": 0.008928827430840025,
+      "matched_bac": 0.4545683511499838,
+      "target_bac": 0.45357142857142857,
+      "nll_difference": -0.01117437271454369,
+      "nll_low": -0.024565234105776195,
+      "nll_high": 0.0030693104969897324,
+      "matched_nll": 1.7301219229142633,
+      "target_nll": 1.7189475501997196,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.416071428571429
+    },
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_raw_gain",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "low_policy": "joint_raw_gain_B4",
+      "high_policy": "joint_raw_gain_B8",
+      "probability_high": 0.8898742703188144,
+      "bac_difference": 0.009306041118737618,
+      "bac_low": -0.0018692852679365213,
+      "bac_high": 0.021591267810030203,
+      "matched_bac": 0.45319395888126246,
+      "target_bac": 0.4625000000000001,
+      "nll_difference": -0.014275126835262109,
+      "nll_low": -0.03114405593401064,
+      "nll_high": 0.0021210984071920757,
+      "matched_nll": 1.7538141382344579,
+      "target_nll": 1.7395390113991958,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.694196428571429
+    },
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_confidence",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "low_policy": "joint_confidence_B8",
+      "high_policy": "joint_confidence_B12",
+      "probability_high": 0.2100577872400159,
+      "bac_difference": 0.06745195955227429,
+      "bac_low": 0.04552553548063093,
+      "bac_high": 0.09223968355818205,
+      "matched_bac": 0.3950480404477258,
+      "target_bac": 0.4625000000000001,
+      "nll_difference": -0.2713499722962742,
+      "nll_low": -0.3338619548849255,
+      "nll_high": -0.2119987495487217,
+      "matched_nll": 2.01088898369547,
+      "target_nll": 1.7395390113991958,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.694196428571429
+    },
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "low_policy": "joint_gate_fixed_7",
+      "high_policy": "joint_gate_fixed_9",
+      "probability_high": 0.3470982142857144,
+      "bac_difference": 0.008235012755102133,
+      "bac_low": -0.008479023836096923,
+      "bac_high": 0.02509570312500003,
+      "matched_bac": 0.45426498724489794,
+      "target_bac": 0.4625000000000001,
+      "nll_difference": -0.00562367848666212,
+      "nll_low": -0.05122095001076796,
+      "nll_high": 0.03592088963919736,
+      "matched_nll": 1.7451626898858579,
+      "target_nll": 1.7395390113991958,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.694196428571429
+    },
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_affine",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "low_policy": "joint_affine_B4",
+      "high_policy": "joint_affine_B8",
+      "probability_high": 0.9352899575671854,
+      "bac_difference": 0.008413947262073174,
+      "bac_low": -0.003182529717670629,
+      "bac_high": 0.020737460758791907,
+      "matched_bac": 0.4540860527379269,
+      "target_bac": 0.4625000000000001,
+      "nll_difference": -0.010078963237677208,
+      "nll_low": -0.02610346230907935,
+      "nll_high": 0.00554932568564992,
+      "matched_nll": 1.749617974636873,
+      "target_nll": 1.7395390113991958,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.694196428571429
+    },
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_calibrated",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "low_policy": "q_calibrated_B8",
+      "high_policy": "q_calibrated_B12",
+      "probability_high": 0.0005465334166145848,
+      "bac_difference": 2.9278575889857272e-06,
+      "bac_low": -2.2710942247634867e-05,
+      "bac_high": 0.0002527200689317533,
+      "matched_bac": 0.4624970721424111,
+      "target_bac": 0.4625000000000001,
+      "nll_difference": -0.0011307203021710954,
+      "nll_low": -0.0046376055016545846,
+      "nll_high": 0.0008385951226647865,
+      "matched_nll": 1.7406697317013669,
+      "target_nll": 1.7395390113991958,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.694196428571429
+    },
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_raw_gain",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "low_policy": "q_raw_gain_B4",
+      "high_policy": "q_raw_gain_B8",
+      "probability_high": 0.8910746402877697,
+      "bac_difference": 0.009282462422918858,
+      "bac_low": -0.0018692852679365213,
+      "bac_high": 0.02153561691595163,
+      "matched_bac": 0.4532175375770812,
+      "target_bac": 0.4625000000000001,
+      "nll_difference": -0.015291513307286175,
+      "nll_low": -0.03213197746134392,
+      "nll_high": 0.0009125445879783671,
+      "matched_nll": 1.754830524706482,
+      "target_nll": 1.7395390113991958,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 7.694196428571429
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_raw_gain",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "low_policy": "joint_raw_gain_B4",
+      "high_policy": "joint_raw_gain_B8",
+      "probability_high": 0.9810446503791067,
+      "bac_difference": 0.005458689372969117,
+      "bac_low": -0.0036160624250708663,
+      "bac_high": 0.01588910232540342,
+      "matched_bac": 0.4338270249127452,
+      "target_bac": 0.43928571428571433,
+      "nll_difference": -0.0013584234332808531,
+      "nll_low": -0.0226850389411489,
+      "nll_high": 0.02470947273737687,
+      "matched_nll": 1.8898448986389589,
+      "target_nll": 1.888486475205678,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 8.705357142857142
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_confidence",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "low_policy": "joint_confidence_B8",
+      "high_policy": "joint_confidence_B12",
+      "probability_high": 0.5343111576741748,
+      "bac_difference": 0.054884756416972214,
+      "bac_low": 0.0370943320979475,
+      "bac_high": 0.07423703331434928,
+      "matched_bac": 0.3844009578687421,
+      "target_bac": 0.43928571428571433,
+      "nll_difference": -0.19622999149656173,
+      "nll_low": -0.2571455049790003,
+      "nll_high": -0.1406845083637487,
+      "matched_nll": 2.0847164667022398,
+      "target_nll": 1.888486475205678,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 8.705357142857142
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "low_policy": "joint_gate_fixed_7",
+      "high_policy": "joint_gate_fixed_9",
+      "probability_high": 0.8526785714285712,
+      "bac_difference": -0.0005261479591837093,
+      "bac_low": -0.013654575892857224,
+      "bac_high": 0.013219268176020465,
+      "matched_bac": 0.43981186224489804,
+      "target_bac": 0.43928571428571433,
+      "nll_difference": 0.05439435983773411,
+      "nll_low": 0.006423958795608537,
+      "nll_high": 0.11088507577254511,
+      "matched_nll": 1.834092115367944,
+      "target_nll": 1.888486475205678,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 8.705357142857142
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_affine",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "low_policy": "joint_affine_B8",
+      "high_policy": "joint_affine_B12",
+      "probability_high": 0.07889908256880722,
+      "bac_difference": 0.00014089121887284062,
+      "bac_low": -0.008773578395288851,
+      "bac_high": 0.009144692886662927,
+      "matched_bac": 0.4391448230668415,
+      "target_bac": 0.43928571428571433,
+      "nll_difference": 0.0008346186477268258,
+      "nll_low": -0.021062044617685016,
+      "nll_high": 0.026737666098155272,
+      "matched_nll": 1.8876518565579512,
+      "target_nll": 1.888486475205678,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 8.705357142857142
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_calibrated",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "low_policy": "q_calibrated_B8",
+      "high_policy": "q_calibrated_B12",
+      "probability_high": 0.00293040293040292,
+      "bac_difference": 0.0,
+      "bac_low": -0.00011005517540839255,
+      "bac_high": 0.00013232164731845063,
+      "matched_bac": 0.43928571428571433,
+      "target_bac": 0.43928571428571433,
+      "nll_difference": 2.032944059338071e-05,
+      "nll_low": -0.0005161196638952869,
+      "nll_high": 0.0006448866879383951,
+      "matched_nll": 1.8884661457650846,
+      "target_nll": 1.888486475205678,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 8.705357142857142
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_raw_gain",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "low_policy": "q_raw_gain_B4",
+      "high_policy": "q_raw_gain_B8",
+      "probability_high": 0.9810446503791067,
+      "bac_difference": 0.005458689372969117,
+      "bac_low": -0.0036166847787078545,
+      "bac_high": 0.01588910232540342,
+      "matched_bac": 0.4338270249127452,
+      "target_bac": 0.43928571428571433,
+      "nll_difference": -0.0013584234332808531,
+      "nll_low": -0.0226850389411489,
+      "nll_high": 0.02470947273737687,
+      "matched_nll": 1.8898448986389589,
+      "target_nll": 1.888486475205678,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 8.705357142857142
+    }
+  ],
+  "auxiliary_raw_gain_improvements": [
+    {
+      "condition": "noise_005",
+      "comparison_id": "joint_calibrated_B4_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_raw_gain",
+      "budget": 4,
+      "target_cost": 4.142857142857143,
+      "low_policy": "joint_raw_gain_B1",
+      "high_policy": "joint_raw_gain_B4",
+      "probability_high": 0.996038483305037,
+      "bac_difference": 0.0008701188455008113,
+      "bac_low": -1.5926858035568425e-05,
+      "bac_high": 0.0019924759713378665,
+      "matched_bac": 0.43484416686878496,
+      "target_bac": 0.4357142857142858,
+      "nll_difference": -0.005645213385870651,
+      "nll_low": -0.01142759951932668,
+      "nll_high": -0.0009603019486541895,
+      "matched_nll": 1.7931050420472494,
+      "target_nll": 1.7874598286613788,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 4.142857142857142
+    },
+    {
+      "condition": "noise_010",
+      "comparison_id": "joint_calibrated_B4_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_raw_gain",
+      "budget": 4,
+      "target_cost": 4.5321428571428575,
+      "low_policy": "joint_raw_gain_B1",
+      "high_policy": "joint_raw_gain_B4",
+      "probability_high": 0.9959718026183283,
+      "bac_difference": 0.002742411163861369,
+      "bac_low": 0.0004949752460404633,
+      "bac_high": 0.006288460700316155,
+      "matched_bac": 0.4276147316932815,
+      "target_bac": 0.4303571428571429,
+      "nll_difference": -0.004049798683865902,
+      "nll_low": -0.007315013419619476,
+      "nll_high": -0.001199411637086424,
+      "matched_nll": 1.8403205284775574,
+      "target_nll": 1.8362707297936915,
+      "cost_difference": 0.0,
+      "cost_low": 0.0,
+      "cost_high": 0.0,
+      "matched_cost": 4.5321428571428575
+    }
+  ],
+  "winner_gain_changes": [
+    {
+      "condition": "clean",
+      "raw_rmse": 0.3938215986094986,
+      "calibrated_rmse": 0.3942163164610403,
+      "rmse_difference": 0.0003947178515416594,
+      "raw_bias": 0.0005357603434255195,
+      "calibrated_bias": -0.009993925966304648
+    },
+    {
+      "condition": "noise_005",
+      "raw_rmse": 0.39184549345515335,
+      "calibrated_rmse": 0.3919765669260191,
+      "rmse_difference": 0.00013107347086577237,
+      "raw_bias": 0.00440465220335908,
+      "calibrated_bias": -0.006385818483667545
+    },
+    {
+      "condition": "noise_010",
+      "raw_rmse": 0.45146035182655253,
+      "calibrated_rmse": 0.45087631318252575,
+      "rmse_difference": -0.0005840386440267853,
+      "raw_bias": 0.020340122472848093,
+      "calibrated_bias": 0.00885130898032979
+    }
+  ],
+  "key_findings": [
+    "The unique clean B8 primary interval crosses zero: NLL difference -0.01117437, CI [-0.02456523,+0.00306931]. Superiority over the locked raw-joint family is not established.",
+    "At B4 and B8, calibrated stopping improves NLL and BAC over confidence families in all three conditions using individual auxiliary intervals. This supports action-gain information over confidence alone, not the incremental state correction.",
+    "Only noise .05/.10 at B4 have raw-family NLL intervals wholly below zero among 12 interior budget-condition cells. These local auxiliary findings do not replace the clean B8 primary.",
+    "All three B8 state-versus-affine NLL intervals include zero. All interior joint-calibrated versus q-calibrated NLL intervals include zero. Extra state features and joint-path superiority are not established.",
+    "Noise .10 B8 is worse than the development-NLL hull: NLL +0.05439436, CI [+0.00642396,+0.11088508]. Uniform robustness and dominance over fixed-budget accounting are not supported.",
+    "OOF winner RMSE is slightly worse than raw gain for all three calibrators. Confirmation RMSE worsens slightly at clean and noise .05, improves slightly at noise .10; no universal gain-calibration accuracy improvement.",
+    "OOF budget locking does not guarantee refit or shifted-evaluation costs: joint B8 refit 7.302158, new clean 7.416071, noise .10 8.705357. Joint-affine B12 refit 8.737410 shows substantial drift.",
+    "Independent zero-threshold paths retain many zero/near-zero gain reads, but raw gain with a budget-calibrated threshold also removes them. Savings over tau0 cannot be attributed uniquely to the new calibrator.",
+    "The strongest paper use separates evidence ranking, immediate-gain calibration and cost-controlled stopping. EXP014 is a substantive boundary/ablation result, not confirmed new stopping superiority."
+  ],
+  "cost_drift": [
+    {
+      "family": "joint_calibrated",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "joint_calibrated",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 3.9892086330935252
+    },
+    {
+      "family": "joint_calibrated",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 7.302158273381295
+    },
+    {
+      "family": "joint_calibrated",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 13.381294964028777
+    },
+    {
+      "family": "joint_calibrated",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 14.038369304556356
+    },
+    {
+      "family": "joint_calibrated",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    },
+    {
+      "family": "q_calibrated",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "q_calibrated",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 3.9892086330935252
+    },
+    {
+      "family": "q_calibrated",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 7.298561151079137
+    },
+    {
+      "family": "q_calibrated",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 13.29496402877698
+    },
+    {
+      "family": "q_calibrated",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 14.298561151079136
+    },
+    {
+      "family": "q_calibrated",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    },
+    {
+      "family": "joint_affine",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "joint_affine",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 4.0
+    },
+    {
+      "family": "joint_affine",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 7.798561151079137
+    },
+    {
+      "family": "joint_affine",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 8.737410071942445
+    },
+    {
+      "family": "joint_affine",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 15.514388489208633
+    },
+    {
+      "family": "joint_affine",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    },
+    {
+      "family": "joint_raw_gain",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "joint_raw_gain",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 4.0
+    },
+    {
+      "family": "joint_raw_gain",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 8.0
+    },
+    {
+      "family": "joint_raw_gain",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 12.0
+    },
+    {
+      "family": "joint_raw_gain",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 14.0
+    },
+    {
+      "family": "joint_raw_gain",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    },
+    {
+      "family": "q_raw_gain",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "q_raw_gain",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 4.0
+    },
+    {
+      "family": "q_raw_gain",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 8.0
+    },
+    {
+      "family": "q_raw_gain",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 12.0
+    },
+    {
+      "family": "q_raw_gain",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 14.0
+    },
+    {
+      "family": "q_raw_gain",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    },
+    {
+      "family": "joint_confidence",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "joint_confidence",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 4.0
+    },
+    {
+      "family": "joint_confidence",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 8.0
+    },
+    {
+      "family": "joint_confidence",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 12.0
+    },
+    {
+      "family": "joint_confidence",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 14.0
+    },
+    {
+      "family": "joint_confidence",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    },
+    {
+      "family": "q_confidence",
+      "budget": 1,
+      "oof_development_cost": 1.0,
+      "full_refit_development_cost": 1.0
+    },
+    {
+      "family": "q_confidence",
+      "budget": 4,
+      "oof_development_cost": 4.0,
+      "full_refit_development_cost": 4.0
+    },
+    {
+      "family": "q_confidence",
+      "budget": 8,
+      "oof_development_cost": 8.0,
+      "full_refit_development_cost": 8.0
+    },
+    {
+      "family": "q_confidence",
+      "budget": 12,
+      "oof_development_cost": 12.0,
+      "full_refit_development_cost": 12.0
+    },
+    {
+      "family": "q_confidence",
+      "budget": 14,
+      "oof_development_cost": 14.0,
+      "full_refit_development_cost": 14.0
+    },
+    {
+      "family": "q_confidence",
+      "budget": 16,
+      "oof_development_cost": 16.0,
+      "full_refit_development_cost": 16.0
+    }
+  ],
+  "report_formula_review": {
+    "audit_observations": "Passed fixed Gaussian updates/full endpoint and observed-only k40 neighbors with inverse-class-count correction and pseudocount.",
+    "main": "Passed original development identities, fit/policy/source locks, shared noise/source bootstrap, 228 deployment rows and 180 matched comparisons."
+  },
+  "artifacts_reviewed": [
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\recomputed.json",
+      "sha256": "7dec8233e722ff43e1323c09350976dc4632aa985e19e2860be0db16065d8e23",
+      "bytes": 287790
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\report_zh.md",
+      "sha256": "8caf402bd9da5f6d748dd635f18d40b66fe9c8d591567a664cabcd9ce96b0721",
+      "bytes": 8416
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\completion.json",
+      "sha256": "fceb59fa960c9459994679d38dad24834e5b26e8b86b6873842386df998451a4",
+      "bytes": 912
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\deployment.csv",
+      "sha256": "34a2d68a7a2f7462fbb5701829c5e438e9d0180fb939a46f647afb0bf5739447",
+      "bytes": 43222
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\matched_comparisons.csv",
+      "sha256": "200423e51ac43fd360e358162a8d3e209c4021b3952f0c617311c0ea214ad98a",
+      "bytes": 61413
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\winner_gain_diagnostics.csv",
+      "sha256": "3a733c8583b0412d8329637e6103fd08027ea3d6eebecd72e78b76c28cf7cbaa",
+      "bytes": 3552
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\refit_cost_drift.csv",
+      "sha256": "73d818456efe85ad499c3cd0f41bb2e3897321286dab046ab27f9b851a566906",
+      "bytes": 1340
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\consumed_step_accounting.csv",
+      "sha256": "1df3bf35e3923531d0cb2e4c9d00d9e4b377473e77122857473cd3cb53e87c5b",
+      "bytes": 18177
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\read_count_histograms.csv",
+      "sha256": "488bb9cea7269b7501de873d3b7e96e31e72baf25b6a3049fdbe16a69c3c60e1",
+      "bytes": 127770
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\source_manifest_before.json",
+      "sha256": "cafe9a93d9a5668968e52a651ef889af943f8d398e61edf91fe9e454355acb9e",
+      "bytes": 171087
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\results\\source_manifest_after.json",
+      "sha256": "cafe9a93d9a5668968e52a651ef889af943f8d398e61edf91fe9e454355acb9e",
+      "bytes": 171087
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\protocol.md",
+      "sha256": "0b95ba458e8ba49db1c8ec8e858339ab2a41901bbdf061d3315a4768049dd44d",
+      "bytes": 8340
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\reliability_stopping_exp014\\references.md",
+      "sha256": "5a89b98ab83f63de61b8e3bdcc0a811b2957c4b9930346b44f4450625b507328",
+      "bytes": 5561
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\scripts\\run_stopping_exp014.py",
+      "sha256": "1b46d28012d75d5216b04213d806221f2c1beb1531bd2079eacc33aece223710",
+      "bytes": 35706
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\scripts\\summarize_stopping_exp014.py",
+      "sha256": "eb9e7bb48ae98bbf63dff160170b84e8457ca4b4fd9f85ec334194ba163fa044",
+      "bytes": 54093
+    }
+  ],
+  "old_results_or_code_modified": false
+}

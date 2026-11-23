@@ -1,0 +1,18 @@
+{
+  "pid": 169645,
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_weight_tep_v2.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--source-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v2",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_weight_v2/protocol_v2.md",
+    "--device",
+    "cuda:0"
+  ],
+  "started_utc": "2026-11-18T07:41:56.285548+00:00"
+}

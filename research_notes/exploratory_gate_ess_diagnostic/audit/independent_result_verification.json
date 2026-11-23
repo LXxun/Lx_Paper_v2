@@ -1,0 +1,77 @@
+{
+  "started_utc": "2026-11-18T12:34:52.785848+00:00",
+  "exploratory": true,
+  "no_training": true,
+  "verification_implementation": "independent NumPy formulas; no scorer or experiment code imported",
+  "gate": {
+    "A": 264.3807933762619,
+    "B": -0.002441478886347939,
+    "C": 0.33930327203172006,
+    "alpha_optimum": 9.234705952611583e-06,
+    "checks": 81,
+    "max_absolute_check_error": 7.275957614183426e-12,
+    "feature_auc_checks": 28,
+    "passed": true
+  },
+  "ess": [
+    {
+      "condition": "g2026111801_clean",
+      "metric_values_checked": 78,
+      "paired_ci_rows_checked": 52,
+      "all_method_stratum_bootstrap_draws_checked": 156000,
+      "max_absolute_error": 2.1316282072803006e-14,
+      "passed": true
+    },
+    {
+      "condition": "g2026111801_perturbed",
+      "metric_values_checked": 78,
+      "paired_ci_rows_checked": 52,
+      "all_method_stratum_bootstrap_draws_checked": 156000,
+      "max_absolute_error": 5.684341886080802e-14,
+      "passed": true
+    },
+    {
+      "condition": "g2026111802_clean",
+      "metric_values_checked": 78,
+      "paired_ci_rows_checked": 52,
+      "all_method_stratum_bootstrap_draws_checked": 156000,
+      "max_absolute_error": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "condition": "g2026111802_perturbed",
+      "metric_values_checked": 78,
+      "paired_ci_rows_checked": 52,
+      "all_method_stratum_bootstrap_draws_checked": 156000,
+      "max_absolute_error": 4.263256414560601e-14,
+      "passed": true
+    },
+    {
+      "condition": "g2026111803_clean",
+      "metric_values_checked": 78,
+      "paired_ci_rows_checked": 52,
+      "all_method_stratum_bootstrap_draws_checked": 156000,
+      "max_absolute_error": 2.842170943040401e-14,
+      "passed": true
+    },
+    {
+      "condition": "g2026111803_perturbed",
+      "metric_values_checked": 78,
+      "paired_ci_rows_checked": 52,
+      "all_method_stratum_bootstrap_draws_checked": 156000,
+      "max_absolute_error": 3.552713678800501e-14,
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "finished_utc": "2026-11-18T12:34:56.798624+00:00",
+  "verified_result_sha256": {
+    "research_notes\\exploratory_gate_ess_diagnostic\\gate\\summary.json": "f589194f4d41b63f26369199d2a2c3577ed69a31bd372928af679f9dee244aad",
+    "research_notes\\exploratory_gate_ess_diagnostic\\gate\\strata.csv": "0faf4a8b646720efbd5d54b09f4c8bce41aedc0fb696e3d547341039a4c72d58",
+    "research_notes\\exploratory_gate_ess_diagnostic\\gate\\feature_contrasts.csv": "7b4b13fd2835f2d13e47dc6ea612f6141a2d1bc84b4b372ff34eb23b0a1b4c3f",
+    "research_notes\\exploratory_gate_ess_diagnostic\\ess\\method_metrics.csv": "7abbe12d33e90c001c57723c23b05808d47dd7bc4f89ffbf74f6c52f4e7940e3",
+    "research_notes\\exploratory_gate_ess_diagnostic\\ess\\paired_differences.csv": "8d4f11895312eb7d48d93c149daf7b759a0af142aabe98ec6408c715dba312cc",
+    "research_notes\\exploratory_gate_ess_diagnostic\\ess\\bootstrap_indices.npz": "8cfa878b8deb5a577afacfc6f24f68b4e827ad9462986f5afe33cac641855ec9",
+    "research_notes\\exploratory_gate_ess_diagnostic\\ess\\bootstrap_draws.npz": "8679083bd474d36bb76364f1961d5d6ed6fbc18024972bfbd24152493b56bb74"
+  }
+}

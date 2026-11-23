@@ -1,0 +1,457 @@
+{
+  "status": "PASS",
+  "boundary_pass": true,
+  "experiment": "DGR-002",
+  "scope": "Exploratory development holdout, not independent confirmation",
+  "train_runs": 1157,
+  "training_states": 8099,
+  "validation_runs": 278,
+  "validation_classes": 28,
+  "source_id_intersection": [],
+  "seed_intersection": [],
+  "source_paths": {
+    "bank": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+    "selection_lock": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json",
+    "fold_manifest": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/fold_manifest.json",
+    "original_arrays": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/baseline_arrays.npz",
+    "manifest": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/run_manifest.jsonl",
+    "validation": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/tep/validation/validation_arrays.npz",
+    "training_states": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz",
+    "nested": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz",
+    "original_training_audit": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json",
+    "model": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json",
+    "fit_lock": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/fit_lock_before_evaluation.json",
+    "masks": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/frozen_inputs/masks.npy",
+    "mask_metadata": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/frozen_inputs/masks_frozen.json",
+    "pilot_source_manifest": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/provenance/source_inputs_before.json",
+    "audit_script": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/scripts/audit_boundary.py",
+    "new_configuration_full_development_plan.json": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/configs/full_development_plan.json",
+    "frozen_code_reliability_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py",
+    "current_code_reliability_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_core.py",
+    "frozen_code_reliability_decision_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_decision_core.py",
+    "current_code_reliability_decision_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_decision_core.py",
+    "frozen_code_reliability_weight_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_weight_core.py",
+    "current_code_reliability_weight_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_weight_core.py",
+    "frozen_code_run_decision_exp012.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_decision_exp012.py",
+    "current_code_run_decision_exp012.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_decision_exp012.py",
+    "frozen_code_run_reliability_v1.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_reliability_v1.py",
+    "current_code_run_reliability_v1.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_reliability_v1.py",
+    "frozen_code_scm_generate.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/scm_generate.py",
+    "current_code_scm_generate.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/scm_generate.py",
+    "frozen_code_tep_baselines.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/tep_baselines.py",
+    "current_code_tep_baselines.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_baselines.py",
+    "frozen_code_test_decision_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/test_decision_core.py",
+    "current_code_test_decision_core.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/test_decision_core.py",
+    "frozen_code_test_decision_driver.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/test_decision_driver.py",
+    "current_code_test_decision_driver.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/test_decision_driver.py",
+    "frozen_code_validate_shared_state_gain.py": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/validate_shared_state_gain.py",
+    "current_code_validate_shared_state_gain.py": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/validate_shared_state_gain.py"
+  },
+  "exact_original_validation_arrays": true,
+  "native_training_reconstruction_max_abs": 1.1102230246251565e-16,
+  "training_bank_coordinate_max_abs": 0.0,
+  "training_weight_max_abs": 0.0,
+  "validation_raw_windows_verified": 278,
+  "validation_raw_window_mean_max_abs": 0.0,
+  "frozen_parameter_moment_checks": {
+    "deployment": {
+      "scaler_mean_max_abs": 0.0,
+      "scaler_scale_max_abs": 0.0,
+      "means_max_abs": 0.0,
+      "variances_max_abs": 0.0,
+      "variance_floor_max_abs": 0.0
+    },
+    "outer": [
+      {
+        "fold": 0,
+        "fit_count": 925,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 1,
+        "fit_count": 925,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 2,
+        "fit_count": 926,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 3,
+        "fit_count": 926,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 4,
+        "fit_count": 926,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      }
+    ],
+    "pair": [
+      {
+        "excluded_folds": [
+          0,
+          1
+        ],
+        "fit_count": 693,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          2
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          3
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          4
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          2
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          3
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          4
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          2,
+          3
+        ],
+        "fit_count": 695,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          2,
+          4
+        ],
+        "fit_count": 695,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          3,
+          4
+        ],
+        "fit_count": 695,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      }
+    ]
+  },
+  "oof_class_contrast_max_abs": [
+    7.105427357601002e-15,
+    3.552713678800501e-15,
+    1.3642420526593924e-12,
+    5.329070518200751e-15,
+    1.8189894035458565e-12
+  ],
+  "all_training_sources_preserved": true,
+  "nested_outer_and_inner_exclusion_verified": true,
+  "neighbor_query_fold_exclusion_verified": true,
+  "all_fitted_artifact_locks_match": true,
+  "pilot_sources_unchanged": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz",
+      "sha256": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz",
+      "sha256": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json",
+      "sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json",
+      "sha256": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+      "sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py",
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_decision_exp012.py",
+      "sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_decision_core.py",
+      "sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/test_decision_driver.py",
+      "sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_weight_core.py",
+      "sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_reliability_v1.py",
+      "sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/validate_shared_state_gain.py",
+      "sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/test_decision_core.py",
+      "sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/tep_baselines.py",
+      "sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "unchanged": true
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/scm_generate.py",
+      "sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "unchanged": true
+    }
+  ],
+  "current_and_frozen_code": [
+    {
+      "name": "reliability_core.py",
+      "frozen_sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "current_sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "reliability_decision_core.py",
+      "frozen_sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "current_sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "reliability_weight_core.py",
+      "frozen_sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "current_sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "run_decision_exp012.py",
+      "frozen_sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "current_sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "run_reliability_v1.py",
+      "frozen_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "current_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "scm_generate.py",
+      "frozen_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "current_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "tep_baselines.py",
+      "frozen_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "current_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "test_decision_core.py",
+      "frozen_sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "current_sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "test_decision_driver.py",
+      "frozen_sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "current_sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    },
+    {
+      "name": "validate_shared_state_gain.py",
+      "frozen_sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "current_sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "current_identical": true,
+      "evaluation_uses_frozen_code": true
+    }
+  ],
+  "mask_audit": {
+    "shape": [
+      278,
+      7,
+      41
+    ],
+    "sha256": "0acb68eef5c7da9f23f9f7553773281b30887414d6e11961e4d9b0a5ffd9e5da",
+    "seed": 2026111817,
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16
+    ],
+    "run_order_verified": true,
+    "exact_label_and_value_independent_reconstruction": true,
+    "primary_t_lt16_states": 1668,
+    "t16_states": 278
+  },
+  "development_reuse": "These original278 runs previously supported bandwidth and other development choices; not new confirmation.",
+  "diagnostic_dependency_roles": {
+    "training": "Saved query-fold-excluded diagnostic/scaler and nested reference likelihoods",
+    "development": "Saved full1157training-fitted deployment diagnostic/scaler and frozen OOF referencebank"
+  },
+  "no_new_diagnostic_fit": true,
+  "outcome_performance_computed": false,
+  "moment_check_note": "Algebraic frozen-parameter checks only; no fitter invoked or model replaced.",
+  "input_files_hashed": 314,
+  "all_inputs_unchanged": true,
+  "environment": {
+    "hostname": "ubuntu",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+    "numpy": "2.3.5",
+    "executable": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "command": [
+      "experiments/direct_gain_regression_development/scripts/audit_boundary.py",
+      "--root",
+      "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development",
+      "--project-root",
+      "/home/ubuntu/lx_project/industrial_fault_evidence"
+    ]
+  },
+  "elapsed_seconds": 0.3351063359878026,
+  "utc": "2026-11-19T07:17:31.987065+00:00"
+}

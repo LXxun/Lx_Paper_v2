@@ -1,0 +1,35 @@
+{
+  "version": "decision_exp012_v1",
+  "status": "completed",
+  "completed_utc": "2026-11-18T08:28:32.453208Z",
+  "seconds": 28.225684834993444,
+  "primary": "joint_gate",
+  "scm": {
+    "conditions": 6,
+    "state_method_rows": 17280,
+    "candidate_rows": 17280
+  },
+  "tep": {
+    "runs": 278,
+    "methods": 8,
+    "budget_metric_rows": 144,
+    "old_validation_reproduction": [
+      {
+        "method": "q",
+        "old_method": "q",
+        "same_paths": true,
+        "max_logp_error": 0.0
+      },
+      {
+        "method": "legacy_gate",
+        "old_method": "gate",
+        "same_paths": true,
+        "max_logp_error": 0.0
+      }
+    ],
+    "same_full41_endpoint": true,
+    "opened_validation_run_archives": 278
+  },
+  "fit_lock_sha256": "3802524bc9abbf07efbf6adeb6c1352c3dbe304297b4c1296ba50b9f60c361a6",
+  "source_files": 313
+}

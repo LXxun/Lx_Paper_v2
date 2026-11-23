@@ -1,0 +1,323 @@
+{
+  "created_utc": "2026-11-23T08:55:30.222479+00:00",
+  "scope": "Independent read-only code/results coverage and saved-byte audit; excludes standalone data and audited input fields",
+  "status": "PASS",
+  "server_files_checked": 3662,
+  "local_files_checked": 2281,
+  "file_hash_errors": [],
+  "server_filtered_containers": 130,
+  "local_filtered_containers": 31,
+  "retained_array_members_checked": 5865,
+  "retained_array_hash_errors": [],
+  "server_statistics_records_original_hash_checked": 1998,
+  "server_statistics_records_changed": [],
+  "experiments": [
+    {
+      "experiment": "EXP-001",
+      "path": "server_project/outputs/pilot_v1/scm",
+      "entry_script": "server_project/scripts/run_scm_pilot.py",
+      "entry_script_present": true,
+      "files": 57,
+      "arrays_or_checkpoints": 36,
+      "statistics_or_records": 18
+    },
+    {
+      "experiment": "EXP-002",
+      "path": "server_project/outputs/pilot_v1/tep",
+      "entry_script": "server_project/scripts/tep_baselines.py",
+      "entry_script_present": true,
+      "files": 10,
+      "arrays_or_checkpoints": 2,
+      "statistics_or_records": 8
+    },
+    {
+      "experiment": "EXP-003",
+      "path": "server_project/outputs/diagnostic_v2",
+      "entry_script": "server_project/scripts/diagnose_scm_v2.py",
+      "entry_script_present": true,
+      "files": 26,
+      "arrays_or_checkpoints": 9,
+      "statistics_or_records": 15
+    },
+    {
+      "experiment": "EXP-004",
+      "path": "server_project/outputs/tep_mlp_v1",
+      "entry_script": "server_project/scripts/tep_torch_baseline.py",
+      "entry_script_present": true,
+      "files": 31,
+      "arrays_or_checkpoints": 10,
+      "statistics_or_records": 21
+    },
+    {
+      "experiment": "EXP-005",
+      "path": "server_project/outputs/reliability_v1",
+      "entry_script": "server_project/scripts/run_reliability_v1.py",
+      "entry_script_present": true,
+      "files": 59,
+      "arrays_or_checkpoints": 26,
+      "statistics_or_records": 32
+    },
+    {
+      "experiment": "EXP-006",
+      "path": "server_project/outputs/reliability_confirmation_v1/tep",
+      "entry_script": "server_project/scripts/run_reliability_confirmation.py",
+      "entry_script_present": true,
+      "files": 24,
+      "arrays_or_checkpoints": 10,
+      "statistics_or_records": 14
+    },
+    {
+      "experiment": "EXP-007",
+      "path": "server_project/outputs/reliability_confirmation_v1/scm",
+      "entry_script": "server_project/scripts/validate_shared_state_gain.py",
+      "entry_script_present": true,
+      "files": 44,
+      "arrays_or_checkpoints": 12,
+      "statistics_or_records": 31
+    },
+    {
+      "experiment": "EXP-008",
+      "path": "server_project/outputs/reliability_confirmation_v1/stopping",
+      "entry_script": "server_project/scripts/compare_stopping_matched_cost.py",
+      "entry_script_present": true,
+      "files": 10,
+      "arrays_or_checkpoints": 3,
+      "statistics_or_records": 6
+    },
+    {
+      "experiment": "EXP-009",
+      "path": "server_project/outputs/reliability_weight_v2/scm",
+      "entry_script": "server_project/scripts/run_weight_scm_v2.py",
+      "entry_script_present": true,
+      "files": 54,
+      "arrays_or_checkpoints": 21,
+      "statistics_or_records": 28
+    },
+    {
+      "experiment": "EXP-010",
+      "path": "server_project/outputs/reliability_weight_v2/tep",
+      "entry_script": "server_project/scripts/run_weight_tep_v2.py",
+      "entry_script_present": true,
+      "files": 75,
+      "arrays_or_checkpoints": 54,
+      "statistics_or_records": 21
+    },
+    {
+      "experiment": "EXP-011",
+      "path": "server_project/outputs/reliability_weight_v2/stopping_diagnostics",
+      "entry_script": "server_project/scripts/diagnose_weight_stopping_v2.py",
+      "entry_script_present": true,
+      "files": 7,
+      "arrays_or_checkpoints": 1,
+      "statistics_or_records": 5
+    },
+    {
+      "experiment": "EXP-012",
+      "path": "server_project/outputs/reliability_decision_exp012",
+      "entry_script": "server_project/scripts/run_decision_exp012.py",
+      "entry_script_present": true,
+      "files": 146,
+      "arrays_or_checkpoints": 41,
+      "statistics_or_records": 77
+    },
+    {
+      "experiment": "EXP-013",
+      "path": "server_project/outputs/reliability_decision_exp013",
+      "entry_script": "server_project/scripts/run_decision_exp013.py",
+      "entry_script_present": true,
+      "files": 187,
+      "arrays_or_checkpoints": 47,
+      "statistics_or_records": 104
+    },
+    {
+      "experiment": "EXP-014",
+      "path": "server_project/outputs/reliability_stopping_exp014",
+      "entry_script": "server_project/scripts/run_stopping_exp014.py",
+      "entry_script_present": true,
+      "files": 133,
+      "arrays_or_checkpoints": 40,
+      "statistics_or_records": 63
+    },
+    {
+      "experiment": "HYD-001",
+      "path": "server_project/experiments/hydraulic_external_validation",
+      "files": 101,
+      "scripts": 11,
+      "configs": 2,
+      "logs": 9,
+      "arrays_or_checkpoints": 40,
+      "statistics_or_records": 35,
+      "completion_present": true
+    },
+    {
+      "experiment": "HYD-002",
+      "path": "server_project/experiments/hydraulic_diagnostic_adaptation",
+      "files": 77,
+      "scripts": 5,
+      "configs": 1,
+      "logs": 6,
+      "arrays_or_checkpoints": 25,
+      "statistics_or_records": 40,
+      "completion_present": true
+    },
+    {
+      "experiment": "HYD-003",
+      "path": "server_project/experiments/hydraulic_partial_observation",
+      "files": 71,
+      "scripts": 5,
+      "configs": 1,
+      "logs": 5,
+      "arrays_or_checkpoints": 36,
+      "statistics_or_records": 23,
+      "completion_present": true
+    },
+    {
+      "experiment": "HYD-004",
+      "path": "server_project/experiments/hydraulic_development_validation",
+      "files": 89,
+      "scripts": 5,
+      "configs": 1,
+      "logs": 8,
+      "arrays_or_checkpoints": 25,
+      "statistics_or_records": 41,
+      "completion_present": true
+    },
+    {
+      "experiment": "HYD-005",
+      "path": "server_project/experiments/hydraulic_final_test",
+      "files": 92,
+      "scripts": 5,
+      "configs": 1,
+      "logs": 8,
+      "arrays_or_checkpoints": 25,
+      "statistics_or_records": 43,
+      "completion_present": true
+    },
+    {
+      "experiment": "DGR-001",
+      "path": "server_project/experiments/direct_gain_regression_minimal",
+      "files": 40,
+      "scripts": 5,
+      "configs": 1,
+      "logs": 3,
+      "arrays_or_checkpoints": 4,
+      "statistics_or_records": 19,
+      "completion_present": true
+    },
+    {
+      "experiment": "DGR-002",
+      "path": "server_project/experiments/direct_gain_regression_development",
+      "files": 89,
+      "scripts": 8,
+      "configs": 1,
+      "logs": 6,
+      "arrays_or_checkpoints": 9,
+      "statistics_or_records": 43,
+      "completion_present": true
+    },
+    {
+      "experiment": "DGR-003",
+      "path": "server_project/experiments/direct_gain_regression_confirmation",
+      "files": 58,
+      "scripts": 8,
+      "configs": 1,
+      "logs": 5,
+      "arrays_or_checkpoints": 5,
+      "statistics_or_records": 28,
+      "completion_present": true
+    },
+    {
+      "experiment": "DGR-004",
+      "path": "server_project/experiments/direct_gain_stability_trajectory",
+      "files": 316,
+      "scripts": 12,
+      "configs": 1,
+      "logs": 29,
+      "arrays_or_checkpoints": 97,
+      "statistics_or_records": 133,
+      "completion_present": true
+    },
+    {
+      "experiment": "MECH-001",
+      "path": "server_project/experiments/ccg_applicability_mechanisms",
+      "files": 284,
+      "scripts": 8,
+      "configs": 1,
+      "logs": 19,
+      "arrays_or_checkpoints": 151,
+      "statistics_or_records": 69,
+      "completion_present": true
+    },
+    {
+      "experiment": "COND-001",
+      "path": "server_project/experiments/ccg_condition_confirmation",
+      "files": 914,
+      "scripts": 19,
+      "configs": 3,
+      "logs": 25,
+      "arrays_or_checkpoints": 40,
+      "statistics_or_records": 794,
+      "completion_present": true
+    }
+  ],
+  "coverage_concerns": [],
+  "local_exploratory_studies": [
+    {
+      "path": "research_notes/exploratory_gate_ess_diagnostic",
+      "files": 59,
+      "scripts": 6,
+      "results": 45
+    },
+    {
+      "path": "research_notes/exploratory_gate_holdout",
+      "files": 71,
+      "scripts": 6,
+      "results": 58
+    },
+    {
+      "path": "research_notes/budget_scope_revision",
+      "files": 11,
+      "scripts": 2,
+      "results": 5
+    }
+  ],
+  "documentation_missing_targets": [],
+  "known_pending_artifact_entrypoints": [],
+  "unexpected_documentation_errors": [],
+  "fresh_dgr_training_runs": 20,
+  "paper_main_present": true,
+  "paper_pdf_present": true,
+  "notes": "Hash comparison verifies selected uploaded bytes against source-derived manifests; source datasets and removed observation arrays are intentionally outside scope. No training, inference or statistics recomputation.",
+  "documentation_link_check": {
+    "checked_utc": "2026-11-23T09:03:57.856326+00:00",
+    "status": "PASS",
+    "documents": [
+      "README.md",
+      "docs/EXPERIMENT_INDEX.md",
+      "docs/REPRODUCIBILITY_CN.md",
+      "artifacts/README.md"
+    ],
+    "local_markdown_links_checked": 40,
+    "missing_targets": [],
+    "artifact_entrypoints": [
+      {
+        "path": "artifacts/README.md",
+        "exists": true
+      },
+      {
+        "path": "artifacts/manifest.json",
+        "exists": true
+      },
+      {
+        "path": "artifacts/SHA256SUMS",
+        "exists": true
+      },
+      {
+        "path": "tools/restore_artifacts.py",
+        "exists": true
+      }
+    ],
+    "resolved_previous_pending_links": 2,
+    "note": "Documentation-only follow-up; existing experiment, file-hash and retained-array audit results unchanged."
+  }
+}

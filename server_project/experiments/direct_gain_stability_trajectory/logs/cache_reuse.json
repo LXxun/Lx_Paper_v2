@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-23T04:50:44.112018+00:00",
+  "source": "data/tep/http_cache",
+  "destination": "experiments/direct_gain_stability_trajectory/data/http_cache",
+  "operation": "copy missing verified source-byte cache blocks; originals unchanged, no hardlinks",
+  "scope": "HTTP transport only; each block checksum rechecked by existing extractor"
+}

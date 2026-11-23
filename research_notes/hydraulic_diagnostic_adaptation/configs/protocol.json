@@ -1,0 +1,34 @@
+{
+  "experiment_id": "HYD-002",
+  "scope": "exploratory training-source full-information diagnostic; frozen before execution",
+  "root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation",
+  "source_root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation",
+  "source_manifest": "record_manifest.json",
+  "data": "original train.npz only: all 1360 cycles, 78 proxy groups; no validation/test numeric loading",
+  "folds": "original five grouped fold_ids, unchanged; each fold fitted only on its complement",
+  "tasks": ["cooler", "valve", "pump", "accumulator"],
+  "budget": 14,
+  "representations": {
+    "R0": "original mean/std_ddof0/min/max of each complete 60-second physical channel: 14x4",
+    "R1": "R0 plus mean/std_ddof0 of six consecutive non-overlapping 10-second bins for each channel: 14x16; one cycle remains one sample"
+  },
+  "models": {
+    "gaussian": "unchanged diagonal Gaussian core, uniform priors, variance floor max(0.01*fit variance,1e-8)",
+    "lda": "LinearDiscriminantAnalysis(solver=lsqr,shrinkage=auto,priors=uniform)",
+    "rf": "RandomForestClassifier(n_estimators=200,min_samples_leaf=2,class_weight=balanced,n_jobs=2,random_state=2026112001); other sklearn defaults"
+  },
+  "preprocessing": "fit scaler on fold complement only; deterministic raw feature extraction uses no fitted parameters",
+  "seed": 2026112001,
+  "primary_diagnostic_endpoint": "pooled grouped-OOF BAC at all 14 physical channels, equal-weight four-task mean; per-task BAC/NLL and confusion are required",
+  "nll": "exact log-softmax for Gaussian/LDA; RF probabilities clipped at 1e-12 then renormalized, report separately as such",
+  "contrasts": ["R1 minus R0 for each fixed model", "LDA minus Gaussian within representation", "RF minus Gaussian within representation"],
+  "uncertainty": "2000 paired proxy-group bootstrap resamples, common across tasks/models; missing target class redraw counted; seed 2026112002; fixed OOF fitted models, not training-seed uncertainty",
+  "additional_diagnostics": ["independent raw-row/label and saved Gaussian endpoint arithmetic audit", "resubstitution vs OOF", "fold and stable-flag strata", "original pilot subset vs whole fold0 vs all five folds"],
+  "training_stop": "Gaussian/LDA closed-form fits; RF exactly 200 trees; no early stopping, tuning or search",
+  "resources": "all numeric execution on authorized 4090 server; these fixed models use CPU with 2 threads; CUDA availability checked separately",
+  "interpretation": "LDA/RF diagnose representation/backbone sensitivity; they do not automatically replace the additive Gaussian acquisition backend or establish CCG improvements",
+  "validation_test_prediction": false,
+  "acquisition_methods_rerun": false,
+  "paper_modified": false,
+  "dime_started": false
+}

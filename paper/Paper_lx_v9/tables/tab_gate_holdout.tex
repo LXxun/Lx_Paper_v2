@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Exploratory TEP gate comparison on previously used development runs. Candidate MSE is in nats$^2$; selected actual gain is in nats. The $t<16$ column uses the six sampled depths within the decision range.}
+\label{tab:gate-holdout}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Training & \multicolumn{2}{c}{Development MSE} & Selected gain \\
+Method & MSE & All depths & $t<16$ & $t<16$ \\
+\midrule
+CCG & 0.339303272 & 0.382689222 & 0.388291033 & 0.308571399 \\
+Global constant & 0.339303249 & 0.382689205 & 0.388291010 & 0.308571398 \\
+Confidence segments & 0.339137480 & 0.382804038 & 0.388460793 & 0.306654209 \\
+Saved CCG-G & 0.339303249 & 0.382689205 & 0.388291010 & 0.308571398 \\
+Gate, $\lambda=.01$ & 0.339303249 & 0.382689205 & 0.388291010 & 0.308571398 \\
+Gate, $\lambda=0$ & 0.338241382 & 4.013451186 & 0.400940249 & 0.307857631 \\
+\bottomrule
+\end{tabular}
+\end{table}

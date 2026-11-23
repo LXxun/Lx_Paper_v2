@@ -1,0 +1,151 @@
+\section{Experimental Setup}
+\label{sec:setup}
+\label{sec:experiments}
+
+The evaluation examines contextual gain estimation, gain-supervised outer weighting, and equal-cost stopping using complementary sources of evidence. The Tennessee Eastman process (TEP) measures diagnosis on independent process runs, while controlled structural causal models (SCMs) provide conditional acquisition values for direct mechanism analysis. A direct-gain regressor trained under a fixed multi-seed protocol tests both estimation and complete acquisition trajectories. Four hydraulic component tasks evaluate grouped physical channels and a correlated diagnostic model. Exploratory shared-state controls examine the roles of reference-model matching and reference support, followed by two prespecified new TEP conditions evaluated without adaptation. Within each comparison, policies share the diagnostic model, its posterior update, and the available training data.
+
+\subsection{Datasets and evaluation cohorts}
+\label{sec:tep-data}
+
+\paragraph{Tennessee Eastman process.}
+We use the expanded TEP simulator dataset derived from the Tennessee Eastman challenge process~\citep{downs1993plant,reinartz2021extended,reinartz2021dataset}. The original configuration is operating mode~1, fault magnitude 100\%, and 28 fault classes. Each run contributes 100 measurements per channel from the fixed post-fault interval $[30,35)$ hours. We average each of the 41 measured channels over this interval to obtain the feature vector. One acquisition reveals one completed channel-window mean at unit cost. Consequently, the task is post-onset fault identification from a partially observed summary, rather than online fault detection.
+
+The original 1,680 runs, covering run indices 1--60 for each fault, are partitioned by actual simulator source seed into 1,157 training, 278 validation, and 245 test runs. Training data alone determine feature scaling and diagnostic parameters. Five subsequent same-condition cohorts contain 20 runs per class and have disjoint source seeds, both from the original data and from one another (Table~\ref{tab:cohorts}). All requested runs in these cohorts pass the fixed-window and finite-value checks, without replacements. Each later cohort evaluates a frozen configuration; their results are reported separately because the cohorts serve different questions.
+
+\begin{table}[t]
+\centering
+\small
+\caption{TEP cohorts and their distinct evaluation roles. The three stopping input conditions reuse the same 560 source runs.}
+\label{tab:cohorts}
+\begin{tabularx}{\linewidth}{@{}llrX@{}}
+\toprule
+Run indices per fault & Role & Runs & Evaluation use \\
+\midrule
+1--60 & Original split & 1,680 & Train/validation/test: 1,157/278/245 \\
+61--80 & Acquisition confirmation & 560 & Frozen CCG and acquisition controls \\
+81--100 & Probability-gate confirmation & 560 & Earlier class-NLL weighting study \\
+101--120 & Gain-gate confirmation & 560 & CCG-G; appended direct-gain comparison \\
+121--140 & Stopping confirmation & 560 & Frozen stopping rules and input noise \\
+141--160 & Stable-regression confirmation & 560 & New same-condition acquisition comparison \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{New operating and fault-magnitude conditions.}
+Two additional cohorts change one specified condition of the original TEP setting: mode~1 with 50\% fault magnitude, and mode~2 with 100\% magnitude. Before policy scoring, we select the first 20 metadata-readable, source-disjoint runs per fault in ascending run-index order. Their actual simulator seeds are disjoint from every cohort in Table~\ref{tab:cohorts} and from one another. The fixed physical window yields 560 and 557 eligible runs, respectively; three mode~2 records fail the timestamp-grid check and are not replaced. The mode~1/100\% scaler, diagnostic parameters, reference bank, acquisition settings, and five selected regression checkpoints remain frozen. This evaluates transfer across conditions of the same simulator without target-condition fitting. Appendix~\ref{app:new-conditions} gives source exclusions and timestamp alignment.
+
+\paragraph{Controlled mechanisms.}
+\label{sec:scm-data}
+The mechanism study uses three fixed 12-variable linear dynamic SCMs with four fault classes, corresponding to injection nodes 0--3. Every trajectory has 64 normal burn-in steps followed by 96 recorded steps. The fault starts at step~32 of the recorded trajectory, and features average steps~64--95. Innovation noise has standard deviation 0.35; fault amplitude follows a lognormal distribution with log standard deviation 0.30 and mean one. Each graph supplies 480 fault-training trajectories and 120 independent normal background trajectories.
+
+For each graph, diagnostic mechanisms are fitted with either the true graph mask or a prespecified perturbed mask. Both conditions retain the predetermined member-0 fit; no committee average is used. The diagnostic predictor approximates channel likelihoods with diagonal Gaussians, whereas the oracle retains the full generated covariance. The perturbed mask changes the model-fitting prior, not the generated observations. Graph construction, mask perturbation, and fitting parameters are specified in Appendix~\ref{app:scm_diagnostics}.
+
+The original shared-state comparison contains 160 fresh source runs per graph. Gain-supervision confirmation uses another 320 per graph, totaling 960 new sources, with all models and reference pools frozen. Each run supplies two observation masks, whose budgets follow a fixed indexing rule over $\{0,1,2,4,8\}$. Masks are independent of channel values, labels, and policy choices. Clean and perturbed diagnostic conditions share trajectories and masks, yielding 640 states per graph--condition in the final confirmation.
+
+At a shared state, the oracle integrates the true conditional class--amplitude distribution and the unread channel's conditional distribution. Its target is the expected true-class log-score increment of the fixed diagnostic update. The final rule uses 128 quadrature nodes on each integration axis and passes an axis-wise doubling audit with a tolerance of 0.002 nats. Appendix~\ref{app:oracle} specifies the finite-window construction.
+
+\paragraph{Hydraulic condition monitoring.}
+The UCI Condition Monitoring of Hydraulic Systems dataset~\citep{helwig2015hydraulic} contains 2,205 consecutive 60-second test-rig cycles. We use 14 physical channels: six pressure sensors, one motor-power sensor, two flow sensors, four temperature sensors, and one vibration sensor. The three virtual or derived series CE, CP, and SE are excluded as separately acquired evidence. Each physical channel contributes its whole-cycle mean, population standard deviation, minimum, and maximum, plus the mean and population standard deviation in each of six consecutive 10-second segments. This gives 16 statistics per channel and 224 features in total. One acquisition reveals the complete 16-dimensional group at unit cost; segmentation does not create additional samples. Cooler condition, valve condition, pump leakage, and accumulator pressure define four separate classification tasks. Other component labels and the stability flag are not predictive inputs.
+
+The files provide cycle order but no independent equipment or batch identifier. We therefore group maximal consecutive segments with an unchanged four-component setting, retaining both stability-flag levels in the same segment. The resulting 194 proxy groups are assigned, before performance evaluation, to 1,360 training cycles in 78 groups, 422 development cycles in 53 groups, and 423 final-test cycles in 63 groups. The fixed allocation balances the four marginal labels, stability flag, and sample counts toward a 60/20/20 target. All four tasks share this allocation, and no group crosses a split or a training fold. Appendix~\ref{app:hydraulic_data} reports the label counts and acquisition rates.
+
+\subsection{Baseline methods and controlled ablations}
+\label{sec:comparators}
+
+The acquisition comparison includes separation-based, model-based, and empirical-gain rules (Table~\ref{tab:baseline-definitions}). All TEP policies use the same diagonal Gaussian diagnostic model and restrict adaptive acquisition to at most 16 reads, corresponding to decision states $t=0,\ldots,15$; any unread channel can be selected. The all-channel endpoint is obtained by appending the remaining channels in index order. Full-feature logistic regression and an MLP use the same 41 means as capacity references; they are not acquisition policies.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Implemented TEP acquisition controls. The posterior is updated after every read unless the ordering is explicitly fixed.}
+\label{tab:baseline-definitions}
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Rule & Acquisition quantity or controlled change \\
+\midrule
+Posterior separation & Posterior-weighted variance of the class means of a candidate channel. \\
+Fixed separation & The same class-mean separation evaluated under a uniform prior and held fixed. \\
+Posterior Fisher & Posterior separation divided by the posterior-weighted within-class variance. \\
+Plug-in EIG & Expected diagnostic log-score increment under the fitted Gaussian model, evaluated by numerical quadrature. \\
+kNN empirical gain & Mean realized update gain over nearest training references in observed standardized coordinates; full-training likelihoods and uniform neighbor weights. \\
+Global OOF gain & Cross-fitted gain with uniform references within each class, retaining the current posterior as outer weights. \\
+Fixed OOF gain & A fixed order computed from the initial global cross-fitted gain. \\
+In-sample context & CCG context weighting with reference likelihoods evaluated by the full-training model. \\
+CCG & Cross-fitted reference likelihoods and context-dependent, shrunk within-class weights. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The kNN control is an acquisition-conditioned, one-step empirical approximation inspired by the neighborhood formulation of Valancius et al.~\citep{valancius2024aco}; it does not reproduce their non-greedy subset search. In the original validation comparison, bandwidth $h\in\{0.5,1,2\}$ and neighborhood size $k\in\{10,20,40\}$ are selected by normalized BAC area over budgets 0--8, followed by NLL at eight reads and then a larger-parameter tie break. The resulting $h=0.5$ and $k=40$, together with $\kappa=8$, remain fixed in subsequent studies. Appendix~\ref{app:validation-selection} reports the development comparisons.
+
+\paragraph{Direct-gain regression control.}
+We implement a \emph{frozen-diagnoser signed gain regressor}, inspired by the value-network formulation of DIME~\citep{gadgil2024dime}. Four adaptations align it with the shared-diagnoser comparison: the diagnostic predictor remains fixed; the loss supervises every legal candidate using the saved cross-fitted realized gains and original state weights; a linear output retains negative gains; and training uses the fixed state pool rather than online policy-generated trajectories. The architecture follows the official ROSMAP value-network configuration, with the current diagnostic posterior added to its inputs.
+
+The initial single-model comparison uses identical label- and value-independent masks at $t\in\{0,1,2,4,8,12,16\}$. The 278-run development set supplies 1,668 decision states with $t<16$ and 278 terminal-grid states. A separate, source-disjoint TEP evaluation cohort (Run101--120) supplies 3,360 decision states and 560 terminal-grid states. This cohort had previously been evaluated for other policies but did not enter regressor training, checkpoint selection, diagnostic fitting, or reference construction. The initial model was selected by its training objective before development evaluation; its original results are retained in Appendix~\ref{app:external-validation}.
+
+The strengthened comparison uses the 278 development runs to select checkpoints and one of four fixed training configurations across five seeds. Its prespecified main evaluation uses the new Run141--160 cohort; the reused Run101--120 cohort supplies a separate secondary comparison. CCG, Global OOF, the initial regressor, and each of the five selected models execute their own complete 16-read paths from the same prior. The five-model summary averages separately deployed metrics, not predictions or candidate scores. Shared-state comparisons additionally hold the observation mask, posterior, legal candidates, and realized gain table fixed. They evaluate one-step choice, whereas adaptive paths include the consequences of earlier choices. Appendix~\ref{app:stable-regression} records the training and evaluation protocol.
+
+\paragraph{Hydraulic acquisition controls.}
+CCG, Global OOF, kNN empirical gain, Plug-in EIG, and posterior separation share a task-specific conditional Gaussian backend (Section~\ref{sec:method_grouped}), the same 1,360 reference cycles, and budgets $0,\ldots,14$. CCG and Global OOF use the same group-excluded reference likelihoods; kNN uses deployment-model likelihoods and uniform weights over 40 neighbors. Posterior separation measures the posterior-weighted dispersion of conditional class means, averaged over the 16 candidate dimensions. Plug-in EIG integrates the conditional 16-dimensional group distribution using 8,192 joint scrambled Sobol samples per class. This count was selected by training-state precision checks, with a maximum audited difference of 0.00268 nats under doubling and independent scrambling, below the fixed 0.01-nat tolerance.
+
+\paragraph{Outer-weight ablations.}
+The outer-weight study compares CCG, pure-neighbor weights, the earlier frozen NLL gate, a same-pool NLL gate, centered-error-only and level-error-only gates, CCG-G, and a global gain-supervised mixture. At a shared state, these rules have the same diagnostic posterior and class-conditional gain table. All newly fitted state-dependent gates have seven inputs and one sigmoid output; they compare training objectives at matched capacity and under the prespecified regularization settings. The global mixture tests whether a state-dependent coefficient improves on a constant under this objective. An additional SCM-only probe substitutes the true conditional class probabilities into the outer weights; it is an oracle diagnostic, not a deployable policy. The label ``rank-only'' in the result tables denotes the centered-error-only objective, not a separate pairwise ranking loss.
+
+\paragraph{Exploratory matching and support controls.}
+The mechanism analysis reuses already evaluated TEP development and Run141--160 sources, hydraulic development and test cycles, and the original SCM shared states. It compares frozen scores on common states rather than defining a new confirmation cohort. Individual controls replace reference candidate likelihoods by deployment-model likelihoods, replace the outer diagnostic weights by empirical neighbor frequencies, remove ESS shrinkage, or reduce the reference rows to prespecified 25\% and 50\% subsets. Other scoring rules remain fixed within each contrast. The two reduced reference proportions each use five subset seeds; the full bank is a single deterministic control. The SCM-only true-posterior substitution retains the diagnostic update. These probes and their error decomposition are specified in Appendix~\ref{app:mechanism-analysis}.
+
+The new-condition study evaluates CCG, Global OOF, kNN empirical gain, plug-in EIG, posterior separation, the deployment-likelihood CCG control, and each of the five frozen regressors. All follow the same 16-read cap. A full-41-channel diagnostic endpoint supplies a common capacity check outside that cap. No gate is refitted or evaluated in this study.
+
+\subsection{Evaluation metrics and uncertainty}
+\label{sec:statistics}
+
+Let $N_c$ be the number of evaluation runs of class $c$, $q_i^{(b)}$ the diagnostic distribution after $b$ reads, and $\widehat y_i^{(b)}=\argmax_c q_{i,c}^{(b)}$. We report
+\begin{align}
+\mathrm{BAC}(b)&=\frac1C\sum_{c=1}^{C}\frac1{N_c}
+  \sum_{i:y_i=c}\mathbf 1\{\widehat y_i^{(b)}=c\},\label{eq:metric_bac}\\
+\mathrm{NLL}(b)&=-\frac1N\sum_{i=1}^{N}\log q_{i,y_i}^{(b)}.\label{eq:metric_nll}
+\end{align}
+BAC weights classes equally, while NLL averages over runs. The TEP acquisition-curve summary is the trapezoidal BAC area at $b\in\{0,1,2,4,8\}$, divided by eight. Costs count acquired physical channels; log scores are measured in nats. Hydraulic evaluation instead fixes the normalized trapezoidal BAC area at every integer budget $0,\ldots,4$, divided by four, and averages the four task-level areas equally. Its primary contrast is CCG minus Global OOF. The complete hydraulic BAC and NLL curves cover $0,\ldots,14$ reads.
+
+For shared SCM state $u$, let $U_u$ be the unread candidates, $g^\star_{uj}$ the oracle gain, and $\widehat g_{uj}$ a method's estimate. With $M_c$ states associated with source class $c$, the condition-level candidate error is
+\begin{equation}
+\mathrm{RMSE}=\left[\frac1C\sum_{c=1}^{C}\frac1{M_c}
+ \sum_{u:y_u=c}\frac1{|U_u|}\sum_{j\in U_u}
+ (\widehat g_{uj}-g^\star_{uj})^2\right]^{1/2}.
+\label{eq:metric_rmse}
+\end{equation}
+Thus, squared errors are averaged before taking the square root. Selection regret at a state is
+\begin{equation}
+\mathrm{Regret}_u=\max_{j\in U_u}g^\star_{uj}-g^\star_{u,\widehat j_u},
+\qquad \widehat j_u=\argmax_{j\in U_u}\widehat g_{uj}.
+\label{eq:metric_regret}
+\end{equation}
+We aggregate regret by state and source class with the same weighting. This evaluates candidate choice at a common diagnostic state, without confounding it with earlier policy decisions. The prespecified perturbed-mechanism summary averages the three graph-level RMSE or regret values equally.
+
+For shared TEP and hydraulic states, we replace $g^\star_{uj}$ in the candidate error by the held-out source's \emph{realized} log-score increment $\Delta_{uj}$ and report MSE before taking its square root. Legal candidates are averaged within each state, followed by equal weighting of the evaluated budgets within a source and sources within each class, then of the classes. The choice metric is the realized gain $\Delta_{u,\widehat j_u}$ of the selected candidate, not oracle regret. The initial single-regressor study designated regressor-minus-CCG candidate MSE over the six budgets with $t<16$ as its primary endpoint. In contrast, the strengthened regression study prespecifies CCG-minus-five-model-mean low-budget BAC-AUC on Run141--160 as primary; shared-state MSE, selected gain, and the complete integer-budget area over 0--16 are auxiliary. Each new-condition cohort uses the same low-budget primary contrast and is reported separately. States at $t=16$ remain separate estimator diagnostics because an additional read exceeds the acquisition cap.
+
+TEP and SCM uncertainty is quantified by percentile 95\% intervals from 2,000 paired bootstrap replicates stratified by fault class. SCM resampling clusters both states of each source run, and clean/perturbed conditions use paired source indices. The graph-level draws use independent random substreams before forming the equal-graph summary. TEP resamples paired source runs, keeping every evaluated budget of a run together. The strengthened regression and new-condition studies additionally resample five model-seed indices within each source bootstrap draw, reporting both fixed-model source intervals and source-plus-seed intervals for the five-model mean. Stopping cost matching is recomputed inside every replicate, including comparator ordering and interpolation weights. The original hydraulic acquisition intervals resample held-out proxy groups jointly across all four tasks and five methods, with 2,000 paired replicates and redrawing when a target class is absent. Exploratory mechanism summaries use synchronized group draws and retain the effective number of valid replicates for sparse strata (Appendix~\ref{app:mechanism-analysis}). Except for the additional model-seed resampling, intervals condition on fitted models and evaluation masks or trajectories. Auxiliary contrasts and stratified analyses are pointwise and receive no multiplicity correction; the two new conditions are not pooled or selected by their results.
+
+\subsection{Implementation and training configuration}
+\label{sec:implementation}
+
+TEP Gaussian parameters use training-only standardized features, a uniform class prior, and classwise maximum-likelihood variances. Each variance is floored at the larger of $0.01$ times the training-wide channel variance and $10^{-8}$. Five stratified folds generate held-out reference likelihoods, with each fit recomputing its preprocessing. The final reference bank retains all 1,157 training runs. CCG-G uses nested source-run exclusion to construct its gain targets; its gate has one training mask per run at each specified budget, yielding 8,099 TEP states and 2,400 states per SCM condition. Appendix~\ref{app:gate_training_details} supplies the state budgets, optimizer settings, and complete supervision procedure.
+
+Both regression studies reuse all 8,099 TEP states, their candidate masks, targets, and class-balanced weights, including training states at $t=16$. Inputs concatenate 41 masked standardized values, 41 observation indicators, and 28 posterior probabilities; the network has two 128-unit ReLU layers and a 41-unit linear head. Unread values are zeroed by the observation mask. Observed numerical inputs use frozen full-training coordinates, while training posteriors and targets retain their outer-fold models. Raw outputs are multiplied by $s_\Delta$ to obtain nats, and the loss is the weighted per-state mean candidate squared error divided by the fixed scale $s_\Delta^2=0.4013049101207052$.
+
+The initial regressor uses dropout 0.3, Adam with learning rate $10^{-3}$, batch size 128, zero weight decay, and seed 2026111906. It reaches its 200-epoch cap and retains the exact minimum training-objective checkpoint at epoch 197, before any development evaluation. The strengthened comparison retains the same architecture, labels, loss, and batch size, and fixes learning rates $\{10^{-3},3\times10^{-4}\}$ crossed with dropout $\{0,0.3\}$. Each configuration uses five seeds, yielding 20 fits. Training is capped at 1,000 epochs, with patience 100 and a relative-improvement threshold of $10^{-5}$ on development candidate MSE at $t<16$. Each seed retains its exact minimum-development-MSE checkpoint; the configuration with the lowest five-seed mean is selected. The selected configuration is learning rate $10^{-3}$ and dropout 0.3. Appendix~\ref{app:stable-regression} distinguishes the selected epochs from the actual stopping epochs and retains all configurations.
+
+For hydraulic diagnosis, a training-only grouped five-fold comparison of two fixed representations and three diagnostic families supports the 16-statistic representation with shrinkage LDA. Each task's final model fits all 1,360 training cycles using uniform class priors, \texttt{solver=lsqr}, and \texttt{shrinkage=auto}; five group-excluded fits recompute their own standardization and parameters. The original fold sizes are 330, 330, 180, 340, and 180 cycles. The shared-covariance Gaussian supplies observed marginals and conditional candidate distributions, without mean-imputing unread channels or refitting by mask. CCG retains its classwise empirical diagonal-variance context distance and $h=0.5$, $\kappa=8$. These settings and the diagnostic parameters are frozen before both hydraulic evaluations. Appendix~\ref{app:external-validation} records the training-only adaptation and separate development results.
+
+The original acquisition calculations use double precision and batches of 16 states; the original TEP plug-in EIG comparator uses batches of four. The software environment is Python~3.13.9, NumPy~2.3.5, SciPy~1.16.3, and PyTorch~2.10.0 with CUDA~12.8. GPU computations use one NVIDIA GeForce RTX~4090; the PyTorch CPU thread count is set to two. Hydraulic fits use scikit-learn~1.7.2 and two CPU threads on the same server. The strengthened regression, matching/support, and new-condition experiments also run on that server with frozen inputs; new-condition scoring uses batches of eight states and 128 quadrature nodes per class for TEP EIG. Independent calculations reproduce the saved state scores and paired statistics. Records retain source identities and hashes, masks, cross-fitting allocations, fitted parameters, candidate scores, acquisition paths, oracle audits, and bootstrap indices. The earlier gate and ESS diagnostics in Appendix~\ref{app:exploratory-diagnostics} instead use local frozen snapshots on CPU with Python~3.12.14, NumPy~2.5.5, and SciPy~1.16.3.
+
+\subsection{Frozen stopping and input-perturbation protocol}
+\label{sec:stop-setup}
+
+Stopping is evaluated on frozen CCG and CCG-G paths. A five-feature ridge model estimates bias in the selected candidate's predicted gain using the original 278 validation runs and every prefix with 1--15 observed channels. Five class-stratified folds keep all prefixes of a run together. The penalty is selected from $\{0.001,0.01,0.1,1\}$ by weighted out-of-fold gain mean squared error, followed by a fit on all development runs. An affine model using only the winning score tests the contribution of the other state features. Appendix~\ref{app:stopping_calibration} defines both the regression and the threshold procedure.
+
+Seven policy families comprise state-calibrated CCG and CCG-G, affine-calibrated CCG-G, raw-gain CCG and CCG-G, and confidence-based CCG and CCG-G. Each family is calibrated to development targets $B\in\{1,4,8,12,14,16\}$. Adjacent thresholds are mixed using development reading costs alone, and one threshold is assigned per run. Outcomes are evaluated by their exact mixture expectation. Fitted calibrators use out-of-fold scores for threshold selection; thresholds and mixture probabilities remain fixed after refitting and in confirmation. Hence the actual confirmation cost need not equal $B$.
+
+The final 560-run cohort is evaluated on standardized means $x$ and on $x+\sigma\epsilon$ for $\sigma\in\{0.05,0.10\}$. Each source has a saved deterministic standard-Gaussian direction $\epsilon\in\mathbb R^{41}$ shared across noise levels. Paths are recomputed for each condition without retraining.
+
+For equal-cost comparisons, the target policy's actual mean cost is matched by interpolation between adjacent policies of a frozen comparator family. Additional controls mix adjacent fixed budgets or vertices of a fixed-budget lower convex hull selected by development NLL. Cost alone determines the confirmation interpolation; confirmation loss never selects comparator members. Mixtures combine each run's correctness, loss, and cost, not its predictive distributions. The sole prespecified primary stopping endpoint is the clean $B=8$ NLL difference between calibrated CCG-G and its matched raw-gain family. Other budgets, noise levels, and controls provide auxiliary diagnostics.

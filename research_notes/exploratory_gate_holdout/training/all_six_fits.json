@@ -1,0 +1,512 @@
+[
+  {
+    "fit_id": "lambda_0.01_init_0.01",
+    "lambda": 0.01,
+    "initial_alpha": 0.01,
+    "initial_slopes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "finite": true,
+    "eligible_for_selection": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "status": 0,
+    "iterations": 29,
+    "function_evaluations": 35,
+    "gradient_evaluations": 35,
+    "options": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    },
+    "initial_metrics": {
+      "data_mse": 0.3656925217916192,
+      "normalized_data_mse": 0.9112585282886909,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.9112585282886909,
+      "gradient_inf_norm": 0.6125393608298827,
+      "intercept": -4.59511985013459,
+      "slope_l2_norm": 0.0,
+      "alpha_min": 0.010000000000000004,
+      "alpha_weighted_mean": 0.009999999999999981,
+      "alpha_max": 0.010000000000000004
+    },
+    "final_metrics": {
+      "data_mse": 0.33930324946733054,
+      "normalized_data_mse": 0.8454998703237254,
+      "regularization_penalty": 2.2357932170037434e-11,
+      "total_objective": 0.8454998703460833,
+      "gradient_inf_norm": 3.848035748869522e-09,
+      "intercept": -11.591361548840261,
+      "slope_l2_norm": 6.686992174369197e-05,
+      "alpha_min": 9.240251500217578e-06,
+      "alpha_weighted_mean": 9.24552608744365e-06,
+      "alpha_max": 9.246425976802286e-06
+    },
+    "parameters": {
+      "intercept": -11.591361548840261,
+      "slopes": [
+        -1.0377560983281145e-05,
+        1.1911559244939615e-05,
+        1.933290314628884e-05,
+        2.8764665609545173e-05,
+        -1.0532771175010159e-05,
+        -1.8351664626129944e-05,
+        -5.0725904856712534e-05
+      ]
+    },
+    "alpha_distribution": {
+      "min": 9.240251500217578e-06,
+      "max": 9.246425976802286e-06,
+      "weighted_mean": 9.24552608744365e-06,
+      "unweighted_mean": 9.245548337961363e-06,
+      "weighted_quantiles": {
+        "0.01": 9.24187363433535e-06,
+        "0.05": 9.24323891881393e-06,
+        "0.1": 9.24421052479648e-06,
+        "0.25": 9.245688985696385e-06,
+        "0.5": 9.245848516986436e-06,
+        "0.75": 9.245941781485543e-06,
+        "0.9": 9.246030510088058e-06,
+        "0.95": 9.246070119613526e-06,
+        "0.99": 9.246133711608056e-06
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "runtime_seconds": 0.10834139998769388
+  },
+  {
+    "fit_id": "lambda_0.01_init_0.1",
+    "lambda": 0.01,
+    "initial_alpha": 0.1,
+    "initial_slopes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "finite": true,
+    "eligible_for_selection": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "status": 0,
+    "iterations": 29,
+    "function_evaluations": 38,
+    "gradient_evaluations": 38,
+    "options": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    },
+    "initial_metrics": {
+      "data_mse": 2.98262291001707,
+      "normalized_data_mse": 7.4323110303333975,
+      "regularization_penalty": 0.0,
+      "total_objective": 7.4323110303333975,
+      "gradient_inf_norm": 55.68720035589608,
+      "intercept": -2.197224577336219,
+      "slope_l2_norm": 0.0,
+      "alpha_min": 0.10000000000000002,
+      "alpha_weighted_mean": 0.10000000000000046,
+      "alpha_max": 0.10000000000000002
+    },
+    "final_metrics": {
+      "data_mse": 0.339303249467149,
+      "normalized_data_mse": 0.8454998703232731,
+      "regularization_penalty": 2.2801231729064854e-11,
+      "total_objective": 0.8454998703460743,
+      "gradient_inf_norm": 3.1486469880689327e-09,
+      "intercept": -11.591761590939859,
+      "slope_l2_norm": 6.752959607322533e-05,
+      "alpha_min": 9.236479439507481e-06,
+      "alpha_weighted_mean": 9.241828263607673e-06,
+      "alpha_max": 9.242724163889797e-06
+    },
+    "parameters": {
+      "intercept": -11.591761590939859,
+      "slopes": [
+        -1.0294431187688975e-05,
+        1.2484624639854073e-05,
+        1.9838618426662753e-05,
+        2.867046743821822e-05,
+        -1.12037471222577e-05,
+        -1.8946394009620996e-05,
+        -5.097400219901221e-05
+      ]
+    },
+    "alpha_distribution": {
+      "min": 9.236479439507481e-06,
+      "max": 9.242724163889797e-06,
+      "weighted_mean": 9.241828263607673e-06,
+      "unweighted_mean": 9.241851046604659e-06,
+      "weighted_quantiles": {
+        "0.01": 9.238119497736776e-06,
+        "0.05": 9.239486926688222e-06,
+        "0.1": 9.240467779221928e-06,
+        "0.25": 9.241997497479056e-06,
+        "0.5": 9.242168858246442e-06,
+        "0.75": 9.242252084719873e-06,
+        "0.9": 9.242341246734794e-06,
+        "0.95": 9.24237993548624e-06,
+        "0.99": 9.242442085511191e-06
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "runtime_seconds": 0.09742400000686757
+  },
+  {
+    "fit_id": "lambda_0.01_init_0.5",
+    "lambda": 0.01,
+    "initial_alpha": 0.5,
+    "initial_slopes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "finite": true,
+    "eligible_for_selection": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "status": 0,
+    "iterations": 32,
+    "function_evaluations": 38,
+    "gradient_evaluations": 38,
+    "options": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    },
+    "initial_metrics": {
+      "data_mse": 66.43206013721085,
+      "normalized_data_mse": 165.54011292119327,
+      "regularization_penalty": 0.0,
+      "total_objective": 165.54011292119327,
+      "gradient_inf_norm": 773.4355653341332,
+      "intercept": 0.0,
+      "slope_l2_norm": 0.0,
+      "alpha_min": 0.5,
+      "alpha_weighted_mean": 0.49999999999999967,
+      "alpha_max": 0.5
+    },
+    "final_metrics": {
+      "data_mse": 0.33930324946705626,
+      "normalized_data_mse": 0.845499870323042,
+      "regularization_penalty": 2.3053840129294515e-11,
+      "total_objective": 0.8454998703460959,
+      "gradient_inf_norm": 1.2353010314007887e-08,
+      "intercept": -11.591755011727404,
+      "slope_l2_norm": 6.79026363689872e-05,
+      "alpha_min": 9.236636138317445e-06,
+      "alpha_weighted_mean": 9.241889066043063e-06,
+      "alpha_max": 9.242833344702742e-06
+    },
+    "parameters": {
+      "intercept": -11.591755011727404,
+      "slopes": [
+        -1.1640290546678922e-05,
+        1.2116246153873184e-05,
+        2.050078989882127e-05,
+        3.004383729736445e-05,
+        -9.809045824438298e-06,
+        -1.8372382646098898e-05,
+        -5.071283733809249e-05
+      ]
+    },
+    "alpha_distribution": {
+      "min": 9.236636138317445e-06,
+      "max": 9.242833344702742e-06,
+      "weighted_mean": 9.241889066043063e-06,
+      "unweighted_mean": 9.241911303348347e-06,
+      "weighted_quantiles": {
+        "0.01": 9.238215008738166e-06,
+        "0.05": 9.239575509881358e-06,
+        "0.1": 9.24055384368237e-06,
+        "0.25": 9.242040933761428e-06,
+        "0.5": 9.242214199872692e-06,
+        "0.75": 9.24231208634939e-06,
+        "0.9": 9.242405914672001e-06,
+        "0.95": 9.242447895850033e-06,
+        "0.99": 9.242518727032815e-06
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "runtime_seconds": 0.0997792000125628
+  },
+  {
+    "fit_id": "lambda_0_init_0.01",
+    "lambda": 0.0,
+    "initial_alpha": 0.01,
+    "initial_slopes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "finite": true,
+    "eligible_for_selection": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "status": 0,
+    "iterations": 41,
+    "function_evaluations": 60,
+    "gradient_evaluations": 60,
+    "options": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    },
+    "initial_metrics": {
+      "data_mse": 0.3656925217916192,
+      "normalized_data_mse": 0.9112585282886909,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.9112585282886909,
+      "gradient_inf_norm": 0.6125393608298827,
+      "intercept": -4.59511985013459,
+      "slope_l2_norm": 0.0,
+      "alpha_min": 0.010000000000000004,
+      "alpha_weighted_mean": 0.009999999999999981,
+      "alpha_max": 0.010000000000000004
+    },
+    "final_metrics": {
+      "data_mse": 0.338241381826667,
+      "normalized_data_mse": 0.842853833323221,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.842853833323221,
+      "gradient_inf_norm": 8.195998861995131e-09,
+      "intercept": -303.76505167311336,
+      "slope_l2_norm": 443.0262120885402,
+      "alpha_min": 0.0,
+      "alpha_weighted_mean": 0.005703427899746382,
+      "alpha_max": 1.0
+    },
+    "parameters": {
+      "intercept": -303.76505167311336,
+      "slopes": [
+        69.03766165053307,
+        329.7273553186876,
+        -283.41567469203255,
+        4.043728722148871,
+        -37.08927005606233,
+        8.527609940510843,
+        31.571609686286717
+      ]
+    },
+    "alpha_distribution": {
+      "min": 0.0,
+      "max": 1.0,
+      "weighted_mean": 0.005703427899746382,
+      "unweighted_mean": 0.005394760222963866,
+      "weighted_quantiles": {
+        "0.01": 0.0,
+        "0.05": 0.0,
+        "0.1": 1.43126869075929e-179,
+        "0.25": 8.338487810953428e-159,
+        "0.5": 2.650004663720586e-110,
+        "0.75": 5.34436414886754e-88,
+        "0.9": 2.3462559242399705e-66,
+        "0.95": 2.9565647066192994e-52,
+        "0.99": 3.484845964673206e-17
+      },
+      "weighted_fraction_below_1e-5": 0.9938803563521841,
+      "weighted_fraction_above_0.01": 0.005745889494991988,
+      "weighted_fraction_above_0.1": 0.005745889494991988
+    },
+    "runtime_seconds": 0.13989949997630902
+  },
+  {
+    "fit_id": "lambda_0_init_0.1",
+    "lambda": 0.0,
+    "initial_alpha": 0.1,
+    "initial_slopes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "finite": true,
+    "eligible_for_selection": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "status": 0,
+    "iterations": 29,
+    "function_evaluations": 36,
+    "gradient_evaluations": 36,
+    "options": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    },
+    "initial_metrics": {
+      "data_mse": 2.98262291001707,
+      "normalized_data_mse": 7.4323110303333975,
+      "regularization_penalty": 0.0,
+      "total_objective": 7.4323110303333975,
+      "gradient_inf_norm": 55.68720035589608,
+      "intercept": -2.197224577336219,
+      "slope_l2_norm": 0.0,
+      "alpha_min": 0.10000000000000002,
+      "alpha_weighted_mean": 0.10000000000000046,
+      "alpha_max": 0.10000000000000002
+    },
+    "final_metrics": {
+      "data_mse": 0.33824142690338654,
+      "normalized_data_mse": 0.8428539456485835,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.8428539456485835,
+      "gradient_inf_norm": 7.69075729514839e-09,
+      "intercept": -296.16023449442355,
+      "slope_l2_norm": 360.9207459836626,
+      "alpha_min": 0.0,
+      "alpha_weighted_mean": 0.00574593127389126,
+      "alpha_max": 1.0
+    },
+    "parameters": {
+      "intercept": -296.16023449442355,
+      "slopes": [
+        41.87035562944727,
+        256.216395031336,
+        -244.519915415248,
+        20.395495273844094,
+        -20.0991695860181,
+        9.990425200214897,
+        -46.41192349105451
+      ]
+    },
+    "alpha_distribution": {
+      "min": 0.0,
+      "max": 1.0,
+      "weighted_mean": 0.00574593127389126,
+      "unweighted_mean": 0.00543280950152219,
+      "weighted_quantiles": {
+        "0.01": 0.0,
+        "0.05": 5.586880638859517e-292,
+        "0.1": 5.423106042414908e-175,
+        "0.25": 4.7629072791828615e-167,
+        "0.5": 6.2716651298617395e-109,
+        "0.75": 4.500775504354105e-92,
+        "0.9": 4.748148607953476e-77,
+        "0.95": 2.9345828935610198e-67,
+        "0.99": 1.8743487919450866e-27
+      },
+      "weighted_fraction_below_1e-5": 0.9937591274518854,
+      "weighted_fraction_above_0.01": 0.005745889494991988,
+      "weighted_fraction_above_0.1": 0.005745889494991988
+    },
+    "runtime_seconds": 0.09457239997573197
+  },
+  {
+    "fit_id": "lambda_0_init_0.5",
+    "lambda": 0.0,
+    "initial_alpha": 0.5,
+    "initial_slopes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "success": true,
+    "finite": true,
+    "eligible_for_selection": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "status": 0,
+    "iterations": 35,
+    "function_evaluations": 40,
+    "gradient_evaluations": 40,
+    "options": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    },
+    "initial_metrics": {
+      "data_mse": 66.43206013721085,
+      "normalized_data_mse": 165.54011292119327,
+      "regularization_penalty": 0.0,
+      "total_objective": 165.54011292119327,
+      "gradient_inf_norm": 773.4355653341332,
+      "intercept": 0.0,
+      "slope_l2_norm": 0.0,
+      "alpha_min": 0.5,
+      "alpha_weighted_mean": 0.49999999999999967,
+      "alpha_max": 0.5
+    },
+    "final_metrics": {
+      "data_mse": 0.3382414245058553,
+      "normalized_data_mse": 0.8428539396742454,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.8428539396742454,
+      "gradient_inf_norm": 2.0226697312423325e-09,
+      "intercept": -271.60037728358964,
+      "slope_l2_norm": 361.9101258866455,
+      "alpha_min": 0.0,
+      "alpha_weighted_mean": 0.005746058331538838,
+      "alpha_max": 1.0
+    },
+    "parameters": {
+      "intercept": -271.60037728358964,
+      "slopes": [
+        47.064086368334074,
+        264.99632136854757,
+        -240.37873689031548,
+        18.234932589380087,
+        -13.75859588129456,
+        10.288337617532534,
+        11.456958045624575
+      ]
+    },
+    "alpha_distribution": {
+      "min": 0.0,
+      "max": 1.0,
+      "weighted_mean": 0.005746058331538838,
+      "unweighted_mean": 0.005432937698692979,
+      "weighted_quantiles": {
+        "0.01": 0.0,
+        "0.05": 1.8638826751354355e-272,
+        "0.1": 2.2393036649324616e-171,
+        "0.25": 3.4234965342001446e-132,
+        "0.5": 1.2836764061268982e-101,
+        "0.75": 3.899518739194934e-84,
+        "0.9": 4.033685455933564e-66,
+        "0.95": 4.142268044676769e-53,
+        "0.99": 3.6779570537128494e-22
+      },
+      "weighted_fraction_below_1e-5": 0.9937617042401765,
+      "weighted_fraction_above_0.01": 0.005745889494991988,
+      "weighted_fraction_above_0.1": 0.005745889494991988
+    },
+    "runtime_seconds": 0.10066110000479966
+  }
+]

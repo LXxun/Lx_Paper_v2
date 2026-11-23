@@ -1,0 +1,1050 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-23T05:29:52.309583+00:00",
+  "datasets": [
+    "tep",
+    "scm",
+    "hydraulic"
+  ],
+  "full_16_artifact_check": true,
+  "artifacts": 16,
+  "interface_audit": {
+    "hydraulic_score_arguments": [
+      "self",
+      "lq",
+      "obs",
+      "mask"
+    ],
+    "score_line": 375,
+    "outcome_line": 399,
+    "tep_scm_score_arguments": [
+      "logq",
+      "observed",
+      "mask",
+      "bank",
+      "knn_center",
+      "knn_scale",
+      "true_outer"
+    ],
+    "scope": "Static scoring interface and call order; reference training labels are legitimate scorer inputs. SCM true_outer is an explicitly retrospective probe, not a deployable feature.",
+    "code_sha256": {
+      "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/run_hydraulic.py": "57b215a58afd80b62e7108e6c3f3a454512fa7e099f4ccb9c0318e3eea9f4efe",
+      "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/run_tep_scm.py": "d0876165e5f66a1fca95c5dfbf5da419de07ef6ff16ea6392dbd661456040aa8"
+    }
+  },
+  "state_reports": [
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_development.npz",
+      "dataset": "tep",
+      "schema": {
+        "states": 1668,
+        "channels": 41,
+        "classes": 28,
+        "sources": 278,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          12
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 5.551115123125783e-17,
+          "ccg=ccg_k0": 5.551115123125783e-17,
+          "ccg_deploy_outer_r=knn": 1.1102230246251565e-16
+        },
+        "MSE_decomposition_max_abs_error": 7.275957614183426e-11,
+        "MSE_decomposition_max_normalized_error": 1.4674681358051664e-15,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          331,
+          662,
+          999,
+          1330,
+          1667
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 3.6637359812630166e-15,
+          "q_denominator_bridges": 2.6645352591003757e-15,
+          "support_scores": 2.886579864025407e-15,
+          "actual_gain": 9.992007221626409e-16,
+          "posterior": 9.094947017729282e-13,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 1157,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_fresh.npz",
+      "dataset": "tep",
+      "schema": {
+        "states": 3360,
+        "channels": 41,
+        "classes": 28,
+        "sources": 560,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          12
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 5.551115123125783e-17,
+          "ccg=ccg_k0": 5.551115123125783e-17,
+          "ccg_deploy_outer_r=knn": 1.1102230246251565e-16
+        },
+        "MSE_decomposition_max_abs_error": 8.731149137020111e-11,
+        "MSE_decomposition_max_normalized_error": 1.2451846532472576e-15,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          667,
+          1340,
+          2013,
+          2686,
+          3359
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 6.106226635438361e-15,
+          "q_denominator_bridges": 5.329070518200751e-15,
+          "support_scores": 1.0658141036401503e-14,
+          "actual_gain": 8.881784197001252e-16,
+          "posterior": 4.547473508864641e-13,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 1157,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_clean.npz",
+      "dataset": "scm",
+      "schema": {
+        "states": 320,
+        "channels": 12,
+        "classes": 4,
+        "sources": 160,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 0.0,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 0.0
+        },
+        "MSE_decomposition_max_abs_error": 2.2737367544323206e-13,
+        "MSE_decomposition_max_normalized_error": 7.266070431620763e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          79,
+          154,
+          236,
+          318
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 3.6637359812630166e-15,
+          "q_denominator_bridges": 2.220446049250313e-15,
+          "support_scores": 2.886579864025407e-15,
+          "actual_gain": 4.440892098500626e-16,
+          "posterior": 7.105427357601002e-15,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 480,
+        "subset_source_identities_and_nesting": "PASS",
+        "oracle_precision_boundary": {
+          "threshold_nats": 1e-07,
+          "scope": "Original oracle audit used training states and is not a uniform held-out bound; effects near 1e-7 need a targeted precision check. This verification does not strengthen that bound.",
+          "oracle_and_realized_targets_separate": true
+        }
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_perturbed.npz",
+      "dataset": "scm",
+      "schema": {
+        "states": 320,
+        "channels": 12,
+        "classes": 4,
+        "sources": 160,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 0.0,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 0.0
+        },
+        "MSE_decomposition_max_abs_error": 2.2737367544323206e-13,
+        "MSE_decomposition_max_normalized_error": 6.156323838778247e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          79,
+          154,
+          236,
+          318
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 4.6629367034256575e-15,
+          "q_denominator_bridges": 2.220446049250313e-15,
+          "support_scores": 2.6645352591003757e-15,
+          "actual_gain": 2.220446049250313e-16,
+          "posterior": 7.105427357601002e-15,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 480,
+        "subset_source_identities_and_nesting": "PASS",
+        "oracle_precision_boundary": {
+          "threshold_nats": 1e-07,
+          "scope": "Original oracle audit used training states and is not a uniform held-out bound; effects near 1e-7 need a targeted precision check. This verification does not strengthen that bound.",
+          "oracle_and_realized_targets_separate": true
+        }
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_clean.npz",
+      "dataset": "scm",
+      "schema": {
+        "states": 320,
+        "channels": 12,
+        "classes": 4,
+        "sources": 160,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 0.0,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 0.0
+        },
+        "MSE_decomposition_max_abs_error": 1.1368683772161603e-13,
+        "MSE_decomposition_max_normalized_error": 6.13797194959074e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          79,
+          154,
+          236,
+          318
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 5.440092820663267e-15,
+          "q_denominator_bridges": 1.9984014443252818e-15,
+          "support_scores": 3.552713678800501e-15,
+          "actual_gain": 4.440892098500626e-16,
+          "posterior": 2.220446049250313e-16,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 480,
+        "subset_source_identities_and_nesting": "PASS",
+        "oracle_precision_boundary": {
+          "threshold_nats": 1e-07,
+          "scope": "Original oracle audit used training states and is not a uniform held-out bound; effects near 1e-7 need a targeted precision check. This verification does not strengthen that bound.",
+          "oracle_and_realized_targets_separate": true
+        }
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_perturbed.npz",
+      "dataset": "scm",
+      "schema": {
+        "states": 320,
+        "channels": 12,
+        "classes": 4,
+        "sources": 160,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 0.0,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 0.0
+        },
+        "MSE_decomposition_max_abs_error": 1.7053025658242404e-13,
+        "MSE_decomposition_max_normalized_error": 6.009061844671563e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          79,
+          154,
+          236,
+          318
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 5.551115123125783e-15,
+          "q_denominator_bridges": 1.3322676295501878e-15,
+          "support_scores": 3.552713678800501e-15,
+          "actual_gain": 2.220446049250313e-16,
+          "posterior": 5.684341886080802e-14,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 480,
+        "subset_source_identities_and_nesting": "PASS",
+        "oracle_precision_boundary": {
+          "threshold_nats": 1e-07,
+          "scope": "Original oracle audit used training states and is not a uniform held-out bound; effects near 1e-7 need a targeted precision check. This verification does not strengthen that bound.",
+          "oracle_and_realized_targets_separate": true
+        }
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_clean.npz",
+      "dataset": "scm",
+      "schema": {
+        "states": 320,
+        "channels": 12,
+        "classes": 4,
+        "sources": 160,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 0.0,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 0.0
+        },
+        "MSE_decomposition_max_abs_error": 8.526512829121202e-14,
+        "MSE_decomposition_max_normalized_error": 6.501992187056616e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          79,
+          154,
+          236,
+          318
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 4.440892098500626e-15,
+          "q_denominator_bridges": 2.220446049250313e-15,
+          "support_scores": 1.7763568394002505e-15,
+          "actual_gain": 3.3306690738754696e-16,
+          "posterior": 1.4210854715202004e-14,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 480,
+        "subset_source_identities_and_nesting": "PASS",
+        "oracle_precision_boundary": {
+          "threshold_nats": 1e-07,
+          "scope": "Original oracle audit used training states and is not a uniform held-out bound; effects near 1e-7 need a targeted precision check. This verification does not strengthen that bound.",
+          "oracle_and_realized_targets_separate": true
+        }
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_perturbed.npz",
+      "dataset": "scm",
+      "schema": {
+        "states": 320,
+        "channels": 12,
+        "classes": 4,
+        "sources": 160,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 0.0,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 0.0
+        },
+        "MSE_decomposition_max_abs_error": 1.1368683772161603e-13,
+        "MSE_decomposition_max_normalized_error": 6.983084175229291e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          79,
+          154,
+          236,
+          318
+        ],
+        "maximum_absolute_errors": {
+          "old_scores": 4.6629367034256575e-15,
+          "q_denominator_bridges": 1.6653345369377348e-15,
+          "support_scores": 1.4432899320127035e-15,
+          "actual_gain": 4.440892098500626e-16,
+          "posterior": 1.4210854715202004e-14,
+          "mahal_ratio": 0.0
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "reference_count": 480,
+        "subset_source_identities_and_nesting": "PASS",
+        "oracle_precision_boundary": {
+          "threshold_nats": 1e-07,
+          "scope": "Original oracle audit used training states and is not a uniform held-out bound; effects near 1e-7 need a targeted precision check. This verification does not strengthen that bound.",
+          "oracle_and_realized_targets_separate": true
+        }
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_development.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2532,
+        "channels": 14,
+        "classes": 3,
+        "sources": 422,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 8.881784197001252e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 2.042810365310288e-14
+        },
+        "MSE_decomposition_max_abs_error": 7.275957614183426e-12,
+        "MSE_decomposition_max_normalized_error": 9.274844410140742e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1515,
+          2020,
+          2531
+        ],
+        "probe_source_ids": [
+          212,
+          601,
+          998,
+          1286,
+          1937,
+          2186
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 2.1671553440683056e-13,
+          "q_denominator_bridges": 3.552713678800501e-15,
+          "support_scores": 7.105427357601002e-15,
+          "posterior": 1.8189894035458565e-12,
+          "actual_gain": 1.0907941216942163e-14,
+          "mahal_ratio": 2.842170943040401e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_test.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2538,
+        "channels": 14,
+        "classes": 3,
+        "sources": 423,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 8.881784197001252e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 2.042810365310288e-14
+        },
+        "MSE_decomposition_max_abs_error": 1.4551915228366852e-11,
+        "MSE_decomposition_max_normalized_error": 9.88039896909396e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1521,
+          2026,
+          2537
+        ],
+        "probe_source_ids": [
+          211,
+          548,
+          1044,
+          1341,
+          1887,
+          2205
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 2.7000623958883807e-13,
+          "q_denominator_bridges": 4.263256414560601e-14,
+          "support_scores": 5.684341886080802e-14,
+          "posterior": 7.958078640513122e-13,
+          "actual_gain": 2.6645352591003757e-15,
+          "mahal_ratio": 1.2878587085651816e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_development.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2532,
+        "channels": 14,
+        "classes": 4,
+        "sources": 422,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 4.440892098500626e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 2.886579864025407e-14
+        },
+        "MSE_decomposition_max_abs_error": 4.3655745685100555e-11,
+        "MSE_decomposition_max_normalized_error": 9.109477781364985e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1515,
+          2020,
+          2531
+        ],
+        "probe_source_ids": [
+          212,
+          601,
+          998,
+          1286,
+          1937,
+          2186
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 4.5602410736478305e-14,
+          "q_denominator_bridges": 1.9984014443252818e-14,
+          "support_scores": 9.947598300641403e-14,
+          "posterior": 2.0463630789890885e-12,
+          "actual_gain": 7.72715225139109e-14,
+          "mahal_ratio": 6.394884621840902e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_test.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2538,
+        "channels": 14,
+        "classes": 4,
+        "sources": 423,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 4.440892098500626e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 2.886579864025407e-14
+        },
+        "MSE_decomposition_max_abs_error": 7.275957614183426e-12,
+        "MSE_decomposition_max_normalized_error": 1.0356651433552418e-15,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1521,
+          2026,
+          2537
+        ],
+        "probe_source_ids": [
+          211,
+          548,
+          1044,
+          1341,
+          1887,
+          2205
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 3.042011087472929e-14,
+          "q_denominator_bridges": 1.7763568394002505e-14,
+          "support_scores": 2.1316282072803006e-14,
+          "posterior": 8.640199666842818e-12,
+          "actual_gain": 4.596323321948148e-14,
+          "mahal_ratio": 7.549516567451064e-15
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_development.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2532,
+        "channels": 14,
+        "classes": 3,
+        "sources": 422,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 3.3306690738754696e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 9.992007221626409e-16
+        },
+        "MSE_decomposition_max_abs_error": 5.4569682106375694e-12,
+        "MSE_decomposition_max_normalized_error": 9.49407824032323e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1515,
+          2020,
+          2531
+        ],
+        "probe_source_ids": [
+          212,
+          601,
+          998,
+          1286,
+          1937,
+          2186
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 9.947598300641403e-14,
+          "q_denominator_bridges": 7.105427357601002e-15,
+          "support_scores": 2.842170943040401e-14,
+          "posterior": 4.945377440890297e-12,
+          "actual_gain": 4.707345624410664e-14,
+          "mahal_ratio": 4.618527782440651e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_test.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2538,
+        "channels": 14,
+        "classes": 3,
+        "sources": 423,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 3.3306690738754696e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 9.992007221626409e-16
+        },
+        "MSE_decomposition_max_abs_error": 7.275957614183426e-12,
+        "MSE_decomposition_max_normalized_error": 9.780731534541602e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1521,
+          2026,
+          2537
+        ],
+        "probe_source_ids": [
+          211,
+          548,
+          1044,
+          1341,
+          1887,
+          2205
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 3.659295089164516e-13,
+          "q_denominator_bridges": 1.7763568394002505e-14,
+          "support_scores": 1.7763568394002505e-14,
+          "posterior": 3.922195901395753e-12,
+          "actual_gain": 1.84297022087776e-14,
+          "mahal_ratio": 2.375877272697835e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_development.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2532,
+        "channels": 14,
+        "classes": 4,
+        "sources": 422,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 3.3306690738754696e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 1.4432899320127035e-15
+        },
+        "MSE_decomposition_max_abs_error": 6.821210263296962e-13,
+        "MSE_decomposition_max_normalized_error": 8.822406198205125e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1515,
+          2020,
+          2531
+        ],
+        "probe_source_ids": [
+          212,
+          601,
+          998,
+          1286,
+          1937,
+          2186
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 1.0658141036401503e-14,
+          "q_denominator_bridges": 1.7763568394002505e-15,
+          "support_scores": 7.105427357601002e-15,
+          "posterior": 8.526512829121202e-14,
+          "actual_gain": 6.039613253960852e-14,
+          "mahal_ratio": 2.842170943040401e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    },
+    {
+      "file": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_test.npz",
+      "dataset": "hydraulic",
+      "schema": {
+        "states": 2538,
+        "channels": 14,
+        "classes": 4,
+        "sources": 423,
+        "budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "empty_state_maximum_errors": {
+          "ccg=global": 3.3306690738754696e-16,
+          "ccg=ccg_k0": 0.0,
+          "ccg_deploy_outer_r=knn": 1.4432899320127035e-15
+        },
+        "MSE_decomposition_max_abs_error": 6.821210263296962e-13,
+        "MSE_decomposition_max_normalized_error": 9.696045333470828e-16,
+        "MSE_methods_exclude_separation": true
+      },
+      "independent_checks": {
+        "dispersed_probe_state_indices": [
+          0,
+          505,
+          1010,
+          1521,
+          2026,
+          2537
+        ],
+        "probe_source_ids": [
+          211,
+          548,
+          1044,
+          1341,
+          1887,
+          2205
+        ],
+        "probe_budgets": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          13
+        ],
+        "maximum_absolute_errors": {
+          "frozen_five_scores": 1.5987211554602254e-14,
+          "q_denominator_bridges": 1.0658141036401503e-14,
+          "support_scores": 7.105427357601002e-15,
+          "posterior": 2.4868995751603507e-13,
+          "actual_gain": 7.216449660063518e-15,
+          "mahal_ratio": 1.5210055437364645e-14
+        },
+        "fixed_q_denominator_reconstructed": true,
+        "all_30_support_methods_reconstructed_on_probes": true,
+        "full_reference_sources": 1360,
+        "reference_groups": 78,
+        "subset_source_identities_and_nesting": "PASS"
+      }
+    }
+  ],
+  "input_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_development.npz": "30dc0eed41d90ee0e6eb8435eb8ccea998f91dc048c16a2a94c458acd688a2dc",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_fresh.npz": "074a0efb3c35bdc54938d5763e3979a6e21c544a5d410c5ba5db23319c5b2b16",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_clean.npz": "83e2aa4979a053f1fe33fb524e89bacc4a1ef284778cdaa9ec94e28b40f03ece",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_perturbed.npz": "a616049dc57f2ab76fa45d396948b6fe495ba05c5b1beacb9f158d94bd87d43d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_clean.npz": "e572ad54c83298c7f4fd06b4dfc315b8ea9c389d591421bafcf742042d815435",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_perturbed.npz": "1d1a7eb05764e6d48df7a1a44a043467fc050b8f2b9150e88b586435d1b24670",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_clean.npz": "3a7dd2e1f29cbd4ec4143fc7da399f7c298081ab83ad1e45c13a15bedc210c8c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_perturbed.npz": "3d92c55ec59b1954c9c7ce9db2e95ed3b9239d8735205ceeacac229f004d84c3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_development.npz": "396218bc85ee8b0dff9e8db0e7f736ddfd1b4241b28f9d28d6c98ccf22e9d5dc",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_test.npz": "db2f9e0c166f1e0cb24613c7e5afcd1125896f1d0d303d7353eb905f4240eadd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_development.npz": "b9a232c08aeeab2feb495077c0aa27128115ccefc76601021bb15ff435626cc7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_test.npz": "c8547bb7acefa0d7857efca664ddca8505925be1261332e459cccb7cbdaf282a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_development.npz": "47b2bc5405d87bc0e9060c9a3e79020d6b2b8ceba20dea6c1242651bc87161f9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_test.npz": "bb16503b1706f5d1003a61d027d5455fb4dfd58298cecb8c203d097b6cda8726",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_development.npz": "5a565c83b4a8781fafc75120eba241151df46357c1aa73d9fabfddf430617858",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_test.npz": "f181860a9bc5c4dd2f49c16ad92af9c25a832bcc67592d9f9ff20ead8c6472fd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_development.json": "7b64c4f2baabd9ffabbe72c86591efe8f5001f1273e7f22eef32503dd99c43eb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_fresh.json": "4d8c5cbe126a256a949c93dfdb2fa4f4fc0c10f16636cd1cb4a741a16c7dbeec",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_clean.json": "6663e2e487f554efb8db6b9c0f5e3e5b22d08aa356a16a65cd9161ddb0f2f45a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_perturbed.json": "217b75885da69fe470d798a4797511c4befc0c109db4fb192701c9807a02b434",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_clean.json": "bf52a0979734538316e560e091b24f5f92a8e028f9072e22f72263db114be432",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_perturbed.json": "ccb9b320c3a7d3d18e03bb958a8d29206976e3725c94510f08977c44a507213b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_clean.json": "f060b0e7f2f4e4989ecea12b13e5e576db6f485fe1b7aaf1407a432d24853ed7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_perturbed.json": "47b8cdcf3e6f0b78cae59a6b5aa19816b0393c95e1ae1d7ce67c93380afb17d2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_development.json": "6d44b2863e691742e97326aac09e43c29a77ba54127c5fe321132fe2ca24ca04",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_test.json": "7a5b2615563ef14f378f32ca7e96444c803600e7a704c306bedb39ddcedcccc6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_development.json": "46de924d5649ef709dd1b0efaab972df98d7ae82d50df97dc2de5e415eb07220",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_test.json": "6bfbf989ee4d6967dadb1ae39c1f4dfa272984a1a1e23d348a470c4f5cec3121",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_development.json": "7f1ed49e7af352840864bfa94c75c80a609cfde57d507a0e936bda582f9dd141",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_test.json": "b2e5ceeded97a043f505276e7ee6ddcc70741a617a86e0e50da6f7027568a3e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_development.json": "bda66918d6aadac98a86e0c0c8e28c85d40af1ffde1dca000c7c66abd4393457",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_test.json": "31afb14c9d8334ea5ad34c794cf827a7a2ec1ad38d0a9ff89824e3b65e44965c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/configs/protocol.json": "610d174d5b919a27a4903c176dde9df372e2ed3b34a801178b23dcbea506e900",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/verify_mechanisms.py": "3b350746b5ef1fa82454af9dc5a93d216d1fdb8143bf8e2d6da5952e66110872"
+  },
+  "original_upstream_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/run_tep_scm.py": "d0876165e5f66a1fca95c5dfbf5da419de07ef6ff16ea6392dbd661456040aa8",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/development/shared_states.npz": "4531c2ad507bf4f417eeefecea82460a5ee7856b56ed166aad8fd36c41f945ef",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/cohort_development.npz": "68c165f16ed639440d4091ea9e97110acf227d0262337d7b45ce6ea285e9548f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/plugin_reference_bank.npz": "db9b41beae8de341d1efb8f65975cc1a74aeed168ebdba3ce3c7fc539a929728",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/fresh/shared_states.npz": "75f8dce99d15ea60859448199d40fd49d1838ff0a2e988f8d300bf49bcff8967",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/cohort_fresh.npz": "a900c1ddb5412c3ae98e9e7a30b6b8eae00883871023949805c891b5fd45ba01",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/shared_states_clean.npz": "6eeefc6e139ae5230077f1827d1ad4118a12c2d5ac8d4dd93774d313f2063ba6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/training_and_models.npz": "bf02b4b73d8d7dc3c12f0322a254cc02803e296bdf747b80e87ba31c91b4385b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/independent_state_sources.npz": "c1e4329b463bb4cf1bb9d94604d4aca51cc48c12005640b1232bb38b8e6b9e11",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/oracle_audit_clean.json": "62a2fa020af13f9d773f5f3258175f439b0791f11bcafc7a5e506cce3cbdce3f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/integration_lock_before_state_generation.json": "7376092085cbc6f4c272aea4853a2a054836432ea3a3d8f9b74200f31bf28c94",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/shared_states_perturbed.npz": "57add3b55a3183bf26e97ee2d4f35ecc582a93fa6fb104d3f23af47daeb6bd65",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/oracle_audit_perturbed.json": "a89188736a9d444574f12c4ec53fa671112ab11714cd15c78fb9dff4b7014441",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/shared_states_clean.npz": "b3d7e3ae607861b806db0baa2182f2b8910d276700a7521adef6f7911a84bf28",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/training_and_models.npz": "7540c1d4621a4c1ffa742f19e677abe9067d1cb8b0c52891d89c720b361ca5ac",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/independent_state_sources.npz": "4e6ab8996742e2671223cbf4c8589c19b4e41398d14d164cc343c3e88ae8bb8d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/oracle_audit_clean.json": "664144adb1839685f7bb4f4adcc85d8c9ef496b367ebb7a7fa4607bfea9aef21",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/integration_lock_before_state_generation.json": "6a06540ed2bd673ca371ddaf49ef6eb73b3eca10ccc69bd51112ba3126b38ba8",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/shared_states_perturbed.npz": "4f7ae175dceff2005748362977b546c5f8b7c801713675bcd84293b15842d2e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/oracle_audit_perturbed.json": "953feb0eddce95ac6f9851a0e8a23cf620c8276e22f74f033f87eca81d216e86",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/shared_states_clean.npz": "d0399ddef6b1b0fd8de93503876e761db5d7f728e592c42408d8aaf5f69939fa",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/training_and_models.npz": "050953c73429306838461b863ecb3e23894a0bccb179285d68e615772ce35f35",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/independent_state_sources.npz": "e1d6468a803560913dbbd791becaff740397d9b54224b4dddd11d1523ab81adf",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/oracle_audit_clean.json": "5ed9b07549a400d2af44b8d90ff68f5cff9b4d7ac71d53be66e4e70cc3e3b571",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/integration_lock_before_state_generation.json": "ec2ab3af988a549ebeabec94507b641d992956e20f7d6cf69133277d0387bbe3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/shared_states_perturbed.npz": "a8b360d40852358f94f6e3af2d621d7a9ffcad678d5e14cac436e3ef13a813e8",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/oracle_audit_perturbed.json": "cf8d1df886d420c853a2dc9b2669ac9cc38e341d5900c00698e896e584f367f6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/run_hydraulic.py": "57b215a58afd80b62e7108e6c3f3a454512fa7e099f4ccb9c0318e3eea9f4efe",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/lda_acquisition.py": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/data/train_temporal.npz": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/data/validation_temporal.npz": "f6ed83f7d63ed1e1045d8e4239bb54ad2f5ea2707ee1b12ea3867b9ea1fdf815",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_cooler.npz": "5eb895837c635f90613ce5028e4093ceea68d7a20c45b4f258040e57135237b3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/bank_manifest.json": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/configs/protocol.json": "610d174d5b919a27a4903c176dde9df372e2ed3b34a801178b23dcbea506e900",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/data/test_temporal.npz": "8344883d89d3203837b5351a46206691c7b156e28ce610defed399bfc3dfccf6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_valve.npz": "5416a97406ec36a8f07a37ca168a161421dfae56c7ed9d7e3e731c9633cc330d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_pump.npz": "b30ba311c7d4f240439fc10eb7b2a8ead48d9f436d1bfb5aea244be51ced368d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_accumulator.npz": "2008f4ef8bd559aa6c83e9c33a3ca9e0cd4e8200161da5163e4a6846628ac8fd"
+  },
+  "original_upstream_files_checked": 41,
+  "runtime_seconds": 4.947915340075269,
+  "no_training_or_new_evaluation_rollouts": true,
+  "original_state_arrays_unchanged": true,
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "experiments/ccg_applicability_mechanisms/scripts/verify_mechanisms.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence"
+  ]
+}

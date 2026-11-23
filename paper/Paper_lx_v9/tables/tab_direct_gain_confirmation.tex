@@ -1,0 +1,22 @@
+% Source: research_notes/direct_gain_regression_confirmation/evaluation/metrics.csv
+% Primary scope: decision_budget_lt16; DGR-003, frozen model, 560 Run101--120 sources.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Candidate estimation and single-step selection on 3360 shared states with $t<16$ from the separate, source-disjoint TEP evaluation cohort. All three methods use the same frozen diagnostic model, observed values, masks, and legal candidates.}
+\label{tab:direct-gain-confirmation}
+\begin{tabular}{lrrr}
+\toprule
+Estimator & MSE ($\mathrm{nats}^2$)$\downarrow$ & RMSE (nats)$\downarrow$ & Selected gain (nats)$\uparrow$ \\
+\midrule
+Signed gain regression & 0.379854 & 0.616323 & 0.368906 \\
+CCG & 0.364201 & 0.603490 & 0.393502 \\
+Global OOF gain & 0.364891 & 0.604062 & 0.385410 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+Signed gain regression is the DIME-inspired frozen-diagnoser adaptation. MSE averages legal candidates within each state, followed by equal budget and fault-class weighting and equal run weighting within class. Selected gain is the realized true-label log-score increment of the chosen candidate, not conditional-oracle regret.
+\end{minipage}
+\end{table}

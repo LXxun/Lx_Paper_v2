@@ -1,0 +1,49 @@
+{
+  "started_utc": "2026-11-19T05:42:44.077126+00:00",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/run_development.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--adaptation-root",
+    "../hydraulic_diagnostic_adaptation",
+    "--backend-root",
+    "../hydraulic_partial_observation",
+    "--development-only"
+  ],
+  "source_hashes": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/data/processed/validation.npz": "9144eeb0e52abdfd1c72c26a00e151c8c394a13ed49d49fcfba05c83cf39da07",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/data/validation_temporal.npz": "f6ed83f7d63ed1e1045d8e4239bb54ad2f5ea2707ee1b12ea3867b9ea1fdf815",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/bank_manifest.json": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/configs/protocol.json": "4f54161e6aa4ddeddab79862a79212b4dc51f924b0146209559bb18ea2e6107a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/full_bank_precision.json": "6c99ecc84a4ac722b4e810ae89a02b3afe8699c554c9bf1882948dbfcb857dd9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/lda_acquisition.py": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/scripts/run_development.py": "b39caa4efbb4d94e0c47aa128f3d13fb7f62d3a2b78894d179623da2e270bc81"
+  },
+  "scope": "Original422 development cycles only; no final-test evaluation",
+  "models_fitted_this_round": 0,
+  "final_test_arrays_opened": false,
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "hostname": "ubuntu",
+  "compute": "CPU NumPy/SciPy with two threads on authorized4090 server",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "NUMEXPR_NUM_THREADS": "2"
+  },
+  "frozen_settings": {
+    "bandwidth": 0.5,
+    "kappa": 8.0,
+    "knn_k": 40,
+    "plugin_n": 8192,
+    "plugin_seed": 2026112101,
+    "bootstrap_seed": 2026111904,
+    "bootstrap_draws": 2000
+  }
+}

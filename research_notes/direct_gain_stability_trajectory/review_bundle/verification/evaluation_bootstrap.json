@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "cohort": "evaluation",
+  "replicates": 2000,
+  "primary": "CCG minus five-seed mean normalized low-budget BAC-AUC",
+  "source_ci": [
+    0.0911830357143032,
+    2.8750558035714495
+  ],
+  "seed_source_ci": [
+    0.0712053571428486,
+    2.901953125000035
+  ],
+  "maximum_source_draw_error": 1.0658141036401503e-13,
+  "maximum_seed_source_draw_error": 1.2079226507921703e-13,
+  "inputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/evaluation/bootstrap_draws.npz": "5b2dd86600a6ec6f7e4d51ecf86592c1693881bb19b715032ae5b56b78aa0442",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/evaluation/paired_comparisons.csv": "93a74a80974b96512b109a4cead2973623f4ac944bb80ca5ea2f0fc90e66e1d7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/CCG.npz": "4182577e47f53a11ebdfd7607a92dcbf946041b6a29127b8acfb949e3341b1a6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112311.npz": "ef61d1703d3f78904f3a1e1537c76104133b00641bd60c99870019cc39dae788",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112312.npz": "8a1838558d099f42e48ae0b111b8431d746ad8a421fc95c776db47dbebb5b83b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112313.npz": "e9580d59dff644be2f6f128baa411cb543f34426b4cb34791305294821079705",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112314.npz": "b4da71ba177ba5a5a1e79750196e8a9d563ecc1faefe8486d17b4aa85fe67928",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112315.npz": "568eae005671d69c00a0cb102047ac8da4de318ee023b2a5a73602c44ac5b8ef"
+  }
+}

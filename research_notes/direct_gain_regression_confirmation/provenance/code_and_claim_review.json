@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-003",
+  "reviewed_before_scoring": [
+    "audit_confirmation.py",
+    "evaluate_confirmation.py",
+    "verify_confirmation.py",
+    "confirmation_plan.json"
+  ],
+  "review_findings": "No source/cohort/mask/aggregation error identified. Independent evaluator and verifier use separate statistical implementations.",
+  "reporting_checks": [
+    "Use EXP013 only; existing cohort baseline extension",
+    "Regression higher4.30percent usesCCG denominator",
+    "CCG versusGlobal gain CI crosses0",
+    "Regression versusGlobal gain CI also crosses0",
+    "Shared-state comparisons do not establish adaptive BAC"
+  ],
+  "new_training": false
+}

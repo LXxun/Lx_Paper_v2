@@ -1,0 +1,46 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T07:07:26.083902+00:00",
+  "input_fingerprint": "1af451676c6a18e1da3b30895c6f0042e078431fc26a8a818e8d6c45903cc061",
+  "npz_sha256": "39bc96b3e770f072bf5942546d68c5f0585bc64273df52233d0691baebcf3fa9",
+  "n_sources": 557,
+  "n_states": 3899,
+  "n_primary_states": 3342,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "primary_range": "t < 16",
+  "supplementary_range": "t = 16 only",
+  "mask_seed": 2026112341,
+  "mask_rule": "8 permutation templates; SHA256(f'{mask_seed}|{actual_source_seed}') first 8 bytes big-endian mod 8; nested prefixes",
+  "mask_uses_labels_values_or_predictions": false,
+  "source_order": "source-major, seven budgets per source; source indexes trajectory rows",
+  "scoring_seconds": {
+    "CCG": 1.9847938910825178,
+    "Global_OOF": 1.2269383859820664,
+    "kNN": 0.46905469393823296,
+    "Plug_in_EIG": 2.292616510996595,
+    "Posterior_separation": 0.0018011300126090646,
+    "CCG_deploy": 1.9774760500295088,
+    "DGR_seed_2026112311": 0.0031316420063376427,
+    "DGR_seed_2026112312": 0.0029687719652429223,
+    "DGR_seed_2026112313": 0.0026750139659270644,
+    "DGR_seed_2026112314": 0.00294342206325382,
+    "DGR_seed_2026112315": 0.003156661055982113
+  },
+  "wall_seconds": 8.388619680074044,
+  "peak_allocated_bytes": 656218112,
+  "peak_reserved_bytes": 754974720,
+  "candidate_mse_excluded_methods": [
+    "Posterior_separation"
+  ],
+  "true_target": "realized deployment diagnostic log-score improvement, not conditional oracle",
+  "same_states_posteriors_candidates_targets_for_all_methods": true,
+  "labels_seen_by_policy": false
+}

@@ -1,0 +1,17 @@
+﻿stratum,n_states,n_sources,n_classes,state_weight_mass,represented_budgets,empty_bootstrap_draws,valid_bootstrap_draws,weighting
+all_budgets,1946,278,28,1.0,0;1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+selection_primary_budget_lt16,1668,278,28,0.8571428571428572,0;1;2;4;8;12,0,2000,condition original fixed state weights; no re-equalization inside strata
+nonempty_budget_gt0,1668,278,28,0.8571428571428572,1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_0,278,278,28,0.14285714285714285,0,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_1,278,278,28,0.14285714285714285,1,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_2,278,278,28,0.14285714285714288,2,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_4,278,278,28,0.14285714285714285,4,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_8,278,278,28,0.14285714285714285,8,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_12,278,278,28,0.14285714285714285,12,0,2000,condition original fixed state weights; no re-equalization inside strata
+budget_16,278,278,28,0.14285714285714285,16,0,2000,condition original fixed state weights; no re-equalization inside strata
+q_0_0.5,1546,278,28,0.8052326641612355,0;1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+q_0.5_0.8,57,43,14,0.028215817629082936,1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+q_0.8_0.95,32,28,10,0.016216210093761115,1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+q_0.95_1,311,89,12,0.15033530811592036,1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+low_confidence_lt0.5,1546,278,28,0.8052326641612355,0;1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata
+high_confidence_ge0.95,311,89,12,0.15033530811592036,1;2;4;8;12;16,0,2000,condition original fixed state weights; no re-equalization inside strata

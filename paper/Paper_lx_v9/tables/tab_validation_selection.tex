@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Original validation-set parameter selection (278 runs). Bold parameter values denote the frozen choice. These development results are separate from independent confirmation.}
+\label{tab:validation-selection}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Rule & Parameter & AUC$_{0:8}$ & BAC@8 (\%) & NLL@8 \\
+\midrule
+CCG & $h=\mathbf{0.5}$ & 0.312393 & 41.69 & 1.917803 \\
+CCG & $h=1$ & 0.304847 & 40.29 & 1.955969 \\
+CCG & $h=2$ & 0.312277 & 40.65 & 1.913290 \\
+kNN empirical gain & $k=10$ & 0.300500 & 38.87 & 2.058049 \\
+kNN empirical gain & $k=20$ & 0.299252 & 39.24 & 1.933382 \\
+kNN empirical gain & $k=\mathbf{40}$ & 0.312711 & 42.56 & 1.877351 \\
+\bottomrule
+\end{tabular}
+\end{table}

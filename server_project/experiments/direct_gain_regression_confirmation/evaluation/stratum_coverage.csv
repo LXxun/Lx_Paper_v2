@@ -1,0 +1,14 @@
+﻿scope,n_states,n_sources,n_classes,original_weight_mass,valid_bootstrap_draws,exploratory_confidence_stratum,weighting
+decision_budget_lt16,3360,560,28,0.8571428571428572,2000,False,original fixed state weights conditioned on scope
+budget_eq16,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+all_budgets,3920,560,28,1.0,2000,False,original fixed state weights conditioned on scope
+budget_0,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+budget_1,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+budget_2,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+budget_4,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+budget_8,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+budget_12,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+budget_16,560,560,28,0.14285714285714285,2000,False,original fixed state weights conditioned on scope
+decision_low_confidence_lt0.5,2748,560,28,0.7010204081632654,2000,True,original fixed state weights conditioned on scope
+decision_mid_confidence_0.5_to0.95,154,108,20,0.039285714285714285,2000,True,original fixed state weights conditioned on scope
+decision_high_confidence_ge0.95,458,160,15,0.11683673469387755,2000,True,original fixed state weights conditioned on scope

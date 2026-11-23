@@ -1,0 +1,21 @@
+{
+  "pid": 168533,
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_window_subset.py",
+    "--out",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1",
+    "--cache",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/http_cache",
+    "--runs",
+    "61:80",
+    "--workers",
+    "4",
+    "--run-chunk-size",
+    "5",
+    "--max-mb-per-fault",
+    "128"
+  ],
+  "log": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/logs/tep_extraction.log",
+  "started_utc": "2026-11-18T06:50:50.005162+00:00"
+}

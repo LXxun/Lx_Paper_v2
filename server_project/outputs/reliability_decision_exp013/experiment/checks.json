@@ -1,0 +1,93 @@
+{
+  "scm": {
+    "conditions": 6,
+    "unique_source_runs": 960,
+    "states_across_conditions": 3840,
+    "state_method_rows": 34560,
+    "candidate_rows": 34560,
+    "no_refitting": true
+  },
+  "scm_generation": {
+    "generator_directory": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp013/scm_sources",
+    "passed": true,
+    "generation_lock_sha256": "982d7829079631e7d4e452acc710e7d78591a66a019276c5d3ea966807b38b3f",
+    "source_manifest_unchanged": true,
+    "seed_checks_recomputed": {
+      "new_trajectory_seeds_unique": true,
+      "new_mask_seeds_unique": true,
+      "new_trajectory_seeds_disjoint_from_all_old_scm": true,
+      "new_mask_seeds_disjoint_from_old_trajectory_seeds": true,
+      "new_trajectory_and_mask_seeds_disjoint": true
+    },
+    "oracle_orders": [
+      {
+        "graph_seed": 2026111801,
+        "quality": "clean",
+        "old_amplitude_nodes": 128,
+        "old_noise_nodes": 128,
+        "selected_amplitude_nodes": 128,
+        "selected_noise_nodes": 128
+      },
+      {
+        "graph_seed": 2026111801,
+        "quality": "perturbed",
+        "old_amplitude_nodes": 128,
+        "old_noise_nodes": 128,
+        "selected_amplitude_nodes": 128,
+        "selected_noise_nodes": 128
+      },
+      {
+        "graph_seed": 2026111802,
+        "quality": "clean",
+        "old_amplitude_nodes": 128,
+        "old_noise_nodes": 128,
+        "selected_amplitude_nodes": 128,
+        "selected_noise_nodes": 128
+      },
+      {
+        "graph_seed": 2026111802,
+        "quality": "perturbed",
+        "old_amplitude_nodes": 128,
+        "old_noise_nodes": 128,
+        "selected_amplitude_nodes": 128,
+        "selected_noise_nodes": 128
+      },
+      {
+        "graph_seed": 2026111803,
+        "quality": "clean",
+        "old_amplitude_nodes": 128,
+        "old_noise_nodes": 128,
+        "selected_amplitude_nodes": 128,
+        "selected_noise_nodes": 128
+      },
+      {
+        "graph_seed": 2026111803,
+        "quality": "perturbed",
+        "old_amplitude_nodes": 128,
+        "old_noise_nodes": 128,
+        "selected_amplitude_nodes": 128,
+        "selected_noise_nodes": 128
+      }
+    ],
+    "old_unique_trajectory_seeds": 6480,
+    "new_unique_sources": 960,
+    "new_mask_seeds": 1920,
+    "models_fitted": 0,
+    "method_scores_computed_before_driver": false
+  },
+  "tep": {
+    "requested": 560,
+    "runs": 560,
+    "excluded": 0,
+    "methods": 8,
+    "budget_metric_rows": 144,
+    "same_full41_endpoint": true,
+    "old_seed_disjoint": true,
+    "no_replacements": true
+  },
+  "sources_unchanged": true,
+  "original_training_banks_and_models_loaded_without_refit": true,
+  "no_development_result_selection": true,
+  "generation_lock_sha256": "982d7829079631e7d4e452acc710e7d78591a66a019276c5d3ea966807b38b3f",
+  "prior_fit_lock_sha256": "3802524bc9abbf07efbf6adeb6c1352c3dbe304297b4c1296ba50b9f60c361a6"
+}

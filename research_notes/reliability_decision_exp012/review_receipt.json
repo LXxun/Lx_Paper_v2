@@ -1,0 +1,46 @@
+{
+  "reviewer": "reliability_design_review",
+  "reviewed_at_utc": "2026-11-18T08:38:34.504165+00:00",
+  "scope": "EXP-012 冻结报告四图视觉 QA、独立复算摘要与中文结论/README/研究索引的主要数值及贡献表述核对；未修改冻结结果或绘图程序。",
+  "status": "passed",
+  "visual_qa": {
+    "figures_checked": 4,
+    "titles_axis_labels_legends_colorbars_and_ci_endpoints_complete": true,
+    "clipping_or_overlap_requiring_revision": false,
+    "notes": [
+      "两张热图均完整保留九方法、六条件、原始 nats 数值及 log10 色条。",
+      "TEP 预算图完整显示八方法图例；曲线重叠与实际 BAC/NLL 结果相符。",
+      "停止图的八方法标签、均值成本和同成本 BAC 差值置信区间完整，零差值参考线清晰。"
+    ]
+  },
+  "verified_claims": [
+    "joint_gate 候选总 RMSE 相对 q 与同池 nll_gate 均为六条件点估计降低；三个 perturbed 条件两项比较的配对 95% CI 均完全小于零。",
+    "三个 perturbed 条件相对 q 的 RMSE 降幅为 44.15%、52.93%、29.42%；相对 joint_global 为 41.27%、48.90%、26.51%。",
+    "joint_gate 的选择 regret 相对 nll_gate 为 5/6 点估计改善，其中 3 个 CI 完全小于零；相对 q 仅 1/6 改善，G1 perturbed 降幅 69.48%。",
+    "SCM 中 q 与 joint_gate 六条件的允许停止状态继续率均为 100%，报告正确未把 stop-aware regret 变化当作已学会停止。",
+    "TEP joint_gate 与 q 的预设 BAC AUC、BAC@8、BAC@16 完全相同；相对 nll_gate 的 BAC@8 为 +2.308802 百分点、CI [0.266994,4.444625]，AUC 为 +0.00770653、CI [0.001090,0.014230]。",
+    "TEP joint_gate 停止成本 13.2194244604，q 为 12.9568345324；joint_gate 同排序精确等平均成本 BAC 差为 -0.395594 百分点、CI [-1.629942,0.476190]，NLL 差为 -0.00836357、CI [-0.0371259,0.0194119]。",
+    "主要文字明确开发复用与未来独立确认分开，未把 tiny-alpha 恢复 q 解释成超过 CCG；未将 true_weight_probe 称为上界。"
+  ],
+  "resolved_findings": [
+    {
+      "location": "实验结论与论文用途.md: G2 perturbed RMSE 降幅",
+      "before": "52.92%",
+      "after": "52.93%",
+      "exact_value_percent": 52.92525402818824,
+      "resolution": "root 已修正；审阅者重新读取结论、README 与 SCI研究索引，均确认使用 52.93%。"
+    }
+  ],
+  "outstanding_required_changes": [],
+  "artifact_sha256": {
+    "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/report/scm_centered_and_level_error.png": "2be7557553b9e5c0e653a054ff71ab61c6e169ae9b8cc3a1f51c036c298f8900",
+    "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/report/scm_decision_regret.png": "045b3651eb129cf9e8a939fbb20205cf6899b3d421d7481d1bc06188cd0af4f4",
+    "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/report/tep_validation_budget_curves.png": "ba2d67dcd3b9f43633098e601389770ea1c7865e5e51cf2bf9be83e725e5301f",
+    "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/report/tep_validation_stopping_diagnostic.png": "20a4d9a637d705fff8e96d560359376407d7dcf3bf0c7f6f2912a4e88e8217a2",
+    "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/report/report_zh.md": "f8dd5bc740ea0ca1640dbf2eaab2d8eda771133de27c060b4bfa8736880b4878",
+    "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/report/recomputed_summary.json": "fae9b3ee614325920af69f3f6fe2404333e23bca8d812a0e5f1a4f1d507a55b2",
+    "research_notes/reliability_decision_exp012/实验结论与论文用途.md": "0c776dcf9bf893ef7324e43616c303892f978da431848c4791c370aff8fd2059",
+    "research_notes/reliability_decision_exp012/README.md": "07d907cc8f43827b5bb7acca3e8844d8ed0ffb6673b95e752eaa804767c465f5",
+    "research_notes/SCI研究索引.md": "22a61ce7dbbd46cc70aca12f64b6a6b34b2ebaa19379cc6a09c1df24490c6668"
+  }
+}

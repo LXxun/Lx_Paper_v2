@@ -1,0 +1,84 @@
+{
+  "global_n_samples_per_class": 8192,
+  "seed": 2026111904,
+  "independent_check_seed": 2026111905,
+  "tolerance_nats": 0.01,
+  "status": "passed",
+  "selection_basis": "training-only numerical integration differences; no label/performance tuning",
+  "per_bank_passing_q": {
+    "full_train_cooler": 8192,
+    "full_train_valve": 8192,
+    "full_train_pump": 8192,
+    "full_train_accumulator": 8192,
+    "pilot_excluding_fold0_cooler": 8192,
+    "pilot_excluding_fold0_valve": 8192,
+    "pilot_excluding_fold0_pump": 8192,
+    "pilot_excluding_fold0_accumulator": 8192
+  },
+  "global_checks": [
+    {
+      "bank": "full_train_cooler",
+      "prefix_max_abs_nats": 0.0008057494242939001,
+      "independent_seed_max_abs_nats": 0.0007618772335398205,
+      "minimum_score_nats": 3.949325103606356e-56,
+      "passed": true,
+      "seconds": 1.4000754309818149
+    },
+    {
+      "bank": "full_train_valve",
+      "prefix_max_abs_nats": 0.0002105192971475489,
+      "independent_seed_max_abs_nats": 0.0005624035681684458,
+      "minimum_score_nats": 0.0,
+      "passed": true,
+      "seconds": 2.1982978050073143
+    },
+    {
+      "bank": "full_train_pump",
+      "prefix_max_abs_nats": 0.0007010911703188016,
+      "independent_seed_max_abs_nats": 0.00043131770433946226,
+      "minimum_score_nats": 0.0,
+      "passed": true,
+      "seconds": 1.405545830988558
+    },
+    {
+      "bank": "full_train_accumulator",
+      "prefix_max_abs_nats": 0.0009177803748506574,
+      "independent_seed_max_abs_nats": 0.0006802798052126247,
+      "minimum_score_nats": 1.0788774632809463e-146,
+      "passed": true,
+      "seconds": 2.2311552000173833
+    },
+    {
+      "bank": "pilot_excluding_fold0_cooler",
+      "prefix_max_abs_nats": 0.0008049695757565978,
+      "independent_seed_max_abs_nats": 0.0007340614965081205,
+      "minimum_score_nats": 0.0,
+      "passed": true,
+      "seconds": 1.453589250013465
+    },
+    {
+      "bank": "pilot_excluding_fold0_valve",
+      "prefix_max_abs_nats": 0.0003897089268546372,
+      "independent_seed_max_abs_nats": 0.0007518880543671003,
+      "minimum_score_nats": 0.0,
+      "passed": true,
+      "seconds": 2.19348556100158
+    },
+    {
+      "bank": "pilot_excluding_fold0_pump",
+      "prefix_max_abs_nats": 0.000432535014500135,
+      "independent_seed_max_abs_nats": 0.0006330707778527955,
+      "minimum_score_nats": 0.0,
+      "passed": true,
+      "seconds": 1.3941365520004183
+    },
+    {
+      "bank": "pilot_excluding_fold0_accumulator",
+      "prefix_max_abs_nats": 0.0005389405981830464,
+      "independent_seed_max_abs_nats": 0.0006064300574221138,
+      "minimum_score_nats": 0.0,
+      "passed": true,
+      "seconds": 2.254563436988974
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": "stopping_matched_cost_v1",
+  "source": "old validation tau0 costs only",
+  "mixture": {
+    "low_budget": 12,
+    "high_budget": 13,
+    "high_probability": 0.9496402877697836,
+    "expected_cost": 12.949640287769784
+  },
+  "validation_sources": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/ccg.npz",
+      "bytes": 1094442,
+      "sha256": "d599eebf90e037d785bb41ce6e84283363b5ab6487ffa786a435594dc3091682"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/posterior_mean_separation.npz",
+      "bytes": 1086451,
+      "sha256": "c1a7f338a0bc984997298bf686dd3cc7718ca16acf07fa5a8977f63240608ebd"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/knn_empirical_gain.npz",
+      "bytes": 1094501,
+      "sha256": "fdba37e3e7d806e2e063ed2d918fdca47984edf673b21f0c97f9cc1abe430fc4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/stopping_probe.json",
+      "bytes": 16076,
+      "sha256": "aaa2779724ccf6f4b7511314f28359c7e2a3e862b0653fbe387993015004606a"
+    }
+  ],
+  "threshold": 0.0,
+  "minimum_budget": 1,
+  "maximum_budget": 16
+}

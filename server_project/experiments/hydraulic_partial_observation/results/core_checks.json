@@ -1,0 +1,2393 @@
+{
+  "experiment": "HYD-003",
+  "scope": "training-only exploratory integration arithmetic and numerical audit",
+  "status": "PASS",
+  "started_utc": "2026-11-19T05:34:36.118515+00:00",
+  "argv": [
+    "scripts/check_lda_core.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--diagnostic-root",
+    "../hydraulic_diagnostic_adaptation"
+  ],
+  "validation_test_arrays_loaded": false,
+  "source_hashes": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/check_lda_core.py": "6e5c3e2022aa4fcb1c0b95a756220e17ce1c1d4924a08a0f0bfe04e577554feb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/lda_acquisition.py": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/grouped_acquisition.py": "95ebea2d3ed72173416ad38815cc979f4e0e208c7e18e7165eb10cecb288029c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/data/train_temporal.npz": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e"
+  },
+  "pluginprecisionselected_n": 8192,
+  "plugin_precision": {
+    "selected_n": 8192,
+    "max_abs_difference_nats": 0.00262213065071204,
+    "tolerance_nats": 0.01
+  },
+  "plugin_precision_max_abs_difference_nats": 0.00262213065071204,
+  "real_full_endpoint_checks": {
+    "cooler": {
+      "n": 24,
+      "max_abs_logp_difference_sklearn": 7.79891706770286e-11,
+      "full_training_bank_max_abs_logp_difference_sklearn": 9.43600753089413e-12,
+      "numerical_ridge": 0.0,
+      "minimum_covariance_eigenvalue": 0.0017961994853839057,
+      "max_fold_numerical_ridge": 0.0
+    },
+    "valve": {
+      "n": 24,
+      "max_abs_logp_difference_sklearn": 8.822098607197404e-11,
+      "full_training_bank_max_abs_logp_difference_sklearn": 2.5920599000528455e-11,
+      "numerical_ridge": 0.0,
+      "minimum_covariance_eigenvalue": 0.001351811141496713,
+      "max_fold_numerical_ridge": 0.0
+    },
+    "pump": {
+      "n": 24,
+      "max_abs_logp_difference_sklearn": 1.043076736095827e-11,
+      "full_training_bank_max_abs_logp_difference_sklearn": 1.1198153515579179e-11,
+      "numerical_ridge": 0.0,
+      "minimum_covariance_eigenvalue": 0.011609056978035671,
+      "max_fold_numerical_ridge": 0.0
+    },
+    "accumulator": {
+      "n": 24,
+      "max_abs_logp_difference_sklearn": 4.39825953435502e-12,
+      "full_training_bank_max_abs_logp_difference_sklearn": 8.895995051716454e-12,
+      "numerical_ridge": 0.0,
+      "minimum_covariance_eigenvalue": 0.010406560012630387,
+      "max_fold_numerical_ridge": 0.0
+    }
+  },
+  "checks": [
+    {
+      "name": "synthetic: full scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: full scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: full means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: full covariance",
+      "passed": true,
+      "max_abs_difference": 1.734723475976807e-18,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold0 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold0 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold0 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold0 covariance",
+      "passed": true,
+      "max_abs_difference": 6.938893903907228e-18,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold1 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold1 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold1 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold1 covariance",
+      "passed": true,
+      "max_abs_difference": 6.938893903907228e-18,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold2 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold2 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold2 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "synthetic: fold2 covariance",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "marginal posterior versus direct joint Gaussian",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel0 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel0 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel0 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel0 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel0 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel0 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel0 fold0",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel0 fold0",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel0 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel0 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel0 fold1",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel0 fold1",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel0 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel0 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel0 fold2",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel0 fold2",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 4.440892098500626e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 1.6653345369377348e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 1.5543122344752192e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row0 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row0 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row0 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row0 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 1.9984014443252818e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 2.6645352591003757e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel2 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.5543122344752192e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 2.7755575615628914e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel2 fold0",
+      "passed": true,
+      "max_abs_difference": 9.992007221626409e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel2 fold1",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row1 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row1 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row1 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 2.6645352591003757e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row1 channel2 fold2",
+      "passed": true,
+      "max_abs_difference": 1.3322676295501878e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row2 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row2 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row2 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row2 channel1 foldNone",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row2 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row2 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row2 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row2 channel1 fold0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row2 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row2 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row2 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row2 channel1 fold1",
+      "passed": true,
+      "max_abs_difference": 4.440892098500626e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional mean row2 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional covariance row2 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional likelihood row2 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "stable class contrasts row2 channel1 fold2",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "conditional update equals recomputed marginal posterior",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "actual selected gain identity row0",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "actual selected gain identity row1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "actual selected gain identity row2",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "unread raw values never enter posterior",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "unmasked finite unread values rejected",
+      "passed": true
+    },
+    {
+      "name": "ccg: read channels excluded",
+      "passed": true
+    },
+    {
+      "name": "ccg: legal candidates finite",
+      "passed": true
+    },
+    {
+      "name": "ccg: unread invariance",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent ccg row0 channel0",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent ccg row0 channel1",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent ccg row0 channel2",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent ccg row1 channel1",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent ccg row1 channel2",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent ccg row2 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "oof_global: read channels excluded",
+      "passed": true
+    },
+    {
+      "name": "oof_global: legal candidates finite",
+      "passed": true
+    },
+    {
+      "name": "oof_global: unread invariance",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent oof_global row0 channel0",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent oof_global row0 channel1",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent oof_global row0 channel2",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent oof_global row1 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent oof_global row1 channel2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent oof_global row2 channel1",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "knn_empirical_gain: read channels excluded",
+      "passed": true
+    },
+    {
+      "name": "knn_empirical_gain: legal candidates finite",
+      "passed": true
+    },
+    {
+      "name": "knn_empirical_gain: unread invariance",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent knn_empirical_gain row0 channel0",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent knn_empirical_gain row0 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent knn_empirical_gain row0 channel2",
+      "passed": true,
+      "max_abs_difference": 8.326672684688674e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent knn_empirical_gain row1 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent knn_empirical_gain row1 channel2",
+      "passed": true,
+      "max_abs_difference": 8.326672684688674e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent knn_empirical_gain row2 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "plugin_eig: read channels excluded",
+      "passed": true
+    },
+    {
+      "name": "plugin_eig: legal candidates finite",
+      "passed": true
+    },
+    {
+      "name": "plugin_eig: unread invariance",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "posterior_mean_separation: read channels excluded",
+      "passed": true
+    },
+    {
+      "name": "posterior_mean_separation: legal candidates finite",
+      "passed": true
+    },
+    {
+      "name": "posterior_mean_separation: unread invariance",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent posterior_mean_separation row0 channel0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent posterior_mean_separation row0 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent posterior_mean_separation row0 channel2",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent posterior_mean_separation row1 channel1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent posterior_mean_separation row1 channel2",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "independent posterior_mean_separation row2 channel1",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "diagonal reduction posterior",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "diagonal reduction ccg",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "diagonal reduction oof_global",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "diagonal reduction knn_empirical_gain",
+      "passed": true,
+      "max_abs_difference": 1.942890293094024e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "diagonal reduction posterior_mean_separation",
+      "passed": true,
+      "max_abs_difference": 1.3877787807814457e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "2D analytical conditional mean",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "2D analytical conditional covariance",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "joint conditional Sobol EIG versus 96-node Gauss-Hermite",
+      "passed": true,
+      "max_abs_difference": 9.326460272518489e-06,
+      "atol": 0.001,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: bank raw uses train fold0 complement",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: bank labels match",
+      "passed": true
+    },
+    {
+      "name": "cooler: pilot fit/group separation",
+      "passed": true
+    },
+    {
+      "name": "cooler: full scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold1 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold1 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold1 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold1 covariance",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold2 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold2 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold2 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold2 covariance",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold3 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold3 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold3 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold3 covariance",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold4 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold4 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold4 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: fold4 covariance",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 7.79891706770286e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full endpoint saved HYD002 fold0",
+      "passed": true,
+      "max_abs_difference": 7.79891706770286e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full training bank raw alignment",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: full training bank label alignment",
+      "passed": true
+    },
+    {
+      "name": "cooler: full-training endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 9.43600753089413e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query0 t0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query0 t2",
+      "passed": true,
+      "max_abs_difference": 3.907985046680551e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query0 t2",
+      "passed": true,
+      "max_abs_difference": 3.979039320256561e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query0 t8",
+      "passed": true,
+      "max_abs_difference": 6.821210263296962e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query0 t8",
+      "passed": true,
+      "max_abs_difference": 2.6147972675971687e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query0 t13",
+      "passed": true,
+      "max_abs_difference": 8.526512829121202e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query0 t13",
+      "passed": true,
+      "max_abs_difference": 1.5916157281026244e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query1 t0",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query1 t2",
+      "passed": true,
+      "max_abs_difference": 3.552713678800501e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query1 t2",
+      "passed": true,
+      "max_abs_difference": 3.979039320256561e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query1 t8",
+      "passed": true,
+      "max_abs_difference": 6.821210263296962e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query1 t8",
+      "passed": true,
+      "max_abs_difference": 2.7284841053187847e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real posterior query1 t13",
+      "passed": true,
+      "max_abs_difference": 4.320099833421409e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler real chain query1 t13",
+      "passed": true,
+      "max_abs_difference": 1.3642420526593924e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: bank raw uses train fold0 complement",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: bank labels match",
+      "passed": true
+    },
+    {
+      "name": "valve: pilot fit/group separation",
+      "passed": true
+    },
+    {
+      "name": "valve: full scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold1 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold1 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold1 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold1 covariance",
+      "passed": true,
+      "max_abs_difference": 1.1102230246251565e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold2 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold2 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold2 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold2 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold3 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold3 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold3 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold3 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold4 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold4 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold4 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: fold4 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 8.822098607197404e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full endpoint saved HYD002 fold0",
+      "passed": true,
+      "max_abs_difference": 8.822098607197404e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full training bank raw alignment",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: full training bank label alignment",
+      "passed": true
+    },
+    {
+      "name": "valve: full-training endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 2.5920599000528455e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query0 t0",
+      "passed": true,
+      "max_abs_difference": 8.881784197001252e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query0 t2",
+      "passed": true,
+      "max_abs_difference": 7.105427357601002e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query0 t2",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query0 t8",
+      "passed": true,
+      "max_abs_difference": 2.091837814077735e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query0 t8",
+      "passed": true,
+      "max_abs_difference": 5.229594535194337e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query0 t13",
+      "passed": true,
+      "max_abs_difference": 2.0236257114447653e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query0 t13",
+      "passed": true,
+      "max_abs_difference": 9.094947017729282e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query1 t0",
+      "passed": true,
+      "max_abs_difference": 1.0658141036401503e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query1 t2",
+      "passed": true,
+      "max_abs_difference": 4.263256414560601e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query1 t2",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query1 t8",
+      "passed": true,
+      "max_abs_difference": 2.1827872842550278e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query1 t8",
+      "passed": true,
+      "max_abs_difference": 4.774847184307873e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real posterior query1 t13",
+      "passed": true,
+      "max_abs_difference": 2.1373125491663814e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve real chain query1 t13",
+      "passed": true,
+      "max_abs_difference": 1.3642420526593924e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: bank raw uses train fold0 complement",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: bank labels match",
+      "passed": true
+    },
+    {
+      "name": "pump: pilot fit/group separation",
+      "passed": true
+    },
+    {
+      "name": "pump: full scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold1 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold1 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold1 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold1 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold2 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold2 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold2 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold2 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold3 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold3 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold3 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold3 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold4 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold4 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold4 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: fold4 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 1.043076736095827e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full endpoint saved HYD002 fold0",
+      "passed": true,
+      "max_abs_difference": 1.0402345651527867e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full training bank raw alignment",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: full training bank label alignment",
+      "passed": true
+    },
+    {
+      "name": "pump: full-training endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 1.1198153515579179e-11,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query0 t0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query0 t2",
+      "passed": true,
+      "max_abs_difference": 3.730349362740526e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query0 t2",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query0 t8",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query0 t8",
+      "passed": true,
+      "max_abs_difference": 1.7479351299698465e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query0 t13",
+      "passed": true,
+      "max_abs_difference": 5.5138116294983774e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query0 t13",
+      "passed": true,
+      "max_abs_difference": 5.3290705182007514e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query1 t0",
+      "passed": true,
+      "max_abs_difference": 7.105427357601002e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query1 t2",
+      "passed": true,
+      "max_abs_difference": 5.595524044110789e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query1 t2",
+      "passed": true,
+      "max_abs_difference": 2.4868995751603507e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query1 t8",
+      "passed": true,
+      "max_abs_difference": 1.0302869668521453e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query1 t8",
+      "passed": true,
+      "max_abs_difference": 2.7000623958883807e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real posterior query1 t13",
+      "passed": true,
+      "max_abs_difference": 4.973799150320701e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump real chain query1 t13",
+      "passed": true,
+      "max_abs_difference": 3.481659405224491e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: bank raw uses train fold0 complement",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: bank labels match",
+      "passed": true
+    },
+    {
+      "name": "accumulator: pilot fit/group separation",
+      "passed": true
+    },
+    {
+      "name": "accumulator: full scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold1 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold1 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold1 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold1 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold2 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold2 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold2 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold2 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold3 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold3 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold3 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold3 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold4 scaler mean",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold4 scaler scale",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold4 means",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: fold4 covariance",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-16,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 4.39825953435502e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full endpoint saved HYD002 fold0",
+      "passed": true,
+      "max_abs_difference": 4.369837824924616e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full training bank raw alignment",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: full training bank label alignment",
+      "passed": true
+    },
+    {
+      "name": "accumulator: full-training endpoint sklearn LDA",
+      "passed": true,
+      "max_abs_difference": 8.895995051716454e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query0 t0",
+      "passed": true,
+      "max_abs_difference": 2.220446049250313e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query0 t2",
+      "passed": true,
+      "max_abs_difference": 7.993605777301127e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query0 t2",
+      "passed": true,
+      "max_abs_difference": 2.398081733190338e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query0 t8",
+      "passed": true,
+      "max_abs_difference": 1.723066134218243e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query0 t8",
+      "passed": true,
+      "max_abs_difference": 6.394884621840902e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query0 t13",
+      "passed": true,
+      "max_abs_difference": 2.824407374646398e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query0 t13",
+      "passed": true,
+      "max_abs_difference": 1.176836406102666e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query1 t0",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query1 t2",
+      "passed": true,
+      "max_abs_difference": 7.105427357601002e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query1 t2",
+      "passed": true,
+      "max_abs_difference": 2.1316282072803006e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query1 t8",
+      "passed": true,
+      "max_abs_difference": 9.947598300641403e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query1 t8",
+      "passed": true,
+      "max_abs_difference": 9.876544027065393e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real posterior query1 t13",
+      "passed": true,
+      "max_abs_difference": 1.5276668818842154e-12,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator real chain query1 t13",
+      "passed": true,
+      "max_abs_difference": 1.3145040611561853e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    }
+  ],
+  "n_checks": 342,
+  "elapsed_seconds": 3.8571504449937493,
+  "finished_utc": "2026-11-19T05:34:39.975665+00:00"
+}

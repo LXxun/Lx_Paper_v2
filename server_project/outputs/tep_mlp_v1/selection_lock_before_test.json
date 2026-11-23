@@ -1,0 +1,68 @@
+{
+  "locked_at_utc": "2026-11-18T05:54:59.646092+00:00",
+  "protocol_sha256": "ddc19bf367ae8903c503e36fcdafc858e594b50e3c0adfb0e61667a4a3eee2bf",
+  "all_three_checkpoints_selected_before_any_test_prediction": true,
+  "selection_metric": "validation NLL only",
+  "selected_models": [
+    {
+      "seed": 11,
+      "selected_epoch": 44,
+      "best_validation_nll": 2.0422121369047086,
+      "epochs_run": 59,
+      "stopped_by_patience": true,
+      "training_and_validation_wall_seconds": 0.7740898560150526,
+      "parameter_count": 15452,
+      "cuda_peak_allocated_bytes": 68654592,
+      "cuda_peak_reserved_bytes": 69206016,
+      "cuda_memory_before_training": {
+        "free_bytes": 24721883136,
+        "total_bytes": 25243287552
+      },
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/best_validation_checkpoint.pt",
+      "checkpoint_sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+      "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/selected_validation_logits.npz",
+      "validation_logits_sha256": "3d9583742554d0812360aa25abe1774a8ec2d32fc35f9874cab6e061840bd056",
+      "test_evaluation_passes": 0
+    },
+    {
+      "seed": 23,
+      "selected_epoch": 61,
+      "best_validation_nll": 2.034891891343987,
+      "epochs_run": 76,
+      "stopped_by_patience": true,
+      "training_and_validation_wall_seconds": 0.8757798239821568,
+      "parameter_count": 15452,
+      "cuda_peak_allocated_bytes": 68654592,
+      "cuda_peak_reserved_bytes": 69206016,
+      "cuda_memory_before_training": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/best_validation_checkpoint.pt",
+      "checkpoint_sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+      "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/selected_validation_logits.npz",
+      "validation_logits_sha256": "dbc9e9fda471d78c319ff1c98df9c5cda9f91149df533585879a741d0f15a6b4",
+      "test_evaluation_passes": 0
+    },
+    {
+      "seed": 47,
+      "selected_epoch": 75,
+      "best_validation_nll": 2.0347240965056668,
+      "epochs_run": 90,
+      "stopped_by_patience": true,
+      "training_and_validation_wall_seconds": 1.00755232598749,
+      "parameter_count": 15452,
+      "cuda_peak_allocated_bytes": 68654592,
+      "cuda_peak_reserved_bytes": 69206016,
+      "cuda_memory_before_training": {
+        "free_bytes": 24518459392,
+        "total_bytes": 25243287552
+      },
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/best_validation_checkpoint.pt",
+      "checkpoint_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+      "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/selected_validation_logits.npz",
+      "validation_logits_sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+      "test_evaluation_passes": 0
+    }
+  ]
+}

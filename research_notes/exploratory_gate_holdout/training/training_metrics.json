@@ -1,0 +1,176 @@
+{
+  "A_ccg": {
+    "data_mse": 0.33930327203172,
+    "normalized_data_mse": 0.8454999265512694,
+    "regularization_penalty": 0.0,
+    "total_objective": 0.8454999265512694,
+    "convergence": "fixed",
+    "alpha_distribution": {
+      "min": 0.0,
+      "max": 0.0,
+      "weighted_mean": 0.0,
+      "unweighted_mean": 0.0,
+      "weighted_quantiles": {
+        "0.01": 0.0,
+        "0.05": 0.0,
+        "0.1": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0,
+        "0.99": 0.0
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "direct_mse": 0.33930327203172006,
+    "direct_quadratic_absolute_error": 5.551115123125783e-17
+  },
+  "B_global": {
+    "data_mse": 0.3393032494853804,
+    "normalized_data_mse": 0.8454998703687033,
+    "regularization_penalty": 0.0,
+    "total_objective": 0.8454998703687033,
+    "convergence": "closed_form",
+    "alpha_distribution": {
+      "min": 9.234705952611618e-06,
+      "max": 9.234705952611618e-06,
+      "weighted_mean": 9.234705952611647e-06,
+      "unweighted_mean": 9.234705952611618e-06,
+      "weighted_quantiles": {
+        "0.01": 9.234705952611618e-06,
+        "0.05": 9.234705952611618e-06,
+        "0.1": 9.234705952611618e-06,
+        "0.25": 9.234705952611618e-06,
+        "0.5": 9.234705952611618e-06,
+        "0.75": 9.234705952611618e-06,
+        "0.9": 9.234705952611618e-06,
+        "0.95": 9.234705952611618e-06,
+        "0.99": 9.234705952611618e-06
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "direct_mse": 0.3393032494853804,
+    "direct_quadratic_absolute_error": 0.0
+  },
+  "C_confidence": {
+    "data_mse": 0.3391374798594998,
+    "normalized_data_mse": 0.8450867938732508,
+    "regularization_penalty": 0.0,
+    "total_objective": 0.8450867938732508,
+    "convergence": "closed_form",
+    "alpha_distribution": {
+      "min": 0.0,
+      "max": 0.14061067757115953,
+      "weighted_mean": 0.11294594459640363,
+      "unweighted_mean": 0.11425692025464528,
+      "weighted_quantiles": {
+        "0.01": 0.0,
+        "0.05": 6.8110365732796175e-06,
+        "0.1": 6.8110365732796175e-06,
+        "0.25": 0.14061067757115953,
+        "0.5": 0.14061067757115953,
+        "0.75": 0.14061067757115953,
+        "0.9": 0.14061067757115953,
+        "0.95": 0.14061067757115953,
+        "0.99": 0.14061067757115953
+      },
+      "weighted_fraction_below_1e-5": 0.19675442086484773,
+      "weighted_fraction_above_0.01": 0.8032455791351523,
+      "weighted_fraction_above_0.1": 0.8032455791351523
+    },
+    "direct_mse": 0.3391374798594998,
+    "direct_quadratic_absolute_error": 0.0
+  },
+  "D_saved_gate": {
+    "data_mse": 0.33930324946705626,
+    "normalized_data_mse": 0.845499870323042,
+    "regularization_penalty": 2.3053840129277645e-11,
+    "total_objective": 0.8454998703460959,
+    "convergence": "saved_converged",
+    "alpha_distribution": {
+      "min": 9.236636138317411e-06,
+      "max": 9.24283334470271e-06,
+      "weighted_mean": 9.241889066043049e-06,
+      "unweighted_mean": 9.241911303348332e-06,
+      "weighted_quantiles": {
+        "0.01": 9.23821500873815e-06,
+        "0.05": 9.23957550988134e-06,
+        "0.1": 9.240553843682353e-06,
+        "0.25": 9.242040933761411e-06,
+        "0.5": 9.242214199872677e-06,
+        "0.75": 9.242312086349374e-06,
+        "0.9": 9.242405914671984e-06,
+        "0.95": 9.242447895850016e-06,
+        "0.99": 9.2425187270328e-06
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "direct_mse": 0.33930324946705626,
+    "direct_quadratic_absolute_error": 0.0
+  },
+  "E_original_regularization": {
+    "data_mse": 0.339303249467149,
+    "normalized_data_mse": 0.8454998703232731,
+    "regularization_penalty": 2.2801231729064854e-11,
+    "total_objective": 0.8454998703460743,
+    "convergence": "converged",
+    "alpha_distribution": {
+      "min": 9.236479439507481e-06,
+      "max": 9.242724163889797e-06,
+      "weighted_mean": 9.241828263607673e-06,
+      "unweighted_mean": 9.241851046604659e-06,
+      "weighted_quantiles": {
+        "0.01": 9.238119497736776e-06,
+        "0.05": 9.239486926688222e-06,
+        "0.1": 9.240467779221928e-06,
+        "0.25": 9.241997497479056e-06,
+        "0.5": 9.242168858246442e-06,
+        "0.75": 9.242252084719873e-06,
+        "0.9": 9.242341246734794e-06,
+        "0.95": 9.24237993548624e-06,
+        "0.99": 9.242442085511191e-06
+      },
+      "weighted_fraction_below_1e-5": 1.0,
+      "weighted_fraction_above_0.01": 0.0,
+      "weighted_fraction_above_0.1": 0.0
+    },
+    "direct_mse": 0.339303249467149,
+    "direct_quadratic_absolute_error": 0.0
+  },
+  "E_zero_regularization": {
+    "data_mse": 0.338241381826667,
+    "normalized_data_mse": 0.842853833323221,
+    "regularization_penalty": 0.0,
+    "total_objective": 0.842853833323221,
+    "convergence": "converged",
+    "alpha_distribution": {
+      "min": 0.0,
+      "max": 1.0,
+      "weighted_mean": 0.005703427899746382,
+      "unweighted_mean": 0.005394760222963866,
+      "weighted_quantiles": {
+        "0.01": 0.0,
+        "0.05": 0.0,
+        "0.1": 1.43126869075929e-179,
+        "0.25": 8.338487810953428e-159,
+        "0.5": 2.650004663720586e-110,
+        "0.75": 5.34436414886754e-88,
+        "0.9": 2.3462559242399705e-66,
+        "0.95": 2.9565647066192994e-52,
+        "0.99": 3.484845964673206e-17
+      },
+      "weighted_fraction_below_1e-5": 0.9938803563521841,
+      "weighted_fraction_above_0.01": 0.005745889494991988,
+      "weighted_fraction_above_0.1": 0.005745889494991988
+    },
+    "direct_mse": 0.338241381826667,
+    "direct_quadratic_absolute_error": 0.0
+  }
+}

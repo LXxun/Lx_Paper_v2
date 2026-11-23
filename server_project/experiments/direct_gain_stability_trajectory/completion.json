@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "experiment": "DGR-004",
+  "utc": "2026-11-23T05:01:35.330746+00:00",
+  "training_runs": 20,
+  "selected_seed_models": 5,
+  "cohort_sources": {
+    "development": 278,
+    "evaluation": 560,
+    "fresh": 560
+  },
+  "trajectory_budgets": "0..16",
+  "source_cluster_bootstrap_replicates": 2000,
+  "server_root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory",
+  "original_experiments_preserved": true,
+  "Paper_lx_v8_preserved": true,
+  "numerical_verification": "all three cohort results and both primary bootstrap intervals PASS",
+  "report_sha256": "0296612fa078f0a3ed1f0cc7b98f7cd9d44b5f4ba7bf78b4d828289b9d543e46",
+  "artifact_manifest_sha256": "53961b8e99243defc687b415cd584a9a4934b20339e36d52d127566f498792d6",
+  "fresh_primary_bac_auc_difference_pp": 1.1183035714285765,
+  "fresh_primary_source_seed_95ci": [
+    -0.39955357142856956,
+    2.5493861607142594
+  ],
+  "no_more_training_or_search": true
+}

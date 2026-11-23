@@ -1,0 +1,347 @@
+{
+  "schema": "exploratory_gate_holdout_candidates_v1",
+  "status": "frozen before validation evaluation",
+  "training_only": true,
+  "feature_names": [
+    "budget_fraction",
+    "q_entropy_normalized",
+    "neighbor_entropy_normalized",
+    "q_neighbor_total_variation",
+    "max_q",
+    "max_neighbor",
+    "log1p_mean_squared_neighbor_distance"
+  ],
+  "feature_mean": [
+    0.14982578397212812,
+    0.733499786508836,
+    0.7868012240809354,
+    0.285358279811681,
+    0.26199903830101867,
+    0.19647737183380806,
+    0.10292609109031502
+  ],
+  "feature_scale": [
+    0.1370007195215138,
+    0.3475628067331697,
+    0.21141219758137186,
+    0.18739150486479372,
+    0.34662393868229563,
+    0.2113961679987378,
+    0.292162230826885
+  ],
+  "s2": 0.4013049101207052,
+  "candidates": {
+    "A_ccg": {
+      "kind": "constant",
+      "alpha": 0.0
+    },
+    "B_global": {
+      "kind": "constant",
+      "alpha": 9.234705952611618e-06,
+      "quadratic_coefficients": [
+        264.3807933762614,
+        -0.0024414788863479434,
+        0.3393032720317203
+      ]
+    },
+    "C_confidence": {
+      "kind": "piecewise",
+      "feature_name": "max_q",
+      "feature_index": 4,
+      "bin_edges": [
+        0.0,
+        0.5,
+        0.8,
+        0.95,
+        1.0
+      ],
+      "alphas": [
+        0.14061067757115953,
+        0.0,
+        0.0,
+        6.8110365732796175e-06
+      ],
+      "interval_rule": "left inclusive, right exclusive; final interval includes 1",
+      "segments": [
+        {
+          "segment": 0,
+          "left": 0.0,
+          "right": 0.5,
+          "count": 6581,
+          "training_weight_mass": 0.8032455791351523,
+          "A": 0.00838485001004051,
+          "B": -0.0011789994412443397,
+          "C": 0.3037640119386662,
+          "alpha": 0.14061067757115953,
+          "solution": "clipped_closed_form"
+        },
+        {
+          "segment": 1,
+          "left": 0.5,
+          "right": 0.8,
+          "count": 201,
+          "training_weight_mass": 0.024660777149474337,
+          "A": 0.03759959260538241,
+          "B": 0.00042206378807012503,
+          "C": 0.010607224783579346,
+          "alpha": 0.0,
+          "solution": "clipped_closed_form"
+        },
+        {
+          "segment": 2,
+          "left": 0.8,
+          "right": 0.95,
+          "count": 153,
+          "training_weight_mass": 0.019479844020052255,
+          "A": 0.013340823215415087,
+          "B": 0.00011575995322937564,
+          "C": 0.006664339133121879,
+          "alpha": 0.0,
+          "solution": "clipped_closed_form"
+        },
+        {
+          "segment": 3,
+          "left": 0.95,
+          "right": 1.0,
+          "count": 1164,
+          "training_weight_mass": 0.15261379969532116,
+          "A": 264.32146811043054,
+          "B": -0.0018003031864031046,
+          "C": 0.01826769617635241,
+          "alpha": 6.8110365732796175e-06,
+          "solution": "clipped_closed_form"
+        }
+      ]
+    },
+    "D_saved_gate": {
+      "kind": "sigmoid",
+      "intercept": -11.591755011727406,
+      "slopes": [
+        -1.1640290546582255e-05,
+        1.2116246153863166e-05,
+        2.050078989875591e-05,
+        3.004383729730551e-05,
+        -9.809045824513628e-06,
+        -1.8372382646143842e-05,
+        -5.071283733811429e-05
+      ],
+      "slope_l2": 0.01,
+      "source": "original_saved_EXP012_joint_gate"
+    },
+    "E_original_regularization": {
+      "kind": "sigmoid",
+      "intercept": -11.591761590939859,
+      "slopes": [
+        -1.0294431187688975e-05,
+        1.2484624639854073e-05,
+        1.9838618426662753e-05,
+        2.867046743821822e-05,
+        -1.12037471222577e-05,
+        -1.8946394009620996e-05,
+        -5.097400219901221e-05
+      ],
+      "slope_l2": 0.01,
+      "selected_fit_id": "lambda_0.01_init_0.1",
+      "selection_success": true,
+      "selection_criterion": "minimum training objective among successful finite fixed initializations"
+    },
+    "E_zero_regularization": {
+      "kind": "sigmoid",
+      "intercept": -303.76505167311336,
+      "slopes": [
+        69.03766165053307,
+        329.7273553186876,
+        -283.41567469203255,
+        4.043728722148871,
+        -37.08927005606233,
+        8.527609940510843,
+        31.571609686286717
+      ],
+      "slope_l2": 0.0,
+      "selected_fit_id": "lambda_0_init_0.01",
+      "selection_success": true,
+      "selection_criterion": "minimum training objective among successful finite fixed initializations"
+    }
+  },
+  "source_saved_model": {
+    "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\outputs\\reliability_decision_exp012\\experiment\\training\\tep\\model.json",
+    "sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52"
+  },
+  "training_metrics": {
+    "A_ccg": {
+      "data_mse": 0.33930327203172,
+      "normalized_data_mse": 0.8454999265512694,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.8454999265512694,
+      "convergence": "fixed",
+      "alpha_distribution": {
+        "min": 0.0,
+        "max": 0.0,
+        "weighted_mean": 0.0,
+        "unweighted_mean": 0.0,
+        "weighted_quantiles": {
+          "0.01": 0.0,
+          "0.05": 0.0,
+          "0.1": 0.0,
+          "0.25": 0.0,
+          "0.5": 0.0,
+          "0.75": 0.0,
+          "0.9": 0.0,
+          "0.95": 0.0,
+          "0.99": 0.0
+        },
+        "weighted_fraction_below_1e-5": 1.0,
+        "weighted_fraction_above_0.01": 0.0,
+        "weighted_fraction_above_0.1": 0.0
+      },
+      "direct_mse": 0.33930327203172006,
+      "direct_quadratic_absolute_error": 5.551115123125783e-17
+    },
+    "B_global": {
+      "data_mse": 0.3393032494853804,
+      "normalized_data_mse": 0.8454998703687033,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.8454998703687033,
+      "convergence": "closed_form",
+      "alpha_distribution": {
+        "min": 9.234705952611618e-06,
+        "max": 9.234705952611618e-06,
+        "weighted_mean": 9.234705952611647e-06,
+        "unweighted_mean": 9.234705952611618e-06,
+        "weighted_quantiles": {
+          "0.01": 9.234705952611618e-06,
+          "0.05": 9.234705952611618e-06,
+          "0.1": 9.234705952611618e-06,
+          "0.25": 9.234705952611618e-06,
+          "0.5": 9.234705952611618e-06,
+          "0.75": 9.234705952611618e-06,
+          "0.9": 9.234705952611618e-06,
+          "0.95": 9.234705952611618e-06,
+          "0.99": 9.234705952611618e-06
+        },
+        "weighted_fraction_below_1e-5": 1.0,
+        "weighted_fraction_above_0.01": 0.0,
+        "weighted_fraction_above_0.1": 0.0
+      },
+      "direct_mse": 0.3393032494853804,
+      "direct_quadratic_absolute_error": 0.0
+    },
+    "C_confidence": {
+      "data_mse": 0.3391374798594998,
+      "normalized_data_mse": 0.8450867938732508,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.8450867938732508,
+      "convergence": "closed_form",
+      "alpha_distribution": {
+        "min": 0.0,
+        "max": 0.14061067757115953,
+        "weighted_mean": 0.11294594459640363,
+        "unweighted_mean": 0.11425692025464528,
+        "weighted_quantiles": {
+          "0.01": 0.0,
+          "0.05": 6.8110365732796175e-06,
+          "0.1": 6.8110365732796175e-06,
+          "0.25": 0.14061067757115953,
+          "0.5": 0.14061067757115953,
+          "0.75": 0.14061067757115953,
+          "0.9": 0.14061067757115953,
+          "0.95": 0.14061067757115953,
+          "0.99": 0.14061067757115953
+        },
+        "weighted_fraction_below_1e-5": 0.19675442086484773,
+        "weighted_fraction_above_0.01": 0.8032455791351523,
+        "weighted_fraction_above_0.1": 0.8032455791351523
+      },
+      "direct_mse": 0.3391374798594998,
+      "direct_quadratic_absolute_error": 0.0
+    },
+    "D_saved_gate": {
+      "data_mse": 0.33930324946705626,
+      "normalized_data_mse": 0.845499870323042,
+      "regularization_penalty": 2.3053840129277645e-11,
+      "total_objective": 0.8454998703460959,
+      "convergence": "saved_converged",
+      "alpha_distribution": {
+        "min": 9.236636138317411e-06,
+        "max": 9.24283334470271e-06,
+        "weighted_mean": 9.241889066043049e-06,
+        "unweighted_mean": 9.241911303348332e-06,
+        "weighted_quantiles": {
+          "0.01": 9.23821500873815e-06,
+          "0.05": 9.23957550988134e-06,
+          "0.1": 9.240553843682353e-06,
+          "0.25": 9.242040933761411e-06,
+          "0.5": 9.242214199872677e-06,
+          "0.75": 9.242312086349374e-06,
+          "0.9": 9.242405914671984e-06,
+          "0.95": 9.242447895850016e-06,
+          "0.99": 9.2425187270328e-06
+        },
+        "weighted_fraction_below_1e-5": 1.0,
+        "weighted_fraction_above_0.01": 0.0,
+        "weighted_fraction_above_0.1": 0.0
+      },
+      "direct_mse": 0.33930324946705626,
+      "direct_quadratic_absolute_error": 0.0
+    },
+    "E_original_regularization": {
+      "data_mse": 0.339303249467149,
+      "normalized_data_mse": 0.8454998703232731,
+      "regularization_penalty": 2.2801231729064854e-11,
+      "total_objective": 0.8454998703460743,
+      "convergence": "converged",
+      "alpha_distribution": {
+        "min": 9.236479439507481e-06,
+        "max": 9.242724163889797e-06,
+        "weighted_mean": 9.241828263607673e-06,
+        "unweighted_mean": 9.241851046604659e-06,
+        "weighted_quantiles": {
+          "0.01": 9.238119497736776e-06,
+          "0.05": 9.239486926688222e-06,
+          "0.1": 9.240467779221928e-06,
+          "0.25": 9.241997497479056e-06,
+          "0.5": 9.242168858246442e-06,
+          "0.75": 9.242252084719873e-06,
+          "0.9": 9.242341246734794e-06,
+          "0.95": 9.24237993548624e-06,
+          "0.99": 9.242442085511191e-06
+        },
+        "weighted_fraction_below_1e-5": 1.0,
+        "weighted_fraction_above_0.01": 0.0,
+        "weighted_fraction_above_0.1": 0.0
+      },
+      "direct_mse": 0.339303249467149,
+      "direct_quadratic_absolute_error": 0.0
+    },
+    "E_zero_regularization": {
+      "data_mse": 0.338241381826667,
+      "normalized_data_mse": 0.842853833323221,
+      "regularization_penalty": 0.0,
+      "total_objective": 0.842853833323221,
+      "convergence": "converged",
+      "alpha_distribution": {
+        "min": 0.0,
+        "max": 1.0,
+        "weighted_mean": 0.005703427899746382,
+        "unweighted_mean": 0.005394760222963866,
+        "weighted_quantiles": {
+          "0.01": 0.0,
+          "0.05": 0.0,
+          "0.1": 1.43126869075929e-179,
+          "0.25": 8.338487810953428e-159,
+          "0.5": 2.650004663720586e-110,
+          "0.75": 5.34436414886754e-88,
+          "0.9": 2.3462559242399705e-66,
+          "0.95": 2.9565647066192994e-52,
+          "0.99": 3.484845964673206e-17
+        },
+        "weighted_fraction_below_1e-5": 0.9938803563521841,
+        "weighted_fraction_above_0.01": 0.005745889494991988,
+        "weighted_fraction_above_0.1": 0.005745889494991988
+      },
+      "direct_mse": 0.338241381826667,
+      "direct_quadratic_absolute_error": 0.0
+    }
+  },
+  "protocol_sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021"
+}

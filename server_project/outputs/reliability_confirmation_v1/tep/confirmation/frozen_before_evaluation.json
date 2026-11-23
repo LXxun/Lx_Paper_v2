@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-11-18T07:06:38.032363Z",
+  "inputs": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1/run_manifest.jsonl": "cf967fc4c0711b891dc279340c935fc891b08e0bbdf2273a4bcbeb7ebe13ad18",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1/extraction_summary.json": "d4d879c87e87bd6b4d57c7db886af90440914857ff930f0f505a916ef1ff0625",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1/protocol_frozen_before_extraction.json": "e6845844727f6333f5e72ff630ac9403cf73f1c82916a78346b793228a2ac716"
+  },
+  "prior_lock_sha256": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3",
+  "code_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_reliability_confirmation.py": "dd70b631e7acb9b3728c5f97ee421be176d5556f4f41c5ba7485557fb128e3a3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_baselines.py": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834"
+  },
+  "protocol_sha256": "2766b7dd665bdadeb84e4b30fed6c11b069d3aa3cfc7b5810c16a87d8719412e",
+  "h": 0.5,
+  "kappa": 8,
+  "knn_k": 40,
+  "no_refitting": true,
+  "methods": [
+    "ccg",
+    "posterior_mean_separation",
+    "mean_separation_fixed",
+    "posterior_fisher",
+    "plugin_eig",
+    "oof_global",
+    "oof_fixed",
+    "insample_contextual",
+    "knn_empirical_gain"
+  ]
+}

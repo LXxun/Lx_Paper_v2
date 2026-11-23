@@ -1,0 +1,55 @@
+{
+  "version": "decision_exp012_v1",
+  "started_utc": "2026-11-18T08:28:04.919496Z",
+  "primary": "joint_gate",
+  "methods": [
+    "q",
+    "neighbor",
+    "legacy_gate",
+    "nll_gate",
+    "rank_gate",
+    "level_gate",
+    "joint_gate",
+    "joint_global"
+  ],
+  "scm_methods": [
+    "q",
+    "neighbor",
+    "legacy_gate",
+    "nll_gate",
+    "rank_gate",
+    "level_gate",
+    "joint_gate",
+    "joint_global",
+    "true_weight_probe"
+  ],
+  "training_seed": 2026111809,
+  "bootstrap_seed": 2026111812,
+  "bootstrap_resamples": 2000,
+  "h": 0.5,
+  "kappa": 8,
+  "negative_tolerance": 0.002,
+  "scope": "SCM reused states plus TEP validation only; no selection and no new independent confirmation",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "device": "cuda:0",
+    "threads": 2,
+    "scipy": "1.16.3",
+    "threadpools_at_start": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_memory_free_before_bytes": 24721883136
+  }
+}

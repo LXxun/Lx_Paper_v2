@@ -1,0 +1,3140 @@
+{
+  "schema_version": "sci_evidence_register_v1",
+  "generated_by": "build_experiment_register.py",
+  "created_utc": "2026-11-18T06:07:22.572331+00:00",
+  "server_project_root": "/home/ubuntu/lx_project/industrial_fault_evidence",
+  "source_file_count": 169,
+  "original_manifests": [
+    {
+      "path": "bundle_hashes_sha256.json",
+      "sha256": "f9cec2af7efd067661cd9a0b860248daa5232e02d8d7118d58254980bb00c271",
+      "bytes": 9339
+    },
+    {
+      "path": "outputs/next_experiments_bundle_manifest.json",
+      "sha256": "3dc204f1ef24b71185147dc3af4dad7e93953ba8538a1b08df0fb49a288ffd28",
+      "bytes": 21136
+    }
+  ],
+  "files": [
+    {
+      "source_path": "configs/diagnostic_v2.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/configs/diagnostic_v2.json",
+      "sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "bytes": 895,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+          "expected_bytes": 895,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "after_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "configs/pilot_v1.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/configs/pilot_v1.json",
+      "sha256": "f6842cb0db5d7a80176e306ecd53c2905127a0435f06d5cdea98aa1314814491",
+      "bytes": 796,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "f6842cb0db5d7a80176e306ecd53c2905127a0435f06d5cdea98aa1314814491",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "f6842cb0db5d7a80176e306ecd53c2905127a0435f06d5cdea98aa1314814491",
+          "expected_bytes": 796,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f6842cb0db5d7a80176e306ecd53c2905127a0435f06d5cdea98aa1314814491",
+      "after_sha256": "f6842cb0db5d7a80176e306ecd53c2905127a0435f06d5cdea98aa1314814491",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/scm/pilot_v1/seed_11_metadata.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/scm/pilot_v1/seed_11_metadata.json",
+      "sha256": "ea09977fff6b56daeb4cde59ec404b48f3f98e825fac720b08e662cd903bea8a",
+      "bytes": 18134,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "ea09977fff6b56daeb4cde59ec404b48f3f98e825fac720b08e662cd903bea8a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "ea09977fff6b56daeb4cde59ec404b48f3f98e825fac720b08e662cd903bea8a",
+      "after_sha256": "ea09977fff6b56daeb4cde59ec404b48f3f98e825fac720b08e662cd903bea8a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/scm/pilot_v1/seed_23_metadata.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/scm/pilot_v1/seed_23_metadata.json",
+      "sha256": "6ddb376d5be9b197e2081dd7ffa6ee939a9e74118f721b711689e5f51cdad6ff",
+      "bytes": 18125,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "6ddb376d5be9b197e2081dd7ffa6ee939a9e74118f721b711689e5f51cdad6ff",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "6ddb376d5be9b197e2081dd7ffa6ee939a9e74118f721b711689e5f51cdad6ff",
+      "after_sha256": "6ddb376d5be9b197e2081dd7ffa6ee939a9e74118f721b711689e5f51cdad6ff",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/scm/pilot_v1/seed_47_metadata.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/scm/pilot_v1/seed_47_metadata.json",
+      "sha256": "2c772977882afed3fad6be0a91f585e5fac76f1cbdc863b00e78503bc374e4cd",
+      "bytes": 18120,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "2c772977882afed3fad6be0a91f585e5fac76f1cbdc863b00e78503bc374e4cd",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2c772977882afed3fad6be0a91f585e5fac76f1cbdc863b00e78503bc374e4cd",
+      "after_sha256": "2c772977882afed3fad6be0a91f585e5fac76f1cbdc863b00e78503bc374e4cd",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/tep/mode1_minimal_v1/baseline_arrays.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/baseline_arrays.npz",
+      "sha256": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+      "bytes": 521488,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+          "expected_bytes": 521488,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+      "after_sha256": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/tep/mode1_minimal_v1/extraction_summary.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/extraction_summary.json",
+      "sha256": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+      "bytes": 5278,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+          "expected_bytes": 5278,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+      "after_sha256": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/tep/mode1_minimal_v1/protocol_frozen_before_extraction.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/protocol_frozen_before_extraction.json",
+      "sha256": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de",
+      "bytes": 2677,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de",
+          "expected_bytes": 2677,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de",
+      "after_sha256": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "data/tep/mode1_minimal_v1/run_manifest.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/run_manifest.jsonl",
+      "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "bytes": 4707285,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+          "expected_bytes": 4707285,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "after_sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "docs/diagnostic_protocol_v2.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/diagnostic_protocol_v2.md",
+      "sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "bytes": 10345,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+          "expected_bytes": 10345,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "after_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "docs/minimal_protocol_v1.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/minimal_protocol_v1.md",
+      "sha256": "4bc0cba693fbe8607215645aed1c6e1c78b429ab936f3c0c4a35c04c6acb9ddb",
+      "bytes": 5891,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "4bc0cba693fbe8607215645aed1c6e1c78b429ab936f3c0c4a35c04c6acb9ddb",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "4bc0cba693fbe8607215645aed1c6e1c78b429ab936f3c0c4a35c04c6acb9ddb",
+          "expected_bytes": 5891,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4bc0cba693fbe8607215645aed1c6e1c78b429ab936f3c0c4a35c04c6acb9ddb",
+      "after_sha256": "4bc0cba693fbe8607215645aed1c6e1c78b429ab936f3c0c4a35c04c6acb9ddb",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "docs/tep_baseline_protocol_v1.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/tep_baseline_protocol_v1.md",
+      "sha256": "bc9eb889aa6feff4fc4870157ac3db627c8b6c1465db54967c200a715ffa6f4a",
+      "bytes": 5576,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "bc9eb889aa6feff4fc4870157ac3db627c8b6c1465db54967c200a715ffa6f4a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "bc9eb889aa6feff4fc4870157ac3db627c8b6c1465db54967c200a715ffa6f4a",
+          "expected_bytes": 5576,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "bc9eb889aa6feff4fc4870157ac3db627c8b6c1465db54967c200a715ffa6f4a",
+      "after_sha256": "bc9eb889aa6feff4fc4870157ac3db627c8b6c1465db54967c200a715ffa6f4a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "docs/tep_torch_protocol_v1.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/tep_torch_protocol_v1.md",
+      "sha256": "6a0370d812e3c5a22a88991339299502593baafce71833f1a37a3db9ac85cc6b",
+      "bytes": 5922,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "6a0370d812e3c5a22a88991339299502593baafce71833f1a37a3db9ac85cc6b",
+          "expected_bytes": 5922,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "6a0370d812e3c5a22a88991339299502593baafce71833f1a37a3db9ac85cc6b",
+      "after_sha256": "6a0370d812e3c5a22a88991339299502593baafce71833f1a37a3db9ac85cc6b",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/actions.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/actions.csv",
+      "sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+      "bytes": 1856223,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+          "expected_bytes": 1856223,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+      "after_sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/artifact_manifest.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/artifact_manifest.json",
+      "sha256": "58c0f00e99761a6cdcf8f77f5ef354e13dee590b67937e9d96762671dfdea114",
+      "bytes": 3970,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "58c0f00e99761a6cdcf8f77f5ef354e13dee590b67937e9d96762671dfdea114",
+          "expected_bytes": 3970,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "58c0f00e99761a6cdcf8f77f5ef354e13dee590b67937e9d96762671dfdea114",
+      "after_sha256": "58c0f00e99761a6cdcf8f77f5ef354e13dee590b67937e9d96762671dfdea114",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/channel_metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/channel_metrics.csv",
+      "sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+      "bytes": 54032,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+          "expected_bytes": 54032,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+      "after_sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/checks.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/checks.json",
+      "sha256": "1f588a50646c4d0d6cdeb178063f65e8c69a152040be6fa19f0decb7b612a256",
+      "bytes": 1817,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "1f588a50646c4d0d6cdeb178063f65e8c69a152040be6fa19f0decb7b612a256",
+          "expected_bytes": 1817,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1f588a50646c4d0d6cdeb178063f65e8c69a152040be6fa19f0decb7b612a256",
+      "after_sha256": "1f588a50646c4d0d6cdeb178063f65e8c69a152040be6fa19f0decb7b612a256",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/cohort_seed_11.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/cohort_seed_11.npz",
+      "sha256": "d9191f9df0cc410acc39ea82800995584a964864ce5ac49c28c80f008e9223b7",
+      "bytes": 2880845,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "d9191f9df0cc410acc39ea82800995584a964864ce5ac49c28c80f008e9223b7",
+          "expected_bytes": 2880845,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "d9191f9df0cc410acc39ea82800995584a964864ce5ac49c28c80f008e9223b7",
+      "after_sha256": "d9191f9df0cc410acc39ea82800995584a964864ce5ac49c28c80f008e9223b7",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/cohort_seed_23.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/cohort_seed_23.npz",
+      "sha256": "205409464e114bbb3dcb073e442bcf4492b41a1debff23474a54b107e34a2d5f",
+      "bytes": 2879766,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "205409464e114bbb3dcb073e442bcf4492b41a1debff23474a54b107e34a2d5f",
+          "expected_bytes": 2879766,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "205409464e114bbb3dcb073e442bcf4492b41a1debff23474a54b107e34a2d5f",
+      "after_sha256": "205409464e114bbb3dcb073e442bcf4492b41a1debff23474a54b107e34a2d5f",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/cohort_seed_47.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/cohort_seed_47.npz",
+      "sha256": "01dc8a9407b5e1eb4a40095e407a2bef17536213487986710ca2c13ed3eaa4f1",
+      "bytes": 2879782,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "01dc8a9407b5e1eb4a40095e407a2bef17536213487986710ca2c13ed3eaa4f1",
+          "expected_bytes": 2879782,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "01dc8a9407b5e1eb4a40095e407a2bef17536213487986710ca2c13ed3eaa4f1",
+      "after_sha256": "01dc8a9407b5e1eb4a40095e407a2bef17536213487986710ca2c13ed3eaa4f1",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/completion.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/completion.json",
+      "sha256": "4f37e0f183beba02bd526bde63313ff188ee9d7ab960da5802d65f4d4f31d9b1",
+      "bytes": 297,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "4f37e0f183beba02bd526bde63313ff188ee9d7ab960da5802d65f4d4f31d9b1",
+          "expected_bytes": 297,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4f37e0f183beba02bd526bde63313ff188ee9d7ab960da5802d65f4d4f31d9b1",
+      "after_sha256": "4f37e0f183beba02bd526bde63313ff188ee9d7ab960da5802d65f4d4f31d9b1",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostic_protocol_v2.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostic_protocol_v2.md",
+      "sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "bytes": 10345,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+          "expected_bytes": 10345,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "after_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostic_report_zh.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostic_report_zh.md",
+      "sha256": "df6ed8155f05c6405650e0d4c6ba243c580875ada4f012bcca843ac066d98689",
+      "bytes": 9600,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "df6ed8155f05c6405650e0d4c6ba243c580875ada4f012bcca843ac066d98689",
+          "expected_bytes": 9600,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "df6ed8155f05c6405650e0d4c6ba243c580875ada4f012bcca843ac066d98689",
+      "after_sha256": "df6ed8155f05c6405650e0d4c6ba243c580875ada4f012bcca843ac066d98689",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostics_seed_11_clean.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostics_seed_11_clean.npz",
+      "sha256": "05d6c4081434e8e3c56cb35be2dcbef18e4879940a07b1ef8d9416ab6db5433e",
+      "bytes": 491732,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "05d6c4081434e8e3c56cb35be2dcbef18e4879940a07b1ef8d9416ab6db5433e",
+          "expected_bytes": 491732,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "05d6c4081434e8e3c56cb35be2dcbef18e4879940a07b1ef8d9416ab6db5433e",
+      "after_sha256": "05d6c4081434e8e3c56cb35be2dcbef18e4879940a07b1ef8d9416ab6db5433e",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostics_seed_11_perturbed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostics_seed_11_perturbed.npz",
+      "sha256": "76ce016c04002adaa9f5489b1eb9bd328ea26a66deb6e472d4459af1f467a952",
+      "bytes": 493631,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "76ce016c04002adaa9f5489b1eb9bd328ea26a66deb6e472d4459af1f467a952",
+          "expected_bytes": 493631,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "76ce016c04002adaa9f5489b1eb9bd328ea26a66deb6e472d4459af1f467a952",
+      "after_sha256": "76ce016c04002adaa9f5489b1eb9bd328ea26a66deb6e472d4459af1f467a952",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostics_seed_23_clean.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostics_seed_23_clean.npz",
+      "sha256": "92d326d471803f66d71bc4044e38b0b931e82f5c835c15fa02f8f23606e8b6a7",
+      "bytes": 491608,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "92d326d471803f66d71bc4044e38b0b931e82f5c835c15fa02f8f23606e8b6a7",
+          "expected_bytes": 491608,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "92d326d471803f66d71bc4044e38b0b931e82f5c835c15fa02f8f23606e8b6a7",
+      "after_sha256": "92d326d471803f66d71bc4044e38b0b931e82f5c835c15fa02f8f23606e8b6a7",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostics_seed_23_perturbed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostics_seed_23_perturbed.npz",
+      "sha256": "a89c3d9092f49e74af1e3d68a708962940fa7aa05daccc4dbe3080097b395071",
+      "bytes": 493377,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "a89c3d9092f49e74af1e3d68a708962940fa7aa05daccc4dbe3080097b395071",
+          "expected_bytes": 493377,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "a89c3d9092f49e74af1e3d68a708962940fa7aa05daccc4dbe3080097b395071",
+      "after_sha256": "a89c3d9092f49e74af1e3d68a708962940fa7aa05daccc4dbe3080097b395071",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostics_seed_47_clean.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostics_seed_47_clean.npz",
+      "sha256": "6eaa300be7b75eb231aa48b88e66c031fa060d398905fa6aaaaafa97b9aad0e2",
+      "bytes": 492349,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "6eaa300be7b75eb231aa48b88e66c031fa060d398905fa6aaaaafa97b9aad0e2",
+          "expected_bytes": 492349,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "6eaa300be7b75eb231aa48b88e66c031fa060d398905fa6aaaaafa97b9aad0e2",
+      "after_sha256": "6eaa300be7b75eb231aa48b88e66c031fa060d398905fa6aaaaafa97b9aad0e2",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/diagnostics_seed_47_perturbed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/diagnostics_seed_47_perturbed.npz",
+      "sha256": "3365a69a6d1d3c411c6b584d48f10190e854bcf2493f560f30dad8a87d8f661a",
+      "bytes": 494273,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "3365a69a6d1d3c411c6b584d48f10190e854bcf2493f560f30dad8a87d8f661a",
+          "expected_bytes": 494273,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3365a69a6d1d3c411c6b584d48f10190e854bcf2493f560f30dad8a87d8f661a",
+      "after_sha256": "3365a69a6d1d3c411c6b584d48f10190e854bcf2493f560f30dad8a87d8f661a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/frozen_config.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/frozen_config.json",
+      "sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "bytes": 895,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+          "expected_bytes": 895,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "after_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/frozen_manifest.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/frozen_manifest.json",
+      "sha256": "de3b1476e2cde5a151549ea983245879fb2123e860551675be5e9867b9ebe271",
+      "bytes": 2881,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "de3b1476e2cde5a151549ea983245879fb2123e860551675be5e9867b9ebe271",
+          "expected_bytes": 2881,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "de3b1476e2cde5a151549ea983245879fb2123e860551675be5e9867b9ebe271",
+      "after_sha256": "de3b1476e2cde5a151549ea983245879fb2123e860551675be5e9867b9ebe271",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics.json",
+      "sha256": "5c2124ad2cbf33115e8ac977d5534de7d3947ebd16eacb7ad300c3a8b6cf4e06",
+      "bytes": 303907,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "5c2124ad2cbf33115e8ac977d5534de7d3947ebd16eacb7ad300c3a8b6cf4e06",
+          "expected_bytes": 303907,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5c2124ad2cbf33115e8ac977d5534de7d3947ebd16eacb7ad300c3a8b6cf4e06",
+      "after_sha256": "5c2124ad2cbf33115e8ac977d5534de7d3947ebd16eacb7ad300c3a8b6cf4e06",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics_seed_11_clean.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics_seed_11_clean.json",
+      "sha256": "0e6267117e7934f703914cc0b09ebae544b0b820eb83345b0ff4b2616549a698",
+      "bytes": 44441,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "0e6267117e7934f703914cc0b09ebae544b0b820eb83345b0ff4b2616549a698",
+          "expected_bytes": 44441,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0e6267117e7934f703914cc0b09ebae544b0b820eb83345b0ff4b2616549a698",
+      "after_sha256": "0e6267117e7934f703914cc0b09ebae544b0b820eb83345b0ff4b2616549a698",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics_seed_11_perturbed.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics_seed_11_perturbed.json",
+      "sha256": "2d9f9fd19446e822d4422d13584d4d62146eb98b1b1f988acc3c9f654dd3feb9",
+      "bytes": 44462,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "2d9f9fd19446e822d4422d13584d4d62146eb98b1b1f988acc3c9f654dd3feb9",
+          "expected_bytes": 44462,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2d9f9fd19446e822d4422d13584d4d62146eb98b1b1f988acc3c9f654dd3feb9",
+      "after_sha256": "2d9f9fd19446e822d4422d13584d4d62146eb98b1b1f988acc3c9f654dd3feb9",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics_seed_23_clean.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics_seed_23_clean.json",
+      "sha256": "290baef3b229de3cfcab50ae20d8fe3c2639172074f62c734879b2ff2a9563b8",
+      "bytes": 44451,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "290baef3b229de3cfcab50ae20d8fe3c2639172074f62c734879b2ff2a9563b8",
+          "expected_bytes": 44451,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "290baef3b229de3cfcab50ae20d8fe3c2639172074f62c734879b2ff2a9563b8",
+      "after_sha256": "290baef3b229de3cfcab50ae20d8fe3c2639172074f62c734879b2ff2a9563b8",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics_seed_23_perturbed.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics_seed_23_perturbed.json",
+      "sha256": "50eea4e7869ccb973f5644126dbf27767910269a696ddd44a24cca17c1affbc9",
+      "bytes": 44472,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "50eea4e7869ccb973f5644126dbf27767910269a696ddd44a24cca17c1affbc9",
+          "expected_bytes": 44472,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "50eea4e7869ccb973f5644126dbf27767910269a696ddd44a24cca17c1affbc9",
+      "after_sha256": "50eea4e7869ccb973f5644126dbf27767910269a696ddd44a24cca17c1affbc9",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics_seed_47_clean.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics_seed_47_clean.json",
+      "sha256": "db0c8990074405d5e2a3105146cf8931aa83c7cda22a0f45151a2b457a2d869e",
+      "bytes": 44445,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "db0c8990074405d5e2a3105146cf8931aa83c7cda22a0f45151a2b457a2d869e",
+          "expected_bytes": 44445,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "db0c8990074405d5e2a3105146cf8931aa83c7cda22a0f45151a2b457a2d869e",
+      "after_sha256": "db0c8990074405d5e2a3105146cf8931aa83c7cda22a0f45151a2b457a2d869e",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/metrics_seed_47_perturbed.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/metrics_seed_47_perturbed.json",
+      "sha256": "50841bf9f4b2cd81ab8084b8ae64012d85ff61d3364cb911eee140806e4581f5",
+      "bytes": 44530,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "50841bf9f4b2cd81ab8084b8ae64012d85ff61d3364cb911eee140806e4581f5",
+          "expected_bytes": 44530,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "50841bf9f4b2cd81ab8084b8ae64012d85ff61d3364cb911eee140806e4581f5",
+      "after_sha256": "50841bf9f4b2cd81ab8084b8ae64012d85ff61d3364cb911eee140806e4581f5",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/diagnostic_v2/state_metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/diagnostic_v2/state_metrics.csv",
+      "sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+      "bytes": 1080527,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+          "expected_bytes": 1080527,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+      "after_sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/requirements.lock.txt",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/requirements.lock.txt",
+      "sha256": "bd90522c3f78044ec4b1acebbd715a51da53acb74a7f29738e3b107816b9a863",
+      "bytes": 779,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "bd90522c3f78044ec4b1acebbd715a51da53acb74a7f29738e3b107816b9a863",
+          "expected_bytes": 779,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "bd90522c3f78044ec4b1acebbd715a51da53acb74a7f29738e3b107816b9a863",
+      "after_sha256": "bd90522c3f78044ec4b1acebbd715a51da53acb74a7f29738e3b107816b9a863",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/scientific_install_report.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/scientific_install_report.json",
+      "sha256": "1979f704357e9d52c17c10cbab85faa13b43d372eeabe303de0e035b1b9aaf18",
+      "bytes": 172685,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "1979f704357e9d52c17c10cbab85faa13b43d372eeabe303de0e035b1b9aaf18",
+          "expected_bytes": 172685,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1979f704357e9d52c17c10cbab85faa13b43d372eeabe303de0e035b1b9aaf18",
+      "after_sha256": "1979f704357e9d52c17c10cbab85faa13b43d372eeabe303de0e035b1b9aaf18",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/setup.log",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/setup.log",
+      "sha256": "a5f622f2a54ac10c45a84440327ff4b3e50b4636105de7705be6ef2e38f36020",
+      "bytes": 9786,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "a5f622f2a54ac10c45a84440327ff4b3e50b4636105de7705be6ef2e38f36020",
+          "expected_bytes": 9786,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "a5f622f2a54ac10c45a84440327ff4b3e50b4636105de7705be6ef2e38f36020",
+      "after_sha256": "a5f622f2a54ac10c45a84440327ff4b3e50b4636105de7705be6ef2e38f36020",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/setup_complete.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/setup_complete.json",
+      "sha256": "94c2ed2f37bf6f8abf86f496fc8c45bd4b31dc494143041a75eb566123a35600",
+      "bytes": 1555,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "94c2ed2f37bf6f8abf86f496fc8c45bd4b31dc494143041a75eb566123a35600",
+          "expected_bytes": 1555,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "94c2ed2f37bf6f8abf86f496fc8c45bd4b31dc494143041a75eb566123a35600",
+      "after_sha256": "94c2ed2f37bf6f8abf86f496fc8c45bd4b31dc494143041a75eb566123a35600",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/setup_manifest.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/setup_manifest.json",
+      "sha256": "0f49a4c48e276e05cf33c4a1eda3d88218f52aea370cf6f49326564df9f9eda8",
+      "bytes": 1475,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "0f49a4c48e276e05cf33c4a1eda3d88218f52aea370cf6f49326564df9f9eda8",
+          "expected_bytes": 1475,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0f49a4c48e276e05cf33c4a1eda3d88218f52aea370cf6f49326564df9f9eda8",
+      "after_sha256": "0f49a4c48e276e05cf33c4a1eda3d88218f52aea370cf6f49326564df9f9eda8",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/torch_gpu_check.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/torch_gpu_check.json",
+      "sha256": "24af169e691cd36e6e80c6e34c2134f71f0c760ae3f4a02af077676ae73c968b",
+      "bytes": 1076,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "24af169e691cd36e6e80c6e34c2134f71f0c760ae3f4a02af077676ae73c968b",
+          "expected_bytes": 1076,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "24af169e691cd36e6e80c6e34c2134f71f0c760ae3f4a02af077676ae73c968b",
+      "after_sha256": "24af169e691cd36e6e80c6e34c2134f71f0c760ae3f4a02af077676ae73c968b",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/torch_gpu_check.log",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/torch_gpu_check.log",
+      "sha256": "cb7e37b68511359425f9294c4fe8e670a65158fd5ce7d69d982d83acb25b7406",
+      "bytes": 1077,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "cb7e37b68511359425f9294c4fe8e670a65158fd5ce7d69d982d83acb25b7406",
+          "expected_bytes": 1077,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "cb7e37b68511359425f9294c4fe8e670a65158fd5ce7d69d982d83acb25b7406",
+      "after_sha256": "cb7e37b68511359425f9294c4fe8e670a65158fd5ce7d69d982d83acb25b7406",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/environment/torch_install_report.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/torch_install_report.json",
+      "sha256": "038e17a43c8da168f9f532a570ca777f5a7eafeea9085e2f05a5f5855d54ea8a",
+      "bytes": 152732,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "038e17a43c8da168f9f532a570ca777f5a7eafeea9085e2f05a5f5855d54ea8a",
+          "expected_bytes": 152732,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "038e17a43c8da168f9f532a570ca777f5a7eafeea9085e2f05a5f5855d54ea8a",
+      "after_sha256": "038e17a43c8da168f9f532a570ca777f5a7eafeea9085e2f05a5f5855d54ea8a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/diagnostic_associations.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/diagnostic_associations.csv",
+      "sha256": "7b990f51a1c96d6b164d072d709be857a408d3f0b972ef0d77249cb6cb2e41c9",
+      "bytes": 2136,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "7b990f51a1c96d6b164d072d709be857a408d3f0b972ef0d77249cb6cb2e41c9",
+          "expected_bytes": 2136,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "7b990f51a1c96d6b164d072d709be857a408d3f0b972ef0d77249cb6cb2e41c9",
+      "after_sha256": "7b990f51a1c96d6b164d072d709be857a408d3f0b972ef0d77249cb6cb2e41c9",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/report.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/report.md",
+      "sha256": "5af95b9629cc19a69519e336dbc12efd4d9bc0e62c5eb6c0f6be3387d0e9151f",
+      "bytes": 4815,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "5af95b9629cc19a69519e336dbc12efd4d9bc0e62c5eb6c0f6be3387d0e9151f",
+          "expected_bytes": 4815,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5af95b9629cc19a69519e336dbc12efd4d9bc0e62c5eb6c0f6be3387d0e9151f",
+      "after_sha256": "5af95b9629cc19a69519e336dbc12efd4d9bc0e62c5eb6c0f6be3387d0e9151f",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/report_manifest.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/report_manifest.json",
+      "sha256": "388c46a741efb55d78492320b1cabb0539ddf84f97564f6334bfe8b2d7ea9f43",
+      "bytes": 5682,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "388c46a741efb55d78492320b1cabb0539ddf84f97564f6334bfe8b2d7ea9f43",
+          "expected_bytes": 5682,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "388c46a741efb55d78492320b1cabb0539ddf84f97564f6334bfe8b2d7ea9f43",
+      "after_sha256": "388c46a741efb55d78492320b1cabb0539ddf84f97564f6334bfe8b2d7ea9f43",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/tep_budget_bac.pdf",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/tep_budget_bac.pdf",
+      "sha256": "9bb3092b855ffa774684e02a1057a0ef17c61ef029559279f943b4117d1c72b1",
+      "bytes": 16280,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "9bb3092b855ffa774684e02a1057a0ef17c61ef029559279f943b4117d1c72b1",
+          "expected_bytes": 16280,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "9bb3092b855ffa774684e02a1057a0ef17c61ef029559279f943b4117d1c72b1",
+      "after_sha256": "9bb3092b855ffa774684e02a1057a0ef17c61ef029559279f943b4117d1c72b1",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/tep_budget_bac.png",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/tep_budget_bac.png",
+      "sha256": "fd94178358df50502b189e5dfae116af2a3a6efe744a04d0bfb649c84187956d",
+      "bytes": 164078,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "fd94178358df50502b189e5dfae116af2a3a6efe744a04d0bfb649c84187956d",
+          "expected_bytes": 164078,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "fd94178358df50502b189e5dfae116af2a3a6efe744a04d0bfb649c84187956d",
+      "after_sha256": "fd94178358df50502b189e5dfae116af2a3a6efe744a04d0bfb649c84187956d",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/tep_class_coverage.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/tep_class_coverage.csv",
+      "sha256": "06678bc267f4fd3f3e7c7cd7d8d8dd52864bff4b1909a7b8a206142e6f0c818c",
+      "bytes": 452,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "06678bc267f4fd3f3e7c7cd7d8d8dd52864bff4b1909a7b8a206142e6f0c818c",
+          "expected_bytes": 452,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "06678bc267f4fd3f3e7c7cd7d8d8dd52864bff4b1909a7b8a206142e6f0c818c",
+      "after_sha256": "06678bc267f4fd3f3e7c7cd7d8d8dd52864bff4b1909a7b8a206142e6f0c818c",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/tep_full_feature_bac.pdf",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/tep_full_feature_bac.pdf",
+      "sha256": "0ad4d436152df01e8e8c408aa39debbbcbd27f05b5b074ff1e02ef129702f124",
+      "bytes": 14300,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "0ad4d436152df01e8e8c408aa39debbbcbd27f05b5b074ff1e02ef129702f124",
+          "expected_bytes": 14300,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0ad4d436152df01e8e8c408aa39debbbcbd27f05b5b074ff1e02ef129702f124",
+      "after_sha256": "0ad4d436152df01e8e8c408aa39debbbcbd27f05b5b074ff1e02ef129702f124",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/tep_full_feature_bac.png",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/tep_full_feature_bac.png",
+      "sha256": "57b23457984ae793043bb1db9bf9fefcae1d01e49511a930a451286855634b66",
+      "bytes": 126883,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "57b23457984ae793043bb1db9bf9fefcae1d01e49511a930a451286855634b66",
+          "expected_bytes": 126883,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "57b23457984ae793043bb1db9bf9fefcae1d01e49511a930a451286855634b66",
+      "after_sha256": "57b23457984ae793043bb1db9bf9fefcae1d01e49511a930a451286855634b66",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/next_experiments_report/unified_baselines.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/next_experiments_report/unified_baselines.csv",
+      "sha256": "279d5f726ad1f61c79adae14b04a96bc4eceb631c8f23d3794affd40cf3163c6",
+      "bytes": 15243,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "279d5f726ad1f61c79adae14b04a96bc4eceb631c8f23d3794affd40cf3163c6",
+          "expected_bytes": 15243,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "279d5f726ad1f61c79adae14b04a96bc4eceb631c8f23d3794affd40cf3163c6",
+      "after_sha256": "279d5f726ad1f61c79adae14b04a96bc4eceb631c8f23d3794affd40cf3163c6",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/core_selfcheck.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/core_selfcheck.json",
+      "sha256": "6e8bdef60a41ba59b8cf8ec7ff9c97a7c64af33d83a88a8ab1d0f396140b15e0",
+      "bytes": 1474,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "6e8bdef60a41ba59b8cf8ec7ff9c97a7c64af33d83a88a8ab1d0f396140b15e0",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "6e8bdef60a41ba59b8cf8ec7ff9c97a7c64af33d83a88a8ab1d0f396140b15e0",
+      "after_sha256": "6e8bdef60a41ba59b8cf8ec7ff9c97a7c64af33d83a88a8ab1d0f396140b15e0",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/acquisition_curves.pdf",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/acquisition_curves.pdf",
+      "sha256": "e6edc098b7962ece43910620da7ad18beefb1da77197a16cd1b8d0259243163a",
+      "bytes": 19520,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "e6edc098b7962ece43910620da7ad18beefb1da77197a16cd1b8d0259243163a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "e6edc098b7962ece43910620da7ad18beefb1da77197a16cd1b8d0259243163a",
+      "after_sha256": "e6edc098b7962ece43910620da7ad18beefb1da77197a16cd1b8d0259243163a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/acquisition_curves.png",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/acquisition_curves.png",
+      "sha256": "a33c1fc541d66dea487807f70bf04bd52f2b6dc936d65e1050660ea5cd5a4907",
+      "bytes": 300013,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "a33c1fc541d66dea487807f70bf04bd52f2b6dc936d65e1050660ea5cd5a4907",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "a33c1fc541d66dea487807f70bf04bd52f2b6dc936d65e1050660ea5cd5a4907",
+      "after_sha256": "a33c1fc541d66dea487807f70bf04bd52f2b6dc936d65e1050660ea5cd5a4907",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/aggregated_test_metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/aggregated_test_metrics.csv",
+      "sha256": "b8b2d349e05eec77081d7c95e0dda25220c652b66691d1eac6cf65f573a74fef",
+      "bytes": 8752,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "b8b2d349e05eec77081d7c95e0dda25220c652b66691d1eac6cf65f573a74fef",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "b8b2d349e05eec77081d7c95e0dda25220c652b66691d1eac6cf65f573a74fef",
+      "after_sha256": "b8b2d349e05eec77081d7c95e0dda25220c652b66691d1eac6cf65f573a74fef",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/aggregated_test_summary.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/aggregated_test_summary.csv",
+      "sha256": "82596f134b0f6c540e69c397e5ea8daabba35e757cf9eb06a26758e8b9250e19",
+      "bytes": 1961,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "82596f134b0f6c540e69c397e5ea8daabba35e757cf9eb06a26758e8b9250e19",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "82596f134b0f6c540e69c397e5ea8daabba35e757cf9eb06a26758e8b9250e19",
+      "after_sha256": "82596f134b0f6c540e69c397e5ea8daabba35e757cf9eb06a26758e8b9250e19",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/checks.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/checks.json",
+      "sha256": "8dec7611752b13a840131a6024039be8eab32a41543d6893c2da9e030b95028e",
+      "bytes": 2641,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "8dec7611752b13a840131a6024039be8eab32a41543d6893c2da9e030b95028e",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "8dec7611752b13a840131a6024039be8eab32a41543d6893c2da9e030b95028e",
+      "after_sha256": "8dec7611752b13a840131a6024039be8eab32a41543d6893c2da9e030b95028e",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/checks_in_progress.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/checks_in_progress.json",
+      "sha256": "1150bab89754db96d887b70179a575a731b22f6e4861c51cadd7cebcc10e0c1e",
+      "bytes": 2558,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "1150bab89754db96d887b70179a575a731b22f6e4861c51cadd7cebcc10e0c1e",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1150bab89754db96d887b70179a575a731b22f6e4861c51cadd7cebcc10e0c1e",
+      "after_sha256": "1150bab89754db96d887b70179a575a731b22f6e4861c51cadd7cebcc10e0c1e",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/completion.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/completion.json",
+      "sha256": "f98cf47c0b127f44181d2c4aac99c9f2fcc9792a4e250abf4c48d1b6f987209b",
+      "bytes": 194,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "f98cf47c0b127f44181d2c4aac99c9f2fcc9792a4e250abf4c48d1b6f987209b",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f98cf47c0b127f44181d2c4aac99c9f2fcc9792a4e250abf4c48d1b6f987209b",
+      "after_sha256": "f98cf47c0b127f44181d2c4aac99c9f2fcc9792a4e250abf4c48d1b6f987209b",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/frozen_run_manifest.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/frozen_run_manifest.json",
+      "sha256": "c9b975e3c81e85820f4107dc13cb387801c908b2068de4ddd62dbaa3d1ba123f",
+      "bytes": 2397,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "c9b975e3c81e85820f4107dc13cb387801c908b2068de4ddd62dbaa3d1ba123f",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "c9b975e3c81e85820f4107dc13cb387801c908b2068de4ddd62dbaa3d1ba123f",
+      "after_sha256": "c9b975e3c81e85820f4107dc13cb387801c908b2068de4ddd62dbaa3d1ba123f",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_clean_ensemble_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_clean_ensemble_cmi.npz",
+      "sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+      "bytes": 46636,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+      "after_sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_clean_fixed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_clean_fixed.npz",
+      "sha256": "44fb5f7153d89f0caf4624c88b303c51b035fb08c76226b7713f879389e93ec6",
+      "bytes": 47194,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "44fb5f7153d89f0caf4624c88b303c51b035fb08c76226b7713f879389e93ec6",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "44fb5f7153d89f0caf4624c88b303c51b035fb08c76226b7713f879389e93ec6",
+      "after_sha256": "44fb5f7153d89f0caf4624c88b303c51b035fb08c76226b7713f879389e93ec6",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_clean_mean_separation.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_clean_mean_separation.npz",
+      "sha256": "36343521e13c698d15eed9173e9cb5144a368860f07fc46b8441f7c9936270e5",
+      "bytes": 46686,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "36343521e13c698d15eed9173e9cb5144a368860f07fc46b8441f7c9936270e5",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "36343521e13c698d15eed9173e9cb5144a368860f07fc46b8441f7c9936270e5",
+      "after_sha256": "36343521e13c698d15eed9173e9cb5144a368860f07fc46b8441f7c9936270e5",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_clean_penalized_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_clean_penalized_cmi.npz",
+      "sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+      "bytes": 46636,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+      "after_sha256": "240fa639884858b4aeb5b7617c804d13b3b27f6329e26a0c9976595a6d8af45a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_clean_random.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_clean_random.npz",
+      "sha256": "2562a2fa101b69ac90fb600365b752e0142798b6bc0df7d3a40a02673f0fec88",
+      "bytes": 49556,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "2562a2fa101b69ac90fb600365b752e0142798b6bc0df7d3a40a02673f0fec88",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2562a2fa101b69ac90fb600365b752e0142798b6bc0df7d3a40a02673f0fec88",
+      "after_sha256": "2562a2fa101b69ac90fb600365b752e0142798b6bc0df7d3a40a02673f0fec88",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_clean_single_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_clean_single_cmi.npz",
+      "sha256": "20f14cd2b3e462b607e0a829c3d79f117024b898d3e425ca7d85d17508f981cd",
+      "bytes": 46367,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "20f14cd2b3e462b607e0a829c3d79f117024b898d3e425ca7d85d17508f981cd",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "20f14cd2b3e462b607e0a829c3d79f117024b898d3e425ca7d85d17508f981cd",
+      "after_sha256": "20f14cd2b3e462b607e0a829c3d79f117024b898d3e425ca7d85d17508f981cd",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_perturbed_ensemble_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_perturbed_ensemble_cmi.npz",
+      "sha256": "1f76f9bd016c56d77d391eb42b1d399c11d13f47f3427db1e8aef89a757b3455",
+      "bytes": 47241,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "1f76f9bd016c56d77d391eb42b1d399c11d13f47f3427db1e8aef89a757b3455",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1f76f9bd016c56d77d391eb42b1d399c11d13f47f3427db1e8aef89a757b3455",
+      "after_sha256": "1f76f9bd016c56d77d391eb42b1d399c11d13f47f3427db1e8aef89a757b3455",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_perturbed_fixed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_perturbed_fixed.npz",
+      "sha256": "5939c0642dcbfbc7511623055b4e61465bbc8a0d26c201cffb12518b58fa4deb",
+      "bytes": 47976,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "5939c0642dcbfbc7511623055b4e61465bbc8a0d26c201cffb12518b58fa4deb",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5939c0642dcbfbc7511623055b4e61465bbc8a0d26c201cffb12518b58fa4deb",
+      "after_sha256": "5939c0642dcbfbc7511623055b4e61465bbc8a0d26c201cffb12518b58fa4deb",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_perturbed_mean_separation.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_perturbed_mean_separation.npz",
+      "sha256": "35b24f8fb8c5f8b5a4597754082325670628586a09aedb2af8187b3146fb6331",
+      "bytes": 46800,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "35b24f8fb8c5f8b5a4597754082325670628586a09aedb2af8187b3146fb6331",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "35b24f8fb8c5f8b5a4597754082325670628586a09aedb2af8187b3146fb6331",
+      "after_sha256": "35b24f8fb8c5f8b5a4597754082325670628586a09aedb2af8187b3146fb6331",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_perturbed_penalized_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_perturbed_penalized_cmi.npz",
+      "sha256": "a6b6bff71bf3f6be6f00e1233f35aa9d29d7548fd565ae6da79b05f2c8068a87",
+      "bytes": 47128,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "a6b6bff71bf3f6be6f00e1233f35aa9d29d7548fd565ae6da79b05f2c8068a87",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "a6b6bff71bf3f6be6f00e1233f35aa9d29d7548fd565ae6da79b05f2c8068a87",
+      "after_sha256": "a6b6bff71bf3f6be6f00e1233f35aa9d29d7548fd565ae6da79b05f2c8068a87",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_perturbed_random.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_perturbed_random.npz",
+      "sha256": "90ef70c1f04a71620e38a31ed394b1a390baf8c5ab8645547014df3964ef478a",
+      "bytes": 49963,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "90ef70c1f04a71620e38a31ed394b1a390baf8c5ab8645547014df3964ef478a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "90ef70c1f04a71620e38a31ed394b1a390baf8c5ab8645547014df3964ef478a",
+      "after_sha256": "90ef70c1f04a71620e38a31ed394b1a390baf8c5ab8645547014df3964ef478a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_11_perturbed_single_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_11_perturbed_single_cmi.npz",
+      "sha256": "4dded4a28e52063d96b862aa2c4e23a098287b0b449161c31f83290276c464c5",
+      "bytes": 47285,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "4dded4a28e52063d96b862aa2c4e23a098287b0b449161c31f83290276c464c5",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4dded4a28e52063d96b862aa2c4e23a098287b0b449161c31f83290276c464c5",
+      "after_sha256": "4dded4a28e52063d96b862aa2c4e23a098287b0b449161c31f83290276c464c5",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_clean_ensemble_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_clean_ensemble_cmi.npz",
+      "sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+      "bytes": 47102,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+      "after_sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_clean_fixed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_clean_fixed.npz",
+      "sha256": "5af9282f665f3882e7e6410ca292ebe087fef081bd32e8d2aea94c8b6ec8885c",
+      "bytes": 47567,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "5af9282f665f3882e7e6410ca292ebe087fef081bd32e8d2aea94c8b6ec8885c",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5af9282f665f3882e7e6410ca292ebe087fef081bd32e8d2aea94c8b6ec8885c",
+      "after_sha256": "5af9282f665f3882e7e6410ca292ebe087fef081bd32e8d2aea94c8b6ec8885c",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_clean_mean_separation.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_clean_mean_separation.npz",
+      "sha256": "f1d615d91a23d55b5c653520a27f341b11366e3a11d67c60bbe7f25ba5851703",
+      "bytes": 47791,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "f1d615d91a23d55b5c653520a27f341b11366e3a11d67c60bbe7f25ba5851703",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f1d615d91a23d55b5c653520a27f341b11366e3a11d67c60bbe7f25ba5851703",
+      "after_sha256": "f1d615d91a23d55b5c653520a27f341b11366e3a11d67c60bbe7f25ba5851703",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_clean_penalized_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_clean_penalized_cmi.npz",
+      "sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+      "bytes": 47102,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+      "after_sha256": "ed99d5e9cb7231d332e70c14bb06b9fba5633c544c66432014e4e2ba997d75ab",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_clean_random.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_clean_random.npz",
+      "sha256": "47496024e4a445daafd7edc24f31a7f212f46393d7ae24073e733a172cbbc721",
+      "bytes": 49605,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "47496024e4a445daafd7edc24f31a7f212f46393d7ae24073e733a172cbbc721",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "47496024e4a445daafd7edc24f31a7f212f46393d7ae24073e733a172cbbc721",
+      "after_sha256": "47496024e4a445daafd7edc24f31a7f212f46393d7ae24073e733a172cbbc721",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_clean_single_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_clean_single_cmi.npz",
+      "sha256": "c41a64586b5e1a5cf0680420a10815e6f41a850e4e4f1c52e0c66eb3a8c692e3",
+      "bytes": 47058,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "c41a64586b5e1a5cf0680420a10815e6f41a850e4e4f1c52e0c66eb3a8c692e3",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "c41a64586b5e1a5cf0680420a10815e6f41a850e4e4f1c52e0c66eb3a8c692e3",
+      "after_sha256": "c41a64586b5e1a5cf0680420a10815e6f41a850e4e4f1c52e0c66eb3a8c692e3",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_perturbed_ensemble_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_perturbed_ensemble_cmi.npz",
+      "sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+      "bytes": 47250,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+      "after_sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_perturbed_fixed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_perturbed_fixed.npz",
+      "sha256": "e43d23302f67800b831fdf15602443bdc14cb9f44a616f31a5829312e7553101",
+      "bytes": 48166,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "e43d23302f67800b831fdf15602443bdc14cb9f44a616f31a5829312e7553101",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "e43d23302f67800b831fdf15602443bdc14cb9f44a616f31a5829312e7553101",
+      "after_sha256": "e43d23302f67800b831fdf15602443bdc14cb9f44a616f31a5829312e7553101",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_perturbed_mean_separation.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_perturbed_mean_separation.npz",
+      "sha256": "c767ba0a974208fcf814bf29229434bacd2ded96ae5a999a25c9bf074d604446",
+      "bytes": 46540,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "c767ba0a974208fcf814bf29229434bacd2ded96ae5a999a25c9bf074d604446",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "c767ba0a974208fcf814bf29229434bacd2ded96ae5a999a25c9bf074d604446",
+      "after_sha256": "c767ba0a974208fcf814bf29229434bacd2ded96ae5a999a25c9bf074d604446",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_perturbed_penalized_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_perturbed_penalized_cmi.npz",
+      "sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+      "bytes": 47250,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+      "after_sha256": "2c690a3d7857ad6465abe0fc98556fc006963f41d7ddf34a38dc15fb533b170d",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_perturbed_random.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_perturbed_random.npz",
+      "sha256": "8c2db0380ff1ca1da4e2b8941a17721ad86378a04a480f21b1639dd93bc27464",
+      "bytes": 50102,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "8c2db0380ff1ca1da4e2b8941a17721ad86378a04a480f21b1639dd93bc27464",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "8c2db0380ff1ca1da4e2b8941a17721ad86378a04a480f21b1639dd93bc27464",
+      "after_sha256": "8c2db0380ff1ca1da4e2b8941a17721ad86378a04a480f21b1639dd93bc27464",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_23_perturbed_single_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_23_perturbed_single_cmi.npz",
+      "sha256": "2a677ef8a75c31c0e94003edf7bb13ee7ae148de8f95e5df4d5eb311a31e1dfd",
+      "bytes": 47069,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "2a677ef8a75c31c0e94003edf7bb13ee7ae148de8f95e5df4d5eb311a31e1dfd",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2a677ef8a75c31c0e94003edf7bb13ee7ae148de8f95e5df4d5eb311a31e1dfd",
+      "after_sha256": "2a677ef8a75c31c0e94003edf7bb13ee7ae148de8f95e5df4d5eb311a31e1dfd",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_clean_ensemble_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_clean_ensemble_cmi.npz",
+      "sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+      "bytes": 47221,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+      "after_sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_clean_fixed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_clean_fixed.npz",
+      "sha256": "3cdd1b468312b6bfebfbeca01f0fdd6cbd3571fc40709777632e40cd7a2c8145",
+      "bytes": 47784,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "3cdd1b468312b6bfebfbeca01f0fdd6cbd3571fc40709777632e40cd7a2c8145",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3cdd1b468312b6bfebfbeca01f0fdd6cbd3571fc40709777632e40cd7a2c8145",
+      "after_sha256": "3cdd1b468312b6bfebfbeca01f0fdd6cbd3571fc40709777632e40cd7a2c8145",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_clean_mean_separation.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_clean_mean_separation.npz",
+      "sha256": "1616ec7074098a7876e1b491cd54c8d616e657976af4bd38c823be44792f4845",
+      "bytes": 47513,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "1616ec7074098a7876e1b491cd54c8d616e657976af4bd38c823be44792f4845",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1616ec7074098a7876e1b491cd54c8d616e657976af4bd38c823be44792f4845",
+      "after_sha256": "1616ec7074098a7876e1b491cd54c8d616e657976af4bd38c823be44792f4845",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_clean_penalized_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_clean_penalized_cmi.npz",
+      "sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+      "bytes": 47221,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+      "after_sha256": "44cefc5b2ade96d0032184e61b2b50348e8f899743aaf646a4b2262b9f297593",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_clean_random.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_clean_random.npz",
+      "sha256": "51424a264e1c91184fbb1b2f6fe3d94f217917318c0c6363475356c88666d319",
+      "bytes": 49561,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "51424a264e1c91184fbb1b2f6fe3d94f217917318c0c6363475356c88666d319",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "51424a264e1c91184fbb1b2f6fe3d94f217917318c0c6363475356c88666d319",
+      "after_sha256": "51424a264e1c91184fbb1b2f6fe3d94f217917318c0c6363475356c88666d319",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_clean_single_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_clean_single_cmi.npz",
+      "sha256": "5312684a117f3fe89e240aa9ffa35b3108cd4e3c77ef4c83739f24ba46cbb09d",
+      "bytes": 47023,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "5312684a117f3fe89e240aa9ffa35b3108cd4e3c77ef4c83739f24ba46cbb09d",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5312684a117f3fe89e240aa9ffa35b3108cd4e3c77ef4c83739f24ba46cbb09d",
+      "after_sha256": "5312684a117f3fe89e240aa9ffa35b3108cd4e3c77ef4c83739f24ba46cbb09d",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_perturbed_ensemble_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_perturbed_ensemble_cmi.npz",
+      "sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+      "bytes": 47152,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+      "after_sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_perturbed_fixed.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_perturbed_fixed.npz",
+      "sha256": "24f3228ce466990c807820f9d9932ac8878011106a5c8071793a2968d0daf948",
+      "bytes": 48577,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "24f3228ce466990c807820f9d9932ac8878011106a5c8071793a2968d0daf948",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "24f3228ce466990c807820f9d9932ac8878011106a5c8071793a2968d0daf948",
+      "after_sha256": "24f3228ce466990c807820f9d9932ac8878011106a5c8071793a2968d0daf948",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_perturbed_mean_separation.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_perturbed_mean_separation.npz",
+      "sha256": "19f3b3eebabb5874359bdc4ba745522c8ac6288893735cd7d4cafa23fb9b56df",
+      "bytes": 46835,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "19f3b3eebabb5874359bdc4ba745522c8ac6288893735cd7d4cafa23fb9b56df",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "19f3b3eebabb5874359bdc4ba745522c8ac6288893735cd7d4cafa23fb9b56df",
+      "after_sha256": "19f3b3eebabb5874359bdc4ba745522c8ac6288893735cd7d4cafa23fb9b56df",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_perturbed_penalized_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_perturbed_penalized_cmi.npz",
+      "sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+      "bytes": 47152,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+      "after_sha256": "4473a98ed1df15b46279267676dc35e012fa626603e52ef62874f2539be665f0",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_perturbed_random.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_perturbed_random.npz",
+      "sha256": "030bb2d8d53642aaef32a9b2306831e2af59083ff2f4b3a192982a6966dd6a70",
+      "bytes": 49963,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "030bb2d8d53642aaef32a9b2306831e2af59083ff2f4b3a192982a6966dd6a70",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "030bb2d8d53642aaef32a9b2306831e2af59083ff2f4b3a192982a6966dd6a70",
+      "after_sha256": "030bb2d8d53642aaef32a9b2306831e2af59083ff2f4b3a192982a6966dd6a70",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/pred_seed_47_perturbed_single_cmi.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/pred_seed_47_perturbed_single_cmi.npz",
+      "sha256": "f5e5e32700996188340cd3b30b7a90c9a6689fae8794fafed2dee2e412432541",
+      "bytes": 47483,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "f5e5e32700996188340cd3b30b7a90c9a6689fae8794fafed2dee2e412432541",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f5e5e32700996188340cd3b30b7a90c9a6689fae8794fafed2dee2e412432541",
+      "after_sha256": "f5e5e32700996188340cd3b30b7a90c9a6689fae8794fafed2dee2e412432541",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/primary_comparison.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/primary_comparison.json",
+      "sha256": "5b31e13dccd546a0171f2e9f4cf03443e2b4f112d0b20d37a03411426a031122",
+      "bytes": 799,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "5b31e13dccd546a0171f2e9f4cf03443e2b4f112d0b20d37a03411426a031122",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5b31e13dccd546a0171f2e9f4cf03443e2b4f112d0b20d37a03411426a031122",
+      "after_sha256": "5b31e13dccd546a0171f2e9f4cf03443e2b4f112d0b20d37a03411426a031122",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/results_report.md",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/results_report.md",
+      "sha256": "427665879cb2accb1b9075b5d6816ab2cea12793a72a85b11413d92c048ec65a",
+      "bytes": 6801,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "427665879cb2accb1b9075b5d6816ab2cea12793a72a85b11413d92c048ec65a",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "427665879cb2accb1b9075b5d6816ab2cea12793a72a85b11413d92c048ec65a",
+      "after_sha256": "427665879cb2accb1b9075b5d6816ab2cea12793a72a85b11413d92c048ec65a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_lambdas.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_lambdas.csv",
+      "sha256": "5beb0ad0c84035ccf24c013fda34ec293eaba8b317910ac0dff426c2f40e771e",
+      "bytes": 570,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "5beb0ad0c84035ccf24c013fda34ec293eaba8b317910ac0dff426c2f40e771e",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5beb0ad0c84035ccf24c013fda34ec293eaba8b317910ac0dff426c2f40e771e",
+      "after_sha256": "5beb0ad0c84035ccf24c013fda34ec293eaba8b317910ac0dff426c2f40e771e",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_seed_11_clean.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_seed_11_clean.json",
+      "sha256": "5760ede305b965c36a68d30afef439f20af22ebd8d068f10b6cb541b80d146de",
+      "bytes": 308,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "5760ede305b965c36a68d30afef439f20af22ebd8d068f10b6cb541b80d146de",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5760ede305b965c36a68d30afef439f20af22ebd8d068f10b6cb541b80d146de",
+      "after_sha256": "5760ede305b965c36a68d30afef439f20af22ebd8d068f10b6cb541b80d146de",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_seed_11_perturbed.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_seed_11_perturbed.json",
+      "sha256": "aa324a51e02485d1710760b5a4a4fe91593996afa14f838de1eb48f68a8d3459",
+      "bytes": 308,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "aa324a51e02485d1710760b5a4a4fe91593996afa14f838de1eb48f68a8d3459",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "aa324a51e02485d1710760b5a4a4fe91593996afa14f838de1eb48f68a8d3459",
+      "after_sha256": "aa324a51e02485d1710760b5a4a4fe91593996afa14f838de1eb48f68a8d3459",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_seed_23_clean.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_seed_23_clean.json",
+      "sha256": "680b628262486c6637e3e1edf5fc703609a949b9d6c5c7a8df92a73d7ee8b736",
+      "bytes": 268,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "680b628262486c6637e3e1edf5fc703609a949b9d6c5c7a8df92a73d7ee8b736",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "680b628262486c6637e3e1edf5fc703609a949b9d6c5c7a8df92a73d7ee8b736",
+      "after_sha256": "680b628262486c6637e3e1edf5fc703609a949b9d6c5c7a8df92a73d7ee8b736",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_seed_23_perturbed.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_seed_23_perturbed.json",
+      "sha256": "462ada081e3447d8a2ab53bd2839598230d32ebe8eb2e38744e003f2192578d8",
+      "bytes": 308,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "462ada081e3447d8a2ab53bd2839598230d32ebe8eb2e38744e003f2192578d8",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "462ada081e3447d8a2ab53bd2839598230d32ebe8eb2e38744e003f2192578d8",
+      "after_sha256": "462ada081e3447d8a2ab53bd2839598230d32ebe8eb2e38744e003f2192578d8",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_seed_47_clean.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_seed_47_clean.json",
+      "sha256": "3599d7d76396271e088857da7202d7d58618bed7d6230dbcde0bb4415f6e42a8",
+      "bytes": 308,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "3599d7d76396271e088857da7202d7d58618bed7d6230dbcde0bb4415f6e42a8",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3599d7d76396271e088857da7202d7d58618bed7d6230dbcde0bb4415f6e42a8",
+      "after_sha256": "3599d7d76396271e088857da7202d7d58618bed7d6230dbcde0bb4415f6e42a8",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/selected_seed_47_perturbed.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/selected_seed_47_perturbed.json",
+      "sha256": "4aba18e0320fc4a458df9e142ad35826dcf1013bf43736ed1f374a7be03d4704",
+      "bytes": 308,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "4aba18e0320fc4a458df9e142ad35826dcf1013bf43736ed1f374a7be03d4704",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4aba18e0320fc4a458df9e142ad35826dcf1013bf43736ed1f374a7be03d4704",
+      "after_sha256": "4aba18e0320fc4a458df9e142ad35826dcf1013bf43736ed1f374a7be03d4704",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/summary_artifacts_manifest.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/summary_artifacts_manifest.json",
+      "sha256": "0b40684e54d778cc750246f1d64db3e4c16294e6a71eae7ca8143bc640bbbfa1",
+      "bytes": 1948,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "0b40684e54d778cc750246f1d64db3e4c16294e6a71eae7ca8143bc640bbbfa1",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0b40684e54d778cc750246f1d64db3e4c16294e6a71eae7ca8143bc640bbbfa1",
+      "after_sha256": "0b40684e54d778cc750246f1d64db3e4c16294e6a71eae7ca8143bc640bbbfa1",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/test_metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/test_metrics.csv",
+      "sha256": "8098234e4dc20688b48998dfa77ce386c4548f2de0dc0f95f26ef3ee150cf0a4",
+      "bytes": 15837,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "8098234e4dc20688b48998dfa77ce386c4548f2de0dc0f95f26ef3ee150cf0a4",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "8098234e4dc20688b48998dfa77ce386c4548f2de0dc0f95f26ef3ee150cf0a4",
+      "after_sha256": "8098234e4dc20688b48998dfa77ce386c4548f2de0dc0f95f26ef3ee150cf0a4",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/test_summary.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/test_summary.csv",
+      "sha256": "051d8aed647859bae3298342ede285952b5acfd8c56299f76309ac04bfc0ec85",
+      "bytes": 4588,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "051d8aed647859bae3298342ede285952b5acfd8c56299f76309ac04bfc0ec85",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "051d8aed647859bae3298342ede285952b5acfd8c56299f76309ac04bfc0ec85",
+      "after_sha256": "051d8aed647859bae3298342ede285952b5acfd8c56299f76309ac04bfc0ec85",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm/validation_metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm/validation_metrics.csv",
+      "sha256": "e90a30adb79878c4419878e3666d68db9293628b3737b29231570b7630ad188d",
+      "bytes": 1311,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "e90a30adb79878c4419878e3666d68db9293628b3737b29231570b7630ad188d",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "e90a30adb79878c4419878e3666d68db9293628b3737b29231570b7630ad188d",
+      "after_sha256": "e90a30adb79878c4419878e3666d68db9293628b3737b29231570b7630ad188d",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/scm_quadrature_audit_high_order.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/scm_quadrature_audit_high_order.json",
+      "sha256": "2ec61c542b40a0f1f9ea9f8275614283b41fd62abd076d226dacdad11cb21f57",
+      "bytes": 834107,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "2ec61c542b40a0f1f9ea9f8275614283b41fd62abd076d226dacdad11cb21f57",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2ec61c542b40a0f1f9ea9f8275614283b41fd62abd076d226dacdad11cb21f57",
+      "after_sha256": "2ec61c542b40a0f1f9ea9f8275614283b41fd62abd076d226dacdad11cb21f57",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/checksums_sha256.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/checksums_sha256.json",
+      "sha256": "63687fac524c4384c31cf9dbc7dc1dc7cbc49946dc5d23b35d8a0fd73f791a86",
+      "bytes": 839,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "63687fac524c4384c31cf9dbc7dc1dc7cbc49946dc5d23b35d8a0fd73f791a86",
+          "expected_bytes": 839,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "63687fac524c4384c31cf9dbc7dc1dc7cbc49946dc5d23b35d8a0fd73f791a86",
+      "after_sha256": "63687fac524c4384c31cf9dbc7dc1dc7cbc49946dc5d23b35d8a0fd73f791a86",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/input_audit.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/input_audit.json",
+      "sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+      "bytes": 1215,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+          "expected_bytes": 1215,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+      "after_sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/logistic_model.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/logistic_model.npz",
+      "sha256": "a01594ec41be5a2378fd9059958380ea5eda2fcaedeeaf14f895b8d60c2a74a9",
+      "bytes": 9705,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "a01594ec41be5a2378fd9059958380ea5eda2fcaedeeaf14f895b8d60c2a74a9",
+          "expected_bytes": 9705,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "a01594ec41be5a2378fd9059958380ea5eda2fcaedeeaf14f895b8d60c2a74a9",
+      "after_sha256": "a01594ec41be5a2378fd9059958380ea5eda2fcaedeeaf14f895b8d60c2a74a9",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/metrics.csv",
+      "sha256": "6045abe53661ff24203678fa031d66493e54e8184486fee7eb690fb9d07b2fa7",
+      "bytes": 11535,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "6045abe53661ff24203678fa031d66493e54e8184486fee7eb690fb9d07b2fa7",
+          "expected_bytes": 11535,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "6045abe53661ff24203678fa031d66493e54e8184486fee7eb690fb9d07b2fa7",
+      "after_sha256": "6045abe53661ff24203678fa031d66493e54e8184486fee7eb690fb9d07b2fa7",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/metrics_full.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/metrics_full.json",
+      "sha256": "b689f28770433dc4233bd6b7f0ff2f65a43ef24b6a8d538ba8f5aaf05b57a2cd",
+      "bytes": 1141907,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "b689f28770433dc4233bd6b7f0ff2f65a43ef24b6a8d538ba8f5aaf05b57a2cd",
+          "expected_bytes": 1141907,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "b689f28770433dc4233bd6b7f0ff2f65a43ef24b6a8d538ba8f5aaf05b57a2cd",
+      "after_sha256": "b689f28770433dc4233bd6b7f0ff2f65a43ef24b6a8d538ba8f5aaf05b57a2cd",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/predictions.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/predictions.jsonl",
+      "sha256": "58954d21ee98993a37f48715db5e89eca6919bdff365582ca97bb5cd79f8dd38",
+      "bytes": 20724541,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "58954d21ee98993a37f48715db5e89eca6919bdff365582ca97bb5cd79f8dd38",
+          "expected_bytes": 20724541,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "58954d21ee98993a37f48715db5e89eca6919bdff365582ca97bb5cd79f8dd38",
+      "after_sha256": "58954d21ee98993a37f48715db5e89eca6919bdff365582ca97bb5cd79f8dd38",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/protocol_frozen_before_evaluation.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/protocol_frozen_before_evaluation.json",
+      "sha256": "dcaa3d44e37ffe77cb1565423ed2a7baac857049e6332b5a9ef123fe40ca045a",
+      "bytes": 2623,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "dcaa3d44e37ffe77cb1565423ed2a7baac857049e6332b5a9ef123fe40ca045a",
+          "expected_bytes": 2623,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "dcaa3d44e37ffe77cb1565423ed2a7baac857049e6332b5a9ef123fe40ca045a",
+      "after_sha256": "dcaa3d44e37ffe77cb1565423ed2a7baac857049e6332b5a9ef123fe40ca045a",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/random_path_means.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/random_path_means.json",
+      "sha256": "aa1c91c7a82c0af93dbf9359b3d7ca7c8afc34cf3084e0a46b47e19120661f0c",
+      "bytes": 4457,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "aa1c91c7a82c0af93dbf9359b3d7ca7c8afc34cf3084e0a46b47e19120661f0c",
+          "expected_bytes": 4457,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "aa1c91c7a82c0af93dbf9359b3d7ca7c8afc34cf3084e0a46b47e19120661f0c",
+      "after_sha256": "aa1c91c7a82c0af93dbf9359b3d7ca7c8afc34cf3084e0a46b47e19120661f0c",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/summary.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/summary.json",
+      "sha256": "193aaca5e23d03fcdeaa1e6d9805b06c2e6d89001a4cc38b04ee301baa9d4713",
+      "bytes": 20342,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "193aaca5e23d03fcdeaa1e6d9805b06c2e6d89001a4cc38b04ee301baa9d4713",
+          "expected_bytes": 20342,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "193aaca5e23d03fcdeaa1e6d9805b06c2e6d89001a4cc38b04ee301baa9d4713",
+      "after_sha256": "193aaca5e23d03fcdeaa1e6d9805b06c2e6d89001a4cc38b04ee301baa9d4713",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/pilot_v1/tep/train_only_model.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/pilot_v1/tep/train_only_model.npz",
+      "sha256": "677857c1a93158fb04e3016026a3171cefde244897cd88adc2f8e96bd389c084",
+      "bytes": 16400,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "677857c1a93158fb04e3016026a3171cefde244897cd88adc2f8e96bd389c084",
+          "expected_bytes": 16400,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "677857c1a93158fb04e3016026a3171cefde244897cd88adc2f8e96bd389c084",
+      "after_sha256": "677857c1a93158fb04e3016026a3171cefde244897cd88adc2f8e96bd389c084",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/aggregate_three_seeds.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/aggregate_three_seeds.json",
+      "sha256": "f265015a8738393afaa26e823c86cc0ab0715fd0a39a79c3620835cadb6d4fe3",
+      "bytes": 1717,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "f265015a8738393afaa26e823c86cc0ab0715fd0a39a79c3620835cadb6d4fe3",
+          "expected_bytes": 1717,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f265015a8738393afaa26e823c86cc0ab0715fd0a39a79c3620835cadb6d4fe3",
+      "after_sha256": "f265015a8738393afaa26e823c86cc0ab0715fd0a39a79c3620835cadb6d4fe3",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/checksums_sha256.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/checksums_sha256.json",
+      "sha256": "77f89b2c4921d83d82793e46c7bc683c9ae84d0dc508570714b86c342131d7ed",
+      "bytes": 3043,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "77f89b2c4921d83d82793e46c7bc683c9ae84d0dc508570714b86c342131d7ed",
+          "expected_bytes": 3043,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "77f89b2c4921d83d82793e46c7bc683c9ae84d0dc508570714b86c342131d7ed",
+      "after_sha256": "77f89b2c4921d83d82793e46c7bc683c9ae84d0dc508570714b86c342131d7ed",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/cuda_environment.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/cuda_environment.json",
+      "sha256": "2fbbcff1b923d805389f24df1d45b51e603bd3191f5d57e0f3615aa20d590cf2",
+      "bytes": 467,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "2fbbcff1b923d805389f24df1d45b51e603bd3191f5d57e0f3615aa20d590cf2",
+          "expected_bytes": 467,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "2fbbcff1b923d805389f24df1d45b51e603bd3191f5d57e0f3615aa20d590cf2",
+      "after_sha256": "2fbbcff1b923d805389f24df1d45b51e603bd3191f5d57e0f3615aa20d590cf2",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/input_audit.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/input_audit.json",
+      "sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+      "bytes": 1215,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+          "expected_bytes": 1215,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+      "after_sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/metrics.csv",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/metrics.csv",
+      "sha256": "8c214809cfee7e32fa696e7df868bee6b676fedff14ae5519c22dfcc2cabf9e9",
+      "bytes": 1156,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "8c214809cfee7e32fa696e7df868bee6b676fedff14ae5519c22dfcc2cabf9e9",
+          "expected_bytes": 1156,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "8c214809cfee7e32fa696e7df868bee6b676fedff14ae5519c22dfcc2cabf9e9",
+      "after_sha256": "8c214809cfee7e32fa696e7df868bee6b676fedff14ae5519c22dfcc2cabf9e9",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/metrics_full.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/metrics_full.json",
+      "sha256": "dbbfed3b6b6497e3ad4d620437ceca4e198882f5ca55bc946f14f68a704c3eed",
+      "bytes": 82306,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "dbbfed3b6b6497e3ad4d620437ceca4e198882f5ca55bc946f14f68a704c3eed",
+          "expected_bytes": 82306,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "dbbfed3b6b6497e3ad4d620437ceca4e198882f5ca55bc946f14f68a704c3eed",
+      "after_sha256": "dbbfed3b6b6497e3ad4d620437ceca4e198882f5ca55bc946f14f68a704c3eed",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/protocol_frozen_before_training.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/protocol_frozen_before_training.json",
+      "sha256": "ddc19bf367ae8903c503e36fcdafc858e594b50e3c0adfb0e61667a4a3eee2bf",
+      "bytes": 3141,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "ddc19bf367ae8903c503e36fcdafc858e594b50e3c0adfb0e61667a4a3eee2bf",
+          "expected_bytes": 3141,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "ddc19bf367ae8903c503e36fcdafc858e594b50e3c0adfb0e61667a4a3eee2bf",
+      "after_sha256": "ddc19bf367ae8903c503e36fcdafc858e594b50e3c0adfb0e61667a4a3eee2bf",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/best_validation_checkpoint.pt",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/best_validation_checkpoint.pt",
+      "sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+      "bytes": 65145,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+          "expected_bytes": 65145,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+      "after_sha256": "1cb29041718beba5e4aeb9002869abded87e6aaca126c6172af736fff5e6f1cb",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/predictions.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/predictions.jsonl",
+      "sha256": "54c0f770d187a6e54312c39bafd7d73e91210cdd7c06361675491c692f5cc8b1",
+      "bytes": 492515,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "54c0f770d187a6e54312c39bafd7d73e91210cdd7c06361675491c692f5cc8b1",
+          "expected_bytes": 492515,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "54c0f770d187a6e54312c39bafd7d73e91210cdd7c06361675491c692f5cc8b1",
+      "after_sha256": "54c0f770d187a6e54312c39bafd7d73e91210cdd7c06361675491c692f5cc8b1",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/selected_validation_logits.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/selected_validation_logits.npz",
+      "sha256": "3d9583742554d0812360aa25abe1774a8ec2d32fc35f9874cab6e061840bd056",
+      "bytes": 34437,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "3d9583742554d0812360aa25abe1774a8ec2d32fc35f9874cab6e061840bd056",
+          "expected_bytes": 34437,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3d9583742554d0812360aa25abe1774a8ec2d32fc35f9874cab6e061840bd056",
+      "after_sha256": "3d9583742554d0812360aa25abe1774a8ec2d32fc35f9874cab6e061840bd056",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/selection_receipt.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/selection_receipt.json",
+      "sha256": "9928b64a625411dc1daf13b997eeaa9aabd27f0373ed34ae65c12457ed478e99",
+      "bytes": 898,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "9928b64a625411dc1daf13b997eeaa9aabd27f0373ed34ae65c12457ed478e99",
+          "expected_bytes": 898,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "9928b64a625411dc1daf13b997eeaa9aabd27f0373ed34ae65c12457ed478e99",
+      "after_sha256": "9928b64a625411dc1daf13b997eeaa9aabd27f0373ed34ae65c12457ed478e99",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/test_logits_once.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/test_logits_once.npz",
+      "sha256": "3d42ae27afc24ff169301efc030a78b04fb453784e7902447c51ee264d41c8fc",
+      "bytes": 30426,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "3d42ae27afc24ff169301efc030a78b04fb453784e7902447c51ee264d41c8fc",
+          "expected_bytes": 30426,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3d42ae27afc24ff169301efc030a78b04fb453784e7902447c51ee264d41c8fc",
+      "after_sha256": "3d42ae27afc24ff169301efc030a78b04fb453784e7902447c51ee264d41c8fc",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/test_receipt.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/test_receipt.json",
+      "sha256": "51d66c7a3353051ccd65c9efc0d0e8a48a9e50176a913e06541cdc75e5b4caa6",
+      "bytes": 362,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "51d66c7a3353051ccd65c9efc0d0e8a48a9e50176a913e06541cdc75e5b4caa6",
+          "expected_bytes": 362,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "51d66c7a3353051ccd65c9efc0d0e8a48a9e50176a913e06541cdc75e5b4caa6",
+      "after_sha256": "51d66c7a3353051ccd65c9efc0d0e8a48a9e50176a913e06541cdc75e5b4caa6",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_11/training_log.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_11/training_log.jsonl",
+      "sha256": "e884bc5639ce3c974bde2e8b6bc3935fb3f3a4e4ecc80e98a6e00206a7f36b92",
+      "bytes": 10822,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "e884bc5639ce3c974bde2e8b6bc3935fb3f3a4e4ecc80e98a6e00206a7f36b92",
+          "expected_bytes": 10822,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "e884bc5639ce3c974bde2e8b6bc3935fb3f3a4e4ecc80e98a6e00206a7f36b92",
+      "after_sha256": "e884bc5639ce3c974bde2e8b6bc3935fb3f3a4e4ecc80e98a6e00206a7f36b92",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/best_validation_checkpoint.pt",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/best_validation_checkpoint.pt",
+      "sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+      "bytes": 65145,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+          "expected_bytes": 65145,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+      "after_sha256": "9732f98af34930018387b0d958e5848db1dab9c6513e5b7489a8a6e9af41a152",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/predictions.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/predictions.jsonl",
+      "sha256": "93bbb58ddd4602bf530137954ed58860a532463cea1194bf24ed4f8637298a07",
+      "bytes": 493070,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "93bbb58ddd4602bf530137954ed58860a532463cea1194bf24ed4f8637298a07",
+          "expected_bytes": 493070,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "93bbb58ddd4602bf530137954ed58860a532463cea1194bf24ed4f8637298a07",
+      "after_sha256": "93bbb58ddd4602bf530137954ed58860a532463cea1194bf24ed4f8637298a07",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/selected_validation_logits.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/selected_validation_logits.npz",
+      "sha256": "dbc9e9fda471d78c319ff1c98df9c5cda9f91149df533585879a741d0f15a6b4",
+      "bytes": 34496,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "dbc9e9fda471d78c319ff1c98df9c5cda9f91149df533585879a741d0f15a6b4",
+          "expected_bytes": 34496,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "dbc9e9fda471d78c319ff1c98df9c5cda9f91149df533585879a741d0f15a6b4",
+      "after_sha256": "dbc9e9fda471d78c319ff1c98df9c5cda9f91149df533585879a741d0f15a6b4",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/selection_receipt.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/selection_receipt.json",
+      "sha256": "f2f564388d441d77b687829894c60b69c07b2a0a053a79b385ff03bee2d4ba4c",
+      "bytes": 897,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "f2f564388d441d77b687829894c60b69c07b2a0a053a79b385ff03bee2d4ba4c",
+          "expected_bytes": 897,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f2f564388d441d77b687829894c60b69c07b2a0a053a79b385ff03bee2d4ba4c",
+      "after_sha256": "f2f564388d441d77b687829894c60b69c07b2a0a053a79b385ff03bee2d4ba4c",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/test_logits_once.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/test_logits_once.npz",
+      "sha256": "7df6eff1f56742c10c70acbc44e1bca56b5c5ff662ca558751dbc8335c2764e5",
+      "bytes": 30527,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "7df6eff1f56742c10c70acbc44e1bca56b5c5ff662ca558751dbc8335c2764e5",
+          "expected_bytes": 30527,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "7df6eff1f56742c10c70acbc44e1bca56b5c5ff662ca558751dbc8335c2764e5",
+      "after_sha256": "7df6eff1f56742c10c70acbc44e1bca56b5c5ff662ca558751dbc8335c2764e5",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/test_receipt.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/test_receipt.json",
+      "sha256": "9cfdd68bf6338dfce890a673b950b536dafd8ec12489cdc5181d3e7ea3d78f24",
+      "bytes": 363,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "9cfdd68bf6338dfce890a673b950b536dafd8ec12489cdc5181d3e7ea3d78f24",
+          "expected_bytes": 363,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "9cfdd68bf6338dfce890a673b950b536dafd8ec12489cdc5181d3e7ea3d78f24",
+      "after_sha256": "9cfdd68bf6338dfce890a673b950b536dafd8ec12489cdc5181d3e7ea3d78f24",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_23/training_log.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_23/training_log.jsonl",
+      "sha256": "b40447cbe5bd7f21b4a58db47c959818de9465ef46b83f95571c6cb916f42260",
+      "bytes": 13931,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "b40447cbe5bd7f21b4a58db47c959818de9465ef46b83f95571c6cb916f42260",
+          "expected_bytes": 13931,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "b40447cbe5bd7f21b4a58db47c959818de9465ef46b83f95571c6cb916f42260",
+      "after_sha256": "b40447cbe5bd7f21b4a58db47c959818de9465ef46b83f95571c6cb916f42260",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/best_validation_checkpoint.pt",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/best_validation_checkpoint.pt",
+      "sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+      "bytes": 65145,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+          "expected_bytes": 65145,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+      "after_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/predictions.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/predictions.jsonl",
+      "sha256": "8a8eea66c61a11eef77f0603e51089bb9967bdaaddd701cd240da0f7d97424cb",
+      "bytes": 493660,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "8a8eea66c61a11eef77f0603e51089bb9967bdaaddd701cd240da0f7d97424cb",
+          "expected_bytes": 493660,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "8a8eea66c61a11eef77f0603e51089bb9967bdaaddd701cd240da0f7d97424cb",
+      "after_sha256": "8a8eea66c61a11eef77f0603e51089bb9967bdaaddd701cd240da0f7d97424cb",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/selected_validation_logits.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/selected_validation_logits.npz",
+      "sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+      "bytes": 34909,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+          "expected_bytes": 34909,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+      "after_sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/selection_receipt.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/selection_receipt.json",
+      "sha256": "ac1997ca5473966ab56df2f8954f8f2f3179fad00e88512b837d3c5f70bc60ee",
+      "bytes": 896,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "ac1997ca5473966ab56df2f8954f8f2f3179fad00e88512b837d3c5f70bc60ee",
+          "expected_bytes": 896,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "ac1997ca5473966ab56df2f8954f8f2f3179fad00e88512b837d3c5f70bc60ee",
+      "after_sha256": "ac1997ca5473966ab56df2f8954f8f2f3179fad00e88512b837d3c5f70bc60ee",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/test_logits_once.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/test_logits_once.npz",
+      "sha256": "0bd3c91f73caf4b8a064fb6fec5f868ca6d75e5b3eb2246af66d7bf8ad572b1f",
+      "bytes": 30887,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "0bd3c91f73caf4b8a064fb6fec5f868ca6d75e5b3eb2246af66d7bf8ad572b1f",
+          "expected_bytes": 30887,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0bd3c91f73caf4b8a064fb6fec5f868ca6d75e5b3eb2246af66d7bf8ad572b1f",
+      "after_sha256": "0bd3c91f73caf4b8a064fb6fec5f868ca6d75e5b3eb2246af66d7bf8ad572b1f",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/test_receipt.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/test_receipt.json",
+      "sha256": "4c66e121903f063e8c1bcf1c16e87cdbdc5991beea05dd20cb872b6a9b722490",
+      "bytes": 362,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "4c66e121903f063e8c1bcf1c16e87cdbdc5991beea05dd20cb872b6a9b722490",
+          "expected_bytes": 362,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "4c66e121903f063e8c1bcf1c16e87cdbdc5991beea05dd20cb872b6a9b722490",
+      "after_sha256": "4c66e121903f063e8c1bcf1c16e87cdbdc5991beea05dd20cb872b6a9b722490",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/seed_47/training_log.jsonl",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/training_log.jsonl",
+      "sha256": "69063c1720065c499aa212bfca7730ffe6138aa1d5397f8686f1fc936fe8e489",
+      "bytes": 16516,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "69063c1720065c499aa212bfca7730ffe6138aa1d5397f8686f1fc936fe8e489",
+          "expected_bytes": 16516,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "69063c1720065c499aa212bfca7730ffe6138aa1d5397f8686f1fc936fe8e489",
+      "after_sha256": "69063c1720065c499aa212bfca7730ffe6138aa1d5397f8686f1fc936fe8e489",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/selection_lock_before_test.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/selection_lock_before_test.json",
+      "sha256": "97617e53e5c523593c4f28b16992fb5061b68179d6f8e61d78b1b562f2d4ddb6",
+      "bytes": 3224,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "97617e53e5c523593c4f28b16992fb5061b68179d6f8e61d78b1b562f2d4ddb6",
+          "expected_bytes": 3224,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "97617e53e5c523593c4f28b16992fb5061b68179d6f8e61d78b1b562f2d4ddb6",
+      "after_sha256": "97617e53e5c523593c4f28b16992fb5061b68179d6f8e61d78b1b562f2d4ddb6",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/summary.json",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/summary.json",
+      "sha256": "7adabd33a665c814397f4fd2ce59535fc49d818dbc8e762e77b029fbf7501b28",
+      "bytes": 7456,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "7adabd33a665c814397f4fd2ce59535fc49d818dbc8e762e77b029fbf7501b28",
+          "expected_bytes": 7456,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "7adabd33a665c814397f4fd2ce59535fc49d818dbc8e762e77b029fbf7501b28",
+      "after_sha256": "7adabd33a665c814397f4fd2ce59535fc49d818dbc8e762e77b029fbf7501b28",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "outputs/tep_mlp_v1/training_only_scaler.npz",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/training_only_scaler.npz",
+      "sha256": "6d3e7bfb5b825f30277ddcbfe47ec2984d1af49f8d4c01f85541d2e40d53de0d",
+      "bytes": 1610,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "6d3e7bfb5b825f30277ddcbfe47ec2984d1af49f8d4c01f85541d2e40d53de0d",
+          "expected_bytes": 1610,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "6d3e7bfb5b825f30277ddcbfe47ec2984d1af49f8d4c01f85541d2e40d53de0d",
+      "after_sha256": "6d3e7bfb5b825f30277ddcbfe47ec2984d1af49f8d4c01f85541d2e40d53de0d",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/acquisition_core.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/acquisition_core.py",
+      "sha256": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e",
+      "bytes": 19822,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e",
+          "expected_bytes": 19822,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e",
+      "after_sha256": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/audit_scm_quadrature.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/audit_scm_quadrature.py",
+      "sha256": "f5741fc0d36e70eec0dd62a3e0937db2f82b5ff6098fe67b96fab08409666353",
+      "bytes": 18532,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "f5741fc0d36e70eec0dd62a3e0937db2f82b5ff6098fe67b96fab08409666353",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "f5741fc0d36e70eec0dd62a3e0937db2f82b5ff6098fe67b96fab08409666353",
+          "expected_bytes": 18532,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f5741fc0d36e70eec0dd62a3e0937db2f82b5ff6098fe67b96fab08409666353",
+      "after_sha256": "f5741fc0d36e70eec0dd62a3e0937db2f82b5ff6098fe67b96fab08409666353",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/diagnose_scm_v2.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/diagnose_scm_v2.py",
+      "sha256": "dab64e3598a69e9c19ce937679397781b497c72dec5a71f38ba52475a721ba20",
+      "bytes": 36910,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "dab64e3598a69e9c19ce937679397781b497c72dec5a71f38ba52475a721ba20",
+          "expected_bytes": 36910,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "dab64e3598a69e9c19ce937679397781b497c72dec5a71f38ba52475a721ba20",
+      "after_sha256": "dab64e3598a69e9c19ce937679397781b497c72dec5a71f38ba52475a721ba20",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/run_scm_pilot.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_scm_pilot.py",
+      "sha256": "f45eab31395dc8d0b7f5ba8f1dad211c6f05acdd7dcf73725ae9e8ef15bd2de8",
+      "bytes": 15302,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "f45eab31395dc8d0b7f5ba8f1dad211c6f05acdd7dcf73725ae9e8ef15bd2de8",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "f45eab31395dc8d0b7f5ba8f1dad211c6f05acdd7dcf73725ae9e8ef15bd2de8",
+          "expected_bytes": 15302,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "f45eab31395dc8d0b7f5ba8f1dad211c6f05acdd7dcf73725ae9e8ef15bd2de8",
+      "after_sha256": "f45eab31395dc8d0b7f5ba8f1dad211c6f05acdd7dcf73725ae9e8ef15bd2de8",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/scm_generate.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/scm_generate.py",
+      "sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "bytes": 21538,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+          "expected_bytes": 21538,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "after_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/setup_torch_env.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/setup_torch_env.py",
+      "sha256": "cd8c6160edb151c107bbab629b42d250e90c92a75a8d9f394454deeb35b5f4d0",
+      "bytes": 2774,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "cd8c6160edb151c107bbab629b42d250e90c92a75a8d9f394454deeb35b5f4d0",
+          "expected_bytes": 2774,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "cd8c6160edb151c107bbab629b42d250e90c92a75a8d9f394454deeb35b5f4d0",
+      "after_sha256": "cd8c6160edb151c107bbab629b42d250e90c92a75a8d9f394454deeb35b5f4d0",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/summarize_next_experiments.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/summarize_next_experiments.py",
+      "sha256": "836a4968dfabd7e289707ce52996f186c7f956e8c5ae9fc65bd78ddea13f9555",
+      "bytes": 31531,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "836a4968dfabd7e289707ce52996f186c7f956e8c5ae9fc65bd78ddea13f9555",
+          "expected_bytes": 31531,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "836a4968dfabd7e289707ce52996f186c7f956e8c5ae9fc65bd78ddea13f9555",
+      "after_sha256": "836a4968dfabd7e289707ce52996f186c7f956e8c5ae9fc65bd78ddea13f9555",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/summarize_scm_pilot.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/summarize_scm_pilot.py",
+      "sha256": "0435a99cba452b41b2d4b83a37b1ddf5d3c3b8dabfbb5486611283ae66dd2189",
+      "bytes": 23998,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "0435a99cba452b41b2d4b83a37b1ddf5d3c3b8dabfbb5486611283ae66dd2189",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "0435a99cba452b41b2d4b83a37b1ddf5d3c3b8dabfbb5486611283ae66dd2189",
+          "expected_bytes": 23998,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0435a99cba452b41b2d4b83a37b1ddf5d3c3b8dabfbb5486611283ae66dd2189",
+      "after_sha256": "0435a99cba452b41b2d4b83a37b1ddf5d3c3b8dabfbb5486611283ae66dd2189",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/tep_baselines.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_baselines.py",
+      "sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "bytes": 18306,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+          "expected_bytes": 18306,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "after_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/tep_range_subset.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_range_subset.py",
+      "sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+      "bytes": 12914,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+          "expected_bytes": null,
+          "sha256_matches": true,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+          "expected_bytes": 12914,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+      "after_sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/tep_torch_baseline.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_torch_baseline.py",
+      "sha256": "5d61264667c03b036b158bcd5df9194aea5b592c9ff606394ef466fa860b69cd",
+      "bytes": 25150,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "5d61264667c03b036b158bcd5df9194aea5b592c9ff606394ef466fa860b69cd",
+          "expected_bytes": 25150,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "5d61264667c03b036b158bcd5df9194aea5b592c9ff606394ef466fa860b69cd",
+      "after_sha256": "5d61264667c03b036b158bcd5df9194aea5b592c9ff606394ef466fa860b69cd",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/tep_window_subset.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_window_subset.py",
+      "sha256": "ac73ab1bfcabc1bcd77d60582b4f91d4363598ec8a103cd11e29ddc62e99727b",
+      "bytes": 13808,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "bundle_hashes_sha256.json",
+          "expected_sha256": "fc1d09bde84498ec0c02b6a51a4ae903163d8c8a7b27181c53d0b3d4d61db6a8",
+          "expected_bytes": null,
+          "sha256_matches": false,
+          "bytes_match": true
+        },
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "ac73ab1bfcabc1bcd77d60582b4f91d4363598ec8a103cd11e29ddc62e99727b",
+          "expected_bytes": 13808,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "ac73ab1bfcabc1bcd77d60582b4f91d4363598ec8a103cd11e29ddc62e99727b",
+      "after_sha256": "ac73ab1bfcabc1bcd77d60582b4f91d4363598ec8a103cd11e29ddc62e99727b",
+      "unchanged_during_registration": true
+    },
+    {
+      "source_path": "scripts/verify_torch_gpu.py",
+      "server_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/verify_torch_gpu.py",
+      "sha256": "0a62b7361d5db1e5ddbbee6b6834b93039822beaa7443b5816e2d970a72f1bdb",
+      "bytes": 3453,
+      "original_manifest_coverage": [
+        {
+          "manifest_path": "outputs/next_experiments_bundle_manifest.json",
+          "expected_sha256": "0a62b7361d5db1e5ddbbee6b6834b93039822beaa7443b5816e2d970a72f1bdb",
+          "expected_bytes": 3453,
+          "sha256_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "before_sha256": "0a62b7361d5db1e5ddbbee6b6834b93039822beaa7443b5816e2d970a72f1bdb",
+      "after_sha256": "0a62b7361d5db1e5ddbbee6b6834b93039822beaa7443b5816e2d970a72f1bdb",
+      "unchanged_during_registration": true
+    }
+  ]
+}

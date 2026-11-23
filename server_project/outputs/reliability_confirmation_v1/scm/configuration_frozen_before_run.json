@@ -1,0 +1,57 @@
+{
+  "version": "shared_state_mechanism_gain_v1",
+  "started_utc": "2026-11-18T07:03:08.848472Z",
+  "graph_seeds": [
+    2026111801,
+    2026111802,
+    2026111803
+  ],
+  "train_per_class": 120,
+  "normal_train_runs": 120,
+  "state_runs_per_class": 40,
+  "states_per_source_run": 2,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "fixed_diagnostic_member": 0,
+  "h": 0.5,
+  "kappa": 8.0,
+  "knn_k": 40,
+  "comparison_coordinates": "KNN distances and posterior mean separation use full-training mean/std; native likelihoods unchanged",
+  "folds": 5,
+  "state_namespace": 306,
+  "mask_namespace": 307,
+  "oof_namespace": 308,
+  "mc_namespace": 309,
+  "methods": [
+    "ccg",
+    "oof_global",
+    "insample_contextual",
+    "plugin_eig",
+    "knn_empirical_gain",
+    "posterior_mean_separation"
+  ],
+  "high_confidence_wrong": "max q>=0.8 and argmax q != known generated label, analysis only",
+  "negative_gain_tolerance": 0.002,
+  "oracle_tolerance_nats": 0.002,
+  "source_sha256": {
+    "validate_shared_state_gain.py": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+    "scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+    "reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9"
+  },
+  "protocol_sha256": "7eca6b0916715647362471ce22652a920b8969ea1bb68f395d049e6b8fd66697",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "device_for_empirical_scores": "cuda:0",
+    "oracle_device": "CPU float64",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8"
+  }
+}

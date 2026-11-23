@@ -1,0 +1,37 @@
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/ubuntu/anaconda3/lib/python3.13/concurrent/futures/process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/extract_conditions.py", line 218, in audit_fault
+    names = list(group.keys())
+  File "<frozen _collections_abc>", line 854, in __len__
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py", line 504, in __len__
+    return self.id.get_num_objs()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "h5py/_objects.pyx", line 54, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 55, in h5py._objects.with_phil.wrapper
+  File "h5py/h5g.pyx", line 343, in h5py.h5g.GroupID.get_num_objs
+RuntimeError: Unable to get group info (bad symbol table node signature)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/extract_conditions.py", line 552, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/extract_conditions.py", line 546, in main
+    audit(args, source, oldseeds, labels, provenance, legacy)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/extract_conditions.py", line 296, in audit
+    results.append(future.result())
+                   ~~~~~~~~~~~~~^^
+  File "/home/ubuntu/anaconda3/lib/python3.13/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/ubuntu/anaconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+RuntimeError: Unable to get group info (bad symbol table node signature)

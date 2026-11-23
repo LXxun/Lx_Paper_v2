@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Complete auxiliary acquisition endpoints in the two new TEP conditions. Stable regression averages the metrics of five separately deployed models.}
+\label{tab:condition-details}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{Mode 1, 50\% magnitude, $N=560$} \\
+Method & Low BAC-AUC & BAC$_8$ & BAC$_{16}$ & NLL$_8$ & NLL$_{16}$ \\
+\midrule
+CCG & 16.071 & 21.786 & 22.321 & 256.50 & 483.08 \\
+Global OOF & 15.893 & 21.607 & 21.429 & 277.72 & 508.93 \\
+kNN empirical gain & 14.565 & 19.464 & 21.607 & 185.55 & 358.68 \\
+Plug-in EIG & 14.609 & 22.857 & 20.714 & 179.96 & 429.57 \\
+Posterior separation & 13.270 & 16.607 & 15.893 & 148.64 & 222.25 \\
+Deployment-likelihood CCG & 15.982 & 21.250 & 20.536 & 196.77 & 402.76 \\
+Stable regression & 15.279 & 20.500 & 21.714 & 169.04 & 387.26 \\
+\midrule
+\multicolumn{6}{@{}l}{Mode 2, 100\% magnitude, $N=557$} \\
+Method & Low BAC-AUC & BAC$_8$ & BAC$_{16}$ & NLL$_8$ & NLL$_{16}$ \\
+\midrule
+CCG & 3.471 & 3.571 & 3.571 & $2.3610\!\times\!10^{5}$ & $7.7664\!\times\!10^{5}$ \\
+Global OOF & 3.538 & 3.571 & 3.571 & $2.6064\!\times\!10^{5}$ & $8.0259\!\times\!10^{5}$ \\
+kNN empirical gain & 3.638 & 3.571 & 3.750 & $2.7513\!\times\!10^{5}$ & $3.7297\!\times\!10^{5}$ \\
+Plug-in EIG & 3.650 & 3.571 & 3.571 & $1.3769\!\times\!10^{5}$ & $7.9830\!\times\!10^{5}$ \\
+Posterior separation & 3.326 & 3.571 & 3.571 & $1.6402\!\times\!10^{5}$ & $8.2729\!\times\!10^{5}$ \\
+Deployment-likelihood CCG & 3.571 & 3.571 & 3.571 & $2.5309\!\times\!10^{5}$ & $7.8903\!\times\!10^{5}$ \\
+Stable regression & 3.529 & 3.536 & 4.000 & $6.3539\!\times\!10^{5}$ & $6.6171\!\times\!10^{5}$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize BAC and normalized BAC-AUC are percentages; NLL is in nats. One read acquires one channel. Both conditions use the same Mode 1/100\% diagnostic and reference parameters without target adaptation. Mode 2 retains 557 of 560 preselected sources after three fixed-time-grid exclusions, without replacement. The all-41-channel diagnostic endpoints appear in Table~\ref{tab:new-conditions}.\end{minipage}
+\end{table}

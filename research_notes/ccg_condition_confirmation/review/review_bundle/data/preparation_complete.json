@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "experiment": "COND-001",
+  "input_fingerprint": "527147790fe0aca4f818c0bfba95f90c66f4f8640d1e35d1af51498fd90daddd",
+  "cross_condition_seed_audit": {
+    "selected_seed_overlap_count": 0,
+    "selected_seed_overlap": [],
+    "included_seed_overlap_count": 0,
+    "included_seed_overlap": [],
+    "statistical_scope": "Each condition analyzed separately; shared source seeds across conditions are not independent repetitions"
+  },
+  "conditions": {
+    "mode1_mag50": {
+      "cohort_sha256": "5754f65e7289f491dead5d4c8fc00a37218015bf97d4709531b819cd3c2bf7db",
+      "boundary_sha256": "dc74076e78d3a2080d3bc08ee4b12473e6e7a199ce711e900577802e0d49f5a5",
+      "included": 560
+    },
+    "mode2_mag100": {
+      "cohort_sha256": "7dc8240fa3878bacd5e870d9c8756d871692ae3fe6fbb3d5e6c0448cd9743372",
+      "boundary_sha256": "2f82d1a2cf7b707ebe38d183696233ed6818add6c3a9ac3a7e7af3685aac9e52",
+      "included": 557
+    }
+  },
+  "command": "python scripts/prepare_conditions.py --root /home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation --project-root /home/ubuntu/lx_project/industrial_fault_evidence"
+}

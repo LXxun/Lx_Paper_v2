@@ -1,0 +1,14 @@
+test_analytic_gradient_for_three_objectives_and_nll (test_decision_core.DecisionLossTests.test_analytic_gradient_for_three_objectives_and_nll) ... ok
+test_fit_fixed_initialization_global_optimum_and_json_schema (test_decision_core.DecisionLossTests.test_fit_fixed_initialization_global_optimum_and_json_schema) ... ok
+test_rank_plus_level_is_direct_candidate_mse_and_common_scale (test_decision_core.DecisionLossTests.test_rank_plus_level_is_direct_candidate_mse_and_common_scale) ... ok
+test_training_target_unread_mask_and_zero_energy_floor (test_decision_core.DecisionLossTests.test_training_target_unread_mask_and_zero_energy_floor) ... ok
+test_deployment_q_identity_mixture_endpoints_and_hidden_value_rejection (test_decision_core.NestedSCMTests.test_deployment_q_identity_mixture_endpoints_and_hidden_value_rejection) ... ok
+test_nested_entire_fold_and_bootstrap_exclusion (test_decision_core.NestedSCMTests.test_nested_entire_fold_and_bootstrap_exclusion) ... ok
+test_nested_gq_reconstructs_original_ccg_from_eligible_reference_models (test_decision_core.NestedSCMTests.test_nested_gq_reconstructs_original_ccg_from_eligible_reference_models) ... ok
+test_target_is_outer_diagnostic_true_label_log_probability_increment (test_decision_core.NestedSCMTests.test_target_is_outer_diagnostic_true_label_log_probability_increment) ... ok
+test_fold_scalers_preserve_v2_states_and_are_query_fold_independent (test_decision_core.NestedTEPTests.test_fold_scalers_preserve_v2_states_and_are_query_fold_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.401s
+
+OK

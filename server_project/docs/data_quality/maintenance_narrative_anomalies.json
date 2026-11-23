@@ -1,0 +1,80 @@
+{
+  "count": 6,
+  "master_modified": false,
+  "rule": "nonempty narrative field with no Unicode alphabetic character",
+  "items": [
+    {
+      "record_id": "baolong:16484",
+      "field": "action_text",
+      "text": "、",
+      "raw_source_value": "、",
+      "source_field": "处理方式",
+      "source_file": "数据/推理库/保隆故障记录/maintain_record_summary.xlsx",
+      "source_sheet": "maintain_record_summary",
+      "source_row": 16452,
+      "quality_flag": "nonlinguistic_narrative_field",
+      "interpretation": "No alphabetic/Chinese character; preserved in master, excluded from narrative task if not already a known placeholder. Not inferred to be missing, normal or a completed action."
+    },
+    {
+      "record_id": "baolong:20191",
+      "field": "action_text",
+      "text": "、",
+      "raw_source_value": "、",
+      "source_field": "处理方式",
+      "source_file": "数据/推理库/保隆故障记录/maintain_record_summary.xlsx",
+      "source_sheet": "maintain_record_summary",
+      "source_row": 20150,
+      "quality_flag": "nonlinguistic_narrative_field",
+      "interpretation": "No alphabetic/Chinese character; preserved in master, excluded from narrative task if not already a known placeholder. Not inferred to be missing, normal or a completed action."
+    },
+    {
+      "record_id": "comac:4e2ce05575b79dab98cdbf46",
+      "field": "action_text",
+      "text": "/",
+      "raw_source_value": "/",
+      "source_field": "采取的措施",
+      "source_file": "数据/索引库/飞机运行故障记录/飞机运行故障清单20230220.xls",
+      "source_sheet": "飞机运行问题",
+      "source_row": 977,
+      "quality_flag": "nonlinguistic_narrative_field",
+      "interpretation": "No alphabetic/Chinese character; preserved in master, excluded from narrative task if not already a known placeholder. Not inferred to be missing, normal or a completed action."
+    },
+    {
+      "record_id": "comac:bc92654fe515e1154fb5e01c",
+      "field": "action_text",
+      "text": "/",
+      "raw_source_value": "/",
+      "source_field": "采取的措施",
+      "source_file": "数据/索引库/飞机运行故障记录/飞机运行故障清单20230220.xls",
+      "source_sheet": "飞机运行问题",
+      "source_row": 987,
+      "quality_flag": "nonlinguistic_narrative_field",
+      "interpretation": "No alphabetic/Chinese character; preserved in master, excluded from narrative task if not already a known placeholder. Not inferred to be missing, normal or a completed action."
+    },
+    {
+      "record_id": "comac:c8070ba7fa8c3e0df9a35ea0",
+      "field": "action_text",
+      "text": "6",
+      "raw_source_value": 6.0,
+      "source_field": "采取的措施",
+      "source_file": "数据/索引库/飞机运行故障记录/飞机运行故障清单20230220.xls",
+      "source_sheet": "飞机运行问题",
+      "source_row": 2193,
+      "quality_flag": "nonlinguistic_narrative_field",
+      "interpretation": "No alphabetic/Chinese character; preserved in master, excluded from narrative task if not already a known placeholder. Not inferred to be missing, normal or a completed action."
+    },
+    {
+      "record_id": "comac:649db7d45ffcf2b26e241841",
+      "field": "action_text",
+      "text": "·",
+      "raw_source_value": "·",
+      "source_field": "采取的措施",
+      "source_file": "数据/索引库/飞机运行故障记录/飞机运行故障清单20230220.xls",
+      "source_sheet": "飞机运行问题",
+      "source_row": 4500,
+      "quality_flag": "nonlinguistic_narrative_field",
+      "interpretation": "No alphabetic/Chinese character; preserved in master, excluded from narrative task if not already a known placeholder. Not inferred to be missing, normal or a completed action."
+    }
+  ],
+  "note": "Includes two / placeholders already excluded by original task rule; four additional action targets were previously punctuation-only or numeric-only."
+}

@@ -1,0 +1,356 @@
+{
+  "experiment": "HYD-003",
+  "utc": "2026-11-19T05:42:11.261287+00:00",
+  "files": [
+    {
+      "path": "METHOD_ADAPTATION.md",
+      "bytes": 3541,
+      "sha256": "be57779e665e6b5c4546030181092cf19a31be3415891b546337cfbf079c227e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10019,
+      "sha256": "ea1362e55438b3e7ffcb8f37666d8d6be6defeae20dd598055419077af793fc5"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 6652,
+      "sha256": "e42af40bf43148e3f7779cc68f7077a40694539d33f7070fcdc4b9c34fd97ea9"
+    },
+    {
+      "path": "configs/protocol.json",
+      "bytes": 4548,
+      "sha256": "4db27f429af83df874e34cfabed673781232fcf30e33f0517e4ad9accc008e0a"
+    },
+    {
+      "path": "logs/build_record.log",
+      "bytes": 263,
+      "sha256": "f4e233f54d2abd513bf717923f8f8dcac7d1caa4300ba9aeb1c43a82e69dba11"
+    },
+    {
+      "path": "logs/core_checks.log",
+      "bytes": 181,
+      "sha256": "19bf42f122ad71a39006d6640afca690b248b6d27a0014bb90e258a8f3e52fec"
+    },
+    {
+      "path": "logs/preparation.log",
+      "bytes": 1051,
+      "sha256": "a1ff5c8ce198b8caa472cafb037231918bb9d5597911a11b8817057d0c6fd101"
+    },
+    {
+      "path": "logs/train_pilot.log",
+      "bytes": 3383,
+      "sha256": "9112d16e0c97d767bf27cdf013eead5019c8646795c2e06bbea5514b84afac61"
+    },
+    {
+      "path": "logs/verify_pilot.log",
+      "bytes": 1328,
+      "sha256": "e318f8c8adc9860452a66754817f3879ee62d7901033a43c9eff598e7aef6cdf"
+    },
+    {
+      "path": "models/bank_manifest.json",
+      "bytes": 210736,
+      "sha256": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e"
+    },
+    {
+      "path": "models/full_train_accumulator.npz",
+      "bytes": 6330650,
+      "sha256": "2008f4ef8bd559aa6c83e9c33a3ca9e0cd4e8200161da5163e4a6846628ac8fd"
+    },
+    {
+      "path": "models/full_train_cooler.npz",
+      "bytes": 6307531,
+      "sha256": "5eb895837c635f90613ce5028e4093ceea68d7a20c45b4f258040e57135237b3"
+    },
+    {
+      "path": "models/full_train_pump.npz",
+      "bytes": 6298322,
+      "sha256": "b30ba311c7d4f240439fc10eb7b2a8ead48d9f436d1bfb5aea244be51ced368d"
+    },
+    {
+      "path": "models/full_train_valve.npz",
+      "bytes": 6329704,
+      "sha256": "5416a97406ec36a8f07a37ca168a161421dfae56c7ed9d7e3e731c9633cc330d"
+    },
+    {
+      "path": "models/pilot_excluding_fold0_accumulator.npz",
+      "bytes": 4954100,
+      "sha256": "7d74b04dc4b4b64e3879f59c53880dc906a3e4fa3218c448d8e5b731440f495e"
+    },
+    {
+      "path": "models/pilot_excluding_fold0_cooler.npz",
+      "bytes": 4933505,
+      "sha256": "8992bae0874868b00d5ef704c7cbaffd805e41bd8a664223a2f616cb3dbef477"
+    },
+    {
+      "path": "models/pilot_excluding_fold0_pump.npz",
+      "bytes": 4928106,
+      "sha256": "445e47808fd237485c62b80529b56859f63326d5dd5d05152297ac40e2f9f7d8"
+    },
+    {
+      "path": "models/pilot_excluding_fold0_valve.npz",
+      "bytes": 4954687,
+      "sha256": "997bc5a9b5fa37ceabb23932e235ad3afc0ba71812c52b20ca56a4e62183e458"
+    },
+    {
+      "path": "provenance/code_frozen_before_pilot.json",
+      "bytes": 491,
+      "sha256": "490b2d7cec82fc95343271df6d0b399f5838efecbae4b09e37fcc98922cd5080"
+    },
+    {
+      "path": "provenance/code_frozen_before_preparation.json",
+      "bytes": 392,
+      "sha256": "3436cfcaaf599ce8750a8ba399909b32d0c8b40566d6c7d3cc3991fd10b2fdc7"
+    },
+    {
+      "path": "provenance/environment.json",
+      "bytes": 478,
+      "sha256": "84ad86c9937d4f63cbc0ac2599aff204a91933702c43490c29a297d983e85499"
+    },
+    {
+      "path": "provenance/protected_local_inputs.json",
+      "bytes": 20510,
+      "sha256": "924b1268d738b48cb3aad03b89e4d9edb566dae9fef5f4b28752f9a47174c920"
+    },
+    {
+      "path": "provenance/source_preservation_before.json",
+      "bytes": 37549,
+      "sha256": "28a27b5888c439b11be4607b0e65da05637a40492eb5f5c150cef5ab6b6bc1ac"
+    },
+    {
+      "path": "results/core_checks.json",
+      "bytes": 59444,
+      "sha256": "cb8c924235eb6a0f9884fe6d2019116d5a9654e181be8117a8a19be0c3ca962e"
+    },
+    {
+      "path": "results/pilot_verification.json",
+      "bytes": 1442,
+      "sha256": "c8e4512b90e071f624a9f3e5c9128e77af75687ea72615d7dc8122022dea762a"
+    },
+    {
+      "path": "results/plugin_precision.json",
+      "bytes": 49067,
+      "sha256": "47bd6847456a3589d6850e804cdcd721c263c730052382e5a3b1687745e10fe9"
+    },
+    {
+      "path": "results/preparation/fixed_masks.json",
+      "bytes": 1249,
+      "sha256": "0ca195f5fb32303cdf19cb45c76e6d7a3cd3832e4175657f0081d9e5654b381a"
+    },
+    {
+      "path": "results/preparation/pilot_query_manifest.json",
+      "bytes": 4247,
+      "sha256": "2bd36f1597469e7bd21683837cd2e29f07b559e179edc430968909d6eb57e395"
+    },
+    {
+      "path": "results/preparation/started.json",
+      "bytes": 2399,
+      "sha256": "10ebde6d05e5df72dfe94aa34776e0c6d9aebee2c54ec014bf3d475b3af884cd"
+    },
+    {
+      "path": "results/preparation/summary.json",
+      "bytes": 250658,
+      "sha256": "172b1b8b55019d4c063044fb5dee43c6b027d476c0f18fed8a27211bf9083fca"
+    },
+    {
+      "path": "results/train_pilot_v1/artifact_hashes.json",
+      "bytes": 3477,
+      "sha256": "701e48b3355813bc7a0507ca9b4da2265da1eede469d0cfa273bf052f5575ee6"
+    },
+    {
+      "path": "results/train_pilot_v1/budget_metrics.csv",
+      "bytes": 20251,
+      "sha256": "a520336fce0be5958f3edc26bf1819cdafc9cf198c33ff2062bd02df42ea2cf5"
+    },
+    {
+      "path": "results/train_pilot_v1/cost_projection.json",
+      "bytes": 1753,
+      "sha256": "81f156815f7be08216b72769efc7f0f5462fbd00b6e0ecd237390ccdfa5e553e"
+    },
+    {
+      "path": "results/train_pilot_v1/full_endpoint_accumulator.npz",
+      "bytes": 1673,
+      "sha256": "4a4d5c64324e61167dad9ed25b540ec58459d90ffc0210c43c733e3327f8c634"
+    },
+    {
+      "path": "results/train_pilot_v1/full_endpoint_cooler.npz",
+      "bytes": 1301,
+      "sha256": "9c7d56797741e64a0175b97549bef68ba913e0057f014faae94062a1f08c277d"
+    },
+    {
+      "path": "results/train_pilot_v1/full_endpoint_pump.npz",
+      "bytes": 1358,
+      "sha256": "41281092e7cf66450e69d6a795256c5472165b4975aafe201ff23c62aec09ac9"
+    },
+    {
+      "path": "results/train_pilot_v1/full_endpoint_valve.npz",
+      "bytes": 1514,
+      "sha256": "088490b10f01e6b8726136535ac89d11b6f948e5084ab393de32f41f3fa2d4e2"
+    },
+    {
+      "path": "results/train_pilot_v1/method_summary.json",
+      "bytes": 32522,
+      "sha256": "c369c2bac804b5ee9c5d4859a137f776411a883635d32b23765b8b39de8c3586"
+    },
+    {
+      "path": "results/train_pilot_v1/pilot_query_manifest.json",
+      "bytes": 4247,
+      "sha256": "2bd36f1597469e7bd21683837cd2e29f07b559e179edc430968909d6eb57e395"
+    },
+    {
+      "path": "results/train_pilot_v1/pilot_summary.json",
+      "bytes": 48156,
+      "sha256": "cec665cc82fb947fd9f4b8144ae86760db836de0ae7b0d4998f6dd73a2715b94"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_accumulator_ccg.npz",
+      "bytes": 35966,
+      "sha256": "e7bb385fee7d7b04505c42b29f04e68ffcb2d2af280a3885d974b7031d542982"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_accumulator_knn_empirical_gain.npz",
+      "bytes": 36074,
+      "sha256": "dfed10a62a7351f8ca6823ad5cb9efc51e4de514777f58c11473ba8ec19c949b"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_accumulator_oof_global.npz",
+      "bytes": 35910,
+      "sha256": "f8bcd18713b062195a65fb74f5912979a1d0128c043956a1e46fd4ac34e8f2bf"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_accumulator_plugin_eig.npz",
+      "bytes": 35713,
+      "sha256": "40f28173e32174529334251cfdee2b0d7b8d7eaa5161f455d66c6312d88fcd7b"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_accumulator_posterior_mean_separation.npz",
+      "bytes": 35830,
+      "sha256": "9d705b4d89274b004f9a16e0f8cbcc837a46339934acd74f5a12cb9e15dc5092"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_cooler_ccg.npz",
+      "bytes": 30774,
+      "sha256": "a5e0ef6ba52f82a175dca6e60de6845a0a77de41c562a77cd232efcb4e3dc775"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_cooler_knn_empirical_gain.npz",
+      "bytes": 19385,
+      "sha256": "dffa13a98fe558a85ba7601165251f8a2326891068d08149cc606e07d1992666"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_cooler_oof_global.npz",
+      "bytes": 30765,
+      "sha256": "dd638bea3ef9396531d3d524da936070b91b90a15865c6c07763d908a50e0303"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_cooler_plugin_eig.npz",
+      "bytes": 30648,
+      "sha256": "462d6588bf6d5e72b4b89f5b9f91fd9c4500f5e2e0d8a627bed1bc917361fd75"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_cooler_posterior_mean_separation.npz",
+      "bytes": 20626,
+      "sha256": "5566cb820f58758e3fe3a56c9e45e411900099b58894db9bc550ce3a2fdd1ed1"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_pump_ccg.npz",
+      "bytes": 33142,
+      "sha256": "f6a72df17d74db4e0b09b22380d9c83202f32bd2ed3c00e9d552878cdaed001c"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_pump_knn_empirical_gain.npz",
+      "bytes": 32941,
+      "sha256": "da32c89e6970cd9fb3adefa92ccbae166cdd12aef102da34e668ec50172b176e"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_pump_oof_global.npz",
+      "bytes": 33112,
+      "sha256": "88fa9b6565649628abd6e5fb4748adb17013cb0f8cb42a686dfeda6926ac18b6"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_pump_plugin_eig.npz",
+      "bytes": 32325,
+      "sha256": "09498e27829fed03c2757ac30149f401986a93c9a666761946a945653c640c03"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_pump_posterior_mean_separation.npz",
+      "bytes": 31906,
+      "sha256": "835a5be2224eaee3f89632eab6b4e598bba8276e3574f3f1c17628c1876d8858"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_valve_ccg.npz",
+      "bytes": 32955,
+      "sha256": "5f816f0d35a27502bec97ed4ac8b24c4ff83bdca0713a6409e10683db5a31b8d"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_valve_knn_empirical_gain.npz",
+      "bytes": 31918,
+      "sha256": "f98dd4682705fba3cbbb80b6071517ac1be62696d47c41f5f51e8a7f8f344c01"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_valve_oof_global.npz",
+      "bytes": 32894,
+      "sha256": "66239e637e4ffa1c44409aa79262fc292154b11d739010436e3392531abb1fca"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_valve_plugin_eig.npz",
+      "bytes": 32327,
+      "sha256": "6fd120ed8cb96c210f9126a70786c789d367bd22d9104aa10d0c4e4b567fe35e"
+    },
+    {
+      "path": "results/train_pilot_v1/rollout_valve_posterior_mean_separation.npz",
+      "bytes": 25171,
+      "sha256": "797171121b1b2dd9bb1e48bcc8696851bfec87780a87c4ddf7bf1fbaabb51215"
+    },
+    {
+      "path": "results/train_pilot_v1/shared_state_accumulator.npz",
+      "bytes": 48318,
+      "sha256": "e2015d1dcf28add6ec01d710bc26c41a866404bbd3f2d81b2119a995efd759d9"
+    },
+    {
+      "path": "results/train_pilot_v1/shared_state_cooler.npz",
+      "bytes": 46443,
+      "sha256": "3c3263a03a97897a2ad525d695e3ec0efe01f3b5b002e43eb05b59ac78c30fc9"
+    },
+    {
+      "path": "results/train_pilot_v1/shared_state_pump.npz",
+      "bytes": 47462,
+      "sha256": "0292dd45419386e08608bc5b985060c046388f02fa3f14b588a4eb803bc29666"
+    },
+    {
+      "path": "results/train_pilot_v1/shared_state_valve.npz",
+      "bytes": 46587,
+      "sha256": "9ea37ed6628ad0b4b7283c7d6f69e2e388538498bcac01b76dc15477e480cd20"
+    },
+    {
+      "path": "results/train_pilot_v1/started.json",
+      "bytes": 2686,
+      "sha256": "8c85eaad549e920d3383ed2f102ad218bc0fd2edb7f51cfa050e6a5102b7fa38"
+    },
+    {
+      "path": "scripts/build_record.py",
+      "bytes": 16263,
+      "sha256": "65b906aa61dde914959c4e2a9afd0df5ec3ad0c6033918448f04fffe0c98edb8"
+    },
+    {
+      "path": "scripts/check_lda_core.py",
+      "bytes": 25300,
+      "sha256": "6e5c3e2022aa4fcb1c0b95a756220e17ce1c1d4924a08a0f0bfe04e577554feb"
+    },
+    {
+      "path": "scripts/lda_acquisition.py",
+      "bytes": 22577,
+      "sha256": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4"
+    },
+    {
+      "path": "scripts/run_train_pilot.py",
+      "bytes": 25233,
+      "sha256": "aa93a94f454569c32230d57c9bf376d7d70ccd511f834f3219db086085c5aba1"
+    },
+    {
+      "path": "scripts/verify_pilot.py",
+      "bytes": 11714,
+      "sha256": "6603dc80ebb7295ff001f03558152c5aaacc1f24820be5f447870de54642e1f1"
+    }
+  ]
+}

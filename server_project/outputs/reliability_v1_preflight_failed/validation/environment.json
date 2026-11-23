@@ -1,0 +1,17 @@
+{
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "sklearn": "1.7.2",
+  "scipy": "1.16.3",
+  "torch": "2.10.0+cu128",
+  "device": "cuda:0",
+  "dtype": "float64",
+  "torch_threads": 2,
+  "cuda_memory_before": {
+    "free_bytes": 24721883136,
+    "total_bytes": 25243287552
+  },
+  "cuda_memory_fraction_limit": 0.3,
+  "cuda_runtime": "12.8",
+  "device_name": "NVIDIA GeForce RTX 4090"
+}

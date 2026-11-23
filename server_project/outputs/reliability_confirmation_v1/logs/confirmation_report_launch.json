@@ -1,0 +1,17 @@
+{
+  "pid": 168862,
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/summarize_confirmation_v1.py",
+    "--confirmation-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation",
+    "--old-report",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1_report/summary.json",
+    "--stopping-summary",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/stopping/summary.json",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/report"
+  ],
+  "utc": "2026-11-18T07:07:35.474109+00:00",
+  "validation_cost_lock_exactly_matches_before_confirmation": true
+}

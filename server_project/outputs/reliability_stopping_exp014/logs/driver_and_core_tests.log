@@ -1,0 +1,24 @@
+test_affine_ablation_and_negative_predictions_retained (test_stopping_core.StoppingCoreTests.test_affine_ablation_and_negative_predictions_retained) ... ok
+test_exact_cv_ties_choose_stronger_lambda_and_gain_floor (test_stopping_core.StoppingCoreTests.test_exact_cv_ties_choose_stronger_lambda_and_gain_floor) ... ok
+test_fold_scales_and_rms_exclude_heldout_values (test_stopping_core.StoppingCoreTests.test_fold_scales_and_rms_exclude_heldout_values) ... ok
+test_folds_keep_whole_runs_and_are_input_order_invariant (test_stopping_core.StoppingCoreTests.test_folds_keep_whole_runs_and_are_input_order_invariant) ... ok
+test_online_observations_hide_unread_and_no_query_label (test_stopping_core.StoppingCoreTests.test_online_observations_hide_unread_and_no_query_label) ... ok
+test_policy_outcomes_mix_outcomes_not_posteriors (test_stopping_core.StoppingCoreTests.test_policy_outcomes_mix_outcomes_not_posteriors) ... ok
+test_prefix_frontier_matches_brute_force_first_stop (test_stopping_core.StoppingCoreTests.test_prefix_frontier_matches_brute_force_first_stop) ... ok
+test_realized_winner_residual_direction_and_unpenalized_intercept (test_stopping_core.StoppingCoreTests.test_realized_winner_residual_direction_and_unpenalized_intercept) ... ok
+test_threshold_mixture_is_once_per_run_and_handles_endpoints (test_stopping_core.StoppingCoreTests.test_threshold_mixture_is_once_per_run_and_handles_endpoints) ... ok
+test_complete_statistical_schema_and_all_prespecified_policies (test_stopping_exp014.StoppingDriverTests.test_complete_statistical_schema_and_all_prespecified_policies) ... ok
+test_development_hull_uses_all_fixed_budgets_and_endpoints (test_stopping_exp014.StoppingDriverTests.test_development_hull_uses_all_fixed_budgets_and_endpoints) ... ok
+test_exact_cost_identity_even_with_nested_policy_mixtures (test_stopping_exp014.StoppingDriverTests.test_exact_cost_identity_even_with_nested_policy_mixtures) ... ok
+test_expected_loss_mix_does_not_mix_probabilities (test_stopping_exp014.StoppingDriverTests.test_expected_loss_mix_does_not_mix_probabilities) ... ok
+test_fixed_request_exclusions_and_seed_disjointness (test_stopping_exp014.StoppingDriverTests.test_fixed_request_exclusions_and_seed_disjointness) ... ok
+test_matching_rematches_each_draw_and_ignores_losses (test_stopping_exp014.StoppingDriverTests.test_matching_rematches_each_draw_and_ignores_losses) ... ok
+test_missing_class_or_replaced_request_rejected (test_stopping_exp014.StoppingDriverTests.test_missing_class_or_replaced_request_rejected) ... ok
+test_noise_is_source_stable_shared_direction (test_stopping_exp014.StoppingDriverTests.test_noise_is_source_stable_shared_direction) ... ok
+test_source_gate_and_stopping_lock_reject_changed_code (test_stopping_exp014.StoppingDriverTests.test_source_gate_and_stopping_lock_reject_changed_code) ... ok
+test_stable_cost_only_bracketing (test_stopping_exp014.StoppingDriverTests.test_stable_cost_only_bracketing) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.101s
+
+OK

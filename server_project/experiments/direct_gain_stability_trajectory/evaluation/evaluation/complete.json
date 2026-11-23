@@ -1,0 +1,242 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T04:48:16.223716+00:00",
+  "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+  "n_sources": 560,
+  "method_names": [
+    "CCG",
+    "Global_OOF",
+    "DGR_original",
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315"
+  ],
+  "trajectory_metadata": {
+    "CCG": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:10.020085+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "4182577e47f53a11ebdfd7607a92dcbf946041b6a29127b8acfb949e3341b1a6",
+      "method": "CCG",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 2.930028854054399,
+      "wall_seconds": 3.0865613659843802,
+      "peak_allocated_bytes": 371225600,
+      "peak_reserved_bytes": 381681664,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.7763568394002505e-15,
+        "max_observed_posterior_error": 9.094947017729282e-12,
+        "max_full_endpoint_error": 2.546585164964199e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "Global_OOF": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:12.110120+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "73c8344a376a25695bd0f1a6b55cad84b19c065f2007b0a901c9483dcea21a91",
+      "method": "Global_OOF",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 1.9338247649138793,
+      "wall_seconds": 2.0876154199941084,
+      "peak_allocated_bytes": 365004800,
+      "peak_reserved_bytes": 381681664,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.5543122344752192e-15,
+        "max_observed_posterior_error": 7.275957614183426e-12,
+        "max_full_endpoint_error": 1.8189894035458565e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_original": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:12.388020+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "bf2dcfaf300adbfaab13ccd867898d8495c0e996680afd449492f195e9688d38",
+      "method": "DGR_original",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 0.04722967208363116,
+      "wall_seconds": 0.2753574529197067,
+      "peak_allocated_bytes": 48079360,
+      "peak_reserved_bytes": 383778816,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.3322676295501878e-15,
+        "max_observed_posterior_error": 1.4551915228366852e-11,
+        "max_full_endpoint_error": 2.9103830456733704e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_seed_2026112311": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:12.626733+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "ef61d1703d3f78904f3a1e1537c76104133b00641bd60c99870019cc39dae788",
+      "method": "DGR_seed_2026112311",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 0.00916159781627357,
+      "wall_seconds": 0.23668497893959284,
+      "peak_allocated_bytes": 48079360,
+      "peak_reserved_bytes": 383778816,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.3322676295501878e-15,
+        "max_observed_posterior_error": 7.275957614183426e-12,
+        "max_full_endpoint_error": 2.1827872842550278e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_seed_2026112312": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:12.867780+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "8a1838558d099f42e48ae0b111b8431d746ad8a421fc95c776db47dbebb5b83b",
+      "method": "DGR_seed_2026112312",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 0.008601691923104227,
+      "wall_seconds": 0.23914796498138458,
+      "peak_allocated_bytes": 48079360,
+      "peak_reserved_bytes": 383778816,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.7763568394002505e-15,
+        "max_observed_posterior_error": 9.094947017729282e-12,
+        "max_full_endpoint_error": 2.9103830456733704e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_seed_2026112313": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:13.108980+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "e9580d59dff644be2f6f128baa411cb543f34426b4cb34791305294821079705",
+      "method": "DGR_seed_2026112313",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 0.008778595132753253,
+      "wall_seconds": 0.2391989149618894,
+      "peak_allocated_bytes": 48079360,
+      "peak_reserved_bytes": 383778816,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.9984014443252818e-15,
+        "max_observed_posterior_error": 7.275957614183426e-12,
+        "max_full_endpoint_error": 2.1827872842550278e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_seed_2026112314": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:13.350001+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "b4da71ba177ba5a5a1e79750196e8a9d563ecc1faefe8486d17b4aa85fe67928",
+      "method": "DGR_seed_2026112314",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 0.008681057835929096,
+      "wall_seconds": 0.23906383605208248,
+      "peak_allocated_bytes": 48079360,
+      "peak_reserved_bytes": 383778816,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.7763568394002505e-15,
+        "max_observed_posterior_error": 1.0913936421275139e-11,
+        "max_full_endpoint_error": 2.1827872842550278e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_seed_2026112315": {
+      "status": "complete",
+      "utc": "2026-11-23T04:48:13.590285+00:00",
+      "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+      "npz_sha256": "568eae005671d69c00a0cb102047ac8da4de318ee023b2a5a73602c44ac5b8ef",
+      "method": "DGR_seed_2026112315",
+      "n_sources": 560,
+      "reading_limit": 16,
+      "scoring_seconds": 0.009181416127830744,
+      "wall_seconds": 0.2383690580027178,
+      "peak_allocated_bytes": 48079360,
+      "peak_reserved_bytes": 383778816,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 1.7763568394002505e-15,
+        "max_observed_posterior_error": 7.275957614183426e-12,
+        "max_full_endpoint_error": 1.8189894035458565e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    }
+  },
+  "shared_metadata": {
+    "status": "complete",
+    "utc": "2026-11-23T04:48:16.212417+00:00",
+    "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+    "npz_sha256": "0079ce9703af538a1ce69194645ec8f9ed3e4cfa7f94ebb6216424b1cb6f0b4c",
+    "n_sources": 560,
+    "n_states": 3920,
+    "n_primary_states": 3360,
+    "mask_seed_if_new": null,
+    "reused_states": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/shared_states_and_predictions.npz",
+    "primary_range": "t < 16",
+    "supplementary_range": "t = 16",
+    "scoring_seconds": {
+      "CCG": 1.225875779055059,
+      "Global_OOF": 0.8372884609270841,
+      "DGR_original": 0.003152895951643586,
+      "DGR_seed_2026112311": 0.002778997062705457,
+      "DGR_seed_2026112312": 0.002672933042049408,
+      "DGR_seed_2026112313": 0.0021700100041925907,
+      "DGR_seed_2026112314": 0.002705999999307096,
+      "DGR_seed_2026112315": 0.002639872021973133
+    },
+    "wall_seconds": 2.6237492760410532,
+    "peak_allocated_bytes": 405828608,
+    "peak_reserved_bytes": 555745280,
+    "checks": {
+      "unread_feature_mutation_invariance": true,
+      "target_max_abs_reconstruction_error": 0.0,
+      "original_prediction_max_abs_errors": {
+        "CCG": 0.0,
+        "Global_OOF": 0.0,
+        "DGR_original": 0.0
+      },
+      "same_states_posteriors_candidates_targets_for_all_methods": true
+    },
+    "sampling_unit": "source run; model seeds are repeated fits, not independent observations"
+  },
+  "input_hashes_unchanged": true,
+  "scope": "frozen policy comparison",
+  "statistics_note": "Paired inference must cluster source runs within classes and retain five fits together."
+}

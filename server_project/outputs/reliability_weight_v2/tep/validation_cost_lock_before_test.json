@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-11-18T07:42:11.965197+00:00",
+  "specifications": {
+    "q": {
+      "low_budget": 12,
+      "high_budget": 13,
+      "high_probability": 0.956834532374101,
+      "expected_cost": 12.956834532374101
+    },
+    "neighbor": {
+      "low_budget": 16,
+      "high_budget": 16,
+      "high_probability": 0.0,
+      "expected_cost": 16.0
+    },
+    "half": {
+      "low_budget": 16,
+      "high_budget": 16,
+      "high_probability": 0.0,
+      "expected_cost": 16.0
+    },
+    "global": {
+      "low_budget": 16,
+      "high_budget": 16,
+      "high_probability": 0.0,
+      "expected_cost": 16.0
+    },
+    "temperature": {
+      "low_budget": 13,
+      "high_budget": 14,
+      "high_probability": 0.8956834532374103,
+      "expected_cost": 13.89568345323741
+    },
+    "gate": {
+      "low_budget": 16,
+      "high_budget": 16,
+      "high_probability": 0.0,
+      "expected_cost": 16.0
+    }
+  },
+  "role": "deployment cost only; no threshold or acquisition-rule selection"
+}

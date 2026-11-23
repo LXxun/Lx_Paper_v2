@@ -1,0 +1,373 @@
+{
+  "scope": "all_task_files_excluding_dependency_install_and_self",
+  "dependency_versions": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.5",
+    "scipy": "1.16.3",
+    "numpy_path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\Paper_lx_v2\\.build\\python_libs\\numpy\\__init__.py",
+    "scipy_path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\.deps\\scipy\\__init__.py",
+    "numpy_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\n    lib directory: C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\n    name: scipy-openblas\n    openblas configuration: OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY\n      SkylakeX MAX_THREADS=24\n    pc file directory: D:/a/numpy-release/numpy-release/.openblas\n    version: 0.3.34.237.2\n  lapack:\n    detection method: pkgconfig\n    found: true\n    include directory: C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include\n    lib directory: C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib\n    name: scipy-openblas\n    openblas configuration: OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY\n      SkylakeX MAX_THREADS=24\n    pc file directory: D:/a/numpy-release/numpy-release/.openblas\n    version: 0.3.34.237.2\nCompilers:\n  c:\n    commands: cl\n    linker: link\n    name: msvc\n    version: 19.44.35230\n  c++:\n    commands: cl\n    linker: link\n    name: msvc\n    version: 19.44.35230\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.3.1\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\nPython Information:\n  path: C:\\Users\\runneradmin\\AppData\\Local\\Temp\\build-env-sczvyqrc\\Scripts\\python.exe\n  version: '3.12'\nSIMD Extensions:\n  baseline:\n  - X86_V2\n  found:\n  - X86_V3\n\n",
+    "original_numpy": "2.3.5",
+    "numpy_version_difference": true,
+    "original_scipy": "1.16.3",
+    "original_optimizer_source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_decision_core.py",
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "files": [
+    {
+      "path": "audit/audit.py",
+      "bytes": 13717,
+      "sha256": "71276eda7294d70ae444e3a03995f3bb27a0e7e7e3b3836b82b3390123d62749"
+    },
+    {
+      "path": "audit/check_results.py",
+      "bytes": 13896,
+      "sha256": "7154f34b30d2fdbf9415474149ef51bfccca3eeb40382b463f75bb957eb239b8"
+    },
+    {
+      "path": "audit/environment_version.json",
+      "bytes": 3652,
+      "sha256": "f1a135765dd4a219eb789d22087af9e26957e69731ce35bf2d5c112a3394f104"
+    },
+    {
+      "path": "audit/independent_result_verification.json",
+      "bytes": 181343,
+      "sha256": "e915dd3a255462394fd3d2fae41b4ccf2a12a316a6f25d3842c981a42bdc6847"
+    },
+    {
+      "path": "audit/independent_training_verification.json",
+      "bytes": 3301,
+      "sha256": "f96909303c32b2c25a14d27164c7c991bd16ce45245d0216db8bcdbc0d4b3efd"
+    },
+    {
+      "path": "audit/input_hashes_after.json",
+      "bytes": 77383,
+      "sha256": "b88e98d174b2c919d406f5ad43c0f736d1277f8c3463537c31ed25dac3ce418d"
+    },
+    {
+      "path": "audit/input_hashes_before.json",
+      "bytes": 77333,
+      "sha256": "e5ac63f75c478e16a6d94265341dd437312f3278ab1a159e89b807aeb7d3a331"
+    },
+    {
+      "path": "audit/source_id_mapping.json",
+      "bytes": 388806,
+      "sha256": "6ab86f059d6e5bf6faefaf79ff51f5a551adfed3d95d39d0b3c793167e1f49d5"
+    },
+    {
+      "path": "audit/train_validation_boundary.json",
+      "bytes": 11233,
+      "sha256": "80518d5ca6b4b7fa84e60f75db311be76d989834bcc26b20f10c31864008e66b"
+    },
+    {
+      "path": "audit/边界核查说明.md",
+      "bytes": 3873,
+      "sha256": "850d89f318d091146420dd43c7ba511c4687494c2c4ce66ecb14090301ed5859"
+    },
+    {
+      "path": "build_record.py",
+      "bytes": 11385,
+      "sha256": "b8cb68d669a8b1397f0855b527856ce749a8530df265ab69defda80ae64af5c2"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 1289,
+      "sha256": "7ba91e516f23d14a52143e0ab6a1d5b9253e0dfdf5aaeeeff62d282c8213dec7"
+    },
+    {
+      "path": "evaluation/alpha_distribution.csv",
+      "bytes": 14214,
+      "sha256": "063861065e0d27697444cda8bb04a2e066c05f2c4d323af5cccf8d500106c5af"
+    },
+    {
+      "path": "evaluation/bootstrap_indices.npz",
+      "bytes": 641429,
+      "sha256": "f2eab8da95d2456327ecf089007663f985d1ae3047c8d6b86043381d9352a54e"
+    },
+    {
+      "path": "evaluation/bootstrap_metric_draws.npz",
+      "bytes": 1804049,
+      "sha256": "46053f0e954d48ff87d2d9ac7c9412806aae276a1232838e4fb022e417c5bb93"
+    },
+    {
+      "path": "evaluation/error_increase_contributions.csv",
+      "bytes": 2295,
+      "sha256": "79a7bf4de721daf692ad35bef4e1093ae23507e8ffd18aa30e3fb3eb03a17ae6"
+    },
+    {
+      "path": "evaluation/evaluate_holdout.py",
+      "bytes": 21563,
+      "sha256": "23038fb7b06939ad2766ee652ab41dd77f5e026ba53ea9dec6c560f3deaf02ad"
+    },
+    {
+      "path": "evaluation/evaluation_start_lock.json",
+      "bytes": 671,
+      "sha256": "06813e382418e4ecbf1bf3f94a536f849b49bc03c4fa5435729e64b7eb770803"
+    },
+    {
+      "path": "evaluation/execution.log",
+      "bytes": 1792,
+      "sha256": "eb2514f0eb6a7db3fe321ef0a3c98ce79897c1c8f5289fc15e44a827e0ee188e"
+    },
+    {
+      "path": "evaluation/input_hashes_verified.json",
+      "bytes": 104308,
+      "sha256": "0a097c68cc0ec3f1cfccf7cc05d69a79cbead6d198762cdaf775b28dd88ba2fb"
+    },
+    {
+      "path": "evaluation/masks.npy",
+      "bytes": 79914,
+      "sha256": "0acb68eef5c7da9f23f9f7553773281b30887414d6e11961e4d9b0a5ffd9e5da"
+    },
+    {
+      "path": "evaluation/masks_frozen.json",
+      "bytes": 12822,
+      "sha256": "28d57a9d7b05c827c080d654e5ce74733d6037d81c8dd79f5ff9960855c39744"
+    },
+    {
+      "path": "evaluation/metrics.csv",
+      "bytes": 24332,
+      "sha256": "dd512e77241948f1e4e7dc2ee3430009efd2ae3b4bf40b84d67347960d4409b8"
+    },
+    {
+      "path": "evaluation/paired_comparisons.csv",
+      "bytes": 55534,
+      "sha256": "180b93e6ee90860f3d572e22d6bdec96cd884e4203c89b489cee7edae91cdf52"
+    },
+    {
+      "path": "evaluation/per_state_metrics.npz",
+      "bytes": 128450,
+      "sha256": "95e3a8d892037ffbaa02bc335a7bb77c3f6d0821a91420d9525908b621ed57be"
+    },
+    {
+      "path": "evaluation/postprocessing_manifest.json",
+      "bytes": 1677,
+      "sha256": "63c5c73bf76865924a58821740d8d554ee2f3356970c6c37763a63866a2a0b68"
+    },
+    {
+      "path": "evaluation/README.md",
+      "bytes": 3760,
+      "sha256": "09c2d359d2238b3924487590cc85c27a57dadedc7fd98cdbf578b4e5b253e643"
+    },
+    {
+      "path": "evaluation/selection_changes.csv",
+      "bytes": 1721,
+      "sha256": "333fb2b328ec935bf70579c4306371b1951682b53d2ec10e0e92892d1186128c"
+    },
+    {
+      "path": "evaluation/shared_states_and_predictions.npz",
+      "bytes": 19566471,
+      "sha256": "4e51ab25caeaa066f42484b7e526a4169a704cbef64ae6f550b563e310ef7364"
+    },
+    {
+      "path": "evaluation/source_rows.json",
+      "bytes": 1403175,
+      "sha256": "35e644700677634f9385807a16c7a7e0c94074d67c6763a45addbce733b0bb45"
+    },
+    {
+      "path": "evaluation/stratum_coverage.csv",
+      "bytes": 2262,
+      "sha256": "77122d3761a4af0ee71e949f011c0bf4d0d0789dc58db5b56c90c6058d21fe73"
+    },
+    {
+      "path": "evaluation/summarize_evaluation.py",
+      "bytes": 10940,
+      "sha256": "ee35ed9de37b95aebc80aa62c057778db61b251ad6e2ee4913ddd3e0c9366947"
+    },
+    {
+      "path": "evaluation/summary.json",
+      "bytes": 281156,
+      "sha256": "2742c43aaa5dbfb009057d4245259a264247e132de3c6fdfda91127f2654e206"
+    },
+    {
+      "path": "evaluation/结果解释_中文.md",
+      "bytes": 9680,
+      "sha256": "4e965e11d3707c302fa28190789eb0d4f7ace55c3aa997773b011dae50b7535c"
+    },
+    {
+      "path": "protocol.md",
+      "bytes": 6203,
+      "sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8363,
+      "sha256": "2a8f0540d52f5a94f395700459d89a45e2c68823980450dc6dd807f948587f7c"
+    },
+    {
+      "path": "training/all_six_fits.json",
+      "bytes": 15462,
+      "sha256": "89f54361cac018136e08c9abced89413866aaee1ca99da574ddcbc08896c6c86"
+    },
+    {
+      "path": "training/confidence_segments.csv",
+      "bytes": 600,
+      "sha256": "0b6fb4694647b950d5354099591366828695db2e0d7b7617c31a582af64e1a88"
+    },
+    {
+      "path": "training/configuration_frozen_before_fit.json",
+      "bytes": 3706,
+      "sha256": "134c1a9c273506a41621dea2163b5e1a9a287458087a9228b744b819f7559a7e"
+    },
+    {
+      "path": "training/environment.json",
+      "bytes": 2734,
+      "sha256": "6462f5869738d2d2173b9ed404409f1947861d48f0c5844423eb0cf05d216fbb"
+    },
+    {
+      "path": "training/fit_checks.json",
+      "bytes": 5719,
+      "sha256": "ad0f5f6260482f96d4bb8e64b55538e78881d33748a612e7112cf5b323bc98d2"
+    },
+    {
+      "path": "training/fit_gates.py",
+      "bytes": 20407,
+      "sha256": "729956482ca32cb408b395b6e3743e3cacdfe496dd01e6f32afb526dad6817d7"
+    },
+    {
+      "path": "training/fit_lock.json",
+      "bytes": 8207,
+      "sha256": "fd4e65aa850a61fffbad819cb8aafb25db2769be19f61bfbc51dbf67779223e9"
+    },
+    {
+      "path": "training/inputs_after.json",
+      "bytes": 2261,
+      "sha256": "d66e2d1869955e7a28b411e292e386d0b6e18c9edb7c9c4f50b8db8047dcd856"
+    },
+    {
+      "path": "training/inputs_before.json",
+      "bytes": 2261,
+      "sha256": "d66e2d1869955e7a28b411e292e386d0b6e18c9edb7c9c4f50b8db8047dcd856"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.01.json",
+      "bytes": 2474,
+      "sha256": "b2c2e1ec35f408d8c44dc9af3b5248abb743daf6e41fc64674efb2d5cb76328e"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.01_evaluations.csv",
+      "bytes": 7499,
+      "sha256": "ef2c3e0fda3d2500bc2421b0d319f0f159e586ab6cc0b5738bb2d93698be9936"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.01_iterations.csv",
+      "bytes": 6465,
+      "sha256": "f4dd05d8cfad355261d2326f0553f584db4dd3d900e3bb9feba483ee3d45f541"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.1.json",
+      "bytes": 2467,
+      "sha256": "e9847db9bff92a6f3519117bcdb84bb1330b1ec083e29ee95048e4c4455194b1"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.1_evaluations.csv",
+      "bytes": 8077,
+      "sha256": "4ddf48baec7675d4f9425fce3075f9398ee08d7b601d33425edc8bcc8980f03e"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.1_iterations.csv",
+      "bytes": 6433,
+      "sha256": "00a6ca5dc6b50edbb7ecfb343264d5a4f7e2494751d370bc26a7f142702db598"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.5.json",
+      "bytes": 2423,
+      "sha256": "1aaa612bab903a2d4b113ccf75222c4b24caf8233c87c49666177d1adf3f1336"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.5_evaluations.csv",
+      "bytes": 8016,
+      "sha256": "9d77c7a863265f8d9734087d856d471c382103c9ce31e4cc98d8dd5dad99b487"
+    },
+    {
+      "path": "training/lambda_0.01_init_0.5_iterations.csv",
+      "bytes": 6992,
+      "sha256": "97f07a26400c34ae12fc7b06c80c0a01c2cbbc0e5308048adb5cba64f51bcb9b"
+    },
+    {
+      "path": "training/lambda_0_init_0.01.json",
+      "bytes": 2355,
+      "sha256": "37c2f0027b8b05f6ad8ec99baca9a9baca4b00c52d27871404945e1523eedda5"
+    },
+    {
+      "path": "training/lambda_0_init_0.01_evaluations.csv",
+      "bytes": 10837,
+      "sha256": "4d5a5923d840d5d12a0310185063940d8c4116df3114c71bc995e0359c824bf6"
+    },
+    {
+      "path": "training/lambda_0_init_0.01_iterations.csv",
+      "bytes": 7530,
+      "sha256": "91329de657793ca6cb1437d3841e1c5950d79af69cf29b1a2d88e4edad2fdba4"
+    },
+    {
+      "path": "training/lambda_0_init_0.1.json",
+      "bytes": 2368,
+      "sha256": "ad7db543ac27c558975a8aec4022ccfe6e307c406a90dfe96d38da415aa6266f"
+    },
+    {
+      "path": "training/lambda_0_init_0.1_evaluations.csv",
+      "bytes": 6580,
+      "sha256": "a9d59018b352dd2bb8dcbc436dabff7003b3f70c7f8f10f5127261d712235fb6"
+    },
+    {
+      "path": "training/lambda_0_init_0.1_iterations.csv",
+      "bytes": 5464,
+      "sha256": "ce700fb292fa575468d1e7f95c02e10719dabc77e55e02e1418bf7604034a421"
+    },
+    {
+      "path": "training/lambda_0_init_0.5.json",
+      "bytes": 2334,
+      "sha256": "cc8965c38d507dc304699ab703018d47a192c4a1428e95cefce4ba70ab104617"
+    },
+    {
+      "path": "training/lambda_0_init_0.5_evaluations.csv",
+      "bytes": 7250,
+      "sha256": "4454cbc3bc793c7e8bb3642fd3cc78bb2d45fb152475d679de5f41e333b6619e"
+    },
+    {
+      "path": "training/lambda_0_init_0.5_iterations.csv",
+      "bytes": 6511,
+      "sha256": "2e57782bb541b1798ec48daa476d09125b5511bb28480a82cd5c7fb304b360a6"
+    },
+    {
+      "path": "training/model_candidates.json",
+      "bytes": 11469,
+      "sha256": "58666dca2fded31851e3ab211fd0b482143097436a1946ecc8e47cc8f1e39e0e"
+    },
+    {
+      "path": "training/optimizer_run_started.json",
+      "bytes": 185,
+      "sha256": "f37dd8aeb6f0bd5a08f042cf5606435759609b6d21fbb4861a264f3a42afdbdf"
+    },
+    {
+      "path": "training/pre_fit_checks.json",
+      "bytes": 5244,
+      "sha256": "2df035b001ee727574b4725492b2f192c8c9b136b976c365adbf07d7a1114467"
+    },
+    {
+      "path": "training/training_alphas.npz",
+      "bytes": 435754,
+      "sha256": "879c549f7690fe2580afc778917660b4ed86624c6b3ecda4f5e61c26a8b3a760"
+    },
+    {
+      "path": "training/training_comparison.csv",
+      "bytes": 1032,
+      "sha256": "5c5f12e0ad9199673208ddda324b1c7623b08367ef5abacb8c5aa3ba43d15716"
+    },
+    {
+      "path": "training/training_metrics.json",
+      "bytes": 6054,
+      "sha256": "505265282aa95fa516c2e6ae3ee29dd30230876edcee78d595c78e7cbe4b4ba9"
+    },
+    {
+      "path": "training/实验记录_中文.md",
+      "bytes": 5279,
+      "sha256": "79a7692eb92fb903fe19e07cbc5dd1bddef48feafa37a09c2480db46f46c12ed"
+    }
+  ]
+}

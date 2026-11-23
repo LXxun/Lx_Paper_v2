@@ -1,0 +1,20 @@
+{
+  "seed": 47,
+  "selected_epoch": 75,
+  "best_validation_nll": 2.0347240965056668,
+  "epochs_run": 90,
+  "stopped_by_patience": true,
+  "training_and_validation_wall_seconds": 1.00755232598749,
+  "parameter_count": 15452,
+  "cuda_peak_allocated_bytes": 68654592,
+  "cuda_peak_reserved_bytes": 69206016,
+  "cuda_memory_before_training": {
+    "free_bytes": 24518459392,
+    "total_bytes": 25243287552
+  },
+  "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/best_validation_checkpoint.pt",
+  "checkpoint_sha256": "030026d352b093e2b5adc043ac179723b4fd940fc4f93f82ae4ff98afcd9b68b",
+  "selected_validation_logits": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1/seed_47/selected_validation_logits.npz",
+  "validation_logits_sha256": "1680b63a52dc56d0c7173249f1e32fc83da25450a50524c19b75072aefc71cb6",
+  "test_evaluation_passes": 0
+}

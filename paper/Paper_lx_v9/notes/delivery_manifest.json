@@ -1,0 +1,608 @@
+{
+  "created_utc": "2026-11-23T08:09:59.336726+00:00",
+  "scope": "Self-contained manuscript sources, figures, and frozen evidence; no experiment execution",
+  "main_file": "main.tex",
+  "compiler": "XeLaTeX and BibTeX",
+  "files": [
+    {
+      "path": "figure_data/direct_gain_metrics.csv",
+      "sha256": "01544986f88fd48686fba4ddb377b4a9d7bc99d4dfb02c3b017cecbfb0963a66",
+      "bytes": 13268
+    },
+    {
+      "path": "figure_data/direct_gain_original_figure_values.json",
+      "sha256": "cade839808e3e73cf9a72295ac7db76ae96cb7c493863a105484fe8bbbb8c1e2",
+      "bytes": 16424
+    },
+    {
+      "path": "figure_data/direct_gain_paired_comparisons.csv",
+      "sha256": "a548b6934249d5e3722db2d0d217db9ef0ba4b4fa54b91d7dc69e9c4a03f4f14",
+      "bytes": 18226
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/boundary_mode1_mag50.json",
+      "sha256": "dc74076e78d3a2080d3bc08ee4b12473e6e7a199ce711e900577802e0d49f5a5",
+      "bytes": 253884
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/boundary_mode2_mag100.json",
+      "sha256": "2f82d1a2cf7b707ebe38d183696233ed6818add6c3a9ac3a7e7af3685aac9e52",
+      "bytes": 290764
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/compact_results.json",
+      "sha256": "2a6685a90a9c81bdc2d74eac3ece63a4ca3a795d26dbb1f221d32060ebc31004",
+      "bytes": 1051761
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/mode1_mag50_inference_costs.csv",
+      "sha256": "45c111763335aaa9b024fa6c9144687ecfb52e5b97dd95b1c2a2b404e59a6a74",
+      "bytes": 2509
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/mode1_mag50_metrics.csv",
+      "sha256": "bbdcbdb719d444e471e6f966a46d6a55353efdd1116714e4e0d6f83c87c604ee",
+      "bytes": 149454
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/mode1_mag50_paired_comparisons.csv",
+      "sha256": "e11064569d1f77401c1296de2ba16c29276e12e45c3664192dadc2c23a8ed809",
+      "bytes": 149876
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/mode2_mag100_inference_costs.csv",
+      "sha256": "dfbc85221dece777f67769716a23c657a2ebfaf5953ab06084ad6132610fd6c3",
+      "bytes": 2526
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/mode2_mag100_metrics.csv",
+      "sha256": "91527945aa506e67cd04876e0e667a23f5d4141c80706a5a09b5f7d7a9d04db0",
+      "bytes": 150537
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/mode2_mag100_paired_comparisons.csv",
+      "sha256": "452652817d68b81e06541e1839909580db0208bdd3e3420aa8cf9d031ad5d88e",
+      "bytes": 142657
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/preparation_complete.json",
+      "sha256": "f3e9252258458e2b389700f10470671c2ce41e974c10073dbb08174fdf018565",
+      "bytes": 1161
+    },
+    {
+      "path": "figure_data/new_experiments/cond001/protocol.json",
+      "sha256": "bd23e1f1b0fd556d729cd81a4cee9bfd5995c703910cfb0232d4c4ef8710b778",
+      "bytes": 10632
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/boundary.json",
+      "sha256": "bd56c3552817c8791bc2b1cfe8dc3785efbaba77c6862f6491a5128d586b75d2",
+      "bytes": 1731
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/evaluation_full_precision_results.json",
+      "sha256": "bd8dc9c6f56158bf76dbd4030b9107ccc8035835b6f54d5f89718d3eaba95106",
+      "bytes": 721075
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/evaluation_inference_costs.csv",
+      "sha256": "7aff8af79c80d5796471b302e83d5f365d3bdd18259a9ca1eed20100fed9b94a",
+      "bytes": 1917
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/evaluation_metrics.csv",
+      "sha256": "78937854897f5bb5ca67224f0bff994c35c7dd77a791c012a074858be0f79454",
+      "bytes": 113205
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/evaluation_paired_comparisons.csv",
+      "sha256": "93a74a80974b96512b109a4cead2973623f4ac944bb80ca5ea2f0fc90e66e1d7",
+      "bytes": 131632
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/fresh_boundary.json",
+      "sha256": "e43ad94ab97f1719bab3a14e4c3395c25f2ecc5928252eae7436398a7bce3746",
+      "bytes": 1864
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/fresh_full_precision_results.json",
+      "sha256": "dc709af948a546b7c3d6f99158955628cfb0a6c381b3a9be455279fd6c44923a",
+      "bytes": 714524
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/fresh_inference_costs.csv",
+      "sha256": "3efcebffb2270274c3d28bdebef8d4e670ef6d916dd5f29ca4c372303339ee2c",
+      "bytes": 1880
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/fresh_metrics.csv",
+      "sha256": "594f9464e9dfa8f5375319aabac0e17893c3162cbd537bf270bc88efbfd70365",
+      "bytes": 110235
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/fresh_paired_comparisons.csv",
+      "sha256": "207d9c22d8ce5b979862a54463b3430ebfe1561fc843e4abe61465fbc430866e",
+      "bytes": 128051
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/protocol.json",
+      "sha256": "59abf073a2a3f00d0a4978596b7422e7f0ffd4f4747f8d2f1b56741179da16af",
+      "bytes": 2071
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/selection_lock.json",
+      "sha256": "bf49078e6ec99587a5ffd106b056c59d525a8566b1b461cf05b73093ea882f4b",
+      "bytes": 3543
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/summary_report_manifest.json",
+      "sha256": "0152f44ef839ec41432ac7d4c3404d69b0f2300d85d6bc3a890e1c64ca77da3f",
+      "bytes": 20884
+    },
+    {
+      "path": "figure_data/new_experiments/dgr004/training_stability_summary.csv",
+      "sha256": "68e1311584aa6e1ea01c4783504c7d2cd59e45519fe05fde73f9eda4003409e8",
+      "bytes": 10256
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/evidence_tables.json",
+      "sha256": "30b5729ab0794d9ff6291ada2d16effd1a09a96c06ee417c5d8882a5ae72eb02",
+      "bytes": 2858321
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/hydraulic_budget_gap_contributions.csv",
+      "sha256": "cda600f271bf98edf7c11b7c958d4b0336d769b975e39cf9ed81353ae7c9f410",
+      "bytes": 29232
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/hydraulic_trajectory_summary.csv",
+      "sha256": "a130ebfd56d7c79a513d3b41125497d09c14c06169e98acfae29d1652fe1a120",
+      "bytes": 5023
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/metrics.csv",
+      "sha256": "2d4927f87b213360a99f179eb10ede8f3ea0fa5f7b5dff99ea8beab032650740",
+      "bytes": 6473437
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/paired_comparisons.csv",
+      "sha256": "a6263c275b453bb2bf1d956c5de9d731a9531d1d40841116e15ab21bae388985",
+      "bytes": 6989351
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/paper_figure_formatting/axis_limits.json",
+      "sha256": "370d6aa953eca4f0676efbb17bd5bb646246b27c57522fcd959507dbd511105f",
+      "bytes": 1457
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/paper_figure_formatting/manifest.json",
+      "sha256": "426e3d900de2f17ccd23abc37bab4ac7d2a89b2cc93ced89ff4b2477cf272319",
+      "bytes": 3457
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/paper_figure_formatting/plotted_rows.json",
+      "sha256": "72fd97440870a6c5f11f85d45aca05e334746d17073ec5d725d06c2c891875a8",
+      "bytes": 48487
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/protocol.json",
+      "sha256": "610d174d5b919a27a4903c176dde9df372e2ed3b34a801178b23dcbea506e900",
+      "bytes": 4479
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/summary.json",
+      "sha256": "f108ce6ae5953ea5d074ceb1a66cb535f341e6b950c22fab18b72d8d1adf31a0",
+      "bytes": 56051
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/support_mean_sd.csv",
+      "sha256": "636e24feabc35af01887d197904464ab8c7719602ed00fc9357be119af5b0bcb",
+      "bytes": 3581606
+    },
+    {
+      "path": "figure_data/new_experiments/mech001/support_paired_comparisons.csv",
+      "sha256": "1e50f2845ef3b60e55c7c02571d77bee226b91fb4bbacbcba686c1e495096100",
+      "bytes": 4248921
+    },
+    {
+      "path": "figure_data/new_experiments/source_figures/adaptive_bac_nll.pdf",
+      "sha256": "b2abf78271ff4eb400cf6b71bf5d5133316c867776bfbf9a9db7c9d60632a0bf",
+      "bytes": 23491
+    },
+    {
+      "path": "figure_data/new_experiments/source_figures/shared_state_gain.pdf",
+      "sha256": "3337f1a48fd793e45ed401e89e91348f7d63fb6440939f25e70315ace735ef52",
+      "bytes": 24177
+    },
+    {
+      "path": "figure_data/new_experiments/source_manifest.json",
+      "sha256": "a4f0ae7ce5d793e277a6da0436371a8ed416ffe6c5e11c83c0d6262b8d8115fc",
+      "bytes": 11912
+    },
+    {
+      "path": "figure_data/new_experiments/table_manifest.json",
+      "sha256": "795030f503e55b29bd4d0bdb9813c599c852ab36b23f893c4e345d97ea254d69",
+      "bytes": 1068
+    },
+    {
+      "path": "figure_data/original_build_figures.py",
+      "sha256": "49f52dea5ce7e6fe9e8bd608ff23a6a528bfcb2b49bde0f30d892d8925efec84",
+      "bytes": 12164
+    },
+    {
+      "path": "figure_data/original_confirmation_budget_curves.svg",
+      "sha256": "3306210bfceda3864a510d1aa90a2078e49533983234917df1a94b5e443f6387",
+      "bytes": 34506
+    },
+    {
+      "path": "figure_data/original_paired_budget_differences.svg",
+      "sha256": "3601ce2490c26b3afb82c2c075deee82c439de4834b2a3f294fdb5acbc56b0ec",
+      "bytes": 35423
+    },
+    {
+      "path": "figures/fig_condition_contrasts.pdf",
+      "sha256": "1c5ca3ffe4ac9d2747b18423f1ce74ebdc663d707e0396853324b102425f3182",
+      "bytes": 18518
+    },
+    {
+      "path": "figures/fig_condition_curves.pdf",
+      "sha256": "ff732cbc9e9350d43cd7449167cbab721f46a7257b9e06e438f2c05b4d54fac8",
+      "bytes": 35740
+    },
+    {
+      "path": "figures/fig_condition_deployment.pdf",
+      "sha256": "7845259e3652714864fc855f5aeb15098bcda9cda68073ab129247a344816a6b",
+      "bytes": 22917
+    },
+    {
+      "path": "figures/fig_condition_shared.pdf",
+      "sha256": "8f4b20f3a684c9a4a82e9834c2133f61f7ce0ee166fab6fd95f24ba7611e1349",
+      "bytes": 34885
+    },
+    {
+      "path": "figures/fig_continuation_case.pdf",
+      "sha256": "f22f68a8e9afaa66bba6a82086f9b6a60b16990a5f145638c23dff84d42a78e9",
+      "bytes": 24508
+    },
+    {
+      "path": "figures/fig_controlled_estimation.pdf",
+      "sha256": "f9b64d6d135bd7e3218a93e8c0f2ac39b68a15aa6bdb151adf1abf147a79086f",
+      "bytes": 30771
+    },
+    {
+      "path": "figures/fig_controlled_selection_changes.pdf",
+      "sha256": "6057e49dc0ded4afb7b5dc79b494f9072cabc5d8aee8f64bad6bc65ef56dfd8e",
+      "bytes": 27419
+    },
+    {
+      "path": "figures/fig_controlled_selection_changes.svg",
+      "sha256": "282a05b846f73bf58dee9a9db03c7f33ffd4404ca6ffcaaa91319405f44ff78e",
+      "bytes": 48760
+    },
+    {
+      "path": "figures/fig_direct_gain_combined.pdf",
+      "sha256": "253e383b05788ad541161842657dadea3992f64964e8a42842f76f7bd2c80a28",
+      "bytes": 24708
+    },
+    {
+      "path": "figures/fig_direct_gain_training.pdf",
+      "sha256": "deea3015dad6c57f6019fde1fd992df47f09208caac8ea17b2c66f77cc8939e7",
+      "bytes": 15255
+    },
+    {
+      "path": "figures/fig_hydraulic_bac.pdf",
+      "sha256": "860804a58c452c993e36853d9f6aeba2d8a8f12a96cc9f2ad536367ecd5303dc",
+      "bytes": 21654
+    },
+    {
+      "path": "figures/fig_hydraulic_budget_gap_attribution.pdf",
+      "sha256": "0071b678eb740e74fe0ae1a11e4b6d2bbf1eae6a39adc24a51e79171cb36669c",
+      "bytes": 22152
+    },
+    {
+      "path": "figures/fig_hydraulic_budget_gap_attribution.svg",
+      "sha256": "36f37e3f75fb48c56cd012182d9174155c06500d5decdaaf6233e921db316024",
+      "bytes": 61474
+    },
+    {
+      "path": "figures/fig_hydraulic_contrast.pdf",
+      "sha256": "0e73edd7ec483aa10b0ab5c37bbba0dbb090b5861feeabf5ebedbf0431e25e41",
+      "bytes": 14866
+    },
+    {
+      "path": "figures/fig_hydraulic_nll.pdf",
+      "sha256": "5a0672009be5067e5f7aa6b16f5b78d2ce08251147e4eaddbd3ad551220e948c",
+      "bytes": 22278
+    },
+    {
+      "path": "figures/fig_motivation.pdf",
+      "sha256": "c7a26eb781454bc30c0a17c8cea70d1c34976d40c5522f79280dcce780761a92",
+      "bytes": 13067
+    },
+    {
+      "path": "figures/fig_reference_support.pdf",
+      "sha256": "af2191b131ad85c606ba3d293e05c541154033129103935ce466bc78b7d82d38",
+      "bytes": 31885
+    },
+    {
+      "path": "figures/fig_scm_confirmation.pdf",
+      "sha256": "6b4dda19d881eca21913131053a61ac61969b8aa1aa5cc1865261102f565e94d",
+      "bytes": 20420
+    },
+    {
+      "path": "figures/fig_stable_gain_combined.pdf",
+      "sha256": "0f5fd3d58250964d3d5ec2ea050d3525a92369a59dc0ae93bb1480b8a490d905",
+      "bytes": 269538
+    },
+    {
+      "path": "figures/fig_stable_training.pdf",
+      "sha256": "ffa639fe72a303a0092cf6e9dfe398a100d7aaeb4b29f110f4f56e3d0bb36a82",
+      "bytes": 25343
+    },
+    {
+      "path": "figures/fig_stopping121.pdf",
+      "sha256": "58af730ad2c4a0a9055d125083a82b47f62ac4dcb314f59b5d83a4376b6e5c1a",
+      "bytes": 21372
+    },
+    {
+      "path": "figures/fig_tep61.pdf",
+      "sha256": "dcc15932142d378c3cb7c9782dfd198492e365072df0a5345c3c7f7caaae598d",
+      "bytes": 17507
+    },
+    {
+      "path": "figures/fig_true_outer_probe.pdf",
+      "sha256": "c3527b3bc0945293783c64dc700274b854184bc1eb33997ddad7b77bcf9e1795",
+      "bytes": 16332
+    },
+    {
+      "path": "figures/method_overview.tex",
+      "sha256": "e00d8b10a1e597fb77c0eb0d9122fe0dd3d43121de001135bc1f76241a0b81b7",
+      "bytes": 6248
+    },
+    {
+      "path": "latexmkrc",
+      "sha256": "8793a3a09b1b78088cf13b9ac2f4cf59ffd4bae5e73caa5b8382bc2a542c5caa",
+      "bytes": 43
+    },
+    {
+      "path": "main.tex",
+      "sha256": "8fe72ae45018a0d8639283e36f896b0a68c43aa215802e01b087e01e44906935",
+      "bytes": 2319
+    },
+    {
+      "path": "notes/compile_console.txt",
+      "sha256": "37412364642b090253df3e96f5f1c426103aba53d97909767e0aedaa49b36991",
+      "bytes": 788
+    },
+    {
+      "path": "notes/evidence_map.md",
+      "sha256": "416a99996578fa61515fa442b35ef409a5a834dca71f897360b65ef0e0a4f79a",
+      "bytes": 11061
+    },
+    {
+      "path": "notes/figure_import_manifest.json",
+      "sha256": "a3b8d33d13080c5b144d2ce5b65347fb2fb6626b1315fd1a53ba82cd2c3c841d",
+      "bytes": 4658
+    },
+    {
+      "path": "notes/final_checks.json",
+      "sha256": "4934e129d083ae2479b4055b80c70c90673690d1958b09013b86036d0dec5c8c",
+      "bytes": 3286
+    },
+    {
+      "path": "notes/static_checks.json",
+      "sha256": "f401eba62f416ce420024e79373bd2039dd85c7996dd83928571c567f4c95f0a",
+      "bytes": 2970
+    },
+    {
+      "path": "notes/v8_before.json",
+      "sha256": "836d65a01ea606cc0a49d897c9d84fa5d8f4c3ee5dbd3290b7342b3b9b22e7ec",
+      "bytes": 47073
+    },
+    {
+      "path": "README.md",
+      "sha256": "1d55e16e5707615856d0dcb1833e6e86954a40a546406e4e9cf6cb0e52a5345e",
+      "bytes": 4503
+    },
+    {
+      "path": "references.bib",
+      "sha256": "fe640a5401dc55bb3ad99d6e0b9c638827a21f1e4ae6cc3e176d1c49e1281d5b",
+      "bytes": 7368
+    },
+    {
+      "path": "scripts/build_v9_evidence_tables.py",
+      "sha256": "b2689dd3675643ab64b88c99b75584bba4c62906e8acd12053935dcbed6ec01a",
+      "bytes": 14249
+    },
+    {
+      "path": "scripts/check_and_render_v9.py",
+      "sha256": "43d99e5c13502ea1d2612450b80ff32c0db2685d5bc3bcb8c405f54e2b2491b0",
+      "bytes": 4311
+    },
+    {
+      "path": "scripts/format_v9_mechanism_figures.py",
+      "sha256": "2306069e82031e6a212cf0478c05d60b0693efaa541b91cebada374f68eafc0f",
+      "bytes": 14887
+    },
+    {
+      "path": "scripts/import_v9_figures.py",
+      "sha256": "2f2831f8e23ccadfd2c08334ae79c02a0a9662e8c35da7e2ec0b319250a94c60",
+      "bytes": 4781
+    },
+    {
+      "path": "scripts/package_v9.py",
+      "sha256": "7928503b4d111efd727a3f04069054b1824fc8589a44bfdfa641cda50eb280e5",
+      "bytes": 2368
+    },
+    {
+      "path": "sections/abstract.tex",
+      "sha256": "034dc83f773cb8c68339e8a44d97a05d8f3e515c14771abbdd7b961c49901d98",
+      "bytes": 1699
+    },
+    {
+      "path": "sections/appendix_diagnostics.tex",
+      "sha256": "e3b27dcbd2744878d9d25e7cef8419424ef2290b1ecc8a9669e4480f18850f36",
+      "bytes": 9279
+    },
+    {
+      "path": "sections/appendix_extended_validation.tex",
+      "sha256": "7796a0a60161a15c301e1408a440ae159160052d9e64f37a7c0cd8fea6f418da",
+      "bytes": 16504
+    },
+    {
+      "path": "sections/appendix_external_validation.tex",
+      "sha256": "810df213c103ae8755210e2b72e0903ac6f56333f62bddf11c056c7b6856eb2b",
+      "bytes": 12304
+    },
+    {
+      "path": "sections/appendix_methods.tex",
+      "sha256": "1b4d5b97bb53838841df36717ad9169ece645875df133c3c5cc4c9ea04a9c736",
+      "bytes": 12041
+    },
+    {
+      "path": "sections/appendix_results.tex",
+      "sha256": "b67167fe8ca2481d0b0f47a497cbacbdc7ce41f17214cbb5aee090e6d73a2887",
+      "bytes": 7796
+    },
+    {
+      "path": "sections/conclusion.tex",
+      "sha256": "708a012dd7096e2378f9483bc9f04e8286cf675a14618049f125db2fad0711a7",
+      "bytes": 2205
+    },
+    {
+      "path": "sections/experimental_setup.tex",
+      "sha256": "5f703285f8fc22e6c897d0eab29476ae19909d45a6d1a8cacb9247f3b792cc3e",
+      "bytes": 27073
+    },
+    {
+      "path": "sections/introduction.tex",
+      "sha256": "7888ead7ba3fb12b9365164e04dddbe6c73ea775f2a23a5d9af90dca38d6b68a",
+      "bytes": 7711
+    },
+    {
+      "path": "sections/method.tex",
+      "sha256": "a3472381d2af755ec42c217d6f7d242d1e664f7ca6c87b61ee80230876ce5e11",
+      "bytes": 21818
+    },
+    {
+      "path": "sections/related_work.tex",
+      "sha256": "11b6577fdb2f67ca6e537aa4d60d7ef1e5bdf761ae73ca43a6d91e3b9891721a",
+      "bytes": 6389
+    },
+    {
+      "path": "sections/results.tex",
+      "sha256": "f390c20da5e51d6afec40a9ae05cf6956533c1f1de82014549743dd9d187a7d6",
+      "bytes": 34308
+    },
+    {
+      "path": "source_figures/mechanism_original_imports/build_figures_original.py",
+      "sha256": "dac5999584a312894eaa9be561617bd22d538358f19abd3afc6dea86b56ff81d",
+      "bytes": 18197
+    },
+    {
+      "path": "source_figures/mechanism_original_imports/fig_controlled_selection_changes.pdf",
+      "sha256": "760b3cabe508526e6a7d5a5bb85126b051fc448b59910def855f8d9949d9f2e3",
+      "bytes": 28737
+    },
+    {
+      "path": "source_figures/mechanism_original_imports/fig_hydraulic_budget_gap_attribution.pdf",
+      "sha256": "0af357658a0a26ad7c34662387b9e3dbf02a56bb30a43c481966f0f70f89e6d6",
+      "bytes": 21714
+    },
+    {
+      "path": "tables/tab_budget_scope.tex",
+      "sha256": "4bf76c70d59e4a859f1156127f8ba4a6913ce6028e39c4a5f43c254fc57c4785",
+      "bytes": 575
+    },
+    {
+      "path": "tables/tab_condition_details.tex",
+      "sha256": "13080b00cc682e07d900edab28b245150289883a46be812d26fc387b4597b1e1",
+      "bytes": 2230
+    },
+    {
+      "path": "tables/tab_direct_gain_confirmation.tex",
+      "sha256": "000a4895f552f73b929841b344e2e80001f2e7fc14735d5af066f313bc595f2c",
+      "bytes": 1265
+    },
+    {
+      "path": "tables/tab_ess_isolated.tex",
+      "sha256": "da1098c947366534bf5c37c0ecf27cd12c2297e7ae13e39f59b63e05317d097d",
+      "bytes": 973
+    },
+    {
+      "path": "tables/tab_gate_holdout.tex",
+      "sha256": "2e0669e8664f66c4b84fa38e1d004a39b1946ea7d806509ff7dbc950317015bb",
+      "bytes": 949
+    },
+    {
+      "path": "tables/tab_hydraulic_final.tex",
+      "sha256": "2f7ff76d1ae9db256e253b4df9a5383f786b1ce313e021233bc7e3470f6e8c06",
+      "bytes": 1229
+    },
+    {
+      "path": "tables/tab_mechanism_probes.tex",
+      "sha256": "7d454fab180c27b2058ea3c8059ed0a664b24df6671da98f7af537f14af11b0e",
+      "bytes": 1686
+    },
+    {
+      "path": "tables/tab_new_conditions.tex",
+      "sha256": "60265b500e07c81d8719ce7adde29e604edd84f66c3d191b1d79c93c8914b9bd",
+      "bytes": 1322
+    },
+    {
+      "path": "tables/tab_reference_support.tex",
+      "sha256": "696d464c09ffba0b9a3ef294ac09db909f625a426cf97757701c097d9df43d1a",
+      "bytes": 1493
+    },
+    {
+      "path": "tables/tab_scm_ablation.tex",
+      "sha256": "1d4ea791e2a634e6e12e3213cfecef592bc0b2e220cb54e25bff9230964953f7",
+      "bytes": 1657
+    },
+    {
+      "path": "tables/tab_scm_macro.tex",
+      "sha256": "fa88eab4190c6a4aa08de74a87b597002145c18e8c19d642e023703a39ef7b5c",
+      "bytes": 991
+    },
+    {
+      "path": "tables/tab_stable_cohorts.tex",
+      "sha256": "aad33c70b6dbc37675117f46690ef7adb9bf2b52c8803d73a7efb7804be97651",
+      "bytes": 1189
+    },
+    {
+      "path": "tables/tab_stable_gain.tex",
+      "sha256": "00446febeb6fbd6799fc8b2c0e25a1de9d4858c6a01adde61c5072891c0a1408",
+      "bytes": 1500
+    },
+    {
+      "path": "tables/tab_stable_training.tex",
+      "sha256": "5d2add3820c8c508f5782d7cfc34cde14c85e8e032ff6c7f4b6e445d9541a752",
+      "bytes": 1029
+    },
+    {
+      "path": "tables/tab_stopping121.tex",
+      "sha256": "ea58717a26b053ef3befddb3ef6af7bd3048c07e3e04f1a0046ad293b4ac65a9",
+      "bytes": 1244
+    },
+    {
+      "path": "tables/tab_tep101.tex",
+      "sha256": "14b53512f32b57d010a02bfd976af90d3ae7f21a9fc13ed87d54c7c82617e1ea",
+      "bytes": 1170
+    },
+    {
+      "path": "tables/tab_tep61.tex",
+      "sha256": "be79db620843084ebe1e9cb11f974b01969d3b0cc212c5e879367917b390306c",
+      "bytes": 1188
+    },
+    {
+      "path": "tables/tab_validation_selection.tex",
+      "sha256": "253b82dd8f1bd90b5438309bfdd571733a89811ad4830d7c3e935088765dff0e",
+      "bytes": 730
+    },
+    {
+      "path": "修改说明_三组实验整合.md",
+      "sha256": "3df937a63dc9187696ac2ed635fa699b97670c128111be306967bda71717d60f",
+      "bytes": 8690
+    }
+  ]
+}

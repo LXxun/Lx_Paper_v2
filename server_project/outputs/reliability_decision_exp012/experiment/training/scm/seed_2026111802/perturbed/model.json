@@ -1,0 +1,181 @@
+{
+  "version": "decision_supervised_outer_weight_exp012",
+  "classes": 4,
+  "dimensions": 12,
+  "k": 40,
+  "total_pseudocount": 1.0,
+  "feature_names": [
+    "budget_fraction",
+    "q_entropy_normalized",
+    "neighbor_entropy_normalized",
+    "q_neighbor_total_variation",
+    "max_q",
+    "max_neighbor",
+    "log1p_mean_squared_neighbor_distance"
+  ],
+  "feature_mean": [
+    0.24999999999999917,
+    0.390196723147278,
+    0.4052420855161346,
+    0.0749242397214052,
+    0.7164544282832573,
+    0.7245426829268254,
+    0.06033347653835464
+  ],
+  "feature_scale": [
+    0.23570226039551412,
+    0.40617174179836546,
+    0.37204337497848977,
+    0.1220256007769766,
+    0.309515438963035,
+    0.3002830173422462,
+    0.11612183809599053
+  ],
+  "s2": 0.2738259712390818,
+  "s2_floor": 1e-08,
+  "slope_l2": 0.01,
+  "intercept_penalized": false,
+  "initial_alpha_all_gates": 0.5,
+  "initial_slopes_all_gates": 0.0,
+  "objectives": {
+    "joint_gate": "(R+Z)/s2",
+    "rank_gate": "R/s2",
+    "level_gate": "Z/s2",
+    "nll_gate": "Class/run-balanced mixture NLL",
+    "joint_global": "(R+Z)/s2"
+  },
+  "R": "mean_J[(e-mean_J(e))^2]",
+  "Z": "mean_J(e)^2",
+  "e": "G_alpha-Delta",
+  "s2_definition": "max(weighted mean_state mean_candidate Delta^2, 1e-8)",
+  "state_budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "deployment": "Frozen original q and H; only outer q/NN mixture changes",
+  "gates": {
+    "joint_gate": {
+      "intercept": -0.8848942272351462,
+      "slopes": [
+        -0.6478140028442972,
+        0.5579069548804386,
+        -0.041784623358479274,
+        0.36777974251698337,
+        -0.35378817988398653,
+        -0.05958190097406023,
+        -0.7323247349431808
+      ]
+    },
+    "rank_gate": {
+      "intercept": -0.9388045247169867,
+      "slopes": [
+        -0.5454541110966192,
+        0.42491661022427096,
+        -0.0146364984111501,
+        0.26360864293282105,
+        -0.33545970084428506,
+        0.0017413741878269196,
+        -0.43110556304791325
+      ]
+    },
+    "level_gate": {
+      "intercept": -1.0129392044364876,
+      "slopes": [
+        -0.5834323108223298,
+        0.42556804233420387,
+        -0.0005674123586110109,
+        0.34531228112974627,
+        -0.25204905118806503,
+        -0.07805572704977219,
+        -0.5783403702960944
+      ]
+    },
+    "nll_gate": {
+      "intercept": 0.8000572872680837,
+      "slopes": [
+        -0.21352215390629214,
+        0.27436563165015676,
+        0.014357144825017256,
+        0.43488449819912717,
+        -0.2179601247596167,
+        -0.03387938777539715,
+        -0.13078048638263284
+      ]
+    }
+  },
+  "optimization": {
+    "joint_gate": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 20,
+      "function_evaluations": 24,
+      "initial_objective": 0.579963794928873,
+      "final_objective": 0.4431703715899657,
+      "gradient_inf_norm": 4.030538157499819e-07,
+      "settings": {
+        "maxiter": 500,
+        "ftol": 1e-12,
+        "gtol": 1e-08,
+        "maxls": 40
+      }
+    },
+    "rank_gate": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 17,
+      "function_evaluations": 21,
+      "initial_objective": 0.4036589504509245,
+      "final_objective": 0.34614613943992123,
+      "gradient_inf_norm": 3.522309316347219e-08,
+      "settings": {
+        "maxiter": 500,
+        "ftol": 1e-12,
+        "gtol": 1e-08,
+        "maxls": 40
+      }
+    },
+    "level_gate": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 21,
+      "function_evaluations": 25,
+      "initial_objective": 0.17630484447794867,
+      "final_objective": 0.10275627388147096,
+      "gradient_inf_norm": 1.2239891651220566e-08,
+      "settings": {
+        "maxiter": 500,
+        "ftol": 1e-12,
+        "gtol": 1e-08,
+        "maxls": 40
+      }
+    },
+    "nll_gate": {
+      "success": true,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "iterations": 13,
+      "function_evaluations": 14,
+      "initial_objective": 0.5089133229356746,
+      "final_objective": 0.49829189040610905,
+      "gradient_inf_norm": 7.835634439846886e-09,
+      "settings": {
+        "maxiter": 500,
+        "ftol": 1e-12,
+        "gtol": 1e-08,
+        "maxls": 40
+      }
+    },
+    "joint_global": {
+      "success": true,
+      "method": "closed_form_clipped_quadratic",
+      "alpha": 0.09860633554321235,
+      "quadratic_coefficient": 0.18234150994792608,
+      "linear_half_coefficient": -0.017980028113381192,
+      "flat_objective": false,
+      "final_objective": 0.47267560043846046
+    }
+  },
+  "joint_global_alpha": 0.09860633554321235
+}

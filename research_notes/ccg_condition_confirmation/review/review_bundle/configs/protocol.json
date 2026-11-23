@@ -1,0 +1,243 @@
+{
+  "experiment": "COND-001",
+  "status": "frozen",
+  "frozen_utc": "2026-11-23T06:59:51.314885+00:00",
+  "scope": "Predeclared frozen-model transfer to two previously unused operating conditions; no new training or CCG-G evaluation",
+  "conditions": [
+    "mode1_mag50",
+    "mode2_mag100"
+  ],
+  "condition_selection_sha256": {
+    "mode1_mag50": "61788073de620bfd8deeb268ea20848fd54c205572560956a245c086d7b99b2c",
+    "mode2_mag100": "a1b9b1e6eeef8db07320ed329b4c5e379e65a9d1f597d2aa775f0051e1cf8563"
+  },
+  "audit_report_sha256": "1e4ec53abbbd002d45b1844e54a2f41682260bf7405fce0787aa8db285834815",
+  "condition_selection": "First 20 metadata-readable previously unused actual seeds per fault, ascending RunID; previous includes every historical manifest and DGR-004 Run141-160",
+  "technical_source_availability_amendment": "Before any processdata value inspection or model evaluation, unreadable metadata paths are logged as technical exclusions. For three non-enumerable Mode2 groups (IDV17,18,28), every positive RunID from1 up to the last selected ID is directly probed in both branches (ceiling200); no failed probe is concealed. Fixed-window eligibility is applied only after selection, without replenishment.",
+  "window": "[30,35) hours; 100 samples at0.05h; native mean of41measurement channels. Derive row indices only from source timestamp origin0 or0.05h: [600,700) or[599,699). Verify all100timestamps at absolute tolerance1e-8.",
+  "prior_signal_value_inspection": false,
+  "cross_condition_numeric_seed_overlap": [],
+  "frozen_inputs": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/plugin_reference_bank.npz": "db9b41beae8de341d1efb8f65975cc1a74aeed168ebdba3ce3c7fc539a929728",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/selection_lock.json": "bf49078e6ec99587a5ffd106b056c59d525a8566b1b461cf05b73093ea882f4b"
+  },
+  "model_selection_lock": {
+    "utc": "2026-11-23T04:46:24.000103+00:00",
+    "selected_config": {
+      "id": "lr1e3_drop3",
+      "lr": 0.001,
+      "dropout": 0.3,
+      "width": 128
+    },
+    "models": [
+      {
+        "seed": 2026112311,
+        "checkpoint": "training/runs/lr1e3_drop3_seed_2026112311/best_development.pt",
+        "sha256": "9a809b382f7ba56d1bfb515cf05c5e860c788127c65a33295c588084aa8c999f",
+        "best_dev_epoch": 10,
+        "best_dev_mse": 0.3961410660710307
+      },
+      {
+        "seed": 2026112312,
+        "checkpoint": "training/runs/lr1e3_drop3_seed_2026112312/best_development.pt",
+        "sha256": "943a9b3e5fcb72fd61c49a639bf8c1e9c5bbc2bf3fe9dffd3a5869388a912308",
+        "best_dev_epoch": 8,
+        "best_dev_mse": 0.3958388675225692
+      },
+      {
+        "seed": 2026112313,
+        "checkpoint": "training/runs/lr1e3_drop3_seed_2026112313/best_development.pt",
+        "sha256": "68a092e3bea899f2a6461551eddd6018c5c8f13abad2adf9a69722cd110d102a",
+        "best_dev_epoch": 10,
+        "best_dev_mse": 0.3963744118691637
+      },
+      {
+        "seed": 2026112314,
+        "checkpoint": "training/runs/lr1e3_drop3_seed_2026112314/best_development.pt",
+        "sha256": "4d7f7a421a7231c344e60ba5e98b52ccc69fcbb3961e1877720fd6fcdda47071",
+        "best_dev_epoch": 4,
+        "best_dev_mse": 0.39627681019913724
+      },
+      {
+        "seed": 2026112315,
+        "checkpoint": "training/runs/lr1e3_drop3_seed_2026112315/best_development.pt",
+        "sha256": "b6bff6dd45f85841c5f2696502dc2a87b09cac1de8147db49cac3ea469af9a2b",
+        "best_dev_epoch": 8,
+        "best_dev_mse": 0.3961889691394961
+      }
+    ],
+    "ranking": [
+      {
+        "config": {
+          "id": "lr1e3_drop0",
+          "lr": 0.001,
+          "dropout": 0.0,
+          "width": 128
+        },
+        "mean_development_mse": 0.39628496113523376,
+        "sd_development_mse": 0.0004079992124473737
+      },
+      {
+        "config": {
+          "id": "lr1e3_drop3",
+          "lr": 0.001,
+          "dropout": 0.3,
+          "width": 128
+        },
+        "mean_development_mse": 0.39616402496027936,
+        "sd_development_mse": 0.00020239802587026067
+      },
+      {
+        "config": {
+          "id": "lr3e4_drop0",
+          "lr": 0.0003,
+          "dropout": 0.0,
+          "width": 128
+        },
+        "mean_development_mse": 0.39642096662962273,
+        "sd_development_mse": 0.00035500219074782063
+      },
+      {
+        "config": {
+          "id": "lr3e4_drop3",
+          "lr": 0.0003,
+          "dropout": 0.3,
+          "width": 128
+        },
+        "mean_development_mse": 0.3963205588733297,
+        "sd_development_mse": 0.0002194411292335891
+      }
+    ],
+    "selection_data": "278 development sources; t<16 candidate MSE",
+    "evaluation_results_used": false,
+    "protocol_sha256": "59abf073a2a3f00d0a4978596b7422e7f0ffd4f4747f8d2f1b56741179da16af",
+    "input_sha256": {
+      "states": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+      "nested": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+      "model": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+      "bank": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+      "dev": "0ca80cbc2d266bcbcda2509bc58b550c1d0b7c768cd1c5892d5cdf73658e8159",
+      "train_stable.py": "299538519a76809fbcc0ead10bf99ddb74f09b0f42a301d0ee0eb5b89fa0cc46",
+      "data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+      "direct_gain_model.py": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+      "protocol": "59abf073a2a3f00d0a4978596b7422e7f0ffd4f4747f8d2f1b56741179da16af"
+    },
+    "total_seconds": 126.74944614502601
+  },
+  "methods": [
+    "CCG",
+    "Global_OOF",
+    "kNN",
+    "Plug_in_EIG",
+    "Posterior_separation",
+    "CCG_deploy",
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315"
+  ],
+  "diagnostic": "Original Gaussian diagnostic, uniform class prior, training-only scaler; all models and OOF/plugin libraries unchanged",
+  "CCG_deploy": "Only reference candidate likelihood terms replaced by frozen deployment diagnostic terms; outer q, context matching, bandwidth and shrinkage rules unchanged",
+  "hyperparameters": {
+    "bandwidth": 0.5,
+    "kappa": 8.0,
+    "knn_k": 40,
+    "plugin_nodes_per_class": 128
+  },
+  "autonomous_trajectory": {
+    "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "maximum_reads": 16,
+    "no_stopping_or_retraining": true
+  },
+  "shared_states": {
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16
+    ],
+    "primary_scope": "t<16",
+    "terminal_scope": "t=16 separately",
+    "mask_seed": 2026112341,
+    "templates": 8,
+    "assignment": "SHA256(f'{mask_seed}|{actual_source_seed}') first 8 bytes big endian mod 8; no labels or signal values"
+  },
+  "primary": {
+    "comparison": "CCG minus DGR_seed_mean",
+    "endpoint": "class-balanced BAC, trapezoidal normalized AUC over [0,1,2,4,8] divided by8",
+    "unit": "percentage points",
+    "condition_reporting": "Each prespecified condition separately; no best-condition selection or pooled overall superiority claim"
+  },
+  "DGR_aggregate": "Arithmetic mean of five separately deployed models metrics; not an ensemble policy and not five independent data cohorts",
+  "secondary": [
+    "BAC/NLL at every autonomous budget0..16",
+    "BAC-AUC and NLL-AUC all budgets0..16",
+    "shared candidate MSE/RMSE and selected realized log-score gain",
+    "frozen full41 diagnostic BAC/NLL endpoint",
+    "shared posterior confidence and calibration",
+    "timing and memory"
+  ],
+  "shared_target": "Realized deployment log-score change, not a conditional oracle; Posterior separation is not a gain predictor and has no candidate MSE",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 2026112342,
+    "unit": "actual source run",
+    "strata": "fault class",
+    "paired": true,
+    "confidence": 0.95,
+    "additional": "Resample five model seeds with replacement in addition to sources for DGR comparisons; report source-only and source+modelseed intervals",
+    "multiplicity": "Two prespecified condition-specific primary estimates with marginal intervals; no familywise any-condition success claim"
+  },
+  "resource_policy": "One CUDA device, float64 structured scores, batch8, memory fraction0.30, two CPU math threads; no driver changes",
+  "reporting": "Report every method and condition, exclusions, and negative results; no post-evaluation search or automatic model extension",
+  "protocol_version": 2,
+  "previous_protocol_sha256": "8da0981ec801161bdc180d65b8e048e7c496dd2ec14ef5e70c9feb3e2dccabb8",
+  "window_alignment": {
+    "extractor_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/extract_aligned_windows.py",
+    "extractor_sha256": "847f944f55a6e2f4cf559341157cf522c95ab38c1c8f595215a77d6f8f732c41",
+    "metadata_extractor_sha256": "50a37f7433ada8b7cf2cc89d404eaba1e802b56f22c870de88fd982baf60ef64",
+    "allowed_time_origins_hours": [
+      0.0,
+      0.05
+    ],
+    "sampling_interval_hours": 0.05,
+    "start_hour": 30.0,
+    "end_hour_exclusive": 35.0,
+    "time_points": 100,
+    "grid_absolute_tolerance": 1e-08,
+    "indices_use_only_time_metadata": true,
+    "source_selections_unchanged": true,
+    "physical_window_unchanged": true,
+    "method_scores_inspected": false,
+    "reason": "New50% source files omit t=0 row; old100% source files include it. Original fixed row indices incorrectly shifted the physical window by0.05h. The correction preserves the originally intended time window.",
+    "quality_diagnostics": {
+      "diagnostics/window_debug_01/complete.json": "48c82dee6fdc8cf2c81ea5aab9f6e7e9d308e636b27401012d42b7d2fb99d9a7",
+      "diagnostics/window_debug_01/mode1_mag50_fault05_run0014.json": "f8f4bd638ef548200bb73bba8d432cf655571a6da8a074e854d1dfe0421d421f",
+      "diagnostics/window_debug_01/mode1_mag50_fault06_run0007.json": "4016eafdb9138fc996d25571566be7a648751bff7f084fe90233c3fe47d301ea"
+    }
+  }
+}

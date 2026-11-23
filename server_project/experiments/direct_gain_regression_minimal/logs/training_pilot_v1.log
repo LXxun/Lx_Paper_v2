@@ -1,0 +1,11 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"epoch": 1, "weighted_normalized_mse": 0.9688108639415378, "best_epoch": 1, "seconds": 0.05171343800611794}
+{"epoch": 10, "weighted_normalized_mse": 0.8089496773631851, "best_epoch": 10, "seconds": 0.1315625679853838}
+{"epoch": 20, "weighted_normalized_mse": 0.763959872128758, "best_epoch": 20, "seconds": 0.21978614799445495}
+{"epoch": 30, "weighted_normalized_mse": 0.7410168514708133, "best_epoch": 30, "seconds": 0.30782423200435005}
+{"epoch": 40, "weighted_normalized_mse": 0.7196335676981519, "best_epoch": 40, "seconds": 0.3954355960013345}
+{"epoch": 50, "weighted_normalized_mse": 0.7001960626654112, "best_epoch": 50, "seconds": 0.483551343990257}
+{"status": "PASS", "training_seconds": 0.4839200639980845, "best_epoch": 50, "best_weighted_mse_nats2": 0.2809921179948145, "checks_passed": 28, "output": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1"}

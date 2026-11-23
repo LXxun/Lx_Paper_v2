@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-003",
+  "new_training_or_statistics": false,
+  "source": {
+    "evaluation/summary.json": "a8395995e4d01911cda64ec285bb9d5035fb10fc0148366e116ec7294329cb26",
+    "evaluation/checks.json": "91495c797b3215590c80d8ba1814a0f7a89a5041e3a826595a9ae092f118ed1c",
+    "evaluation/completion.json": "8f2b7a0c7ca8922553e7ab67295093ccf1e1baef80c95ddf8b665b4891e6a6f8",
+    "audit/boundary.json": "df36089140ce8de9dda4c295e64cee1009b6211c6107c206fc53457042ea1254",
+    "provenance/independent_verification.json": "8892032a24b2f8dd4b41cc77c757fc6a2471767137da87aedf74dc0128421eb4",
+    "configs/confirmation_plan.json": "674afc0da8dc06756a98260ce08b58f25e63bcb1c314ab9e8f593fafe6ee20a1",
+    "frozen_inputs/masks_frozen.json": "9f27a89ae63a8d7c731afc6b64384d3f877a32fdfd8e16df73bb55ecbed5d2b0"
+  },
+  "outputs": {
+    "README.md": "587689bdfb6c90092c838604a9066f117e1aca6fc44717fd136bd56100ed505a",
+    "paper_ready_results.md": "247c59c6028c2caff7a69a5fed8bb542a9e09ce19833275be6d24518c2edb19d",
+    "tables/main_results.tex": "eb0588616006c5c700f9178faa9248dc9317c9d0d0abc0484fd1ab0f5b413d7b",
+    "tables/paired_comparisons.tex": "5b91a5e0d3b1a3a022e94ba7320f0324f3a0427e85ccaed2ba141748686b0036"
+  },
+  "script_sha256": "3c42da07d2a475ab0265d3ebe487b163a9900d6d14dacc0ab0b6c49dbfec5af7",
+  "generated_utc": "2026-11-19T07:59:30.593024+00:00"
+}

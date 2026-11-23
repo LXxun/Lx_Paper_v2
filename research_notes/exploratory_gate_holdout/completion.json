@@ -1,0 +1,33 @@
+{
+  "status": "complete_stopped_at_feedback",
+  "scope": "exploratory_development_holdout",
+  "environment": "local_EXP012_frozen_snapshot_CPU",
+  "server_connected": false,
+  "gpu_used": false,
+  "new_optimizer_calls": 6,
+  "validation_runs": 278,
+  "shared_states": 1946,
+  "independent_checks_passed": 2398,
+  "protected_files_unchanged": 467,
+  "manuscript_modified": false,
+  "diagnostic_or_reference_refit": false,
+  "stop_or_ess_extended": false,
+  "primary_comparison": {
+    "stratum": "all_budgets",
+    "metric": "candidate_mse",
+    "method": "C_confidence",
+    "reference": "A_ccg",
+    "difference": 0.00011481632314236379,
+    "ci95_low": -0.0007093727006723061,
+    "ci95_high": 0.0010141303397169382,
+    "valid_bootstrap_draws": 2000,
+    "is_prespecified_primary": true,
+    "relative_difference_percent": 0.030002497194035648,
+    "relative_ci95_low_percent": -0.1779120414579246,
+    "relative_ci95_high_percent": 0.2784748182399054,
+    "valid_relative_bootstrap_draws": 2000
+  },
+  "training_candidates_sha256": "58666dca2fded31851e3ab211fd0b482143097436a1946ecc8e47cc8f1e39e0e",
+  "protocol_sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021",
+  "report_assembled_utc": "2026-11-18T13:03:49.425245+00:00"
+}

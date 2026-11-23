@@ -1,0 +1,22 @@
+{
+  "experiment_id": "COND-001",
+  "scope": "Training-only implementation preflight; does not authorize or freeze condition selection",
+  "query_sources": "First eight existing reference-bank training rows; no new-condition measurements or labels loaded",
+  "diagnostic": "Frozen original TEP training scaler and 28-class, 41-channel Gaussian",
+  "reference_banks": "Original OOF and plugin_reference_bank.npz; verify original selection-lock hashes",
+  "methods": ["CCG", "Global_OOF", "kNN", "Plug_in_EIG", "Posterior_separation", "CCG_deploy", "DGR_seed_2026112311", "DGR_seed_2026112312", "DGR_seed_2026112313", "DGR_seed_2026112314", "DGR_seed_2026112315"],
+  "frozen_parameters": {"bandwidth": 0.5, "kappa": 8, "knn_k": 40, "DGR_configuration": "lr1e3_drop3", "DGR_width": 128, "DGR_dropout": 0.3, "DGR_learning_rate_during_original_fit": 0.001},
+  "shared_budgets": [0, 1, 2, 4, 8, 12, 16],
+  "trajectory_read_limit": 16,
+  "full_information_endpoint": 41,
+  "mask_seed": 2026112341,
+  "mask_templates": 8,
+  "mask_assignment": "SHA256(f'{mask_seed}|{actual_source_seed}') first 8 bytes big-endian mod 8; prefix of assigned permutation",
+  "mask_uses_labels": false,
+  "candidate_gain_target": "Realized frozen-diagnostic log-score gain; signed, no output clipping",
+  "CCG_deploy_probe": "Only replace OOF reference likelihoods with deployment likelihoods; keep original q denominator, outer q, context weights and ESS shrinkage",
+  "new_training": false,
+  "CCG_G_evaluated": false,
+  "resource_policy": {"location": "Authorized 4090 server under /home/ubuntu/lx_project", "GPU_memory_fraction": 0.3, "score_batch_size": 8, "CPU_threads": 2},
+  "checks": ["Original five-method numerical equivalence", "CCG_deploy fixed-q likelihood substitution", "DGR unread-input mutation invariance", "Legal candidate masks", "Sequential posterior reconstruction", "Realized-gain identity", "Common full-information endpoint", "Original input hashes unchanged"]
+}

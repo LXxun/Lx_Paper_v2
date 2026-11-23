@@ -1,0 +1,38 @@
+{
+  "version": "stopping_matched_cost_v1",
+  "script_sha256": "b01ae9881fbebe1969294616eb02767d6001eb0405ecf9284f9c6c1c3b29f85b",
+  "files": {
+    "bootstrap_test.npz": {
+      "bytes": 1576864,
+      "sha256": "74070bd45e353ee78f3116f4917ee2d9b385c70018e341a454818bd206a812c4"
+    },
+    "bootstrap_validation.npz": {
+      "bytes": 1766026,
+      "sha256": "7a39c8c7bde8f50053ed8783a0207ff6b66bb1b1614e96017504e3655b4de979"
+    },
+    "comparison.csv": {
+      "bytes": 15585,
+      "sha256": "0549e6950eab8cc12e73e011a6cebb12c36a5ebab9d71515ce2bce70c22cd2c7"
+    },
+    "per_run_expected_metrics.csv": {
+      "bytes": 896250,
+      "sha256": "ac60c0bc83c18ebdcf0f82de09a0f95c911f39e284f8de44302a40ae70c5cc86"
+    },
+    "report_zh.md": {
+      "bytes": 5159,
+      "sha256": "6ccfacdc77531e4ebf061fc37f4be5447e41864900032f9ef6baae25576f3a91"
+    },
+    "source_manifest.json": {
+      "bytes": 2199,
+      "sha256": "b928085f0fd65354c805b0a6882501670c65f6180f0aeda283039d2374cf4ebc"
+    },
+    "summary.json": {
+      "bytes": 44400,
+      "sha256": "4d9f37df6f3aee1590c5f2df36cf1fd1410a1d4029bee34ec6c0b7da3c9895f3"
+    },
+    "validation_cost_lock.json": {
+      "bytes": 1298,
+      "sha256": "eee2d15502d348fea8b7c69d7db30792b43e294ab24aad20bd0669135ebab2f6"
+    }
+  }
+}

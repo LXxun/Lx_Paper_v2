@@ -1,0 +1,1759 @@
+{
+  "before_after_identical": true,
+  "n_files": 292,
+  "files": [
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\audit\\train_validation_boundary.json",
+      "sha256": "80518d5ca6b4b7fa84e60f75db311be76d989834bcc26b20f10c31864008e66b",
+      "bytes": 11233,
+      "role": "dependency_boundary_audit"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\fit_lock.json",
+      "sha256": "fd4e65aa850a61fffbad819cb8aafb25db2769be19f61bfbc51dbf67779223e9",
+      "bytes": 8207,
+      "role": "training_candidates_lock"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\model_candidates.json",
+      "sha256": "58666dca2fded31851e3ab211fd0b482143097436a1946ecc8e47cc8f1e39e0e",
+      "bytes": 11469,
+      "role": "frozen_training_candidates"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\evaluation\\masks_frozen.json",
+      "sha256": "28d57a9d7b05c827c080d654e5ce74733d6037d81c8dd79f5ff9960855c39744",
+      "bytes": 12822,
+      "role": "mask_freeze"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\evaluation\\masks.npy",
+      "sha256": "0acb68eef5c7da9f23f9f7553773281b30887414d6e11961e4d9b0a5ffd9e5da",
+      "bytes": 79914,
+      "role": "masks"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_core.py",
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "bytes": 15687,
+      "role": "frozen_source_code"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_weight_core.py",
+      "sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "bytes": 20969,
+      "role": "frozen_source_code"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_decision_core.py",
+      "sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "bytes": 21957,
+      "role": "frozen_source_code"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\run_decision_exp012.py",
+      "sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "bytes": 42570,
+      "role": "frozen_source_code"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\evaluation\\evaluate_holdout.py",
+      "sha256": "23038fb7b06939ad2766ee652ab41dd77f5e026ba53ea9dec6c560f3deaf02ad",
+      "bytes": 21563,
+      "role": "new_evaluation_source_code"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\protocol.md",
+      "sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021",
+      "bytes": 6203,
+      "role": "fixed_protocol"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\run_manifest.jsonl",
+      "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "bytes": 4707285,
+      "role": "source_manifest"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\outputs\\reliability_v1\\reference_bank.npz",
+      "sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+      "bytes": 10556534,
+      "role": "frozen_full_training_bank"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0005.npz",
+      "sha256": "9beda2c707dc4c6087d61ba2d150cd0fe38e1db5b0a41159839495cefa2cc06a",
+      "bytes": 24213,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0009.npz",
+      "sha256": "69e57dec0acb5d6ccb2a0b563cb13140f865a4a9270b2961eb1e39e3485f1d63",
+      "bytes": 24202,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0015.npz",
+      "sha256": "b42529d242698e5a02d0428515e9ef3c398ccc43b49247ece74c5f2d9c58d737",
+      "bytes": 24230,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0028.npz",
+      "sha256": "21bdde59be7b13fbf3332beef32bf280b990170c47816c959aa68fa1e1c9e5d8",
+      "bytes": 24225,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0038.npz",
+      "sha256": "c32fcbc08169a33bea69eac9fcaa5523ea9328fb2ddbfe9ca5ab87654e39b397",
+      "bytes": 24211,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0047.npz",
+      "sha256": "eebc2e14569392245da14c27add88813d0df406b2636761e8b797c38d91ca9ca",
+      "bytes": 24222,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0053.npz",
+      "sha256": "a2d3a2c1fc6a3ebfdc9a660944fea576e064299fe15b118bf202bc83344bc003",
+      "bytes": 24217,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault01_run0059.npz",
+      "sha256": "a7d4ff9b93d84c8bde1560aa24630db4e7ec3d379ea467937b208da9b211621f",
+      "bytes": 24224,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0004.npz",
+      "sha256": "d8527356cbbaced1a6893a1e9721d728ce1840f316b5992fe4b6f5958ddc4e07",
+      "bytes": 24084,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0005.npz",
+      "sha256": "61f6d8220a8055fbdd3eac2946b246e5ef6c21c2679a19429dd9e9589a6da7a6",
+      "bytes": 24093,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0011.npz",
+      "sha256": "2388e4d74494ce9ba77aca974dd28f4b89735a984de38df2a899e341b58a108e",
+      "bytes": 24072,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0014.npz",
+      "sha256": "38d04aea46455b7209b681c98c60cc2a3d00d2e0501feade46ad81650e77651b",
+      "bytes": 24094,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0018.npz",
+      "sha256": "163e810e43437fb34373261526f24579e6f6311645e846df35ce144dfac90ba2",
+      "bytes": 24076,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0021.npz",
+      "sha256": "871d5f735ec8121c56fc5b6581c7e375dd2cc0a534a9e59202268bf1b4bd8c10",
+      "bytes": 24081,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0022.npz",
+      "sha256": "d9297bd24d856855d6af5c0f8c844ec0ad00e3f229bef7b97aba84807d34986e",
+      "bytes": 24044,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0031.npz",
+      "sha256": "d3059fa8d3bf387db751a7404a69832fac144009c9257bb5b7a9357a00baf5d0",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0033.npz",
+      "sha256": "febaee9f0376be372541e729cf18e08d19e97c5e83b000b313320d53508d8c5e",
+      "bytes": 24118,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0045.npz",
+      "sha256": "9bc2bb06e51801588b1de5078a9bf7fa7cd763b09be6d51b9b70477f6a16003d",
+      "bytes": 24057,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault02_run0057.npz",
+      "sha256": "d436a31e8efd7740a3ee561bd80f866ae41533b17c94add6bd7aa9985319b308",
+      "bytes": 24079,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0003.npz",
+      "sha256": "572a1d115c1530d893eda28d7434c4a61612401219b8015ca41b457b4eb60683",
+      "bytes": 24047,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0006.npz",
+      "sha256": "6745c6d3a7e14959811f9f826181e004d9687e80fe93cb1f4d7ba6b703e21617",
+      "bytes": 24013,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0008.npz",
+      "sha256": "a009fd90c08463c6cf5d4493b3b23dd350fc3b8cec8a25505da7f9be068b2079",
+      "bytes": 24064,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0010.npz",
+      "sha256": "f3a49525a13ebf5af0cc2344d0a1cb006ae2c176885fa86e37b6dd285ce23a8f",
+      "bytes": 24066,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0011.npz",
+      "sha256": "efcfd2e09330e93721b4f9254741e476f1ffc0956f8f10c8cda23ff6915e0490",
+      "bytes": 24092,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0014.npz",
+      "sha256": "526d0e8378add2990987bb8c9c1c89fb47cc0a12b5a8e7b020f0e2c0824869a2",
+      "bytes": 24053,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0021.npz",
+      "sha256": "730c8e58f0f771c9866b55c04a4f70b849f33df9da26e9f20752d9f93a750f36",
+      "bytes": 24041,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0027.npz",
+      "sha256": "1529d2168cb293aabe8bd173606119d6429b4c621224975aec9e238bee2446e2",
+      "bytes": 24063,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0030.npz",
+      "sha256": "566c46fc00e78ce11d11ebef015e603aa5dce3e380e195bf5b1951d3f25f09e3",
+      "bytes": 24047,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0036.npz",
+      "sha256": "bed21afa250f0a828a81f4974bd79768f9e85014cd6a33cdabd1966de10941f3",
+      "bytes": 24062,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0039.npz",
+      "sha256": "4a5e3bbf21eebe999cdec5e9df103bed5a2efc3ab440f181a0dc362ed6ec5caa",
+      "bytes": 24051,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0041.npz",
+      "sha256": "870b2dd4312f24b809550fcc4955b1545bbe35541e73ac742bb93c0c056d54c2",
+      "bytes": 24070,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0048.npz",
+      "sha256": "bc43ea2d4f0ff00674e08df9fb8a462552030bac4eacea61d139ab5009be1938",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0053.npz",
+      "sha256": "baeb2fa9a80865de12f292fb5644e640d3ae2f3aceade5dcfff43ae1145c78ed",
+      "bytes": 24052,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault03_run0060.npz",
+      "sha256": "75ebe08c75b7c6d2c2a782e3fc2acfce1183d532d4e5534fb26bcc1d153d6d51",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0001.npz",
+      "sha256": "78cf6573aad7b001a31bd5ac761a7e86c3908329efb997b1e48d22fcdb34e99e",
+      "bytes": 24036,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0003.npz",
+      "sha256": "ca3f3f54bf8beb0def5407b441505e9353ded392a66fe8533b197f7bc5a12ef2",
+      "bytes": 24056,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0016.npz",
+      "sha256": "cd158f0a9767e493a5909b52b80b0d28dfef86a328b91d2dfc7b8796cecd8f6b",
+      "bytes": 24086,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0019.npz",
+      "sha256": "3d1928a20e9ba4b8c311d28d92bff520ad2412ab1d16a66a2859312163baf2a8",
+      "bytes": 24084,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0021.npz",
+      "sha256": "ea333d5c18331498121fe2ccf0eed40956c46bb8d027032277c8be46bb50b592",
+      "bytes": 24075,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0040.npz",
+      "sha256": "70108dfe1ca519643942b907bb734aa0eb621c77c150d6d1651239ec9f7c2b55",
+      "bytes": 24059,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault04_run0051.npz",
+      "sha256": "cdf09a861d1e0511349cb7bb5a4d50efc1e2a6c254180b83442dad902c823f43",
+      "bytes": 24093,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0007.npz",
+      "sha256": "863beaa591e5094aab1d6ad31cb597a6c21f4606d9f5be305227e0e1ab1e27c1",
+      "bytes": 24074,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0010.npz",
+      "sha256": "cc5d6c1eb27ce57ed3d9b4a541c4c791bb904cdfbadeeaca7c4766404cba1ec1",
+      "bytes": 24070,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0015.npz",
+      "sha256": "f5ce6c49ed3ffef15b1a4c146646ead5a4e56533dfee259659e9bbaa6414bb61",
+      "bytes": 24063,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0016.npz",
+      "sha256": "0dd8c8921b375003694aad22ecfab2b7d4e7878b691bad2a29ed5e53b4ecedc8",
+      "bytes": 24065,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0019.npz",
+      "sha256": "3d33bfd3ada649d7a2e6fe3dabb988c4718a38ff1929415a84b391d85c1fd746",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0021.npz",
+      "sha256": "560cb95f6990264db9f175919888d86b08d9461d26cd4753d701a210e68d3616",
+      "bytes": 24069,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0022.npz",
+      "sha256": "11c3ee6d128f1f500c3083d3633ffad9de051f29ec7ad0b29786d4ea3aeba38e",
+      "bytes": 24068,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0033.npz",
+      "sha256": "4f676a9976c3720dece5c56c7d87c36151840e1f0d9b46d29373c1a32093b20d",
+      "bytes": 24067,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0038.npz",
+      "sha256": "eed81e4d857b9286ea4db1992768ce7e2426d73ca5d07d7caad104657d3388ae",
+      "bytes": 24058,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0039.npz",
+      "sha256": "60cfbc4cb9bfa004e8d0402a94ac139f62e38f08b6c0f2949e42c3f47ecb698c",
+      "bytes": 24052,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0046.npz",
+      "sha256": "8f9ff5e1eae6e8ed51e43e1c88d5d6b8c8b41c1f2047a887165c46acdac65f27",
+      "bytes": 24064,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0047.npz",
+      "sha256": "55a2e44dc8234fa8b65791769780a713a28bd6741e46ba99fe60e09e70f563a0",
+      "bytes": 24085,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0049.npz",
+      "sha256": "d08d31a91c67cb4c728e437339272b0403a1862a3bfdad0def4d58745f32fea5",
+      "bytes": 24054,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault05_run0059.npz",
+      "sha256": "3624659e033ae010edce904709ee7aefdeb7a44e1ce1ee308c7de16cda038a28",
+      "bytes": 24045,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0009.npz",
+      "sha256": "adbcab9e93982ba2beabeeea7d8ce8c936e4a6175ae79f048364737751dbfd6c",
+      "bytes": 24242,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0010.npz",
+      "sha256": "61853c778778d9cdb043eabea4c509e230053b04eeef935556fe25cee28298d9",
+      "bytes": 24261,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0018.npz",
+      "sha256": "c30ae34cf5e5c9fa87cefc6088cfde71ebee51fdb3b193e79beb700f15e1ede4",
+      "bytes": 24237,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0023.npz",
+      "sha256": "0d0b4740070c917bd483b5f903b59f98860aaa45666de3093d942670220cf7a6",
+      "bytes": 24241,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0025.npz",
+      "sha256": "ee615f43f8ebe82226294e6ab014837ce2c599da74c3edb5d769b95411675440",
+      "bytes": 24234,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0027.npz",
+      "sha256": "eaeda69d051f9d8513a835b91cfab8c4f0b056253319e355f6bc8d8316befde9",
+      "bytes": 24253,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0033.npz",
+      "sha256": "66ed7d4ca0d82ff9646e5d5304825c62c024a3407752f2cb2c60e5451a1ff997",
+      "bytes": 24229,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0035.npz",
+      "sha256": "163999ec2ba038b6c11ea3d279a73b265ab0cf9886e72c97dc57168a4cfb8679",
+      "bytes": 24234,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0037.npz",
+      "sha256": "b6b6c20b56226bfeca2d70262c6feb9c72e23d7f119301c165e560bdde689759",
+      "bytes": 24223,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0046.npz",
+      "sha256": "cba6393135dc12c99c76311841b4eecb0a9a505cfbdcc1e53886e874b618a003",
+      "bytes": 24252,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0047.npz",
+      "sha256": "853251fd871491879f595691e9ccc979b59359ed34905642d92c5e5b5c4fb37c",
+      "bytes": 24244,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0048.npz",
+      "sha256": "846d7ac1a83974c6bb45d52a2cd66dd9e8d6c06c2e62661fa6c1cf683804876b",
+      "bytes": 24205,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault06_run0054.npz",
+      "sha256": "ea02f2fb747453d707788686155266d16857787af68aa18c008310cd951aa8fa",
+      "bytes": 24241,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0012.npz",
+      "sha256": "8332e33481177789ce8353b1797df2106c644df59224147c4640416d3e0bd452",
+      "bytes": 24083,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0014.npz",
+      "sha256": "5f034c431772495a991d9967a82fcbd5a8764e8b5ba7a73a61c95fdc4028270e",
+      "bytes": 24084,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0028.npz",
+      "sha256": "27e0275fb894f6cce716d3a14b3056ab87f87cc0dccb522caf1ba1104e9fe684",
+      "bytes": 24090,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0034.npz",
+      "sha256": "786c02b1466e401f23151c8d86904ef678cd6c121c37b0064fe01ec086139853",
+      "bytes": 24081,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0037.npz",
+      "sha256": "4359385aa17861c824d636705bc5d883846c2ee5a680cc6a42997c8d5bef469c",
+      "bytes": 24076,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0038.npz",
+      "sha256": "c37849885bfc8bbb6552ed2f92a60ccd789a562cf0ad5bfdca233644548c4c89",
+      "bytes": 24094,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0039.npz",
+      "sha256": "e70f0e9091f2fb5556add600b841851424d16920ad211056c7e85f0974f88e0e",
+      "bytes": 24101,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0040.npz",
+      "sha256": "2f7f6efefbe4ad6ca75531a2b844294096e5c7a862ba976406011d1f4afd3265",
+      "bytes": 24096,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0045.npz",
+      "sha256": "7c498185b5c69dedadd8de7f79a27bfef3d6aed0ee7ab8c2e112a7974c4f7d31",
+      "bytes": 24104,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0053.npz",
+      "sha256": "ea3cafdb3bf0048d1e4adef83075913e7662a01203a297c83c2f07dd0a6693a8",
+      "bytes": 24105,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault07_run0060.npz",
+      "sha256": "dd8094bd932f25112137279dee393f6ee4e7ebf947ac431c88d232d2f4e894ad",
+      "bytes": 24111,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0001.npz",
+      "sha256": "72511a01e575414eeee6c04ddc0df4bae025042d2c531fec8241b3b6a96fe983",
+      "bytes": 24132,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0002.npz",
+      "sha256": "2b1f7fa7652b063f0349a1e8424ee526f73cff9dba2be56a8aef6d0a964c71e0",
+      "bytes": 24128,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0005.npz",
+      "sha256": "2b6643ce2e8d4e0dcdd4f0000daba536771f99c2d9f5df64aeed1bd8da12e1fd",
+      "bytes": 24122,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0012.npz",
+      "sha256": "1d664f30c427708ef2277d64fa9b713ced410c6701ed5282b1dc0f408ae0d3bc",
+      "bytes": 24198,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0021.npz",
+      "sha256": "1959eeb9a68e0b64e192235f1301eabb50a64d0f04cdab38085b1361ccbe8d56",
+      "bytes": 24174,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0028.npz",
+      "sha256": "61450087e8ec6813c6ee77f24e7847fb3bddde9450a14f5e50c09ed63433d739",
+      "bytes": 24129,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0037.npz",
+      "sha256": "36076bb86230721dca35cff4a7ff1090c97fc2143e549d7350cfd5aae42a14b0",
+      "bytes": 24172,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0039.npz",
+      "sha256": "75c7b82e799d2158deea7c1be782f3507070912d277071d53f00a4a024861d01",
+      "bytes": 24156,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0042.npz",
+      "sha256": "17182f227571bb3953a569f6a3db56bca6876b64d02ed011ee75ff862e569bc8",
+      "bytes": 24117,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0048.npz",
+      "sha256": "38229ca7a3147556b3ad51a139551be34ca39b81be728a7217cbf9212acd34c5",
+      "bytes": 24126,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0053.npz",
+      "sha256": "c2feb758c512400a67623d0db9d0ac9f59e6232cb28b2bb259ec8935b0ba55c1",
+      "bytes": 24105,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0057.npz",
+      "sha256": "a2fd72d30c8ae6f4f05c981cd27fd03bda329b2f3d1dce374fbec6279bd71e7e",
+      "bytes": 24197,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0059.npz",
+      "sha256": "c4aa15f6065e2780667075118a8f78ea5160b719582fba10d10f1a300a6c7474",
+      "bytes": 24127,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault08_run0060.npz",
+      "sha256": "2d4a2ab5a904f1da0f7bee9c3d3e743872b49fc7fe5ab77dc9f488b3fc98122b",
+      "bytes": 24154,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0007.npz",
+      "sha256": "32a1d899da022f5687b1b621f00a0684554f4d91cf7893c5bdbf77c239568c4e",
+      "bytes": 24062,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0009.npz",
+      "sha256": "c240ae5847ca681b09c3914351e4ac17b199930abf71e27c0afe7180caab0b5d",
+      "bytes": 24081,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0019.npz",
+      "sha256": "13faa43c403205bfd8bda905fc56cb88a683f20e514560284ac381571dc8f9eb",
+      "bytes": 24045,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0022.npz",
+      "sha256": "c4df1148bddf3983ef0299ec94556446b0eb1ce26d20af7cbdd9a2b9af7f9386",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0024.npz",
+      "sha256": "0aeb51f50894660e9b9e9811f74a6f7e858ff987cb670ff968d0920909f485cb",
+      "bytes": 24059,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0039.npz",
+      "sha256": "f999b668707ca1b85a6f24f3bc2e4f41bbf668e7c0ea057889425c89156f4e0c",
+      "bytes": 24104,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0040.npz",
+      "sha256": "6a0517969f28710fee0cf7ec4a2f0af5133b964959a2f3941e0217176bee58be",
+      "bytes": 24070,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0045.npz",
+      "sha256": "3d14832f9de2f6307672f0f77a8356c20077b92849a0318f37c3ee7229000641",
+      "bytes": 24078,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0055.npz",
+      "sha256": "76d802002c14e766e9e7ef157481ed845cff62e09c2aa4e4586353897c825a88",
+      "bytes": 24094,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0057.npz",
+      "sha256": "1085d1e9ff50d7e1c3dafc11dcc5e2c876efa1ecb9de1c9c1806449381db7ffe",
+      "bytes": 24052,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault09_run0058.npz",
+      "sha256": "fbb3a631f623b42d111e4733f2b056104bbddbdd6005b5208fd768b25e0c053b",
+      "bytes": 24075,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0001.npz",
+      "sha256": "76bc4a690c99f8b83c8562119e3fb6a33877e6639a564c2fe371ae96c79401ad",
+      "bytes": 24102,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0006.npz",
+      "sha256": "90dbbff8286b981a1cdf0485a7ad57783d9618a81a9c5a0f5491dee9c8367cbb",
+      "bytes": 24080,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0008.npz",
+      "sha256": "5381b36efb2cf5797ed153ee3427e09b1a1a072c9fab2f41dab4b9465fdd52c7",
+      "bytes": 24110,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0024.npz",
+      "sha256": "033fdcc8d862aa1523f3deb47ab9c462042c753af306f087c452c158f25eb25d",
+      "bytes": 24086,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0043.npz",
+      "sha256": "cf53c1f25e3c99d73c8bec212e79755fdde11cabf9632a252225a2649306c0ff",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0045.npz",
+      "sha256": "6200b0fd904559901838c3effcef6b6d5856bb8dd6bd66138b6d76ecafa72aec",
+      "bytes": 24081,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0046.npz",
+      "sha256": "9239e5ddce583fe1efc649c989eafd7504d48e35411962ace6d1c77c98393642",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0047.npz",
+      "sha256": "0ef0666bd1d9cb35548e46181dc2077b8162f1818c9e78d6d5bb94e0f4771417",
+      "bytes": 24097,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0059.npz",
+      "sha256": "ca0ef304853a14455b353ab5cceae5d91717356075a4662ba759ae55318a87d0",
+      "bytes": 24093,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault10_run0060.npz",
+      "sha256": "625e27b5f891eeedfce0f657c77e22d4f2160c245b3cea28a19f6e20106e3155",
+      "bytes": 24075,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0001.npz",
+      "sha256": "e124a8a35949ae600fab491709d43ed0b5047a196c6e8abc3a468f930be740fc",
+      "bytes": 24196,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0002.npz",
+      "sha256": "b91fffb17777c83530a99442ead18f815a16c44d5c2f4f692ce2195aa213236b",
+      "bytes": 24172,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0015.npz",
+      "sha256": "29511f6f26291e244cebad3d92f2d6211de976cc15c554c553af670c79a582c3",
+      "bytes": 24198,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0034.npz",
+      "sha256": "3c6a00180b1750c461846d867e345318fe0d2a7571c708bc08dc70ece6297133",
+      "bytes": 24197,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0048.npz",
+      "sha256": "e7685bd64a4cb70ef6a9f34a338c03589ca0ebf36f320c6d5791c58ea39269df",
+      "bytes": 24167,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0051.npz",
+      "sha256": "ea34d05141a7fff56caaedcb55eabb0b186e9efa118badd819f176aba7b0f185",
+      "bytes": 24200,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault11_run0059.npz",
+      "sha256": "adfcc5c219c2d1493d57e7e06b6747b13a8ad93b961b5d8af2aff9e0430b1875",
+      "bytes": 24164,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault12_run0004.npz",
+      "sha256": "7601ebd78f5e6c88611f026a1265e33dc4e85f939a5e77cfcf6fd49e06e6a18b",
+      "bytes": 24131,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault12_run0014.npz",
+      "sha256": "bb1a2067b6002179977f41e8bad96fa64c0351022becca7a050d92dced10e52d",
+      "bytes": 24105,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault12_run0029.npz",
+      "sha256": "b3b96d7c1ec7d0585b647f4fc8882769079b04cfa76d5e8fe1e598e9d9242ca4",
+      "bytes": 24144,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault12_run0046.npz",
+      "sha256": "9eadf8c6a01dbaf4bdab1adceb627cd9086e9f164d66ed7f0b89dfa4826d9d00",
+      "bytes": 24141,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault12_run0059.npz",
+      "sha256": "564e85918fab47b1b50dfa817a58ac03ddc488aa9675adf92ea5d92f1e1b6756",
+      "bytes": 24128,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0004.npz",
+      "sha256": "a0a0b9f541f9437b70796ed2399c81d3b14e4e3c7f9c74685acbee073c812fdc",
+      "bytes": 24058,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0006.npz",
+      "sha256": "7cdb89af9c8a7f56778dcf2781746af7bf2662da0c1ec24286df0d3b54aaa6b1",
+      "bytes": 24139,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0021.npz",
+      "sha256": "1ac44192d9a830d83895bbd35fb18888f8ff24877aab4a4580ba7c31f3ba9ac9",
+      "bytes": 24110,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0028.npz",
+      "sha256": "c2c86147ead25ab0180be60e857644d5c581fb44a10ca3527fb3fe8eb8f8a68a",
+      "bytes": 24057,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0032.npz",
+      "sha256": "1332d7a51594bace21a2839bad1f8d95bdba222d8230fb9dde7cece20fc5f2e0",
+      "bytes": 24145,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0051.npz",
+      "sha256": "18db1c50f957d2597d3f4bb1de0bef48c686c2eab5114cbb02310f423e212d56",
+      "bytes": 24159,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0053.npz",
+      "sha256": "d334653ed73dee99c64478e4c72e9e2127ef22eb05ddafedca0631ab72764cdf",
+      "bytes": 24090,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0054.npz",
+      "sha256": "e10f93438f86d8cbb42944f38a4713c1fdabc0779667c8cd06f6fa91adaacacb",
+      "bytes": 24108,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0057.npz",
+      "sha256": "1b6746c75f2301d62a05065fc73902c9cc975a76b08de0137acca3185a7f6c74",
+      "bytes": 24122,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault13_run0060.npz",
+      "sha256": "4dc1a1cfe8ca34cba1d74bc7ce7920ae4c86e62caf73c81709748c8c4fc119dd",
+      "bytes": 24113,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0003.npz",
+      "sha256": "3577d5c400e54337821e0c435ab8934dfcd85667f491bf952c43c87b8a6eef81",
+      "bytes": 24167,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0007.npz",
+      "sha256": "789f9895c187b202806473b704089a94f807f9d4dc0e96110a65c2b0d58e2e81",
+      "bytes": 24173,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0017.npz",
+      "sha256": "410b1a3c6e46addbffd92fd3959ecd2005d416b499db5e81141041ff921cbdd0",
+      "bytes": 24149,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0020.npz",
+      "sha256": "f0cebb92d69ecc2f4f1ee2298f7b67f86f7c7e995005bae8d19176158c2d77c0",
+      "bytes": 24186,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0025.npz",
+      "sha256": "c35ab2ef78143558e3d9d3d1b21aa645aa3f0831b46d1e3b4e1ba6f214fdb4a0",
+      "bytes": 24168,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0030.npz",
+      "sha256": "3e5fb7a7ba2ceec98d32db9e94df6c56b8aeffe13471745e086e6f03a38bb721",
+      "bytes": 24161,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0035.npz",
+      "sha256": "f796d1795e9a28c5cad0ef2e30b24557c7d068edc021fe5100cf8aa04b3c880a",
+      "bytes": 24144,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0039.npz",
+      "sha256": "0e8af22a8598a7f6704dad48fff8c617e8767f1dbc633b25ed529df8fb2e2790",
+      "bytes": 24155,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault14_run0055.npz",
+      "sha256": "533c3e56ef7fcf71f6df2cc25e26ce026b9553ab0c3faaa07095aef47d4fc416",
+      "bytes": 24171,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault15_run0032.npz",
+      "sha256": "1420a0b548d05718e90c52d591ff9558974d18240d2ef98e6143dd322da5fcf6",
+      "bytes": 24057,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault15_run0038.npz",
+      "sha256": "00a821ec674573be067d0e1175df42bd1ab87e448417d2f973a8744686649770",
+      "bytes": 24082,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault15_run0042.npz",
+      "sha256": "a993c8a3b0b19fe785cc4a8cf0849996803cf5a2c18f126de11aca62a9988e14",
+      "bytes": 24058,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault15_run0045.npz",
+      "sha256": "0cf838666b360947a751d81c506945056919a1fbcf9239ca5113c52f7fdafeff",
+      "bytes": 24058,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault15_run0046.npz",
+      "sha256": "40edb4191f2bbd687546c88f31b3591ffa168753b353aaf282d9886376200bb2",
+      "bytes": 24083,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault15_run0058.npz",
+      "sha256": "38b1182080f8093b687d974552908201f4247f9b4fa4046d05fd0b932aeb9b38",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0007.npz",
+      "sha256": "a99931e8b50cf94ff189449794f6b6266b8870238c3b06c853fbfc123bf5d8f3",
+      "bytes": 24077,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0010.npz",
+      "sha256": "d033cf9c05f00c3b84ea557b9bccdb79ea59257864224cfe7e370b0691a911aa",
+      "bytes": 24090,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0015.npz",
+      "sha256": "36299fc67fb618495c6e4d5a8fc4911aec4ef54619cd0fe06193e8e9e721d9d8",
+      "bytes": 24063,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0018.npz",
+      "sha256": "d56b6ec3b92100e52f062fb3d21835aabdb2da73fcf7a407f6b16181545d3db5",
+      "bytes": 24079,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0024.npz",
+      "sha256": "dc9183a3a76f91a910846426ac14c1ea64d5ea6feb597174787a5b3f9a6a4544",
+      "bytes": 24080,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0028.npz",
+      "sha256": "24bcc7d3e3e18c21a737c7e55aa27cd6b1de0eb78d655e4c3ca1795030347580",
+      "bytes": 24096,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault16_run0042.npz",
+      "sha256": "e3ce721bf76dbb2ca6a1f3a690551149702bfb24abe51d169c2a76172daa8fcd",
+      "bytes": 24074,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault17_run0012.npz",
+      "sha256": "511638e3430e75a939b9a61a02a2ab2bd36060e476ef262011391bfc9ad0dbfe",
+      "bytes": 24133,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault17_run0028.npz",
+      "sha256": "72b55ef3983e7e12648139c9f1d3389664e9f867e23c7fd8acd4ef3753d91342",
+      "bytes": 24111,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault17_run0031.npz",
+      "sha256": "3c2e982917d1b89b05f90d7efef33fa09f8ed9e18a06d62957a8aae15ddf5702",
+      "bytes": 24116,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault17_run0042.npz",
+      "sha256": "ffebd5e2c80d19cce130e1f75713092b738ff3c9821cfefa44994146d5d80775",
+      "bytes": 24130,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault17_run0043.npz",
+      "sha256": "c7ef36cf02160b78aca693f690662fd3ad6c2b40eb03b465d6f4e4ecfa7f7b2d",
+      "bytes": 24183,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault17_run0047.npz",
+      "sha256": "364adb3ca34a7b92638d290cf70b36f52b95a63a077b043d8424d0a3a39772ec",
+      "bytes": 24148,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0003.npz",
+      "sha256": "5bb20d857666cb2da90c20ca95ec14dce5ffe64751379b0cf4ca7dac848c42ea",
+      "bytes": 24081,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0015.npz",
+      "sha256": "d3c5c4466a02a446669fc9316a7f6cc69034f04c274cc7ff868e4cf2dd7a6701",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0017.npz",
+      "sha256": "4e540d7fdf8ad99d4995f36ca5e1b10749076fe25d489e51be17a947dee78053",
+      "bytes": 24070,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0020.npz",
+      "sha256": "7e14133021aaf7946b1175ce7100222513e709a14376b27e2237319f9186a91a",
+      "bytes": 24067,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0026.npz",
+      "sha256": "6aa32e4186d7b70d31465efae64215a7aec57a6eaa70900f660dd778c8259d02",
+      "bytes": 24058,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0031.npz",
+      "sha256": "62598f40073d55fe54312bc9188cd79e381a47ca6917103935b95fd552af5b6f",
+      "bytes": 24060,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0039.npz",
+      "sha256": "41e46741317f3f7cea90563661c5a9a83d3c87df9b54b97494eb1a31725f8010",
+      "bytes": 24105,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0044.npz",
+      "sha256": "df286b8a36535fe1aaf1fdce8a14c3a62546d5dfeeafb69ed35f8329f4e2c442",
+      "bytes": 24053,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0046.npz",
+      "sha256": "4a738ba3ea3acf291edb567952747deff9df69cc3f45a58f39e45aca5cc8c884",
+      "bytes": 24029,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0048.npz",
+      "sha256": "3b9fb7015d8f30d8487cf9354f84d7eb05e0647d76bf4294f775b0c668908fd0",
+      "bytes": 24075,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault18_run0056.npz",
+      "sha256": "9524ba23baf8d5dd769c46945a3bbe12db8f1e23d1b843854db8c0ad5087f182",
+      "bytes": 24055,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0002.npz",
+      "sha256": "e8fc444848fcaf748c44499548583c3c3412210855fe41c26ecb08b015529c6b",
+      "bytes": 24065,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0016.npz",
+      "sha256": "e8fdedda8404a52eb28dabd57f6f8ddba2c8ad55287cc645806a78d4935d1d30",
+      "bytes": 24061,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0022.npz",
+      "sha256": "8aa545d8870b2a7cd772fba7d52779e6f8c9b4848038e9e5705978d7840cd5bd",
+      "bytes": 24075,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0025.npz",
+      "sha256": "65f97ad80d66630444c909567034b9c4c47559de5852cf3270de0ac79ad222b6",
+      "bytes": 24021,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0030.npz",
+      "sha256": "3708591ded0a11a87c6fb4a6cf544ca9be6e870a65ed979cdaa61a81e8daf18b",
+      "bytes": 24078,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0031.npz",
+      "sha256": "bff11986d05b636b078142ec97a20ecdf81bc59e35b1579f8f778749dcfc6390",
+      "bytes": 24054,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0034.npz",
+      "sha256": "f8721617104b43d3463203cbff032fdb25a74099d0cfdec0ed80a8bc3188b683",
+      "bytes": 24078,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0041.npz",
+      "sha256": "65bb39809656332bb93863652c4f29af3852f360aeaf57be33dd39bf4ef22b96",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0052.npz",
+      "sha256": "9e3c9e7c7a1aa1a0982f6d268bbf4772faf3e2af55f6ae963778522c8ad2f9e2",
+      "bytes": 24083,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0057.npz",
+      "sha256": "4c63d59e051d77c73a7745c7f3475d10920e1b5a1be36f14ebe401f9145e3da4",
+      "bytes": 24080,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault19_run0058.npz",
+      "sha256": "9d25dadb33debd56a838684e557f7c4d1112c4d69edce598121849619c9b1e0d",
+      "bytes": 24093,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0006.npz",
+      "sha256": "941dd2db9563ddc3b00b8ed3857ee5605703c8b18b7b6aa9229dc8f81850068b",
+      "bytes": 24154,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0010.npz",
+      "sha256": "d6c2fb138a891724e607c7c048859ac68d5a201ef92bf4ffbcab878c30f12607",
+      "bytes": 24093,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0012.npz",
+      "sha256": "c081e7f2f2290be4d4fd3d8f8f15878b878eed52ed3a80c71aff3cc2ab6e566f",
+      "bytes": 24143,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0021.npz",
+      "sha256": "2abb4333f8a6ec603c7710d13858c9da04b3cc2e92c64d4ca4a115be94c264bd",
+      "bytes": 24115,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0028.npz",
+      "sha256": "0f38eb7291bea0bab664e771ae0f04e23b1e459cd769504cb07067f5e48e44b0",
+      "bytes": 24076,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0036.npz",
+      "sha256": "358c16c16efc5da20831170244ab5d6ff088240217c5558a36718c043741fb8c",
+      "bytes": 24160,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0041.npz",
+      "sha256": "3e747305eefc3b336dc166bb1ccd180bb0c6e5db59a40668db4c9f7a0f753b29",
+      "bytes": 24154,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0046.npz",
+      "sha256": "b45f1d3caf5ff82b7b8a405a024849a5a264499f13c6a5af2b2d3515f8799f04",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault20_run0052.npz",
+      "sha256": "d120ec06f9ac35613da87175b98ebf4cf36e747d865f06f0b7543de47803cef5",
+      "bytes": 24150,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0003.npz",
+      "sha256": "ada6d1f53ad9978fe629b7d4cd45510a3a3c4759471c28e8649a2b5a2155c6d7",
+      "bytes": 24087,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0010.npz",
+      "sha256": "598571d8cc64352e08fcde6f80af2fa23ae6857f362fcbcb0c9d99d7b8c35b34",
+      "bytes": 24063,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0017.npz",
+      "sha256": "ccbd9cf5753b4d078036a60696462aaa540b1002f849099b124d1f6b607fde9c",
+      "bytes": 24064,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0020.npz",
+      "sha256": "b51b74e0c606456cf3186ae70b35f7851362775b92a42b5ec38e49863c3e5f1a",
+      "bytes": 24061,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0030.npz",
+      "sha256": "5a82080a888cdb6cbde407928cd79c5259691b100146d5b9764f781965a9239b",
+      "bytes": 24083,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0032.npz",
+      "sha256": "2c5f19cc0eef5f1d0648c1bcf1094e95cb56c05406a6df1e7837887058171b59",
+      "bytes": 24090,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0033.npz",
+      "sha256": "63b2255654b0cbcb2b4d73352382b65206c3fdd0d655626bf76b9bb212351987",
+      "bytes": 24076,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0034.npz",
+      "sha256": "e1712a920ed1719883404fe9c05df95ed5ef5408429931d485dd2b67859f33d7",
+      "bytes": 24079,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0045.npz",
+      "sha256": "c8feb79779e66b760901d193b900ab1a0961f7b1ae133fbb08db9d4f71571ec1",
+      "bytes": 24060,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0052.npz",
+      "sha256": "f830d2d4de0a6737ca96cf93c82b432b8b3a72f9fe049c653579663fcfa761b7",
+      "bytes": 24057,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0055.npz",
+      "sha256": "9c4dedfe82079cee93e076f8ecb28c689819b93b6d1af88f7e0bfff335189eeb",
+      "bytes": 24085,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault21_run0058.npz",
+      "sha256": "94f98d521bd1ccab5a0bf8078481e4950e504652855ea0a27457d4fa3331eb1b",
+      "bytes": 24097,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0015.npz",
+      "sha256": "375adf49538e9b251ef16044fbdd9410b395a9415860d4f8753bebbea2a519fd",
+      "bytes": 24062,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0016.npz",
+      "sha256": "62ed30cd754731472b38d474f0c36cd9419cfd6c67fc4adba3eb2d16cf131210",
+      "bytes": 24045,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0017.npz",
+      "sha256": "b44b9513be6e33e65f91c57f2463d3280c8f09d5111237f04a1701fd20cc5667",
+      "bytes": 24094,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0022.npz",
+      "sha256": "63ecfdcf85a52d502954e04b0d02da52f843ea8f5d22e1826200f330ab2b4813",
+      "bytes": 24089,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0036.npz",
+      "sha256": "f0e111cc141e60f0bd24bca035b78c9d4f0503f4a7d2f94af8aaf4f5de5b4108",
+      "bytes": 24070,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0039.npz",
+      "sha256": "826f9a732ec60636bf644f2a72e11bf9a3849d656008659f3965a92c945c542b",
+      "bytes": 24082,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0054.npz",
+      "sha256": "ab8777669d874693a48d7e08984ad8bfd7a8b9629c870201d3811062684bd583",
+      "bytes": 24065,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault22_run0060.npz",
+      "sha256": "7e76b6d86d45b226f83e9f96301e0638ef4517c036d8e91100850aeb97d76510",
+      "bytes": 24064,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0006.npz",
+      "sha256": "528dff633c496e42623b55664f5f180d215675a7ee430305e5bda5f254274540",
+      "bytes": 24097,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0008.npz",
+      "sha256": "16914510a88bf2361debb6a8a55834e71be30b0d43a2517936330575cf45804a",
+      "bytes": 24082,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0013.npz",
+      "sha256": "cdb19c34773b74b744f02924365d9f83ce9d97a381bf9d940b5af054a19b75ac",
+      "bytes": 24044,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0036.npz",
+      "sha256": "8306c3961b78fc4cb8ed7b497c4a9cc34bf16582fe3c4a7a21c4bf621d04ca0c",
+      "bytes": 24076,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0050.npz",
+      "sha256": "c952cff8e0ad31bc66fc9fd5efc7da0233cc0262d402beff8384c07247927809",
+      "bytes": 24071,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0051.npz",
+      "sha256": "2a5122c7b4801987184b4f613492ab0fcb4dada5a7ab054418c2b88bcf1ae329",
+      "bytes": 24084,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0053.npz",
+      "sha256": "921a6f577ba18d4b96c7641a6cad6afed9799e8b6dd49d8cc0e57f6ccea4a150",
+      "bytes": 24066,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0057.npz",
+      "sha256": "7275cb82cc35357bf28133947384113a619d0c3fee78b92a2de46a03aec1f809",
+      "bytes": 24050,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0058.npz",
+      "sha256": "b96af788578c0733f26bb63fd964fbbfbd97157a79a61a5c469b2efe5cdfdb5b",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault23_run0060.npz",
+      "sha256": "033e576c5f9159a95d8b7f063cd10932cf4f18e2f75ca80703ccbb8cd8335dc9",
+      "bytes": 24062,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0010.npz",
+      "sha256": "1ca47a0c244968e36d8a2b3b3965f78418cb3c1f053f06f363cb8979d7195ee2",
+      "bytes": 24146,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0012.npz",
+      "sha256": "b40c8972fd044a98a321abb1811c320fa69ffb05d67ffb42fac9c1bb98fbfca2",
+      "bytes": 24130,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0020.npz",
+      "sha256": "a4a7c988e02c6cd1fd8ab29caad14b9bd40f83da5f2ea9e4448788407593bc43",
+      "bytes": 24101,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0026.npz",
+      "sha256": "ca38e95f0639e987fa00ec455c05604087796cffc90cba237b400fc7a31c5821",
+      "bytes": 24114,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0041.npz",
+      "sha256": "cc5d784d2678300813d19a8d533337207bf073076ca797fec92927ce0f774182",
+      "bytes": 24131,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0042.npz",
+      "sha256": "85b0260b140cc0f5abc9777f8514baee6d1a09733fe1cc7d2a4216030ce2f0b8",
+      "bytes": 24108,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0047.npz",
+      "sha256": "440d5cdeb9dface82865b4bef6a57cd4c075fe8d3a57805e284830e044e43267",
+      "bytes": 24148,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0052.npz",
+      "sha256": "359040b5cabac7b76013f7dd1823a366d7b09ecb6a425651f94dcc88535f5853",
+      "bytes": 24141,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0055.npz",
+      "sha256": "7d9e9245d5d35c24bf4eb2493f68bf5fceeef810b201da402cb51fe0a51715c9",
+      "bytes": 24149,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault24_run0060.npz",
+      "sha256": "2fb8e8b62802a23e6abb65cdabb6c2d092d1bd1818ee027ebfb275998e08943c",
+      "bytes": 24152,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0002.npz",
+      "sha256": "477eafbf7eed2224c7b8fbd4d8de63d9ed328f350b6e6e53b45bb1803ebf3583",
+      "bytes": 24055,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0010.npz",
+      "sha256": "0c0faa2160aa2a9e2558044aaf8f4f18717cb76421738d71b7ef5c7be15448a0",
+      "bytes": 24065,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0012.npz",
+      "sha256": "2dfa0dfef331331a8f1c1d9b6609a0f840a38bc282a7c11b6dadac27e58427b3",
+      "bytes": 24094,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0014.npz",
+      "sha256": "fed569b7b44da0e2840d763fd5658c4bdd881a469906d48261a5b4297ef1bd4b",
+      "bytes": 24112,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0019.npz",
+      "sha256": "ec8515a47fa29caf2f79ba79f21c0cbd516158ae17cc06e1d3b3036004e72fc7",
+      "bytes": 24065,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0021.npz",
+      "sha256": "91c81dae62aaf893d61c999b296926338e1d87e8d39748d5ec7bb33b6cf985fe",
+      "bytes": 24096,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0022.npz",
+      "sha256": "1834dc30679b306d01e7fca3d5d5afa4c7346b2ff0fbeed578c4ec7930b75cec",
+      "bytes": 24087,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0026.npz",
+      "sha256": "579113ce6295f21e63df7f99c5746bbd39ec1eaa1ce96e119a2976be96231caf",
+      "bytes": 24073,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0034.npz",
+      "sha256": "1de29f0a5b8b7cc986970e34a70bd10adc3af9232b4452b77f091f78b6399cae",
+      "bytes": 24076,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0037.npz",
+      "sha256": "9072bbbabbb4f55c49154101d0f699a67c52c4e87aa969a8ccac138f8f8c58bd",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0038.npz",
+      "sha256": "23e0f218b8c149b9aa14ca19aab3055b56a238d2c8a540880ab2c108f9a92033",
+      "bytes": 24088,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault25_run0046.npz",
+      "sha256": "25e8cfa905fe05520565f2fbf858d23dc05084d8004df68a4c4dc7de9f9e70e2",
+      "bytes": 24082,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0005.npz",
+      "sha256": "ff1ca2b77ef9bf285c6212f8d079c18d503cc3091ee7fd00522ed8cc32de000d",
+      "bytes": 24099,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0006.npz",
+      "sha256": "ab45c100e34414fdc8dba239f1549f561076f23f425eea0fefb5eda0d994b610",
+      "bytes": 24062,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0013.npz",
+      "sha256": "02fa2896a93dd7fbabf863fe48fbb93cb8ecf93e7c922ff943bb26690d667f30",
+      "bytes": 24078,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0019.npz",
+      "sha256": "ca83f659f071d5ca89dc3c8e198d0bfa1770a05c6e5a873b9928866717d192b2",
+      "bytes": 24089,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0024.npz",
+      "sha256": "7e46e58221c068de4acf1af8d4a1298eb6c59b091b73822d203d4604ed7a19a9",
+      "bytes": 24057,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0025.npz",
+      "sha256": "ddbd248a0c017d5309ef2a8789709874c6e2c762e8b38af23e90f1976740a6a4",
+      "bytes": 24082,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0047.npz",
+      "sha256": "80305eb4fef3ee556d40da24fd88a0b70218225e297abfcd7e8ee22ad2268484",
+      "bytes": 24085,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0051.npz",
+      "sha256": "760d9d3c44a3cf907a42ce2f54187d2fa652dbbdfefba7d93ea2d9ccb3d00e7d",
+      "bytes": 24086,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault26_run0058.npz",
+      "sha256": "0ed3e2f268dc780387036d84fb3a4cc167c8a55a9896c75fd4124acefed4be17",
+      "bytes": 24098,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0002.npz",
+      "sha256": "d426976b2cfc966b06471966312977048097652a0d548abf21d9ec314bf52b26",
+      "bytes": 24144,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0012.npz",
+      "sha256": "bc157df0f2c4ad1d770e757d7be9648871715aeb586d872fd69255e5bf751dd7",
+      "bytes": 24159,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0014.npz",
+      "sha256": "6aa9abee8b1eeeec29985ea2b904456ad763409abc48dda94b95d26eece0b6b4",
+      "bytes": 24129,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0020.npz",
+      "sha256": "effe68d5a3ff77f347fc78b29b43aabf6518c0f061ca6155c439224f2c87e479",
+      "bytes": 24122,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0021.npz",
+      "sha256": "ab34cb0c5e89c37143d376857b7fc5f128416fc706c0fcb45784ea89efe7f4e6",
+      "bytes": 24120,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0030.npz",
+      "sha256": "1c4a0f334e6959401e051fa2cab6ef97f8f84975fdbbcc9c4a0b839e4abdbe32",
+      "bytes": 24137,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0033.npz",
+      "sha256": "093bdc63e69321276973b5156e282eae36b20d4091ed8bccd2f8595912016ca2",
+      "bytes": 24168,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0036.npz",
+      "sha256": "741dbbbffd0e7c99b8010816e3a823db966128c6eb574b85aefac31621765306",
+      "bytes": 24129,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0038.npz",
+      "sha256": "ab0ac139ca9bc52a1d299c8cba81742d5a788f99ace4e07d29f13095ead66f86",
+      "bytes": 24159,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0040.npz",
+      "sha256": "8cac9cf078593ab9d4922b69466678aebf2bad50181f17dab9a895df0e822ca9",
+      "bytes": 24149,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0045.npz",
+      "sha256": "10affa35f7950bd60646f65e256b38cc45ee783840a7efa71a81ddc9c660272c",
+      "bytes": 24129,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0048.npz",
+      "sha256": "497bcef69c8461ed7a34099471d9d101f1851713f4ba473b51504732414f153a",
+      "bytes": 24117,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault27_run0058.npz",
+      "sha256": "57023b2aee48b4338212b5d88a08558ab72e1ec924b2ae2b4f95e282cb7c5683",
+      "bytes": 24111,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0008.npz",
+      "sha256": "12d39454cb8f3e035d87f98e2f682e973f069fe0de48a85233f3e192d592d6b2",
+      "bytes": 24091,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0012.npz",
+      "sha256": "95e24353ddd820f79a5d6ab2f1e2079d62e8d2b3f889dd30ed46df22dd9fcf0d",
+      "bytes": 24093,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0013.npz",
+      "sha256": "d4bdb904c1a9e959336a73ceadc22596a4eaf9cad64134e363af2044999b8aea",
+      "bytes": 24058,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0019.npz",
+      "sha256": "9903494618b07dfa69c8c1e9a53dc12e69f40c56a75a5641cba080a992985157",
+      "bytes": 24085,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0034.npz",
+      "sha256": "da98756ff908b019943fb5d8f24a941362671a8401a6aa04b397733d26a4cf26",
+      "bytes": 24052,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0038.npz",
+      "sha256": "3360535431a8565812ca4a71ee41c1f9b5f71f09ae8753849133566e9a941681",
+      "bytes": 24101,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0040.npz",
+      "sha256": "040745e78e7c7922c57a7988c86ad61d1a516cadce22d514157fac0f63bf2520",
+      "bytes": 24061,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0046.npz",
+      "sha256": "43e954ce2463f8e086a6a8eb2cef62be58264067a972e5b5b21b43f01c80b2e9",
+      "bytes": 24056,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\data\\tep\\mode1_minimal_v1\\runs\\fault28_run0053.npz",
+      "sha256": "cea9354cb01a2d127a1a2880f0d470404fbf4cb6aef7088db440f7d4b84a341b",
+      "bytes": 24072,
+      "role": "development_validation_raw_window"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\outputs\\reliability_decision_exp012\\experiment\\tep\\validation\\q.npz",
+      "sha256": "1a657eebe0de4d0c111b142a67cde42d4b6cb236fc753b73287c3e80e7ce192e",
+      "bytes": 2908312,
+      "role": "old_development_q_identity_audit"
+    }
+  ],
+  "verified_utc": "2026-11-18T12:57:54.941594+00:00"
+}

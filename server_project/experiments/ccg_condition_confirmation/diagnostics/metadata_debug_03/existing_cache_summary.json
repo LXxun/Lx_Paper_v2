@@ -1,0 +1,602 @@
+{
+  "groups": [
+    {
+      "path": "Mode2/SingleFault/SimulationCompleted/IDV18/Mode2_IDVInfo_18_100",
+      "fault": 18,
+      "branch": "SimulationCompleted",
+      "exists": {
+        "ok": true,
+        "value": true,
+        "seconds": 0.00347113492898643
+      },
+      "open": {
+        "ok": true
+      },
+      "object_address": {
+        "ok": true,
+        "value": 3480,
+        "seconds": 0.00023628491908311844
+      },
+      "len_group": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 175, in <lambda>\n    item['len_group'] = call(lambda: len(group))\n                                     ~~~^^^^^^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 504, in __len__\n    return self.id.get_num_objs()\n           ~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.000537949032150209
+      },
+      "list_group_keys": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 176, in <lambda>\n    item['list_group_keys'] = call(lambda: list(group.keys()))\n                                           ~~~~^^^^^^^^^^^^^^\n  File \"<frozen _collections_abc>\", line 854, in __len__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 504, in __len__\n    return self.id.get_num_objs()\n           ~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.0002679359167814255
+      },
+      "keys_without_length_hint": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 177, in <lambda>\n    item['keys_without_length_hint'] = call(lambda: [name for name in group])\n                                                                      ^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 509, in __iter__\n    for x in self.id.__iter__():\n             ~~~~~~~~~~~~~~~~^^\n  File \"h5py/h5g.pyx\", line 476, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 477, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 109, in h5py.h5g.GroupIter.__init__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.000240969005972147
+      },
+      "list_explicit_iterator": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 178, in <lambda>\n    item['list_explicit_iterator'] = call(lambda: list(iter(group)))\n                                                  ~~~~^^^^^^^^^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 509, in __iter__\n    for x in self.id.__iter__():\n             ~~~~~~~~~~~~~~~~^^\n  File \"h5py/h5g.pyx\", line 476, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 477, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 109, in h5py.h5g.GroupIter.__init__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.0002297350438311696
+      },
+      "lowlevel_links_iterate": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Link iteration failed (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 185, in lowlevel_iterate\n    result = group.id.links.iterate(visitor)\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5l.pyx\", line 320, in h5py.h5l.LinkProxy.iterate\nRuntimeError: Link iteration failed (bad symbol table node signature)\n",
+        "seconds": 3.6075649220729247
+      },
+      "lowlevel_get_num_objs": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 189, in <lambda>\n    item['lowlevel_get_num_objs'] = call(lambda: int(group.id.get_num_objs()))\n                                                     ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.0010923020308837295
+      },
+      "direct_run_metadata": {
+        "1": {
+          "ok": true,
+          "value": {
+            "attrs": {
+              "meanOpCost": [
+                181.20000035404863
+              ],
+              "meanProduction": [
+                22.729592949493327
+              ],
+              "meanQuality": [
+                11.673180831657058
+              ],
+              "modeAtInit": [
+                2.0
+              ],
+              "seed": [
+                37937.0
+              ],
+              "simTerminatedSuccessfully": [
+                1
+              ],
+              "tRampSetpoint": [
+                1.0
+              ]
+            },
+            "processdata_shape_only": [
+              2001,
+              54
+            ]
+          },
+          "seconds": 1.796668938943185
+        },
+        "20": {
+          "ok": true,
+          "value": {
+            "attrs": {
+              "meanOpCost": [
+                181.23155281818023
+              ],
+              "meanProduction": [
+                22.728225048503628
+              ],
+              "meanQuality": [
+                11.661517400860603
+              ],
+              "modeAtInit": [
+                2.0
+              ],
+              "seed": [
+                38536.0
+              ],
+              "simTerminatedSuccessfully": [
+                1
+              ],
+              "tRampSetpoint": [
+                1.0
+              ]
+            },
+            "processdata_shape_only": [
+              2001,
+              54
+            ]
+          },
+          "seconds": 5.403753146994859
+        }
+      }
+    },
+    {
+      "path": "Mode2/SingleFault/SimulationStopped/IDV18/Mode2_IDVInfo_18_100",
+      "fault": 18,
+      "branch": "SimulationStopped",
+      "exists": {
+        "ok": true,
+        "value": false,
+        "seconds": 0.0016249680193141103
+      },
+      "open": {
+        "ok": false,
+        "error_type": "KeyError",
+        "error": "'Unable to synchronously open object (component not found)'"
+      }
+    },
+    {
+      "path": "Mode2/SingleFault/SimulationCompleted/IDV28/Mode2_IDVInfo_28_100",
+      "fault": 28,
+      "branch": "SimulationCompleted",
+      "exists": {
+        "ok": true,
+        "value": true,
+        "seconds": 0.0012126300716772676
+      },
+      "open": {
+        "ok": true
+      },
+      "object_address": {
+        "ok": true,
+        "value": 2727497248,
+        "seconds": 0.00024015700910240412
+      },
+      "len_group": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 175, in <lambda>\n    item['len_group'] = call(lambda: len(group))\n                                     ~~~^^^^^^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 504, in __len__\n    return self.id.get_num_objs()\n           ~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.001566534978337586
+      },
+      "list_group_keys": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 176, in <lambda>\n    item['list_group_keys'] = call(lambda: list(group.keys()))\n                                           ~~~~^^^^^^^^^^^^^^\n  File \"<frozen _collections_abc>\", line 854, in __len__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 504, in __len__\n    return self.id.get_num_objs()\n           ~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.00023984594736248255
+      },
+      "keys_without_length_hint": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 177, in <lambda>\n    item['keys_without_length_hint'] = call(lambda: [name for name in group])\n                                                                      ^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 509, in __iter__\n    for x in self.id.__iter__():\n             ~~~~~~~~~~~~~~~~^^\n  File \"h5py/h5g.pyx\", line 476, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 477, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 109, in h5py.h5g.GroupIter.__init__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.0002293490106239915
+      },
+      "list_explicit_iterator": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 178, in <lambda>\n    item['list_explicit_iterator'] = call(lambda: list(iter(group)))\n                                                  ~~~~^^^^^^^^^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 509, in __iter__\n    for x in self.id.__iter__():\n             ~~~~~~~~~~~~~~~~^^\n  File \"h5py/h5g.pyx\", line 476, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 477, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 109, in h5py.h5g.GroupIter.__init__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.00022054696455597878
+      },
+      "lowlevel_links_iterate": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Link iteration failed (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 185, in lowlevel_iterate\n    result = group.id.links.iterate(visitor)\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5l.pyx\", line 320, in h5py.h5l.LinkProxy.iterate\nRuntimeError: Link iteration failed (bad symbol table node signature)\n",
+        "seconds": 1.8015406950144097
+      },
+      "lowlevel_get_num_objs": {
+        "ok": false,
+        "error_type": "RuntimeError",
+        "error": "Unable to get group info (bad symbol table node signature)",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 189, in <lambda>\n    item['lowlevel_get_num_objs'] = call(lambda: int(group.id.get_num_objs()))\n                                                     ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+        "seconds": 0.0010757159907370806
+      },
+      "direct_run_metadata": {
+        "1": {
+          "ok": true,
+          "value": {
+            "attrs": {
+              "meanOpCost": [
+                181.29387703702028
+              ],
+              "meanProduction": [
+                22.72834884897532
+              ],
+              "meanQuality": [
+                11.660269158556648
+              ],
+              "modeAtInit": [
+                2.0
+              ],
+              "seed": [
+                34825.0
+              ],
+              "simTerminatedSuccessfully": [
+                1
+              ],
+              "tRampSetpoint": [
+                1.0
+              ]
+            },
+            "processdata_shape_only": [
+              2001,
+              54
+            ]
+          },
+          "seconds": 1.7966130370041355
+        },
+        "20": {
+          "ok": true,
+          "value": {
+            "attrs": {
+              "meanOpCost": [
+                180.87467985457448
+              ],
+              "meanProduction": [
+                22.73004058704106
+              ],
+              "meanQuality": [
+                11.666076891915303
+              ],
+              "modeAtInit": [
+                2.0
+              ],
+              "seed": [
+                33441.0
+              ],
+              "simTerminatedSuccessfully": [
+                1
+              ],
+              "tRampSetpoint": [
+                1.0
+              ]
+            },
+            "processdata_shape_only": [
+              2001,
+              54
+            ]
+          },
+          "seconds": 5.375947777996771
+        }
+      }
+    },
+    {
+      "path": "Mode2/SingleFault/SimulationStopped/IDV28/Mode2_IDVInfo_28_100",
+      "fault": 28,
+      "branch": "SimulationStopped",
+      "exists": {
+        "ok": true,
+        "value": false,
+        "seconds": 0.00020706397481262684
+      },
+      "open": {
+        "ok": false,
+        "error_type": "KeyError",
+        "error": "'Unable to synchronously open object (component not found)'"
+      }
+    }
+  ],
+  "reader": "existing_cache",
+  "processdata_values_read": false,
+  "root_keys_comprehension": {
+    "ok": true,
+    "value": [
+      "Additional_Meas_Labels",
+      "Mode2",
+      "Processdata_Labels"
+    ],
+    "seconds": 0.001224498962983489
+  },
+  "receipt": {
+    "source_url": "https://ndownloader.figshare.com/files/26003162",
+    "source_size": 23897125720,
+    "published_full_file_md5": "72ee75fdf6da8e59327f04fd4fd49662",
+    "full_file_md5_verified": false,
+    "http_bytes_transferred_this_session": 720896,
+    "http_requests_this_session": 11,
+    "cache_hits": 102,
+    "etag": "\"-mYbG0sAAAAAAgAAAAAAAAA\"",
+    "newly_fetched_ranges": [
+      {
+        "start": 3038445568,
+        "end": 3038511103,
+        "sha256": "6733da191b8572c34db15505a48914d9a7634da56dd787961f5190923cc7673d"
+      },
+      {
+        "start": 3038511104,
+        "end": 3038576639,
+        "sha256": "92a6abae088f722d6f7a0db47f6d6a9c9df26cfcf83a4ebb43eda1ef1539445c"
+      },
+      {
+        "start": 2728919040,
+        "end": 2728984575,
+        "sha256": "7535f2bb9e6896a477b4e661a642bde8c217f95266d2a07eccd2a7366481da71"
+      },
+      {
+        "start": 2936012800,
+        "end": 2936078335,
+        "sha256": "7ea388f5af9bc0376e9e00073dc6d073abccd83f43cfc50392669ae5f3b21c6a"
+      },
+      {
+        "start": 2928803840,
+        "end": 2928869375,
+        "sha256": "1569d6960ba2e07d0862c048e1bb7bf0485156eb7eaccb4edcacfed742007df3"
+      },
+      {
+        "start": 2930245632,
+        "end": 2930311167,
+        "sha256": "7aa352939ce04950048232ffe5e9ca9ae4984075feee9653c4834bf26afa39d1"
+      },
+      {
+        "start": 6858997760,
+        "end": 6859063295,
+        "sha256": "cafe32f8a4abeaa8f346d9b188bd05d3c1a78699a0ae02cc0bb548bb3ccdacc5"
+      },
+      {
+        "start": 6549405696,
+        "end": 6549471231,
+        "sha256": "756f70b21f620e7cafd6a1bbf613f5b8d1a576d4f132f5e2afa8590beab4e6d6"
+      },
+      {
+        "start": 6756499456,
+        "end": 6756564991,
+        "sha256": "31918a59019e6a0d64cddc38cd92dafb21f93536e85eb2b4c308d395db97125d"
+      },
+      {
+        "start": 6749290496,
+        "end": 6749356031,
+        "sha256": "5976c12b348b85de133a737983fb8b8196c8b5881728c269c941a1749dede175"
+      },
+      {
+        "start": 6750797824,
+        "end": 6750863359,
+        "sha256": "0b6fb6d3315546816216cc2eccc5d346fdbfe27bf8c7317fb4860cf42fa1623d"
+      }
+    ]
+  },
+  "touched_old_cache_checks": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/0_65535.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "5905027a8e150ce7d0883f783ec8ce58471f91406c9c1cdc4ddeb60a09f5981b",
+      "sidecar_sha256": "5905027a8e150ce7d0883f783ec8ce58471f91406c9c1cdc4ddeb60a09f5981b",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6547963904_6548029439.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "a4db26bed7451109a270ac00f3a610df6bdef2c031e3edb66b322bf93f69d143",
+      "sidecar_sha256": "a4db26bed7451109a270ac00f3a610df6bdef2c031e3edb66b322bf93f69d143",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/4390649856_4390715391.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "8ebb2885fd87da233ca6131f44cdb51fc66a063759c219373965ba60b0a8dd69",
+      "sidecar_sha256": "8ebb2885fd87da233ca6131f44cdb51fc66a063759c219373965ba60b0a8dd69",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/2727477248_2727542783.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "815a52f174844b33340f9aa83cd3e3d35c49544ad97b465037b84aa0cea98c1b",
+      "sidecar_sha256": "815a52f174844b33340f9aa83cd3e3d35c49544ad97b465037b84aa0cea98c1b",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/13486456832_13486522367.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "2f5db92d7eb3a8bff0dbba292dbcb0a7b3983f4c557f4c0d6716034d77b05e74",
+      "sidecar_sha256": "2f5db92d7eb3a8bff0dbba292dbcb0a7b3983f4c557f4c0d6716034d77b05e74",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/2964783104_2964848639.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "863e91e5ab620d92d9d16b862e902e9b647a01e06fbaa3383a56751dc7f6baa9",
+      "sidecar_sha256": "863e91e5ab620d92d9d16b862e902e9b647a01e06fbaa3383a56751dc7f6baa9",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/2741829632_2741895167.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "sidecar_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/1087635456_1087700991.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "9bd146563b9df2b81da80c45e18d0f816bc2fb2581cf47bb643d1f2cb0027bcc",
+      "sidecar_sha256": "9bd146563b9df2b81da80c45e18d0f816bc2fb2581cf47bb643d1f2cb0027bcc",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/7492075520_7492141055.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "a93c77de18e789e2e4d85dbe30984466b3157e280e6be72f0aadd780efd86c3b",
+      "sidecar_sha256": "a93c77de18e789e2e4d85dbe30984466b3157e280e6be72f0aadd780efd86c3b",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/19214434304_19214499839.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "1be44a608d12f9a4493994143bcf8f80abf5e960c21bae684bb831c53a36d47c",
+      "sidecar_sha256": "1be44a608d12f9a4493994143bcf8f80abf5e960c21bae684bb831c53a36d47c",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6785269760_6785335295.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "4601d0579fa9722c011f13a5020024f7cfaaf4dd654f5a904b828e6c5deaede6",
+      "sidecar_sha256": "4601d0579fa9722c011f13a5020024f7cfaaf4dd654f5a904b828e6c5deaede6",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6562381824_6562447359.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "3f22a86aaf1e7caf5a30ed7f9e69b814df1c8ae0b0a1812d26cf8e4f9174107f",
+      "sidecar_sha256": "3f22a86aaf1e7caf5a30ed7f9e69b814df1c8ae0b0a1812d26cf8e4f9174107f",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6569525248_6569590783.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "3123187e8f6aee8ed99c49d4088f7655612f4c2b49696a74b002ad1425ac6f66",
+      "sidecar_sha256": "3123187e8f6aee8ed99c49d4088f7655612f4c2b49696a74b002ad1425ac6f66",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6576734208_6576799743.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "792185638f10bba74e139f8d7ac294415f935831e0a236fcc69ae0fc91ee04ff",
+      "sidecar_sha256": "792185638f10bba74e139f8d7ac294415f935831e0a236fcc69ae0fc91ee04ff",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6583943168_6584008703.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "b6c39ed93f931fed8a673d506854404cb6b667d782fcce4f28a3090b1b4c8062",
+      "sidecar_sha256": "b6c39ed93f931fed8a673d506854404cb6b667d782fcce4f28a3090b1b4c8062",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6591086592_6591152127.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "557f96d5438a7a48e0b26852ba009f3945d5a4d7610696f2805d9c76feeb0602",
+      "sidecar_sha256": "557f96d5438a7a48e0b26852ba009f3945d5a4d7610696f2805d9c76feeb0602",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6598295552_6598361087.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "734dc3b55a81002b9790ab58359bb5fc79fab631910e74c41479936c689a17fb",
+      "sidecar_sha256": "734dc3b55a81002b9790ab58359bb5fc79fab631910e74c41479936c689a17fb",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6605504512_6605570047.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "5e7d14915ad2171f2296ab17770f2a77be414b0358203cf14d344d488b0da88b",
+      "sidecar_sha256": "5e7d14915ad2171f2296ab17770f2a77be414b0358203cf14d344d488b0da88b",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6612713472_6612779007.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "61e3875e02939f2b1a3ddf2287f8bbb3286ceba3eeb6ca8a51a7f552309e8534",
+      "sidecar_sha256": "61e3875e02939f2b1a3ddf2287f8bbb3286ceba3eeb6ca8a51a7f552309e8534",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6619856896_6619922431.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "598a75865e537f9955d9061787d5e02bb43af4f8e6dbe221c4bcf661cc421c60",
+      "sidecar_sha256": "598a75865e537f9955d9061787d5e02bb43af4f8e6dbe221c4bcf661cc421c60",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6627065856_6627131391.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "cc6889c4479d02a8cae753b5175a23247b65e38cac03ddf1ce501777432a0690",
+      "sidecar_sha256": "cc6889c4479d02a8cae753b5175a23247b65e38cac03ddf1ce501777432a0690",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6634274816_6634340351.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "e74c94a20ea3ce7c5c44752141dc69e3518facf505e28d0c5d56f9423363f686",
+      "sidecar_sha256": "e74c94a20ea3ce7c5c44752141dc69e3518facf505e28d0c5d56f9423363f686",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6641483776_6641549311.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "ae0a5ca0a1d9a5b75cf4f5458e2a62f7440959b4861a958736a95583ac065a58",
+      "sidecar_sha256": "ae0a5ca0a1d9a5b75cf4f5458e2a62f7440959b4861a958736a95583ac065a58",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6648627200_6648692735.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "ccc96f834f3f3b6d47e20e4c637d38130cb97c88e9f9bffb7982d8390fb5e4bb",
+      "sidecar_sha256": "ccc96f834f3f3b6d47e20e4c637d38130cb97c88e9f9bffb7982d8390fb5e4bb",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6655836160_6655901695.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "d1cd50cdcd1fd4147669085628f1c61ffb067fa8386f0c4d87ab99d7d5cf8e74",
+      "sidecar_sha256": "d1cd50cdcd1fd4147669085628f1c61ffb067fa8386f0c4d87ab99d7d5cf8e74",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6663045120_6663110655.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "9e6b9cfec495c7ce7ecf501252d118d196946165ea0ba10b8b47d79f7f84ca05",
+      "sidecar_sha256": "9e6b9cfec495c7ce7ecf501252d118d196946165ea0ba10b8b47d79f7f84ca05",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6670188544_6670254079.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "ed4d1b56ca71994016d31c683c2dc0c8ee8a1fa5afb2d37585f77863673255d0",
+      "sidecar_sha256": "ed4d1b56ca71994016d31c683c2dc0c8ee8a1fa5afb2d37585f77863673255d0",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6677397504_6677463039.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "a981b16060146d225648b03f27ab17ecc2e1783c1fc6dd7f7024576d781bfdee",
+      "sidecar_sha256": "a981b16060146d225648b03f27ab17ecc2e1783c1fc6dd7f7024576d781bfdee",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6684606464_6684671999.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "ef0454f45c6713fbb4e2fea69dc8bef69ec37a0e0fbd03656ccc3336e88c8f0d",
+      "sidecar_sha256": "ef0454f45c6713fbb4e2fea69dc8bef69ec37a0e0fbd03656ccc3336e88c8f0d",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6691815424_6691880959.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "416e1aa97cbcaface3e11a453a14cbccd4a33350ab5441c9389dbfbb03f6ad13",
+      "sidecar_sha256": "416e1aa97cbcaface3e11a453a14cbccd4a33350ab5441c9389dbfbb03f6ad13",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6698958848_6699024383.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "5b7ab2d3c0bdd4a4da243b18242abf5a661e7d58858a34a8e8a218e4326689c9",
+      "sidecar_sha256": "5b7ab2d3c0bdd4a4da243b18242abf5a661e7d58858a34a8e8a218e4326689c9",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6706167808_6706233343.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "64f7da09d10c64f65377b665ecd840972a298dfc78023e9122553ab267cd9e2e",
+      "sidecar_sha256": "64f7da09d10c64f65377b665ecd840972a298dfc78023e9122553ab267cd9e2e",
+      "valid": true
+    },
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f/6713376768_6713442303.bin": {
+      "bytes": 65536,
+      "expected_bytes": 65536,
+      "actual_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "sidecar_sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+      "valid": true
+    }
+  },
+  "all_touched_old_cache_blocks_integrity_valid": true
+}

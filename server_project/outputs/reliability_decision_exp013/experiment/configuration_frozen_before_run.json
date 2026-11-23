@@ -1,0 +1,59 @@
+{
+  "version": "decision_exp013_v1",
+  "started_utc": "2026-11-18T09:00:01.912293Z",
+  "primary": "joint_gate",
+  "methods": [
+    "q",
+    "neighbor",
+    "legacy_gate",
+    "nll_gate",
+    "rank_gate",
+    "level_gate",
+    "joint_gate",
+    "joint_global"
+  ],
+  "scm_methods": [
+    "q",
+    "neighbor",
+    "legacy_gate",
+    "nll_gate",
+    "rank_gate",
+    "level_gate",
+    "joint_gate",
+    "joint_global",
+    "true_weight_probe"
+  ],
+  "bootstrap_seed": 2026111813,
+  "bootstrap_resamples": 2000,
+  "scope": "independent_run_confirmation",
+  "no_refitting": true,
+  "h": 0.5,
+  "kappa": 8,
+  "negative_tolerance": 0.002,
+  "scm_source_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp013/scm_sources",
+  "tep_source_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp013",
+  "prior_experiment_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment",
+  "generation_lock_sha256": "982d7829079631e7d4e452acc710e7d78591a66a019276c5d3ea966807b38b3f",
+  "generation_locked_utc": "2026-11-18T08:50:22.688961+00:00",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "device": "cuda:0",
+    "threads": 2,
+    "threadpools_at_start": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_memory_free_before_bytes": 24721883136
+  }
+}

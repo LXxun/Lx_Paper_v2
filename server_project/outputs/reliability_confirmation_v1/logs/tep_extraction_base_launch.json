@@ -1,0 +1,21 @@
+{
+  "pid": 168579,
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_window_subset.py",
+    "--out",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1",
+    "--cache",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/http_cache",
+    "--runs",
+    "61:80",
+    "--workers",
+    "4",
+    "--run-chunk-size",
+    "5",
+    "--max-mb-per-fault",
+    "128"
+  ],
+  "started_utc": "2026-11-18T06:53:08.967912+00:00",
+  "restart_reason": "venv_torch lacks h5py; use existing base Python; no packages installed; first attempt imported no source data"
+}

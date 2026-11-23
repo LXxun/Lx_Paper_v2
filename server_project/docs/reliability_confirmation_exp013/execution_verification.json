@@ -1,0 +1,41 @@
+{
+  "verified_utc": "2026-11-18T09:08:50.259481+00:00",
+  "local_independent_recompute_passed": true,
+  "local_log_sha256": "5ad9fc225f2b6ca1334015988a7802d25369d394966d27d6c34af204f8d9e0ef",
+  "checks": {
+    "scope": "independent_run_confirmation; fixed graphs, training sets and fitted models",
+    "frozen_models_and_prior_fit_verified": true,
+    "scm_unique_new_source_runs": 960,
+    "scm_conditions": 6,
+    "scm_condition_states": 3840,
+    "scm_state_method_rows": 34560,
+    "scm_all_metrics_and_bootstrap_recomputed": true,
+    "scm_perturbed_macro_all_distributions_recomputed": true,
+    "scm_quality_bootstrap_paired_and_graph_substreams_independent": true,
+    "tep_requested_runs": 560,
+    "tep_included_runs": 560,
+    "tep_methods": 8,
+    "tep_budget_rows": 144,
+    "tep_all_trajectory_metrics_and_bootstrap_recomputed": true,
+    "stopping_policies": 16,
+    "own_cost_matching_exact_in_every_draw": true,
+    "stop_analysis_descriptive_only": true,
+    "source_files_unchanged": true
+  },
+  "server_tests": {
+    "scm_generator": 9,
+    "driver_including_frozen_interface_regressions": 18,
+    "passed": 27,
+    "failed": 0
+  },
+  "archive_verification": {
+    "status": "passed",
+    "verified_utc": "2026-11-18T09:05:37.933350+00:00",
+    "archive_sha256": "1351718d48b0404c7dda63a2fd5623ba16158fcfeb0e519e333017a08ef02964",
+    "archive_bytes": 212152451,
+    "payload_files": 1527,
+    "all_zip_and_extracted_payload_hashes_verified": true,
+    "all_preview_files_identical_to_archive": true,
+    "preview_files": 34
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "exploratory; no retraining, model selection, or held-out outcome evaluation",
+  "source": "local frozen EXP-012 and EXP-013 snapshots; no server connection",
+  "preserved": "all 8099 states, original class/run/state training weights and candidate masks",
+  "definitions": {
+    "d": "GNN-Gq",
+    "e": "Gq-Delta",
+    "a": "candidate mean d^2",
+    "b": "candidate mean e*d",
+    "c": "candidate mean e^2",
+    "global": "A=sum(w*a), B=sum(w*b), C=sum(w*c)",
+    "alpha_constant": "clip(-B/A,0,1); if A=0 objective flat, report null"
+  },
+  "strata": {
+    "budget": "original 0,1,2,4,8,12,16",
+    "fault": "labels+1, as original TEP fault_id mapping",
+    "q_max": "[0,.5),[.5,.8),[.8,.95),[.95,1]"
+  },
+  "positive_negative_B": "report both signed state-level and signed candidate-level contributions",
+  "concentration": "top ceil(1%*8099), ceil(5%*8099) independently ranked by weighted a, c, a+2b+c; stable original-index tie-break",
+  "beneficial_primary": "b<0: realized training MSE decreases infinitesimally from alpha=0",
+  "beneficial_secondary": "a+2b<0: pure neighbor has lower realized candidate MSE than q",
+  "features": "seven saved raw features; weighted quantiles, standardized mean differences, exact weighted AUC with ties .5, histogram overlap",
+  "overlap_definition": "10 pooled weighted-quantile bins; consolidate tied boundaries; sum min(group-normalized histogram probabilities)",
+  "scope_of_features": "descriptive in-sample associations only; no classifier fit, no p-values, no generalization claim",
+  "supplementary_feature_check": "budget>0 only; added after identifying analytically null budget0 floating-point b signs, not a changed primary population or new evidence"
+}

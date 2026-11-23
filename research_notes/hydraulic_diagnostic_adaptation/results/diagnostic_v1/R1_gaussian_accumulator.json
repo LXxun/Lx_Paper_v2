@@ -1,0 +1,606 @@
+{
+  "representation": "R1",
+  "model": "gaussian",
+  "task": "accumulator",
+  "feature_shape": [
+    14,
+    16
+  ],
+  "oof": {
+    "n": 1360,
+    "bac": 0.28225357710651827,
+    "bac_present_classes": 0.28225357710651827,
+    "complete_class_coverage": true,
+    "class_support": [
+      510,
+      240,
+      240,
+      370
+    ],
+    "confusion_matrix": [
+      [
+        38,
+        19,
+        200,
+        253
+      ],
+      [
+        99,
+        43,
+        28,
+        70
+      ],
+      [
+        79,
+        46,
+        33,
+        82
+      ],
+      [
+        78,
+        0,
+        19,
+        273
+      ]
+    ],
+    "nll_nats": 370.0287342010521,
+    "accuracy": 0.28455882352941175
+  },
+  "mean_fold_train_bac": 0.5330554391315789,
+  "mean_fold_train_nll_nats": 39.68888949734039,
+  "folds": [
+    {
+      "fold": 0,
+      "n_fit": 1030,
+      "n_held": 330,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1030,
+        "bac": 0.6066575951263358,
+        "bac_present_classes": 0.6066575951263358,
+        "complete_class_coverage": true,
+        "class_support": [
+          310,
+          190,
+          190,
+          340
+        ],
+        "confusion_matrix": [
+          [
+            254,
+            17,
+            23,
+            16
+          ],
+          [
+            48,
+            53,
+            81,
+            8
+          ],
+          [
+            38,
+            20,
+            111,
+            21
+          ],
+          [
+            16,
+            0,
+            71,
+            253
+          ]
+        ],
+        "nll_nats": 36.204072348308024,
+        "accuracy": 0.6514563106796116
+      },
+      "oof_held": {
+        "n": 330,
+        "bac": 0.42625,
+        "bac_present_classes": 0.42625,
+        "complete_class_coverage": true,
+        "class_support": [
+          200,
+          50,
+          50,
+          30
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            2,
+            196,
+            1
+          ],
+          [
+            30,
+            16,
+            3,
+            1
+          ],
+          [
+            10,
+            19,
+            19,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            30
+          ]
+        ],
+        "nll_nats": 406.5647773985141,
+        "accuracy": 0.2
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.010000000000000238,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0013454290165100247,
+      "prediction_seconds_train_and_held": 0.004038990999106318,
+      "total_seconds": 0.005384420015616342,
+      "warnings": []
+    },
+    {
+      "fold": 1,
+      "n_fit": 1030,
+      "n_held": 330,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1030,
+        "bac": 0.4919749061069095,
+        "bac_present_classes": 0.4919749061069095,
+        "complete_class_coverage": true,
+        "class_support": [
+          310,
+          200,
+          190,
+          330
+        ],
+        "confusion_matrix": [
+          [
+            224,
+            15,
+            3,
+            68
+          ],
+          [
+            62,
+            49,
+            5,
+            84
+          ],
+          [
+            69,
+            20,
+            30,
+            71
+          ],
+          [
+            50,
+            1,
+            1,
+            278
+          ]
+        ],
+        "nll_nats": 47.418120871970075,
+        "accuracy": 0.5640776699029126
+      },
+      "oof_held": {
+        "n": 330,
+        "bac": 0.26375,
+        "bac_present_classes": 0.26375,
+        "complete_class_coverage": true,
+        "class_support": [
+          200,
+          40,
+          50,
+          40
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            197
+          ],
+          [
+            20,
+            15,
+            2,
+            3
+          ],
+          [
+            30,
+            11,
+            9,
+            0
+          ],
+          [
+            19,
+            0,
+            1,
+            20
+          ]
+        ],
+        "nll_nats": 111.53892667647648,
+        "accuracy": 0.13333333333333333
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.010000000000000175,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0013597390206996351,
+      "prediction_seconds_train_and_held": 0.0037731329794041812,
+      "total_seconds": 0.005132872000103816,
+      "warnings": []
+    },
+    {
+      "fold": 2,
+      "n_fit": 1180,
+      "n_held": 180,
+      "fit_group_count": 60,
+      "held_group_count": 18,
+      "train_resubstitution": {
+        "n": 1180,
+        "bac": 0.5511155790831043,
+        "bac_present_classes": 0.5511155790831043,
+        "complete_class_coverage": true,
+        "class_support": [
+          470,
+          190,
+          190,
+          330
+        ],
+        "confusion_matrix": [
+          [
+            420,
+            1,
+            0,
+            49
+          ],
+          [
+            116,
+            55,
+            6,
+            13
+          ],
+          [
+            80,
+            27,
+            34,
+            49
+          ],
+          [
+            50,
+            0,
+            2,
+            278
+          ]
+        ],
+        "nll_nats": 31.770808496117954,
+        "accuracy": 0.6669491525423729
+      },
+      "oof_held": {
+        "n": 180,
+        "bac": 0.31,
+        "bac_present_classes": 0.31,
+        "complete_class_coverage": true,
+        "class_support": [
+          40,
+          50,
+          50,
+          40
+        ],
+        "confusion_matrix": [
+          [
+            20,
+            16,
+            2,
+            2
+          ],
+          [
+            38,
+            10,
+            0,
+            2
+          ],
+          [
+            30,
+            6,
+            2,
+            12
+          ],
+          [
+            20,
+            0,
+            0,
+            20
+          ]
+        ],
+        "nll_nats": 1536.333960096303,
+        "accuracy": 0.28888888888888886
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.010000000000000097,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0014858359936624765,
+      "prediction_seconds_train_and_held": 0.00462513099773787,
+      "total_seconds": 0.006110966991400346,
+      "warnings": []
+    },
+    {
+      "fold": 3,
+      "n_fit": 1020,
+      "n_held": 340,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1020,
+        "bac": 0.5183251679731242,
+        "bac_present_classes": 0.5183251679731242,
+        "complete_class_coverage": true,
+        "class_support": [
+          470,
+          190,
+          200,
+          160
+        ],
+        "confusion_matrix": [
+          [
+            212,
+            18,
+            3,
+            237
+          ],
+          [
+            3,
+            75,
+            5,
+            107
+          ],
+          [
+            15,
+            42,
+            48,
+            95
+          ],
+          [
+            1,
+            0,
+            1,
+            158
+          ]
+        ],
+        "nll_nats": 45.70070388699223,
+        "accuracy": 0.48333333333333334
+      },
+      "oof_held": {
+        "n": 340,
+        "bac": 0.22648809523809524,
+        "bac_present_classes": 0.22648809523809524,
+        "complete_class_coverage": true,
+        "class_support": [
+          40,
+          50,
+          40,
+          210
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0,
+            39
+          ],
+          [
+            2,
+            0,
+            0,
+            48
+          ],
+          [
+            0,
+            0,
+            0,
+            40
+          ],
+          [
+            8,
+            0,
+            17,
+            185
+          ]
+        ],
+        "nll_nats": 96.79880395625638,
+        "accuracy": 0.5470588235294118
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.01000000000000031,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0013706560130231082,
+      "prediction_seconds_train_and_held": 0.00484703597612679,
+      "total_seconds": 0.006217691989149898,
+      "warnings": []
+    },
+    {
+      "fold": 4,
+      "n_fit": 1180,
+      "n_held": 180,
+      "fit_group_count": 60,
+      "held_group_count": 18,
+      "train_resubstitution": {
+        "n": 1180,
+        "bac": 0.49720394736842105,
+        "bac_present_classes": 0.49720394736842105,
+        "complete_class_coverage": true,
+        "class_support": [
+          480,
+          190,
+          190,
+          320
+        ],
+        "confusion_matrix": [
+          [
+            234,
+            18,
+            11,
+            217
+          ],
+          [
+            45,
+            53,
+            23,
+            69
+          ],
+          [
+            60,
+            20,
+            66,
+            44
+          ],
+          [
+            30,
+            9,
+            1,
+            280
+          ]
+        ],
+        "nll_nats": 37.35074188331369,
+        "accuracy": 0.5364406779661017
+      },
+      "oof_held": {
+        "n": 180,
+        "bac": 0.24833333333333332,
+        "bac_present_classes": 0.24833333333333332,
+        "complete_class_coverage": true,
+        "class_support": [
+          30,
+          50,
+          50,
+          50
+        ],
+        "confusion_matrix": [
+          [
+            16,
+            0,
+            0,
+            14
+          ],
+          [
+            9,
+            2,
+            23,
+            16
+          ],
+          [
+            9,
+            10,
+            3,
+            28
+          ],
+          [
+            31,
+            0,
+            1,
+            18
+          ]
+        ],
+        "nll_nats": 126.73972225679083,
+        "accuracy": 0.21666666666666667
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.01000000000000014,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0015427310136146843,
+      "prediction_seconds_train_and_held": 0.004599504987709224,
+      "total_seconds": 0.006142236001323909,
+      "warnings": []
+    }
+  ],
+  "stable_flag_strata": {
+    "0": {
+      "n": 750,
+      "bac": 0.3007575757575758,
+      "bac_present_classes": 0.3007575757575758,
+      "complete_class_coverage": true,
+      "class_support": [
+        110,
+        240,
+        240,
+        160
+      ],
+      "confusion_matrix": [
+        [
+          37,
+          16,
+          2,
+          55
+        ],
+        [
+          99,
+          43,
+          28,
+          70
+        ],
+        [
+          79,
+          46,
+          33,
+          82
+        ],
+        [
+          70,
+          0,
+          2,
+          88
+        ]
+      ],
+      "nll_nats": 441.87149907477044,
+      "accuracy": 0.268
+    },
+    "1": {
+      "n": 610,
+      "bac": null,
+      "bac_present_classes": 0.44172619047619044,
+      "complete_class_coverage": false,
+      "class_support": [
+        400,
+        0,
+        0,
+        210
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          3,
+          198,
+          198
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          17,
+          185
+        ]
+      ],
+      "nll_nats": 281.69746591369363,
+      "accuracy": 0.30491803278688523
+    }
+  },
+  "elapsed_seconds": 0.036288870993303135
+}

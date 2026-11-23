@@ -1,0 +1,58 @@
+{
+  "experiment_root": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm",
+  "files": {
+    "configuration_frozen_before_run.json": {
+      "sha256": "09f049c1e6af743355a5873c8075b8de08697d6c438ecc3266a0c9bcd7e9ed78",
+      "bytes": 1703
+    },
+    "seed_2026111801/training_and_models.npz": {
+      "sha256": "bf02b4b73d8d7dc3c12f0322a254cc02803e296bdf747b80e87ba31c91b4385b",
+      "bytes": 5771769
+    },
+    "seed_2026111801/independent_state_sources.npz": {
+      "sha256": "c1e4329b463bb4cf1bb9d94604d4aca51cc48c12005640b1232bb38b8e6b9e11",
+      "bytes": 19430
+    },
+    "seed_2026111801/shared_states_clean.npz": {
+      "sha256": "6eeefc6e139ae5230077f1827d1ad4118a12c2d5ac8d4dd93774d313f2063ba6",
+      "bytes": 139994
+    },
+    "seed_2026111801/shared_states_perturbed.npz": {
+      "sha256": "57add3b55a3183bf26e97ee2d4f35ecc582a93fa6fb104d3f23af47daeb6bd65",
+      "bytes": 140604
+    },
+    "seed_2026111802/training_and_models.npz": {
+      "sha256": "7540c1d4621a4c1ffa742f19e677abe9067d1cb8b0c52891d89c720b361ca5ac",
+      "bytes": 5770426
+    },
+    "seed_2026111802/independent_state_sources.npz": {
+      "sha256": "4e6ab8996742e2671223cbf4c8589c19b4e41398d14d164cc343c3e88ae8bb8d",
+      "bytes": 19422
+    },
+    "seed_2026111802/shared_states_clean.npz": {
+      "sha256": "b3d7e3ae607861b806db0baa2182f2b8910d276700a7521adef6f7911a84bf28",
+      "bytes": 139831
+    },
+    "seed_2026111802/shared_states_perturbed.npz": {
+      "sha256": "4f7ae175dceff2005748362977b546c5f8b7c801713675bcd84293b15842d2e0",
+      "bytes": 139616
+    },
+    "seed_2026111803/training_and_models.npz": {
+      "sha256": "050953c73429306838461b863ecb3e23894a0bccb179285d68e615772ce35f35",
+      "bytes": 5771010
+    },
+    "seed_2026111803/independent_state_sources.npz": {
+      "sha256": "e1d6468a803560913dbbd791becaff740397d9b54224b4dddd11d1523ab81adf",
+      "bytes": 19429
+    },
+    "seed_2026111803/shared_states_clean.npz": {
+      "sha256": "d0399ddef6b1b0fd8de93503876e761db5d7f728e592c42408d8aaf5f69939fa",
+      "bytes": 139247
+    },
+    "seed_2026111803/shared_states_perturbed.npz": {
+      "sha256": "a8b360d40852358f94f6e3af2d621d7a9ffcad678d5e14cac436e3ef13a813e8",
+      "bytes": 140420
+    }
+  },
+  "source_unchanged_before_after": true
+}

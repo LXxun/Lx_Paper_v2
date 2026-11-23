@@ -1,0 +1,192 @@
+{
+  "path": "Mode2/SingleFault/SimulationStopped/IDV13/Mode2_IDVInfo_13_100",
+  "fault": 13,
+  "branch": "SimulationStopped",
+  "exists": {
+    "ok": true,
+    "value": true,
+    "seconds": 0.0003223030362278223
+  },
+  "open": {
+    "ok": true
+  },
+  "object_address": {
+    "ok": true,
+    "value": 1087653704,
+    "seconds": 0.00012372992932796478
+  },
+  "len_group": {
+    "ok": true,
+    "value": 23,
+    "seconds": 0.0003048429498448968
+  },
+  "list_group_keys": {
+    "ok": true,
+    "value": [
+      "Run103",
+      "Run106",
+      "Run123",
+      "Run126",
+      "Run129",
+      "Run134",
+      "Run161",
+      "Run162",
+      "Run167",
+      "Run168",
+      "Run171",
+      "Run174",
+      "Run187",
+      "Run20",
+      "Run22",
+      "Run27",
+      "Run3",
+      "Run38",
+      "Run4",
+      "Run60",
+      "Run65",
+      "Run73",
+      "Run86"
+    ],
+    "seconds": 9.242701344192028e-05
+  },
+  "keys_without_length_hint": {
+    "ok": true,
+    "value": [
+      "Run103",
+      "Run106",
+      "Run123",
+      "Run126",
+      "Run129",
+      "Run134",
+      "Run161",
+      "Run162",
+      "Run167",
+      "Run168",
+      "Run171",
+      "Run174",
+      "Run187",
+      "Run20",
+      "Run22",
+      "Run27",
+      "Run3",
+      "Run38",
+      "Run4",
+      "Run60",
+      "Run65",
+      "Run73",
+      "Run86"
+    ],
+    "seconds": 1.656298991292715e-05
+  },
+  "list_explicit_iterator": {
+    "ok": true,
+    "value": [
+      "Run103",
+      "Run106",
+      "Run123",
+      "Run126",
+      "Run129",
+      "Run134",
+      "Run161",
+      "Run162",
+      "Run167",
+      "Run168",
+      "Run171",
+      "Run174",
+      "Run187",
+      "Run20",
+      "Run22",
+      "Run27",
+      "Run3",
+      "Run38",
+      "Run4",
+      "Run60",
+      "Run65",
+      "Run73",
+      "Run86"
+    ],
+    "seconds": 1.3642944395542145e-05
+  },
+  "lowlevel_links_iterate": {
+    "ok": true,
+    "value": {
+      "names": [
+        "Run103",
+        "Run106",
+        "Run123",
+        "Run126",
+        "Run129",
+        "Run134",
+        "Run161",
+        "Run162",
+        "Run167",
+        "Run168",
+        "Run171",
+        "Run174",
+        "Run187",
+        "Run20",
+        "Run22",
+        "Run27",
+        "Run3",
+        "Run38",
+        "Run4",
+        "Run60",
+        "Run65",
+        "Run73",
+        "Run86"
+      ],
+      "return_value": [
+        null,
+        23
+      ]
+    },
+    "seconds": 1.192302443087101e-05
+  },
+  "lowlevel_get_num_objs": {
+    "ok": true,
+    "value": 23,
+    "seconds": 1.200009137392044e-06
+  },
+  "direct_run_metadata": {
+    "1": {
+      "ok": false,
+      "error_type": "KeyError",
+      "error": "\"Unable to synchronously open object (object 'Run1' doesn't exist)\"",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 193, in run_metadata\n    run = h5[path + f'/Run{run_id}']\n          ~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 367, in __getitem__\n    oid = h5o.open(self.id, self._e(name), lapl=self._lapl)\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5o.pyx\", line 255, in h5py.h5o.open\nKeyError: \"Unable to synchronously open object (object 'Run1' doesn't exist)\"\n",
+      "seconds": 0.00021033105440437794
+    },
+    "20": {
+      "ok": true,
+      "value": {
+        "attrs": {
+          "meanOpCost": [
+            "NaN"
+          ],
+          "meanProduction": [
+            22.73601239163885
+          ],
+          "meanQuality": [
+            11.672359253163162
+          ],
+          "modeAtInit": [
+            2.0
+          ],
+          "seed": [
+            11903.0
+          ],
+          "simTerminatedSuccessfully": [
+            0
+          ],
+          "tRampSetpoint": [
+            1.0
+          ]
+        },
+        "processdata_shape_only": [
+          1317,
+          54
+        ]
+      },
+      "seconds": 0.0006306290160864592
+    }
+  }
+}

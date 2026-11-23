@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-11-19T06:31:56.499357+00:00",
+  "review_method": "Primary agent visually inspected all three original-resolution server-generated PNGs, with separate full-view inspection for NLL.",
+  "figures": {
+    "figures/hydraulic_final_test_bac_curves.png": "b4afd2eed8210c6237f29234b50290bd7cccd035d1ba6b7256b1d4c5a5e02554",
+    "figures/hydraulic_final_test_nll_curves.png": "36ef0d75e3d3d753c8947b41c8d681816e6378b077e4f981ae8ae91f335be55a",
+    "figures/hydraulic_final_test_primary_contrast.png": "e07bcafc336acd3d9432f113db42ffa309370edaec4169aed5f19d9913799114"
+  },
+  "checks": [
+    "Legends above curve panels",
+    "No text clipping or panel-title overlap",
+    "Five methods distinguished by color and line style",
+    "BAC full0-100 axis and NLL explicitly labeled symlog",
+    "All positive and negative paired intervals shown"
+  ],
+  "numerical_outputs_modified": false,
+  "local_numerical_experiments": false
+}

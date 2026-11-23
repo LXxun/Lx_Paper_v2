@@ -1,0 +1,15 @@
+{
+  "path": "Mode2/SingleFault/SimulationCompleted/IDV6/Mode2_IDVInfo_6_100",
+  "fault": 6,
+  "branch": "SimulationCompleted",
+  "exists": {
+    "ok": true,
+    "value": false,
+    "seconds": 0.0031149639980867505
+  },
+  "open": {
+    "ok": false,
+    "error_type": "KeyError",
+    "error": "\"Unable to synchronously open object (object 'Mode2_IDVInfo_6_100' doesn't exist)\""
+  }
+}

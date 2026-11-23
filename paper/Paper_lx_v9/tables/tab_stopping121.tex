@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{State-based winner calibration has a small, uncertain improvement over raw-gain stopping at matched cost on Run121--140. The clean B=8 target uses 7.4161 expected reads, with NLL 1.7189 and BAC 45.36\%.}
+\label{tab:stopping}
+\begin{tabular}{lrrr}
+\toprule
+Matched comparator & NLL & $\Delta$NLL [95\% CI] & $\Delta$BAC (pp) [95\% CI] \\
+\midrule
+Raw CCG-G gain & 1.7301 & -0.0112 [-0.0246, +0.0031] & -0.10 [-1.10, +0.89] \\
+Confidence & 2.0165 & -0.2976 [-0.3611, -0.2357] & +6.84 [+4.44, +9.38] \\
+Affine gain calibration & 1.7223 & -0.0034 [-0.0152, +0.0095] & +0.30 [-0.54, +1.19] \\
+Development NLL hull & 1.7141 & +0.0049 [-0.0284, +0.0358] & -0.18 [-1.52, +1.18] \\
+State-calibrated CCG & 1.7197 & -0.0007 [-0.0021, +0.0001] & +0.18 [-0.01, +0.54] \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize Differences are state-calibrated CCG-G minus the comparator. The raw-gain row is the sole prespecified primary endpoint. Each comparator is matched using evaluation costs only; these batch-level accounting mixtures are distinguished from locked deployment policies. Auxiliary intervals are pointwise.\end{minipage}
+\end{table}

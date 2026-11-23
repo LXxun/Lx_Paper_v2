@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-18T06:32:40.826890+00:00",
+  "pid": 168291,
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "-u",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_reliability_v1.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--data-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_method_v1/protocol_v1.md",
+    "--phase",
+    "validate",
+    "--device",
+    "cuda:0"
+  ],
+  "log": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1_validation.log",
+  "protocol_sha256": "0b0425d78975b348e2b812b547c1b8876667fb29a363b13d2d6087de75edda00",
+  "driver_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+  "prior_attempt": "outputs/reliability_v1_preflight_failed"
+}

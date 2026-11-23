@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T04:46:47.333402+00:00",
+  "input_fingerprint": "3fd964d942090fbd3bf6babd9c308f592734e6f0cfac1f3fd575328c2031070c",
+  "npz_sha256": "4531c2ad507bf4f417eeefecea82460a5ee7856b56ed166aad8fd36c41f945ef",
+  "n_sources": 278,
+  "n_states": 1946,
+  "n_primary_states": 1668,
+  "mask_seed_if_new": null,
+  "reused_states": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/shared_states_and_predictions.npz",
+  "primary_range": "t < 16",
+  "supplementary_range": "t = 16",
+  "scoring_seconds": {
+    "CCG": 0.6045306490268558,
+    "Global_OOF": 0.4202853030292317,
+    "DGR_original": 0.0018382699927315116,
+    "DGR_seed_2026112311": 0.0012854610104113817,
+    "DGR_seed_2026112312": 0.001286568003706634,
+    "DGR_seed_2026112313": 0.0012473880778998137,
+    "DGR_seed_2026112314": 0.0012745399726554751,
+    "DGR_seed_2026112315": 0.0012762589612975717
+  },
+  "wall_seconds": 1.2984277380164713,
+  "peak_allocated_bytes": 405828608,
+  "peak_reserved_bytes": 557842432,
+  "checks": {
+    "unread_feature_mutation_invariance": true,
+    "target_max_abs_reconstruction_error": 0.0,
+    "original_prediction_max_abs_errors": {
+      "CCG": 0.0,
+      "Global_OOF": 0.0,
+      "DGR_original": 0.0
+    },
+    "same_states_posteriors_candidates_targets_for_all_methods": true
+  },
+  "sampling_unit": "source run; model seeds are repeated fits, not independent observations"
+}

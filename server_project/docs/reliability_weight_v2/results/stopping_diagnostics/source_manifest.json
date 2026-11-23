@@ -1,0 +1,71 @@
+{
+  "all_input_and_code_hashes_unchanged": true,
+  "verification": "Each before hash re-read and compared after analysis",
+  "files": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/completion.json",
+      "bytes": 451,
+      "sha256": "66f405c98f943e7d81eeef1fb7fbdcce8393094da2b3e0b59994c0a5d7f2e49f"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/artifact_sha256.json",
+      "bytes": 7586,
+      "sha256": "c850e2b03b5aafff1b4965c529716742dfc164afba4d35edcf0ceb0618047820"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/fit_lock_before_evaluation.json",
+      "bytes": 3140,
+      "sha256": "9bcd382672316c2067aadb1dc578b6bf2cc1edf0cb59848c6a29e1e3d8f355ca"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/calibration_model.json",
+      "bytes": 2514,
+      "sha256": "5c1156dfeb471bccec27e678270738d658755544587386b37dc1617104312144"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+      "bytes": 10556534,
+      "sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/confirmation_v2/gate.npz",
+      "bytes": 3570947,
+      "sha256": "4824a10789ae19a7dcfaa7c4d22dc715fadf94d9e81bd0550e865ac704187926"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/confirmation_v2/q.npz",
+      "bytes": 3687584,
+      "sha256": "f79399d36536fe2db3bc2c98d3af12aa0ae931034ba14252e96fb9687e174678"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/new_data_audit/confirmation_arrays.npz",
+      "bytes": 174142,
+      "sha256": "27f381730f59f22f1033321d7c57f686a1459716d4cc8f65e39ee4446431d4d1"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/new_data_audit/source_rows.json",
+      "bytes": 282178,
+      "sha256": "037e405e2a6b94b7f5fea493e97e5d1c9fe1add6da295e13794ded6c029e5216"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/new_data_audit/input_audit.json",
+      "bytes": 384,
+      "sha256": "e41b4015b2a8481252541303bd681fd19033b5b9be09e4e6c1f2f2dc8b82ae79"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/diagnose_weight_stopping_v2.py",
+      "bytes": 22752,
+      "sha256": "776442e523ad907fbe11c13760f6cbf817d3646ce613537ddb9943460e3dd936"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_core.py",
+      "bytes": 15687,
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_weight_core.py",
+      "bytes": 20969,
+      "sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68"
+    }
+  ]
+}

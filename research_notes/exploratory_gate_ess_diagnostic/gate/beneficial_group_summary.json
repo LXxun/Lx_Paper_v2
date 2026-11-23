@@ -1,0 +1,30 @@
+[
+  {
+    "definition": "negative_derivative_b_lt_0",
+    "positive_states": 3666,
+    "negative_states": 4433,
+    "positive_weight": 0.4476791879754576,
+    "negative_weight": 0.5523208120245424,
+    "realized_reduction_global_contribution": 0.008530232339939093,
+    "realized_reduction_conditional_mean": 0.019054341968666035,
+    "realized_reduction_conditional_p10_median_p90": [
+      7.313122724825508e-17,
+      0.000330979704966168,
+      0.01739391854172904
+    ]
+  },
+  {
+    "definition": "pure_neighbor_better_a_plus_2b_lt_0",
+    "positive_states": 2122,
+    "negative_states": 5977,
+    "positive_weight": 0.2575497070996294,
+    "negative_weight": 0.7424502929003706,
+    "realized_reduction_global_contribution": 0.008085895709299113,
+    "realized_reduction_conditional_mean": 0.031395476237801354,
+    "realized_reduction_conditional_p10_median_p90": [
+      6.701647724719462e-17,
+      0.0014499855837849106,
+      0.03679784805473787
+    ]
+  }
+]

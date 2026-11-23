@@ -1,0 +1,729 @@
+{
+  "gate_stop": {
+    "bac": 0.42857142857142866,
+    "nll": 1.9023401634328008,
+    "cost": 16.0
+  },
+  "exact_cost_specification": {
+    "low_budget": 16,
+    "high_budget": 16,
+    "high_probability": 0.0,
+    "expected_cost": 16.0
+  },
+  "policies": [
+    {
+      "policy": "q_tau0",
+      "method": "q",
+      "kind": "tau0",
+      "specification": null,
+      "point": {
+        "bac": 0.44821428571428573,
+        "nll": 1.8157888214793445,
+        "cost": 13.060714285714285
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.019642857142857073,
+          "ci95": [
+            -0.03928571428571437,
+            0.0017857142857143349
+          ]
+        },
+        "nll": {
+          "difference": 0.08655134195345626,
+          "ci95": [
+            0.03218605020239791,
+            0.16631340937618896
+          ]
+        },
+        "cost": {
+          "difference": 2.939285714285715,
+          "ci95": [
+            2.823169642857143,
+            3.0625
+          ]
+        }
+      }
+    },
+    {
+      "policy": "neighbor_tau0",
+      "method": "neighbor",
+      "kind": "tau0",
+      "specification": null,
+      "point": {
+        "bac": 0.4303571428571429,
+        "nll": 1.9498790363156429,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.0017857142857142239,
+          "ci95": [
+            -0.025044642857142925,
+            0.021428571428571408
+          ]
+        },
+        "nll": {
+          "difference": -0.04753887288284209,
+          "ci95": [
+            -0.11446725610688882,
+            0.007199016390853601
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "half_tau0",
+      "method": "half",
+      "kind": "tau0",
+      "specification": null,
+      "point": {
+        "bac": 0.43392857142857144,
+        "nll": 1.9098555364313954,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.005357142857142783,
+          "ci95": [
+            -0.0232142857142858,
+            0.012500000000000067
+          ]
+        },
+        "nll": {
+          "difference": -0.007515372998594616,
+          "ci95": [
+            -0.030284448373681966,
+            0.016580348783465145
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "global_tau0",
+      "method": "global",
+      "kind": "tau0",
+      "specification": null,
+      "point": {
+        "bac": 0.4428571428571429,
+        "nll": 1.8859120177849522,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.014285714285714235,
+          "ci95": [
+            -0.03035714285714286,
+            0.0017857142857143362
+          ]
+        },
+        "nll": {
+          "difference": 0.016428145647848558,
+          "ci95": [
+            0.005874431648894446,
+            0.027736727547757942
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "temperature_tau0",
+      "method": "temperature",
+      "kind": "tau0",
+      "specification": null,
+      "point": {
+        "bac": 0.4446428571428571,
+        "nll": 1.8399296992474024,
+        "cost": 13.941071428571428
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.01607142857142846,
+          "ci95": [
+            -0.03749999999999998,
+            0.005357142857142838
+          ]
+        },
+        "nll": {
+          "difference": 0.06241046418539842,
+          "ci95": [
+            0.01971164000397484,
+            0.11910122694056234
+          ]
+        },
+        "cost": {
+          "difference": 2.058928571428572,
+          "ci95": [
+            1.9607142857142854,
+            2.1517857142857135
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_tau0",
+      "method": "gate",
+      "kind": "tau0",
+      "specification": null,
+      "point": {
+        "bac": 0.42857142857142866,
+        "nll": 1.9023401634328008,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_fixed12",
+      "method": "gate",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 12,
+        "high_budget": 12,
+        "high_probability": 0.0,
+        "expected_cost": 12.0
+      },
+      "point": {
+        "bac": 0.4339285714285714,
+        "nll": 1.8791208243301785,
+        "cost": 12.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.005357142857142727,
+          "ci95": [
+            -0.021428571428571408,
+            0.010714285714285732
+          ]
+        },
+        "nll": {
+          "difference": 0.023219339102622305,
+          "ci95": [
+            0.0019277703461253516,
+            0.049403029231122705
+          ]
+        },
+        "cost": {
+          "difference": 4.0,
+          "ci95": [
+            4.0,
+            4.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_fixed13",
+      "method": "gate",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 13,
+        "high_budget": 13,
+        "high_probability": 0.0,
+        "expected_cost": 13.0
+      },
+      "point": {
+        "bac": 0.43571428571428567,
+        "nll": 1.8858325460871226,
+        "cost": 13.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.0071428571428570065,
+          "ci95": [
+            -0.021473214285714422,
+            0.0071428571428572285
+          ]
+        },
+        "nll": {
+          "difference": 0.016507617345678183,
+          "ci95": [
+            -0.0029451296819790196,
+            0.040324161517207635
+          ]
+        },
+        "cost": {
+          "difference": 3.0,
+          "ci95": [
+            3.0,
+            3.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_fixed14",
+      "method": "gate",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 14,
+        "high_budget": 14,
+        "high_probability": 0.0,
+        "expected_cost": 14.0
+      },
+      "point": {
+        "bac": 0.42857142857142855,
+        "nll": 1.8835094215256487,
+        "cost": 14.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": 1.1102230246251565e-16,
+          "ci95": [
+            -0.012499999999999956,
+            0.012500000000000011
+          ]
+        },
+        "nll": {
+          "difference": 0.01883074190715206,
+          "ci95": [
+            0.0006743716724088022,
+            0.04225881739271741
+          ]
+        },
+        "cost": {
+          "difference": 2.0,
+          "ci95": [
+            2.0,
+            2.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_fixed16",
+      "method": "gate",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 16,
+        "high_budget": 16,
+        "high_probability": 0.0,
+        "expected_cost": 16.0
+      },
+      "point": {
+        "bac": 0.42857142857142866,
+        "nll": 1.9023401634328008,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_validation_cost_mix",
+      "method": "gate",
+      "kind": "validation_cost_mix",
+      "specification": {
+        "low_budget": 16,
+        "high_budget": 16,
+        "high_probability": 0.0,
+        "expected_cost": 16.0
+      },
+      "point": {
+        "bac": 0.42857142857142866,
+        "nll": 1.9023401634328008,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "gate_exact_cost_mix",
+      "method": "gate",
+      "kind": "exact_cost_mix",
+      "specification": {
+        "low_budget": 16,
+        "high_budget": 16,
+        "high_probability": 0.0,
+        "expected_cost": 16.0
+      },
+      "point": {
+        "bac": 0.42857142857142866,
+        "nll": 1.9023401634328008,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_fixed12",
+      "method": "q",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 12,
+        "high_budget": 12,
+        "high_probability": 0.0,
+        "expected_cost": 12.0
+      },
+      "point": {
+        "bac": 0.45357142857142857,
+        "nll": 1.81958803108674,
+        "cost": 12.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.02499999999999991,
+          "ci95": [
+            -0.04285714285714293,
+            -0.005357142857142892
+          ]
+        },
+        "nll": {
+          "difference": 0.08275213234606071,
+          "ci95": [
+            0.038899139887950865,
+            0.13915686650810924
+          ]
+        },
+        "cost": {
+          "difference": 4.0,
+          "ci95": [
+            4.0,
+            4.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_fixed13",
+      "method": "q",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 13,
+        "high_budget": 13,
+        "high_probability": 0.0,
+        "expected_cost": 13.0
+      },
+      "point": {
+        "bac": 0.45,
+        "nll": 1.826521704722284,
+        "cost": 13.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.021428571428571352,
+          "ci95": [
+            -0.03928571428571426,
+            -0.0035714285714284477
+          ]
+        },
+        "nll": {
+          "difference": 0.07581845871051685,
+          "ci95": [
+            0.032714252293594225,
+            0.13375166575410022
+          ]
+        },
+        "cost": {
+          "difference": 3.0,
+          "ci95": [
+            3.0,
+            3.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_fixed14",
+      "method": "q",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 14,
+        "high_budget": 14,
+        "high_probability": 0.0,
+        "expected_cost": 14.0
+      },
+      "point": {
+        "bac": 0.44642857142857145,
+        "nll": 1.833590972777932,
+        "cost": 14.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.017857142857142794,
+          "ci95": [
+            -0.03749999999999998,
+            0.0017857142857142794
+          ]
+        },
+        "nll": {
+          "difference": 0.06874919065486873,
+          "ci95": [
+            0.0274468157742553,
+            0.12242708445592781
+          ]
+        },
+        "cost": {
+          "difference": 2.0,
+          "ci95": [
+            2.0,
+            2.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_fixed16",
+      "method": "q",
+      "kind": "fixed",
+      "specification": {
+        "low_budget": 16,
+        "high_budget": 16,
+        "high_probability": 0.0,
+        "expected_cost": 16.0
+      },
+      "point": {
+        "bac": 0.4535714285714286,
+        "nll": 1.8361344318145443,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.024999999999999967,
+          "ci95": [
+            -0.046428571428571486,
+            -0.0035714285714285587
+          ]
+        },
+        "nll": {
+          "difference": 0.06620573161825649,
+          "ci95": [
+            0.02642904912959255,
+            0.11653861428890641
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_validation_cost_mix",
+      "method": "q",
+      "kind": "validation_cost_mix",
+      "specification": {
+        "low_budget": 16,
+        "high_budget": 16,
+        "high_probability": 0.0,
+        "expected_cost": 16.0
+      },
+      "point": {
+        "bac": 0.4535714285714286,
+        "nll": 1.8361344318145443,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.024999999999999967,
+          "ci95": [
+            -0.046428571428571486,
+            -0.0035714285714285587
+          ]
+        },
+        "nll": {
+          "difference": 0.06620573161825649,
+          "ci95": [
+            0.02642904912959255,
+            0.11653861428890641
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_exact_cost_mix",
+      "method": "q",
+      "kind": "exact_cost_mix",
+      "specification": {
+        "low_budget": 16,
+        "high_budget": 16,
+        "high_probability": 0.0,
+        "expected_cost": 16.0
+      },
+      "point": {
+        "bac": 0.4535714285714286,
+        "nll": 1.8361344318145443,
+        "cost": 16.0
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.024999999999999967,
+          "ci95": [
+            -0.046428571428571486,
+            -0.0035714285714285587
+          ]
+        },
+        "nll": {
+          "difference": 0.06620573161825649,
+          "ci95": [
+            0.02642904912959255,
+            0.11653861428890641
+          ]
+        },
+        "cost": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "policy": "q_own_validation_cost_mix",
+      "method": "q",
+      "kind": "own_validation_cost_mix",
+      "specification": {
+        "low_budget": 12,
+        "high_budget": 13,
+        "high_probability": 0.956834532374101,
+        "expected_cost": 12.956834532374101
+      },
+      "point": {
+        "bac": 0.4501541623843782,
+        "nll": 1.8262224094574402,
+        "cost": 12.956834532374101
+      },
+      "gate_minus_policy": {
+        "bac": {
+          "difference": -0.02158273381294956,
+          "ci95": [
+            -0.039364722507708116,
+            -0.0036485097636176356
+          ]
+        },
+        "nll": {
+          "difference": 0.07611775397536058,
+          "ci95": [
+            0.032798992931728964,
+            0.1338857789352037
+          ]
+        },
+        "cost": {
+          "difference": 3.043165467625899,
+          "ci95": [
+            3.043165467625899,
+            3.043165467625899
+          ]
+        }
+      }
+    }
+  ],
+  "direction": "gate stopping minus comparator; BAC positive and NLL/cost negative favor gate",
+  "seed": 2026111809,
+  "resamples": 2000
+}

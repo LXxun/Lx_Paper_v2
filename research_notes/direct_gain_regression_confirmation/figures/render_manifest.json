@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-003",
+  "n_sources": 560,
+  "source_hashes_before": {
+    "metrics": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/metrics.csv",
+      "sha256": "01544986f88fd48686fba4ddb377b4a9d7bc99d4dfb02c3b017cecbfb0963a66"
+    },
+    "comparisons": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/paired_comparisons.csv",
+      "sha256": "a548b6934249d5e3722db2d0d217db9ef0ba4b4fa54b91d7dc69e9c4a03f4f14"
+    },
+    "evaluation_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/summary.json",
+      "sha256": "a8395995e4d01911cda64ec285bb9d5035fb10fc0148366e116ec7294329cb26"
+    },
+    "evaluation_completion": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/completion.json",
+      "sha256": "8f2b7a0c7ca8922553e7ab67295093ccf1e1baef80c95ddf8b665b4891e6a6f8"
+    },
+    "plot_script": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/scripts/build_figures.py",
+      "sha256": "49f52dea5ce7e6fe9e8bd608ff23a6a528bfcb2b49bde0f30d892d8925efec84"
+    }
+  },
+  "source_hashes_after": {
+    "metrics": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/metrics.csv",
+      "sha256": "01544986f88fd48686fba4ddb377b4a9d7bc99d4dfb02c3b017cecbfb0963a66"
+    },
+    "comparisons": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/paired_comparisons.csv",
+      "sha256": "a548b6934249d5e3722db2d0d217db9ef0ba4b4fa54b91d7dc69e9c4a03f4f14"
+    },
+    "evaluation_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/summary.json",
+      "sha256": "a8395995e4d01911cda64ec285bb9d5035fb10fc0148366e116ec7294329cb26"
+    },
+    "evaluation_completion": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/completion.json",
+      "sha256": "8f2b7a0c7ca8922553e7ab67295093ccf1e1baef80c95ddf8b665b4891e6a6f8"
+    },
+    "plot_script": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/scripts/build_figures.py",
+      "sha256": "49f52dea5ce7e6fe9e8bd608ff23a6a528bfcb2b49bde0f30d892d8925efec84"
+    }
+  },
+  "all_sources_unchanged": true,
+  "budgets_plotted": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12
+  ],
+  "artifact_sha256": {
+    "figures/confirmation_budget_curves.pdf": "cbe72826e49041ebcfdb967b54008442e98ab4af96eb44b2be84c03e48189225",
+    "figures/confirmation_budget_curves.svg": "3306210bfceda3864a510d1aa90a2078e49533983234917df1a94b5e443f6387",
+    "figures/confirmation_budget_curves.png": "4156f2fbaf450df3ecbeccf7aa771a69be621709d5da11f59b5992b9ec879bdd",
+    "figures/paired_budget_differences.pdf": "b0c9ecff35ef1fd06d05dc9be93a2ee0ee997173624c085bb4c7617c027cafba",
+    "figures/paired_budget_differences.svg": "3601ce2490c26b3afb82c2c075deee82c439de4834b2a3f294fdb5acbc56b0ec",
+    "figures/paired_budget_differences.png": "bdfef52654ed4ef4a1f9421490b218d246eb96d2d1cb140ad7a9b51b369fe129",
+    "figures/figure_values.json": "cade839808e3e73cf9a72295ac7db76ae96cb7c493863a105484fe8bbbb8c1e2",
+    "figures/captions.json": "a7d422e2d0b64cb50ea22dd93843b36d88483bf64afcfe5cb7ae318436492636"
+  },
+  "design_audit_sha256": "23b16e2d67fd4dc30a52d62f767ac94bad74c6987704f3b03295e8492565f2d3",
+  "canvas_inches": [
+    7.0,
+    2.9
+  ],
+  "png_dpi": 300,
+  "minimum_text_points": 8.5,
+  "matplotlib": "3.10.6",
+  "numpy": "2.3.5",
+  "argv": [
+    "experiments/direct_gain_regression_confirmation/scripts/build_figures.py",
+    "--root",
+    "experiments/direct_gain_regression_confirmation"
+  ],
+  "utc": "2026-11-19T07:57:23.204354+00:00",
+  "visual_qa": "PNG previews generated; root agent must inspect them before delivery."
+}

@@ -1,0 +1,120 @@
+{
+  "version": "condition_extraction_v2_metadata_reader_recovery",
+  "conditions": {
+    "mode1_mag50": {
+      "condition": "mode1_mag50",
+      "mode": 1,
+      "magnitude_percent": 50,
+      "url": "https://ndownloader.figshare.com/files/26003087",
+      "size": 23924710848,
+      "file_name": "TEP_Mode1.h5",
+      "file_id": 26003087,
+      "published_full_file_md5": "c79ecc6d12a5ccb49caffcd8f531feae",
+      "full_file_md5_verified": false
+    },
+    "mode2_mag100": {
+      "condition": "mode2_mag100",
+      "mode": 2,
+      "magnitude_percent": 100,
+      "url": "https://ndownloader.figshare.com/files/26003162",
+      "size": 23897125720,
+      "file_name": "TEP_Mode2.h5",
+      "file_id": 26003162,
+      "published_full_file_md5": "72ee75fdf6da8e59327f04fd4fd49662",
+      "full_file_md5_verified": false
+    }
+  },
+  "per_class": 20,
+  "official_metadata_sha256": "0e8e0edbae0238312479b1d0d02dc85388409c5540680117e4a3a2f3d6202522",
+  "previous_sources": {
+    "manifests": [
+      {
+        "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp013/run_manifest.jsonl",
+        "sha256": "f36129a8bb91bdb5de7d699b463ca93cc25ebd6382d86deab30e872ada1d30ea",
+        "records": 560
+      },
+      {
+        "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp014/run_manifest.jsonl",
+        "sha256": "c67dd5cf5c768c71cf00b265acb1e6c36954946e77f396d8b8cf91a3cc27d192",
+        "records": 560
+      },
+      {
+        "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1/run_manifest.jsonl",
+        "sha256": "cf967fc4c0711b891dc279340c935fc891b08e0bbdf2273a4bcbeb7ebe13ad18",
+        "records": 560
+      },
+      {
+        "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v2/run_manifest.jsonl",
+        "sha256": "d79633d3c4cf35c0f2a45b967c0633585310c34513e54592d85a2d75acbda08f",
+        "records": 560
+      },
+      {
+        "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/run_manifest.jsonl",
+        "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+        "records": 1680
+      },
+      {
+        "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/fresh_source/run_manifest.jsonl",
+        "sha256": "df0156f52c00ca382a879d03c239e59dc393f0aa3d3088e36b08078058a04d3c",
+        "records": 560
+      }
+    ],
+    "unique_numeric_seeds": 4480,
+    "all_manifest_rows_including_excluded_count_as_previous_sources": true,
+    "frozen_reference_bank_path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+    "frozen_reference_bank_sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "reference_bank_loaded_or_refitted": false,
+    "original_measurement_labels": [
+      "A Feed",
+      "D Feed",
+      "E Feed",
+      "A and C Feed",
+      "Recycle Flow",
+      "Reactor Feed Rate",
+      "Reactor Pressure",
+      "Reactor Level",
+      "Reactor Temperature",
+      "Purge Rate",
+      "Product Sep Temp",
+      "Product Sep Level",
+      "Product Sep Pressure",
+      "Product Sep Underflow",
+      "Stripper Level",
+      "Stripper Pressure",
+      "Stripper Underflow",
+      "Stripper Temp",
+      "Stripper Steam Flow",
+      "Compressor Work",
+      "Reactor Coolant Temp",
+      "Separator Coolant Temp",
+      "Component A to Reactor",
+      "Component B to Reactor",
+      "Component C to Reactor",
+      "Component D to Reactor",
+      "Component E to Reactor",
+      "Component F to Reactor",
+      "Component A in Purge",
+      "Component B in Purge",
+      "Component C in Purge",
+      "Component D in Purge",
+      "Component E in Purge",
+      "Component F in Purge",
+      "Component G in Purge",
+      "Component H in Purge",
+      "Component D in Product",
+      "Component E in Product",
+      "Component F in Product",
+      "Component G in Product",
+      "Component H in Product"
+    ]
+  },
+  "legacy_range_module_path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_range_subset.py",
+  "legacy_range_module_sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+  "extractor_sha256": "841bc121482655a30b20b89ca03e3e9a0510db42cff2de12d857fb3698291534",
+  "selection_rule": "fault ascending, then RunID ascending; first per_class records excluding all historical numeric seeds and already selected numeric seeds in this condition; selection ignores processdata shape and values",
+  "audit_scan_rule": "enumerate all group Run keys; inspect the shortest metadata prefix containing per_class seed-eligible records; extend only when cross-fault selected seed collisions require it",
+  "enumeration_recovery_rule": "Only if HDF5 group enumeration raises RuntimeError/OSError: directly check every RunID 1..per_class across both branches, require exactly one source and a new unique numeric seed for every ID; otherwise fail without skipping holes or replacing sources. Report incomplete enumeration and only an inventory lower bound.",
+  "reference_attrs_encoding": "Nonfinite reference-only source attributes encoded as NaN/+Infinity/-Infinity strings; no conversion of seed/mode, idv, or processdata.",
+  "selected_incomplete_windows": "exclude after selection; never replenish",
+  "no_candidate_condition_or_model_performance_search": true
+}

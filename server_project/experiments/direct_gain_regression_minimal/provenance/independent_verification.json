@@ -1,0 +1,3878 @@
+{
+  "status": "PASS",
+  "scope": "Independent training-pilot artifact verification only",
+  "check_count": 607,
+  "checks": [
+    {
+      "name": "protected original unchanged: states",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz"
+    },
+    {
+      "name": "protected original unchanged: nested",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz"
+    },
+    {
+      "name": "protected original unchanged: original_model",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json"
+    },
+    {
+      "name": "protected original unchanged: original_audit",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json"
+    },
+    {
+      "name": "protected original unchanged: bank",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz"
+    },
+    {
+      "name": "protected original unchanged: selection_lock",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json"
+    },
+    {
+      "name": "protected original unchanged: core",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py"
+    },
+    {
+      "name": "protected original unchanged: preparation_script",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/prepare_training_pilot.py"
+    },
+    {
+      "name": "protected original unchanged: adapter_script",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/data_adapter.py"
+    },
+    {
+      "name": "protected original unchanged: original_config",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/configuration_frozen_before_run.json"
+    },
+    {
+      "name": "protected original unchanged: new_config_full_development_plan.json",
+      "passed": true,
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/configs/full_development_plan.json"
+    },
+    {
+      "name": "safe result manifest entry: checkpoints/best_training.pt",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: checkpoints/best_training.pt",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: checkpoints/final.pt",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: checkpoints/final.pt",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: checkpoints/initial.pt",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: checkpoints/initial.pt",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: checks.json",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: checks.json",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: configuration.json",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: configuration.json",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: shared_state_comparison.npz",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: shared_state_comparison.npz",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: shared_state_metrics.json",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: shared_state_metrics.json",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: summary.json",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: summary.json",
+      "passed": true
+    },
+    {
+      "name": "safe result manifest entry: training_curve.json",
+      "passed": true
+    },
+    {
+      "name": "saved result hash: training_curve.json",
+      "passed": true
+    },
+    {
+      "name": "completed pilot and preparation",
+      "passed": true
+    },
+    {
+      "name": "no development or final test evaluated",
+      "passed": true
+    },
+    {
+      "name": "pilot hash bound by both configuration and manifest",
+      "passed": true
+    },
+    {
+      "name": "784 states and 112 source runs",
+      "passed": true
+    },
+    {
+      "name": "all 28 classes",
+      "passed": true
+    },
+    {
+      "name": "four source runs in every class",
+      "passed": true,
+      "counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "all seven budgets source 1",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 28",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 33",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 34",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 51",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 64",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 67",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 77",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 81",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 86",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 97",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 113",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 123",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 125",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 131",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 153",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 171",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 180",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 193",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 196",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 201",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 205",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 215",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 226",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 237",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 250",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 262",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 271",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 279",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 291",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 304",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 305",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 322",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 329",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 341",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 345",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 356",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 357",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 364",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 366",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 391",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 425",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 428",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 437",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 440",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 446",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 447",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 452",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 485",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 495",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 504",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 507",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 544",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 551",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 554",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 555",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 587",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 588",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 592",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 599",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 613",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 618",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 625",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 649",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 655",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 684",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 688",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 696",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 701",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 707",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 710",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 726",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 742",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 747",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 753",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 766",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 787",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 792",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 800",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 812",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 831",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 840",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 843",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 847",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 863",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 869",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 870",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 890",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 903",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 918",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 922",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 924",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 944",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 950",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 951",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 978",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 993",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 999",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1002",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1009",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1033",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1052",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1066",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1071",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1086",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1089",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1098",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1099",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1122",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1126",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1139",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets source 1156",
+      "passed": true
+    },
+    {
+      "name": "selected state indices match manifest",
+      "passed": true
+    },
+    {
+      "name": "selected source indices match manifest",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: source_row",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: y",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: budget",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: fold_id",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: mask",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: candidate_mask",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: q",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: logq",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: Delta",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: G_ccg",
+      "passed": true
+    },
+    {
+      "name": "same EXP012 origin: original_weight",
+      "passed": true
+    },
+    {
+      "name": "saved comparison same pilot source_row",
+      "passed": true
+    },
+    {
+      "name": "saved comparison same pilot state_id",
+      "passed": true
+    },
+    {
+      "name": "saved comparison same pilot y",
+      "passed": true
+    },
+    {
+      "name": "saved comparison same pilot budget",
+      "passed": true
+    },
+    {
+      "name": "saved comparison same pilot fold_id",
+      "passed": true
+    },
+    {
+      "name": "saved comparison same pilot candidate_mask",
+      "passed": true
+    },
+    {
+      "name": "saved target unchanged",
+      "passed": true
+    },
+    {
+      "name": "saved CCG unchanged",
+      "passed": true
+    },
+    {
+      "name": "saved Global OOF unchanged",
+      "passed": true
+    },
+    {
+      "name": "original s2 unchanged",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 0.0,
+      "rtol": 0.0
+    },
+    {
+      "name": "conditional original weights",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-15,
+      "rtol": 1e-10
+    },
+    {
+      "name": "common preserved weight ratio",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-10
+    },
+    {
+      "name": "saved metric weights",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-15,
+      "rtol": 1e-10
+    },
+    {
+      "name": "candidate complement",
+      "passed": true
+    },
+    {
+      "name": "candidate count",
+      "passed": true
+    },
+    {
+      "name": "all fixed method scope combinations present",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression state MSE",
+      "passed": true,
+      "max_absolute_error": 8.881784197001252e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression legal deterministic selection",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression selected realized gain",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/all_states counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/decision_t_lt_16 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/terminal_t_eq_16 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_0/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_0 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_1/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_1 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_2/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_2 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_4/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_4 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_8/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_8 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_12/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_12 counts",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression/budget_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "direct_gain_regression/budget_16 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg state MSE",
+      "passed": true,
+      "max_absolute_error": 1.7763568394002505e-15,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg legal deterministic selection",
+      "passed": true
+    },
+    {
+      "name": "ccg selected realized gain",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/all_states counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/decision_t_lt_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/decision_t_lt_16 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/terminal_t_eq_16 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_0/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_0 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_1/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_1 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_2/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_2 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_4/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_4 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_8/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_8 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_12/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_12 counts",
+      "passed": true
+    },
+    {
+      "name": "ccg/budget_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "ccg/budget_16 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof state MSE",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof legal deterministic selection",
+      "passed": true
+    },
+    {
+      "name": "global_oof selected realized gain",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/all_states counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/decision_t_lt_16 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/terminal_t_eq_16 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_0/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 2.220446049250313e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 2.220446049250313e-16,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_0 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_1/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_1 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_2/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 5.551115123125783e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_2 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_4/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_4 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_8/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_8 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_12/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_12 counts",
+      "passed": true
+    },
+    {
+      "name": "global_oof/budget_16/candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/candidate_rmse_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/candidate_rmse_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/unweighted_candidate_mse_nats2 metric",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/unweighted_candidate_mse_nats2 summary",
+      "passed": true,
+      "max_absolute_error": 1.3877787807814457e-17,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/unweighted_mean_selected_realized_gain_nats metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/unweighted_mean_selected_realized_gain_nats summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/original_subset_weight_fraction metric",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16/original_subset_weight_fraction summary",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "global_oof/budget_16 counts",
+      "passed": true
+    },
+    {
+      "name": "51 saved epochs including initialization",
+      "passed": true
+    },
+    {
+      "name": "best epoch selected only by training objective",
+      "passed": true
+    },
+    {
+      "name": "best training objective",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "best prediction objective",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "initial saved prediction MSE",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "final saved prediction MSE",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 0 nonuniform posterior state available",
+      "passed": true
+    },
+    {
+      "name": "fold 0 nonuniform Global CPU CUDA",
+      "passed": true,
+      "max_absolute_error": 8.271806125530277e-25,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 0 nonuniform Global saved CPU",
+      "passed": true,
+      "max_absolute_error": 8.271806125530277e-25,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 0 nonuniform saved q",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 0 nonuniform signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 1 nonuniform posterior state available",
+      "passed": true
+    },
+    {
+      "name": "fold 1 nonuniform Global CPU CUDA",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 1 nonuniform Global saved CPU",
+      "passed": true,
+      "max_absolute_error": 2.7755575615628914e-17,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 1 nonuniform saved q",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 1 nonuniform signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 2 nonuniform posterior state available",
+      "passed": true
+    },
+    {
+      "name": "fold 2 nonuniform Global CPU CUDA",
+      "passed": true,
+      "max_absolute_error": 4.3790577010150533e-47,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 2 nonuniform Global saved CPU",
+      "passed": true,
+      "max_absolute_error": 4.3790577010150533e-47,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 2 nonuniform saved q",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 2 nonuniform signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 3 nonuniform posterior state available",
+      "passed": true
+    },
+    {
+      "name": "fold 3 nonuniform Global CPU CUDA",
+      "passed": true,
+      "max_absolute_error": 4.70197740328915e-38,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 3 nonuniform Global saved CPU",
+      "passed": true,
+      "max_absolute_error": 4.70197740328915e-38,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 3 nonuniform saved q",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 3 nonuniform signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 4 nonuniform posterior state available",
+      "passed": true
+    },
+    {
+      "name": "fold 4 nonuniform Global CPU CUDA",
+      "passed": true,
+      "max_absolute_error": 4.81482486096809e-35,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 4 nonuniform Global saved CPU",
+      "passed": true,
+      "max_absolute_error": 4.81482486096809e-35,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 4 nonuniform saved q",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "fold 4 nonuniform signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-10
+    },
+    {
+      "name": "all verification inputs unchanged",
+      "passed": true
+    }
+  ],
+  "recomputed_primary_scope_metrics": [
+    {
+      "method": "direct_gain_regression",
+      "scope": "all_states",
+      "candidate_mse_nats2": 0.2809921179948145,
+      "candidate_rmse_nats": 0.5300868966450826,
+      "mean_selected_realized_gain_nats": 0.4874816214202027,
+      "unweighted_candidate_mse_nats2": 0.2704119799401089,
+      "unweighted_mean_selected_realized_gain_nats": 0.49374732422714745,
+      "original_subset_weight_fraction": 1.0
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "decision_t_lt_16",
+      "candidate_mse_nats2": 0.31448619747251516,
+      "candidate_rmse_nats": 0.5607906895380086,
+      "mean_selected_realized_gain_nats": 0.5012219038432608,
+      "unweighted_candidate_mse_nats2": 0.30195108011994204,
+      "unweighted_mean_selected_realized_gain_nats": 0.5060317117313508,
+      "original_subset_weight_fraction": 0.8571428571428572
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "terminal_t_eq_16",
+      "candidate_mse_nats2": 0.08002764112861059,
+      "candidate_rmse_nats": 0.2828915713283282,
+      "mean_selected_realized_gain_nats": 0.4050399268818532,
+      "unweighted_candidate_mse_nats2": 0.08117737886111016,
+      "unweighted_mean_selected_realized_gain_nats": 0.42004099920192767,
+      "original_subset_weight_fraction": 0.14285714285714285
+    },
+    {
+      "method": "ccg",
+      "scope": "all_states",
+      "candidate_mse_nats2": 0.3225523329808473,
+      "candidate_rmse_nats": 0.5679369093313511,
+      "mean_selected_realized_gain_nats": 0.3573332387073421,
+      "unweighted_candidate_mse_nats2": 0.31026512631973,
+      "unweighted_mean_selected_realized_gain_nats": 0.36454198454667563,
+      "original_subset_weight_fraction": 1.0
+    },
+    {
+      "method": "ccg",
+      "scope": "decision_t_lt_16",
+      "candidate_mse_nats2": 0.3568722519138012,
+      "candidate_rmse_nats": 0.5973878571864356,
+      "mean_selected_realized_gain_nats": 0.3761819665991395,
+      "unweighted_candidate_mse_nats2": 0.34250351136118595,
+      "unweighted_mean_selected_realized_gain_nats": 0.381379102358851,
+      "original_subset_weight_fraction": 0.8571428571428572
+    },
+    {
+      "method": "ccg",
+      "scope": "terminal_t_eq_16",
+      "candidate_mse_nats2": 0.11663281938312396,
+      "candidate_rmse_nats": 0.34151547458808357,
+      "mean_selected_realized_gain_nats": 0.24424087135655745,
+      "unweighted_candidate_mse_nats2": 0.11683481607099432,
+      "unweighted_mean_selected_realized_gain_nats": 0.2635192776736232,
+      "original_subset_weight_fraction": 0.14285714285714285
+    },
+    {
+      "method": "global_oof",
+      "scope": "all_states",
+      "candidate_mse_nats2": 0.3233249960308112,
+      "candidate_rmse_nats": 0.5686167391405315,
+      "mean_selected_realized_gain_nats": 0.34617372879676317,
+      "unweighted_candidate_mse_nats2": 0.3110259710244683,
+      "unweighted_mean_selected_realized_gain_nats": 0.3539847441195078,
+      "original_subset_weight_fraction": 1.0
+    },
+    {
+      "method": "global_oof",
+      "scope": "decision_t_lt_16",
+      "candidate_mse_nats2": 0.3575628716265748,
+      "candidate_rmse_nats": 0.5979656107390916,
+      "mean_selected_realized_gain_nats": 0.36816545566634307,
+      "unweighted_candidate_mse_nats2": 0.34318327748074323,
+      "unweighted_mean_selected_realized_gain_nats": 0.3740062221854717,
+      "original_subset_weight_fraction": 0.8571428571428572
+    },
+    {
+      "method": "global_oof",
+      "scope": "terminal_t_eq_16",
+      "candidate_mse_nats2": 0.11789774245622928,
+      "candidate_rmse_nats": 0.3433624068768002,
+      "mean_selected_realized_gain_nats": 0.21422336757928376,
+      "unweighted_candidate_mse_nats2": 0.11808213228681885,
+      "unweighted_mean_selected_realized_gain_nats": 0.23385587572372477,
+      "original_subset_weight_fraction": 0.14285714285714285
+    }
+  ],
+  "nonuniform_global_forward_checks": [
+    {
+      "fold": 0,
+      "pilot_state_index": 17,
+      "original_state_id": 234,
+      "source_row": 33,
+      "budget": 4,
+      "max_q": 0.9999999997955635,
+      "cpu_cuda_max_abs": 8.271806125530277e-25,
+      "saved_cpu_max_abs": 8.271806125530277e-25,
+      "query_fold_excluded": true,
+      "reference_own_fold_excluded": true
+    },
+    {
+      "fold": 1,
+      "pilot_state_index": 80,
+      "original_state_id": 794,
+      "source_row": 113,
+      "budget": 4,
+      "max_q": 0.10402343762517957,
+      "cpu_cuda_max_abs": 2.7755575615628914e-17,
+      "saved_cpu_max_abs": 2.7755575615628914e-17,
+      "query_fold_excluded": true,
+      "reference_own_fold_excluded": true
+    },
+    {
+      "fold": 2,
+      "pilot_state_index": 3,
+      "original_state_id": 10,
+      "source_row": 1,
+      "budget": 4,
+      "max_q": 1.0,
+      "cpu_cuda_max_abs": 4.3790577010150533e-47,
+      "saved_cpu_max_abs": 4.3790577010150533e-47,
+      "query_fold_excluded": true,
+      "reference_own_fold_excluded": true
+    },
+    {
+      "fold": 3,
+      "pilot_state_index": 10,
+      "original_state_id": 199,
+      "source_row": 28,
+      "budget": 4,
+      "max_q": 1.0,
+      "cpu_cuda_max_abs": 4.70197740328915e-38,
+      "saved_cpu_max_abs": 4.70197740328915e-38,
+      "query_fold_excluded": true,
+      "reference_own_fold_excluded": true
+    },
+    {
+      "fold": 4,
+      "pilot_state_index": 24,
+      "original_state_id": 241,
+      "source_row": 34,
+      "budget": 4,
+      "max_q": 1.0,
+      "cpu_cuda_max_abs": 4.81482486096809e-35,
+      "saved_cpu_max_abs": 4.81482486096809e-35,
+      "query_fold_excluded": true,
+      "reference_own_fold_excluded": true
+    }
+  ],
+  "input_hashes_before": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/configs/full_development_plan.json": "79ba42eaac84650a05419efa5884c7719f98067b118e8e7c60a52860abe2ae00",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/pilot.npz": "0fe520ae8b3d17deac176f176a13119d4806975dbcc51ce8b0fdccd91f55b7bd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/pilot_manifest.json": "3f1d3bc0b638181034f8261fac14fe3d776e255b6c10e6e56bd7b6e01442031f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/preparation_checks.json": "e9562244ee64dd2d9b16d68cbfa97956309f7526634e77a1580cb84dc7e9ace9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/provenance_after.json": "0a57e341cb300e102b04b0e878a43327172f4a87d8a486351c6c84778ad59e38",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/provenance_before.json": "817081877a160f31280e89025cad83bd404107556f1b9906021efcd77d4cc951",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/artifact_hashes.json": "e54d4cde9b415a657866a38d550865cd17c7e798a5e7e0f84fd63d0fe5bc3c70",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/configuration.json": "6311581252c14aa11c02f742a31d78615d6bba5746f96aa0dca476c6029e3ba1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/shared_state_comparison.npz": "43973cd435d8631740a77c3bb9a6329d47ea15c1e09a0a578128446d96237bff",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/shared_state_metrics.json": "e7500c09f7ff360eaacbac43ceb0df89fc34611685e37902bc8e7b9e692e5f42",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/summary.json": "9cb271e4d71f7df7ff447dfa3127faeccf5fbe1f25e27165196908a4a24f702c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/training_curve.json": "c0403f76b7f780e885cd524db71160ec537170c6ca946cae324abb58f4b479e2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/prepare_training_pilot.py": "fd247cab1608944034a8d9bfdf925f20f82b6b1d8a661117dc2a6a28df2d81eb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/verify_pilot_results.py": "edcb265a3452c22d9d9d4a5ce37e3eb8f89e758e1f904655a6e688d397ee8437",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/configuration_frozen_before_run.json": "c1f2331e364ac59b59bf1160dc820b4d83ce75ac798f0cd792a6ce18c4c10d4c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3"
+  },
+  "input_hashes_after": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/configs/full_development_plan.json": "79ba42eaac84650a05419efa5884c7719f98067b118e8e7c60a52860abe2ae00",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/pilot.npz": "0fe520ae8b3d17deac176f176a13119d4806975dbcc51ce8b0fdccd91f55b7bd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/pilot_manifest.json": "3f1d3bc0b638181034f8261fac14fe3d776e255b6c10e6e56bd7b6e01442031f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/preparation_checks.json": "e9562244ee64dd2d9b16d68cbfa97956309f7526634e77a1580cb84dc7e9ace9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/provenance_after.json": "0a57e341cb300e102b04b0e878a43327172f4a87d8a486351c6c84778ad59e38",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/data/provenance_before.json": "817081877a160f31280e89025cad83bd404107556f1b9906021efcd77d4cc951",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/artifact_hashes.json": "e54d4cde9b415a657866a38d550865cd17c7e798a5e7e0f84fd63d0fe5bc3c70",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/configuration.json": "6311581252c14aa11c02f742a31d78615d6bba5746f96aa0dca476c6029e3ba1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/shared_state_comparison.npz": "43973cd435d8631740a77c3bb9a6329d47ea15c1e09a0a578128446d96237bff",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/shared_state_metrics.json": "e7500c09f7ff360eaacbac43ceb0df89fc34611685e37902bc8e7b9e692e5f42",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/summary.json": "9cb271e4d71f7df7ff447dfa3127faeccf5fbe1f25e27165196908a4a24f702c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/results/training_pilot_v1/training_curve.json": "c0403f76b7f780e885cd524db71160ec537170c6ca946cae324abb58f4b479e2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/prepare_training_pilot.py": "fd247cab1608944034a8d9bfdf925f20f82b6b1d8a661117dc2a6a28df2d81eb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal/scripts/verify_pilot_results.py": "edcb265a3452c22d9d9d4a5ce37e3eb8f89e758e1f904655a6e688d397ee8437",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/configuration_frozen_before_run.json": "c1f2331e364ac59b59bf1160dc820b4d83ce75ac798f0cd792a6ce18c4c10d4c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3"
+  },
+  "original_sources_unchanged": true,
+  "models_trained": 0,
+  "development_numeric_reads": false,
+  "test_numeric_reads": false,
+  "device": "cuda:0",
+  "threads": 2,
+  "gpu_memory_fraction": 0.3,
+  "seconds": 0.9371752119914163,
+  "finished_utc": "2026-11-19T06:58:27.969868+00:00",
+  "command": [
+    "experiments/direct_gain_regression_minimal/scripts/verify_pilot_results.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence"
+  ]
+}

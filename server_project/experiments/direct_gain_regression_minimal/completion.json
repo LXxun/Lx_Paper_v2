@@ -1,0 +1,18 @@
+{
+  "experiment": "DGR-001",
+  "status": "COMPLETE_TRAINING_PILOT",
+  "completed_utc": "2026-11-19T06:59:19.340773+00:00",
+  "training_runs": 112,
+  "states": 784,
+  "epochs": 50,
+  "preparation_checks": 48,
+  "training_checks": 28,
+  "independent_verification_checks": 607,
+  "development_evaluated": false,
+  "final_test_evaluated": false,
+  "diagnosticians_trained": 0,
+  "regressors_trained": 1,
+  "official_source_commit": "06ba70f7bcd54dbd8ccd64bed398dfef90d09da5",
+  "paper_v5_files_unchanged": 126,
+  "next_action": "Full 1157-run training and original 278-run development comparison is configured, not executed; wait for user instruction."
+}

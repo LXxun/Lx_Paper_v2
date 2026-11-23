@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{SCM gain-estimation and decision-loss ablations under the same perturbed-graph macro estimand. Paired differences are CCG-G minus the indicated rule.}
+\label{tab:scm-ablation}
+\begin{tabular}{lrrrr}
+\toprule
+Rule & RMSE & Regret & $\Delta$RMSE [95\% CI] & $\Delta$regret [95\% CI] \\
+\midrule
+CCG & 0.1625 & 0.0128 & \shortstack[r]{-0.0160\\{[-0.0621, +0.0286]}} & \shortstack[r]{-0.0052\\{[-0.0090, -0.0014]}} \\[4pt]
+Neighbor weights & 0.4515 & 0.0090 & \shortstack[r]{-0.3049\\{[-0.4042, -0.2004]}} & \shortstack[r]{-0.0014\\{[-0.0032, +0.0007]}} \\[4pt]
+Legacy NLL gate & 0.4124 & 0.0085 & \shortstack[r]{-0.2658\\{[-0.3646, -0.1627]}} & \shortstack[r]{-0.0009\\{[-0.0027, +0.0012]}} \\[4pt]
+NLL gate & 0.3329 & 0.0077 & \shortstack[r]{-0.1863\\{[-0.2770, -0.0905]}} & \shortstack[r]{-0.0001\\{[-0.0019, +0.0019]}} \\[4pt]
+Rank-only gate & 0.1471 & 0.0081 & \shortstack[r]{-0.0006\\{[-0.0067, +0.0031]}} & \shortstack[r]{-0.0005\\{[-0.0018, +0.0003]}} \\[4pt]
+Level-only gate & 0.1586 & 0.0085 & \shortstack[r]{-0.0121\\{[-0.0182, -0.0050]}} & \shortstack[r]{-0.0009\\{[-0.0016, -0.0003]}} \\[4pt]
+Global gain mixture & 0.1592 & 0.0131 & \shortstack[r]{-0.0127\\{[-0.0530, +0.0223]}} & \shortstack[r]{-0.0055\\{[-0.0093, -0.0019]}} \\[4pt]
+CCG-G & 0.1465 & 0.0076 & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize Negative paired differences favor CCG-G. NLL gate uses the matched state pool; Legacy NLL gate is retained separately. Lower regression error and lower decision regret are distinct outcomes.\end{minipage}
+\end{table}

@@ -1,0 +1,37 @@
+{
+  "experiment": "DGR-002",
+  "status": "COMPLETE",
+  "completed_utc": "2026-11-19T07:27:31.585664+00:00",
+  "train_runs": 1157,
+  "train_states": 8099,
+  "development_runs": 278,
+  "primary_states": 1668,
+  "separate_t16_states": 278,
+  "training_epochs": 200,
+  "best_epoch": 197,
+  "training_checks": 51,
+  "evaluation_checks": 18,
+  "independent_checks": 1169,
+  "primary_comparison": [
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.01791844722101521,
+      "ci95_low": 0.010884843938199305,
+      "ci95_high": 0.025314782771751913,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": true,
+      "relative_difference_percent": 4.614695082519657,
+      "relative_ci95_low_percent": 2.7812079685825304,
+      "relative_ci95_high_percent": 6.719459866601442
+    }
+  ],
+  "original_pilot_files_unchanged": 48,
+  "paper_v5_files_unchanged": 126,
+  "confirmation_evaluated": false,
+  "paper_edited": false,
+  "figures_directory": "figures_v2",
+  "next_action": "Stop and await user instructions; no extra search or cohorts."
+}

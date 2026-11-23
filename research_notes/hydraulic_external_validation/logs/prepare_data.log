@@ -1,0 +1,18 @@
+Audited PS1
+Audited PS2
+Audited PS3
+Audited PS4
+Audited PS5
+Audited PS6
+Audited EPS1
+Audited FS1
+Audited FS2
+Audited TS1
+Audited TS2
+Audited TS3
+Audited TS4
+Audited VS1
+Audited CE
+Audited CP
+Audited SE
+{"split_summary": {"train": {"cycles": 1360, "groups": 78, "labels": {"cooler": {"3": 440, "20": 450, "100": 470}, "valve": {"73": 220, "80": 220, "90": 220, "100": 700}, "pump": {"0": 770, "1": 290, "2": 300}, "accumulator": {"90": 510, "100": 240, "115": 240, "130": 370}}, "stable_flag": {"0": 750, "1": 610}}, "validation": {"cycles": 422, "groups": 53, "labels": {"cooler": {"3": 145, "20": 143, "100": 134}, "valve": {"73": 70, "80": 70, "90": 70, "100": 212}, "pump": {"0": 217, "1": 104, "2": 101}, "accumulator": {"90": 144, "100": 81, "115": 77, "130": 120}}, "stable_flag": {"0": 350, "1": 72}}, "test": {"cycles": 423, "groups": 63, "labels": {"cooler": {"3": 147, "20": 139, "100": 137}, "valve": {"73": 70, "80": 70, "90": 70, "100": 213}, "pump": {"0": 234, "1": 98, "2": 91}, "accumulator": {"90": 154, "100": 78, "115": 82, "130": 109}}, "stable_flag": {"0": 349, "1": 74}}}, "train_folds": [{"fold": 0, "cycles": 330, "groups": 14}, {"fold": 1, "cycles": 330, "groups": 14}, {"fold": 2, "cycles": 180, "groups": 18}, {"fold": 3, "cycles": 340, "groups": 14}, {"fold": 4, "cycles": 180, "groups": 18}], "elapsed_seconds": 3.6323956600099336}

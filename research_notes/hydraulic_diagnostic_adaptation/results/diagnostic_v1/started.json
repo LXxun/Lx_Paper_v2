@@ -1,0 +1,36 @@
+{
+  "started_utc": "2026-11-19T05:16:10.645120+00:00",
+  "scope": "exploratory TRAIN-only grouped OOF diagnostic",
+  "source_hashes": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/data/processed/train.npz": "d88927ad61336c301a79b8dea35141766835d9fd7b66cf0876b167e72dcb0555",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/data/train_temporal.npz": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/configs/protocol.json": "3143d55e8d97c4701c81bcc1719f27a98300bc7728e03d27c2f8152664724a8f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/grouped_acquisition.py": "95ebea2d3ed72173416ad38815cc979f4e0e208c7e18e7165eb10cecb288029c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/scripts/run_diagnostic.py": "73f96d25b17da7f61b2e960a63f6207bc262694da006e23949345687206bb6ac"
+  },
+  "validation_test_predictions": false,
+  "argv": [
+    "scripts/run_diagnostic.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation",
+    "--source-root",
+    "../hydraulic_external_validation"
+  ],
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "sklearn": "1.7.2",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "host": "ubuntu",
+  "compute_backend": "CPU NumPy/SciPy/sklearn on authorized 4090 server",
+  "gpu_availability_inference": "Not checked by this CPU-specific runner.",
+  "thread_limit": 2,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "NUMEXPR_NUM_THREADS": "2"
+  },
+  "rf_seed": 2026112001,
+  "bootstrap_seed": 2026112002
+}

@@ -1,0 +1,18 @@
+{
+  "pid": 168846,
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_reliability_confirmation.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--source-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/protocol_frozen_before_extraction.json",
+    "--device",
+    "cuda:0"
+  ],
+  "utc": "2026-11-18T07:06:37.523296+00:00"
+}

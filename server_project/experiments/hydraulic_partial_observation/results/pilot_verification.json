@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-19T05:39:28.186371+00:00",
+  "checks_passed": 3559,
+  "scope": "Independent saved-prediction/metadata verification; no new fit, validation or test evaluation",
+  "max_recomputed_shared_candidate_gain_error": 6.536993168992922e-13,
+  "original_source_files_preserved": {
+    "hydraulic_external_validation": 124,
+    "hydraulic_diagnostic_adaptation": 77
+  },
+  "frozen_code_files_verified": {
+    "preparation": 4,
+    "pilot": 5
+  },
+  "preservation_snapshot_sha256": "28a27b5888c439b11be4607b0e65da05637a40492eb5f5c150cef5ab6b6bc1ac",
+  "four_task_equal_weight_bac_auc_0_4": {
+    "ccg": 0.8333333333333333,
+    "oof_global": 0.8229166666666666,
+    "knn_empirical_gain": 0.8216145833333333,
+    "plugin_eig": 0.8450520833333333,
+    "posterior_mean_separation": 0.7356770833333333
+  },
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/verify_pilot.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--adaptation-root",
+    "../hydraulic_diagnostic_adaptation"
+  ],
+  "script_sha256": "6603dc80ebb7295ff001f03558152c5aaacc1f24820be5f447870de54642e1f1",
+  "pilot_summary_sha256": "cec665cc82fb947fd9f4b8144ae86760db836de0ae7b0d4998f6dd73a2715b94",
+  "total_seconds": 0.5295304479950573,
+  "validation_test_numeric_arrays_opened": false
+}

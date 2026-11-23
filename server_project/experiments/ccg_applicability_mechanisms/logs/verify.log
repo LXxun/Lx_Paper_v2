@@ -1,0 +1,15 @@
+{"status": "PASS", "file": "tep_development.npz", "completed": 1, "total": 16}
+{"status": "PASS", "file": "tep_fresh.npz", "completed": 2, "total": 16}
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/verify_mechanisms.py", line 491, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/verify_mechanisms.py", line 473, in main
+    record["independent_checks"] = verify_hydraulic(z, meta, project, core) if dataset == "hydraulic" else verify_scalar(z, meta, project, dataset)
+                                                                                                           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/verify_mechanisms.py", line 392, in verify_scalar
+    selected = probes(z)
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/verify_mechanisms.py", line 245, in probes
+    return [int(np.flatnonzero((z["source"] == row) & (z["budget"] == t))[0]) for row, t in zip(selected, budgets)]
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 0 is out of bounds for axis 0 with size 0

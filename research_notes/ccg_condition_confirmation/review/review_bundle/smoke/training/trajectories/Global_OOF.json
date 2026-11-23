@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T06:13:08.140016+00:00",
+  "input_fingerprint": "116db5cbec99253439c14ad9b561c338444bc9eb2294ce3e686341c9811759e7",
+  "npz_sha256": "0d3e571fb5a9ff7877a6c3829db4628b91c1603927d076e4456df74c56bc3bcc",
+  "method": "Global_OOF",
+  "n_sources": 8,
+  "reading_limit": 16,
+  "scoring_seconds": 0.04645129572600126,
+  "wall_seconds": 0.050555141060613096,
+  "peak_allocated_bytes": 285125120,
+  "peak_reserved_bytes": 752877568,
+  "score_units": "nats",
+  "checks": {
+    "max_posterior_error": 7.275957614183426e-12,
+    "max_gain_identity_error": 0.0,
+    "labels_seen_by_policy": false,
+    "legal_actions": true,
+    "full_endpoint_identity": true
+  },
+  "full_endpoint_scope": "Independent all-41 diagnostic endpoint; not an extension of the 16-read policy evaluation"
+}

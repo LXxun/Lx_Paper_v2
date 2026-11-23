@@ -1,0 +1,41 @@
+{
+  "hostname": "ubuntu",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "executable": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+  "numpy": "2.3.5",
+  "torch": "2.10.0+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "device": "cuda:0",
+  "threads": 2,
+  "gpu_memory_fraction": 0.3,
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 2,
+      "prefix": "libgomp",
+      "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/lib/libgomp.so.1",
+      "version": null
+    }
+  ],
+  "command": [
+    "experiments/direct_gain_regression_minimal/scripts/prepare_training_pilot.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence"
+  ],
+  "started_utc": "2026-11-19T06:54:34.125787+00:00"
+}

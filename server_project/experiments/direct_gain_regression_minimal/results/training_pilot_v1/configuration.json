@@ -1,0 +1,57 @@
+{
+  "experiment": "DGR-001",
+  "stage": "training_pipeline_pilot_only",
+  "seed": 2026111906,
+  "n_states": 784,
+  "n_sources": 112,
+  "epochs": 50,
+  "batch_size": 128,
+  "network": {
+    "input": 110,
+    "hidden": [
+      128,
+      128
+    ],
+    "activations": "ReLU",
+    "dropout": 0.3,
+    "output": 41,
+    "output_activation": "none",
+    "dtype": "float32"
+  },
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "weight_decay": 0,
+    "foreach": false
+  },
+  "s2": 0.4013049101207052,
+  "objective": "sum normalized original state weights * legal-candidate MSE / frozen full-training s2",
+  "minibatch_objective": "n_states / batch_size_actual * sum batch weights * legal-candidate normalized MSE",
+  "checkpoint_selection": "minimum full-subset weighted training objective with dropout disabled; includes initialization",
+  "no_target_clipping": true,
+  "diagnostician_frozen": true,
+  "development_evaluated": false,
+  "final_test_evaluated": false,
+  "cuda_device": 0,
+  "cpu_threads": 2,
+  "gpu_memory_fraction_limit": 0.3,
+  "argv": [
+    "experiments/direct_gain_regression_minimal/scripts/run_pilot.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_minimal"
+  ],
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "torch": "2.10.0+cu128",
+  "cuda_runtime": "12.8",
+  "cudnn": 91002,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_total_memory_bytes": 25243287552,
+  "parameter_count": 36009,
+  "data_sha256": "0fe520ae8b3d17deac176f176a13119d4806975dbcc51ce8b0fdccd91f55b7bd",
+  "script_sha256": {
+    "data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "direct_gain_model.py": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+    "prepare_training_pilot.py": "fd247cab1608944034a8d9bfdf925f20f82b6b1d8a661117dc2a6a28df2d81eb",
+    "run_pilot.py": "94ec18a47166b879f55b3963b9d8b898a9d23ad3cc64eeb7fb6095724cff2cfa"
+  }
+}

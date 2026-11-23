@@ -1,0 +1,23 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"stage": "fit_locked", "dataset": "tep", "states": 8099}
+{"stage": "fit_locked", "graph_seed": 2026111801, "quality": "clean", "states": 2400}
+{"stage": "fit_locked", "graph_seed": 2026111801, "quality": "perturbed", "states": 2400}
+{"stage": "fit_locked", "graph_seed": 2026111802, "quality": "clean", "states": 2400}
+{"stage": "fit_locked", "graph_seed": 2026111802, "quality": "perturbed", "states": 2400}
+{"stage": "fit_locked", "graph_seed": 2026111803, "quality": "clean", "states": 2400}
+{"stage": "fit_locked", "graph_seed": 2026111803, "quality": "perturbed", "states": 2400}
+{"stage": "scm_evaluation", "graph_seed": 2026111801, "quality": "clean", "joint_ranking_regret": 0.0037217690781453073, "joint_stop_regret": 0.004652211347681633}
+{"stage": "scm_evaluation", "graph_seed": 2026111801, "quality": "perturbed", "joint_ranking_regret": 0.0043871731165826796, "joint_stop_regret": 0.005483966395728348}
+{"stage": "scm_evaluation", "graph_seed": 2026111802, "quality": "clean", "joint_ranking_regret": 0.0014568205386555867, "joint_stop_regret": 0.001821025673319483}
+{"stage": "scm_evaluation", "graph_seed": 2026111802, "quality": "perturbed", "joint_ranking_regret": 0.006060417060709971, "joint_stop_regret": 0.0075755213258874654}
+{"stage": "scm_evaluation", "graph_seed": 2026111803, "quality": "clean", "joint_ranking_regret": 0.0010340738134230196, "joint_stop_regret": 0.0012925922667787744}
+{"stage": "scm_evaluation", "graph_seed": 2026111803, "quality": "perturbed", "joint_ranking_regret": 0.010783940005314258, "joint_stop_regret": 0.013479925006642824}
+{"stage": "tep_validation", "method": "q", "seconds": 2.901835305005079}
+{"stage": "tep_validation", "method": "neighbor", "seconds": 1.8224120480008423}
+{"stage": "tep_validation", "method": "legacy_gate", "seconds": 1.8226225139806047}
+{"stage": "tep_validation", "method": "nll_gate", "seconds": 1.8223431340011302}
+{"stage": "tep_validation", "method": "rank_gate", "seconds": 1.8233574510086328}
+{"stage": "tep_validation", "method": "level_gate", "seconds": 1.8223948999948334}
+{"stage": "tep_validation", "method": "joint_gate", "seconds": 1.8269429310166743}
+{"stage": "tep_validation", "method": "joint_global", "seconds": 1.8270382219925523}

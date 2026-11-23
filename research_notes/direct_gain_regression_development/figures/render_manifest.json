@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "source_hashes_before": {
+    "metrics": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/metrics.csv",
+      "sha256": "d502a9530051fa90c8f13482b97a3099a20f993f3527c9b7ca18c0b4433fe3f2"
+    },
+    "comparisons": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/paired_comparisons.csv",
+      "sha256": "5a91327dc962ec642c64d852acaeaeebe1a9acf1e792ae094c422bac7f7daabc"
+    },
+    "evaluation_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/summary.json",
+      "sha256": "2be5d8e98751194cb0334abeb9f9a810cd4f156f2e11f4a9d1b1a87c71fcb131"
+    },
+    "evaluation_completion": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/completion.json",
+      "sha256": "93b5aa1ac491a7ed565a7ecb7f1e514cb33b717ccc8a3fa6a628f50f5933b593"
+    },
+    "training_curve": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/training_curve.json",
+      "sha256": "727061f727e25f6753fa4cc0e66618b134b58d1cea43910da6bc9c1fa4c906df"
+    },
+    "training_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/summary.json",
+      "sha256": "dcffdc9e3705b84c173cd593c845434893d605517be30ced8facc9ea4ecf3c99"
+    },
+    "plot_script": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/scripts/build_figures.py",
+      "sha256": "c4de908fcdae408de9e99d551ab9d86a9bbd8fcf1fed4e0f7a083ee5bc5e9ca3"
+    }
+  },
+  "source_hashes_after": {
+    "metrics": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/metrics.csv",
+      "sha256": "d502a9530051fa90c8f13482b97a3099a20f993f3527c9b7ca18c0b4433fe3f2"
+    },
+    "comparisons": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/paired_comparisons.csv",
+      "sha256": "5a91327dc962ec642c64d852acaeaeebe1a9acf1e792ae094c422bac7f7daabc"
+    },
+    "evaluation_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/summary.json",
+      "sha256": "2be5d8e98751194cb0334abeb9f9a810cd4f156f2e11f4a9d1b1a87c71fcb131"
+    },
+    "evaluation_completion": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/evaluation/completion.json",
+      "sha256": "93b5aa1ac491a7ed565a7ecb7f1e514cb33b717ccc8a3fa6a628f50f5933b593"
+    },
+    "training_curve": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/training_curve.json",
+      "sha256": "727061f727e25f6753fa4cc0e66618b134b58d1cea43910da6bc9c1fa4c906df"
+    },
+    "training_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/summary.json",
+      "sha256": "dcffdc9e3705b84c173cd593c845434893d605517be30ced8facc9ea4ecf3c99"
+    },
+    "plot_script": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/scripts/build_figures.py",
+      "sha256": "c4de908fcdae408de9e99d551ab9d86a9bbd8fcf1fed4e0f7a083ee5bc5e9ca3"
+    }
+  },
+  "all_sources_unchanged": true,
+  "artifact_sha256": {
+    "figures/development_budget_curves.pdf": "20bff207c1c6603935e1d02208b93faeb1cdbb831d756e2fb64d8a1e677ee0f6",
+    "figures/development_budget_curves.svg": "45d9e41e7425375cb0b39fd04c4729ffba780421e3ffd8ed68639a07d5f4d987",
+    "figures/development_budget_curves.png": "306edb1c0e38b0ea4178f4a1b4508028c51908edaae1c111c5d22040e81a4195",
+    "figures/paired_budget_differences.pdf": "791cf2f3a1c3cb09be9d0eef2a22146cd9c19c84be570fd67f66ab9c49e1910a",
+    "figures/paired_budget_differences.svg": "2d9db0f388f3b2b6073eb00a622e5629b4cbaa0f4cc0f015f8100031c79dd9d9",
+    "figures/paired_budget_differences.png": "6b6c692d1645311f46691ebfbfb9d285f6c7d8087aafcf32d634395e93a3975e",
+    "figures/training_objective.pdf": "bb56f09fa16ed3d9db2353bdd1e76d91e767c20ee09daafc5a45401fcce86ae5",
+    "figures/training_objective.svg": "e27c199c60bd182020b88b0e6b5767fb82ade5682f2258a9a3f33a6d969da05c",
+    "figures/training_objective.png": "c818d6f3e428975b838597d2727ba592cd79ca6ae1d7d558a26ea2e2c28f86c4"
+  },
+  "matplotlib": "3.10.6",
+  "numpy": "2.3.5",
+  "argv": [
+    "experiments/direct_gain_regression_development/scripts/build_figures.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development"
+  ],
+  "utc": "2026-11-19T07:21:39.539113+00:00",
+  "visual_qa": "PNG previews generated; root agent must inspect them before delivery."
+}

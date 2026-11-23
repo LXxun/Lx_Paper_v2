@@ -1,0 +1,12 @@
+{
+  "experiment": "COND-001",
+  "type": "Metadata-only prose clarification; no protocol parameter or selection amendment",
+  "frozen_protocol_sha256": "8da0981ec801161bdc180d65b8e048e7c496dd2ec14ef5e70c9feb3e2dccabb8",
+  "clarification": "The technical availability paragraph says two non-enumerable Mode2 groups, reflecting the initial independent debug probes of IDV18 and IDV28. The complete pre-freeze audit identified three direct-probe groups: IDV17, IDV18 and IDV28. The bound selection manifests and full audit already contain all three; they remain unchanged.",
+  "direct_probe_faults": [17, 18, 28],
+  "unreadable_metadata_records": 14,
+  "network_timeout_exclusions": 0,
+  "selection_hashes_unchanged": true,
+  "methods_parameters_metrics_unchanged": true,
+  "frozen_protocol_file_preserved": true
+}

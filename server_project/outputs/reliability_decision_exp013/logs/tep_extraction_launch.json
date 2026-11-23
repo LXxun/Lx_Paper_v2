@@ -1,0 +1,21 @@
+{
+  "pid": 170907,
+  "started_utc": "2026-11-18T08:50:40.359102+00:00",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "-B",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_window_subset.py",
+    "--out",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp013",
+    "--cache",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/http_cache",
+    "--runs",
+    "101:120",
+    "--workers",
+    "8",
+    "--run-chunk-size",
+    "5",
+    "--max-mb-per-fault",
+    "128"
+  ]
+}

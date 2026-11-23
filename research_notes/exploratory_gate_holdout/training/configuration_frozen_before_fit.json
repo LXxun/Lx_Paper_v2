@@ -1,0 +1,100 @@
+{
+  "status": "exploratory development holdout, training-only stage",
+  "initial_alphas": [
+    0.01,
+    0.1,
+    0.5
+  ],
+  "lambdas": [
+    0.01,
+    0.0
+  ],
+  "initial_slopes": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "options": {
+    "maxiter": 500,
+    "ftol": 1e-12,
+    "gtol": 1e-08,
+    "maxls": 40
+  },
+  "loss": "original EXP012 candidate MSE / saved s2 + lambda * slope_norm_squared / 2",
+  "selection": "within each lambda, lowest finite successful optimizer total_objective; ties use initial order",
+  "feature_mean": [
+    0.14982578397212812,
+    0.733499786508836,
+    0.7868012240809354,
+    0.285358279811681,
+    0.26199903830101867,
+    0.19647737183380806,
+    0.10292609109031502
+  ],
+  "feature_scale": [
+    0.1370007195215138,
+    0.3475628067331697,
+    0.21141219758137186,
+    0.18739150486479372,
+    0.34662393868229563,
+    0.2113961679987378,
+    0.292162230826885
+  ],
+  "feature_names": [
+    "budget_fraction",
+    "q_entropy_normalized",
+    "neighbor_entropy_normalized",
+    "q_neighbor_total_variation",
+    "max_q",
+    "max_neighbor",
+    "log1p_mean_squared_neighbor_distance"
+  ],
+  "s2": 0.4013049101207052,
+  "protocol_sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021",
+  "training_input_manifest": [
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\outputs\\reliability_decision_exp012\\experiment\\training\\tep\\states.npz",
+      "bytes": 10918595,
+      "sha256": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\outputs\\reliability_decision_exp012\\experiment\\training\\tep\\model.json",
+      "bytes": 4807,
+      "sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\outputs\\reliability_decision_exp012\\experiment\\training\\tep\\fit_diagnostics.json",
+      "bytes": 1920,
+      "sha256": "7257df55ef46280addc0cf81e36e9640d38d2384151310a8f09ea249cabd10fd"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_decision_core.py",
+      "bytes": 21957,
+      "sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_weight_core.py",
+      "bytes": 20969,
+      "sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\outputs\\sci_minimal\\results\\reliability_decision_exp012_snapshot\\scripts\\reliability_core.py",
+      "bytes": 15687,
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\protocol.md",
+      "bytes": 6203,
+      "sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\fit_gates.py",
+      "bytes": 20407,
+      "sha256": "729956482ca32cb408b395b6e3743e3cacdfe496dd01e6f32afb526dad6817d7"
+    }
+  ]
+}

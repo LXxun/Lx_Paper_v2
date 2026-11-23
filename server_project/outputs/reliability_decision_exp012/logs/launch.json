@@ -1,0 +1,22 @@
+{
+  "pid": 170420,
+  "started_utc": "2026-11-18T08:28:04.168199+00:00",
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "-B",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_decision_exp012.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_decision_exp012/protocol.md",
+    "--device",
+    "cuda:0"
+  ],
+  "code_sha256": {
+    "run_decision_exp012.py": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+    "test_decision_driver.py": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+    "reliability_decision_core.py": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c"
+  }
+}

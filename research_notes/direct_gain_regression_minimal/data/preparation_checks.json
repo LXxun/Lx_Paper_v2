@@ -1,0 +1,303 @@
+{
+  "status": "PASS",
+  "scope": "Training-only fixed small pilot preparation; no model training or development evaluation",
+  "checks": [
+    {
+      "name": "source dimensions",
+      "passed": true
+    },
+    {
+      "name": "all original state source, label, fold, mask and budget definitions",
+      "passed": true
+    },
+    {
+      "name": "original training weights",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-15,
+      "rtol": 1e-09
+    },
+    {
+      "name": "original training weight total",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-14,
+      "rtol": 1e-09
+    },
+    {
+      "name": "native source reconstruction",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fixed pilot sizes",
+      "passed": true
+    },
+    {
+      "name": "all seven budgets retained for every selected source including budget16",
+      "passed": true
+    },
+    {
+      "name": "unread observed values absent",
+      "passed": true
+    },
+    {
+      "name": "Delta candidate target layout",
+      "passed": true
+    },
+    {
+      "name": "Gq candidate target layout",
+      "passed": true
+    },
+    {
+      "name": "q exp logq",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "q normalized",
+      "passed": true,
+      "max_absolute_error": 1.9984014443252818e-15,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "network observed common coordinates",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "network feature layout",
+      "passed": true
+    },
+    {
+      "name": "unread values do not enter network features",
+      "passed": true
+    },
+    {
+      "name": "fold0 observed coordinates",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold0 observed-only posterior",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold0 exact original signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold0 saved CCG reproduction",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold0 candidate baseline masks",
+      "passed": true
+    },
+    {
+      "name": "fold0 Global GPU CPU agreement",
+      "passed": true,
+      "max_absolute_error": 2.220446049250313e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold1 observed coordinates",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold1 observed-only posterior",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold1 exact original signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold1 saved CCG reproduction",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold1 candidate baseline masks",
+      "passed": true
+    },
+    {
+      "name": "fold1 Global GPU CPU agreement",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold2 observed coordinates",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold2 observed-only posterior",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold2 exact original signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold2 saved CCG reproduction",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold2 candidate baseline masks",
+      "passed": true
+    },
+    {
+      "name": "fold2 Global GPU CPU agreement",
+      "passed": true,
+      "max_absolute_error": 2.220446049250313e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold3 observed coordinates",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold3 observed-only posterior",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold3 exact original signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold3 saved CCG reproduction",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold3 candidate baseline masks",
+      "passed": true
+    },
+    {
+      "name": "fold3 Global GPU CPU agreement",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold4 observed coordinates",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-12,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold4 observed-only posterior",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold4 exact original signed target",
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold4 saved CCG reproduction",
+      "passed": true,
+      "max_absolute_error": 4.440892098500626e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "fold4 candidate baseline masks",
+      "passed": true
+    },
+    {
+      "name": "fold4 Global GPU CPU agreement",
+      "passed": true,
+      "max_absolute_error": 1.1102230246251565e-16,
+      "atol": 1e-09,
+      "rtol": 1e-09
+    },
+    {
+      "name": "CCG observed outputs do not affect candidate MSE",
+      "passed": true
+    },
+    {
+      "name": "Global OOF observed outputs do not affect candidate MSE",
+      "passed": true
+    },
+    {
+      "name": "all protected sources unchanged",
+      "passed": true
+    }
+  ],
+  "check_count": 48,
+  "states": 784,
+  "source_runs": 112,
+  "candidate_values": 27328,
+  "negative_candidate_targets": 7585,
+  "target_min": -6.073591712358515,
+  "target_max": 4.971390307792159,
+  "s2_original_full_training": 0.4013049101207052,
+  "seconds": 1.2788040559971705,
+  "gpu_peak_allocated_bytes": 296911872,
+  "gpu_peak_reserved_bytes": 316669952,
+  "finished_utc": "2026-11-19T06:54:34.828779+00:00"
+}

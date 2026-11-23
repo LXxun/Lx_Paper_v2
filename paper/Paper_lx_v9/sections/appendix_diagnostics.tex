@@ -1,0 +1,51 @@
+\section{Exploratory scope and mechanism diagnostics}
+\label{app:exploratory-diagnostics}
+
+The analyses in this appendix were specified after inspecting the earlier studies and are exploratory. They reuse frozen diagnostic models, reference banks, state arrays, and outcome records. The 278 TEP development runs were excluded from diagnostic fitting, gate-training sources, and reference construction, as verified through source identities, raw windows, and nested-fit dependencies. They nevertheless participated in earlier bandwidth and neighborhood selection. They are therefore a development holdout, not an additional independent confirmation cohort. None of these analyses changes the methods evaluated on Run61--80, Run101--120, or Run121--140.
+
+\subsection{Estimator grid and deployment budget}
+\label{app:budget-scope}
+
+The method in Algorithm~\ref{alg:ccgg} permits $B\le D$. Its score is defined for unread candidates whenever $t=|S|<D$. The TEP implementation makes adaptive decisions only at $t=0,\ldots,15$ and stops acquisition at 16 reads; remaining channels are appended in index order solely for the full-feature endpoint. At $t=16$ there are still 25 unread channels. Their estimated gains describe a hypothetical seventeenth acquisition, not an action permitted by the evaluated cap. Including such states in a general candidate estimator's training grid is not in itself an implementation error. Full-grid estimation and decisions within the cap are different evaluation scopes.
+
+For a training state $u$, write $d_{uj}=G_j(p^{\mathrm{NN}};s_u)-G_j(q;s_u)$ and $e_{uj}=G_j(q;s_u)-\Delta_{uj}$ over its original legal candidates $J_u$. For a subset of states $T$, retaining original weights and conditioning on that subset gives
+\begin{align}
+\mathcal A_T&=\frac{\sum_{u\in T}\omega_u|J_u|^{-1}\sum_{j\in J_u}d_{uj}^2}{\sum_{u\in T}\omega_u}, &
+\mathcal B_T&=\frac{\sum_{u\in T}\omega_u|J_u|^{-1}\sum_{j\in J_u}e_{uj}d_{uj}}{\sum_{u\in T}\omega_u},\label{eq:scope-ab}\\
+\mathcal C_T&=\frac{\sum_{u\in T}\omega_u|J_u|^{-1}\sum_{j\in J_u}e_{uj}^2}{\sum_{u\in T}\omega_u}, &
+\operatorname{MSE}_T(\alpha)&=\mathcal A_T\alpha^2+2\mathcal B_T\alpha+\mathcal C_T.\label{eq:scope-mse}
+\end{align}
+Here $\mathcal B_T$ is a polynomial coefficient, distinct from acquisition budget $B$. The optimum constant is $\alpha_T^*=\min\{1,\max\{0,-\mathcal B_T/\mathcal A_T\}\}$ when $\mathcal A_T>0$.
+
+\input{tables/tab_budget_scope}
+
+Removing $t=16$ retains 6,942 states from all 1,157 training runs and original weight mass $6/7$. The unnormalized remaining contributions are $\mathcal A$ mass 145.4244731044 and $\mathcal B$ mass $-0.001908636723395$; division by $6/7$ gives Table~\ref{tab:budget-scope}. The remaining-grid baseline MSE is 0.373579366970, and the optimal constant reduces it by only $2.92251\times10^{-8}$. Thus, the terminal-grid states do not alone explain the near-zero constant solution. This calculation neither refits the gate nor rules out a better state-dependent solution.
+
+\subsection{Mixing curvature and optimization behavior}
+\label{app:gate-diagnostic}
+
+On the full original training grid, states with $\max(q)\ge.95$ carry 15.26\% of training weight but 99.98\% of $\mathcal A$. The largest 1\% and 5\% of states, ranked by their weighted curvature contributions, account for 82.79\% and 99.87\% of $\mathcal A$, respectively. Fault class 6 accounts for 94.53\%. These quantities measure sensitivity to mixing, not error of the original CCG estimate: the high-confidence group contributes only 5.38\% of the baseline error $\mathcal C$. All states remain in the calculation. Positive and negative contributions to $\mathcal B$ partly cancel, so a share of its small signed total is not interpreted as an error-contribution percentage.
+
+The saved gate has mean training coefficient $9.24189\times10^{-6}$, close to the full-grid constant optimum. Its data MSE is 0.339303249467 and slope penalty is $2.30538\times10^{-11}$. An exploratory fixed optimization check retained the original data MSE, weights, masks, feature standardization, and optimizer. It used only $\lambda\in\{.01,0\}$ and initial coefficients $.01,.1,.5$, with zero initial slopes, selecting within each penalty by training objective alone. All six fits converged. At the original penalty, the three starts reproduce effectively the same solution; the lowest total objective differs from the saved one by only $2.16\times10^{-14}$. Removing the penalty lowers training data MSE by 0.3130\%, but yields slope norm 443.03 and a sparse, nearly binary mixture. A small penalty value at the regularized optimum therefore does not imply that regularization has no effect on the solutions reached.
+
+\subsection{Development-holdout check of state dependence}
+\label{app:gate-holdout}
+
+Six candidates were frozen before a common evaluation: CCG; the training-optimal constant; four fixed confidence segments $[0,.5)$, $[.5,.8)$, $[.8,.95)$, and $[.95,1]$ with training-optimal constants; the saved gate; and the two penalty-specific optimization selections. Each development run receives one label- and value-independent random mask at every original training depth, giving 1,946 states. All methods share the diagnostic posterior, candidate tables, legal candidates, and realized outcomes. Within-state candidate errors are averaged first; classes, runs within class, and the seven sampled depths receive their original balanced weights. Subsets condition these same weights. The 2,000 paired bootstrap replicates resample source runs within classes, retaining all their states and holding the trained candidates and masks fixed.
+
+\input{tables/tab_gate_holdout}
+
+The prespecified exploratory primary comparison is confidence-segmented mixing minus CCG on full-grid candidate MSE. Although training error falls by 0.0489\%, the development difference is $+0.000114816$ nats$^2$ (95\% CI: $[-0.000709373,0.001014130]$), or $+0.0300\%$ ($[-0.1779\%,0.2785\%]$). The unregularized gate raises full-grid MSE by 948.75\%, with 99.70\% of the absolute increase contributed by $t=16$. Within the sampled decision range $t<16$, its MSE increase is instead 3.2577\% ($[-0.4270\%,9.6145\%]$); at $t=12$ the absolute increase is 0.0113582 ($[0.00385584,0.01935187]$). Full-grid failure is therefore not a uniform measure of behavior within the acquisition cap.
+
+For the auxiliary selected-candidate outcome at $t<16$, CCG has mean actual gain 0.308571399 nats. The segmented and unregularized alternatives change it by $-0.00191719$ ($[-0.01040429,0.00654603]$) and $-0.000713768$ ($[-0.00252113,0.000743424]$), respectively. These are realized gains, not conditional-oracle regrets for TEP. Neither alternative shows a development-holdout improvement in estimation or selection. The unregularized gate's mean coefficient rises from 0.005703 in training to 0.023657 in development, while its development median remains $6.07\times10^{-105}$. Fitting a few training states or sensitivity to training--deployment state differences may explain its behavior, but these are possible explanations rather than separately established causes.
+
+\subsection{Isolating context matching and ESS shrinkage}
+\label{app:ess-diagnostic}
+
+An exploratory reanalysis of the original shared-state SCM comparison retains its 160 sources and 320 states per mechanism--quality condition, frozen diagnosis, outer $q$, out-of-fold reference bank, bandwidth $h=.5$, and conditional oracle. Global OOF gain, contextual gain with $\kappa=0$, and contextual gain with $\kappa=8$ separate two changes. Global OOF versus $\kappa=0$ isolates matching: contextual RMSE point estimates improve in five of six conditions and regret in four; both worsen in G2 perturbed. These are descriptive direct contrasts, without borrowing intervals from the combined CCG--Global OOF comparison. The $\kappa=8$ versus $\kappa=0$ contrast isolates shrinkage (Table~\ref{tab:ess-isolated}). Its intervals use 2,000 class-stratified, source-run clustered paired draws, with both states of each source retained.
+
+\input{tables/tab_ess_isolated}
+
+Shrinkage improves both metrics in G2 perturbed, increases regret in both G1 conditions, and increases RMSE in G3 clean. Low support is defined before shrinkage by $E(s)=\sum_c q_c E_c(s)<8$, using common strata $[0,8)$, $[8,32)$, and $[32,\infty)$. Only one to six states per condition fall in the low-support stratum; the two contextual rules select identical channels there, giving zero regret differences, while RMSE changes have both signs. The single-state G3 perturbed subgroup has 738 empty draws out of 2,000. These observations do not establish stable low-support protection and do not establish that shrinkage is generally ineffective.
+
+The saved 128-by-128 conditional-oracle audit has last axis-doubling changes of approximately $1.4\times10^{-8}$ to $2.7\times10^{-7}$ nats on its audited training states, below the original 0.002-nat acceptance tolerance. Those audited differences are not uniform error bounds over all evaluation states. Effects near that numerical scale, near-zero interval endpoints, and floating-point ties require evaluation-state precision checks before interpretation; the main six-condition signs and the sparse low-support evidence are reported separately.

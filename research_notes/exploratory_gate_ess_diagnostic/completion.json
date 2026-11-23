@@ -1,0 +1,42 @@
+{
+  "completed_utc": "2026-11-18T12:36:56.202886+00:00",
+  "analysis_type": "exploratory diagnostics on previously inspected local frozen snapshots",
+  "server_connected": false,
+  "training_started": false,
+  "original_files_modified": false,
+  "gate_completed": true,
+  "ess_completed": true,
+  "independent_checks_passed": true,
+  "verified_result_hashes_match_final_files": [
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\gate\\summary.json",
+      "sha256": "f589194f4d41b63f26369199d2a2c3577ed69a31bd372928af679f9dee244aad"
+    },
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\gate\\strata.csv",
+      "sha256": "0faf4a8b646720efbd5d54b09f4c8bce41aedc0fb696e3d547341039a4c72d58"
+    },
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\gate\\feature_contrasts.csv",
+      "sha256": "7b4b13fd2835f2d13e47dc6ea612f6141a2d1bc84b4b372ff34eb23b0a1b4c3f"
+    },
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\ess\\method_metrics.csv",
+      "sha256": "7abbe12d33e90c001c57723c23b05808d47dd7bc4f89ffbf74f6c52f4e7940e3"
+    },
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\ess\\paired_differences.csv",
+      "sha256": "8d4f11895312eb7d48d93c149daf7b759a0af142aabe98ec6408c715dba312cc"
+    },
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\ess\\bootstrap_indices.npz",
+      "sha256": "8cfa878b8deb5a577afacfc6f24f68b4e827ad9462986f5afe33cac641855ec9"
+    },
+    {
+      "path": "research_notes\\exploratory_gate_ess_diagnostic\\ess\\bootstrap_draws.npz",
+      "sha256": "8679083bd474d36bb76364f1961d5d6ed6fbc18024972bfbd24152493b56bb74"
+    }
+  ],
+  "protocol_sha256": "df04c3081344a731ac5c3ab42e528ba2e317fbd6fd33e362b09ee71809a29c01",
+  "scope_note": "No algorithm/manuscript edits or stopping-scheme expansion. Stop at feedback."
+}

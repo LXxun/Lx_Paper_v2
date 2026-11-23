@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "n_checks": 28,
+  "checks": [
+    {
+      "name": "pilot_dimensions",
+      "passed": true,
+      "shape": [
+        784,
+        41
+      ],
+      "q_shape": [
+        784,
+        28
+      ]
+    },
+    {
+      "name": "112_unique_training_sources",
+      "passed": true
+    },
+    {
+      "name": "each_source_has_seven_budget_states",
+      "passed": true
+    },
+    {
+      "name": "mask_consistency",
+      "passed": true
+    },
+    {
+      "name": "candidate_counts",
+      "passed": true
+    },
+    {
+      "name": "finite_legal_targets",
+      "passed": true
+    },
+    {
+      "name": "unread_nan_and_observed_finite",
+      "passed": true
+    },
+    {
+      "name": "posterior_valid",
+      "passed": true
+    },
+    {
+      "name": "weights_normalized_positive",
+      "passed": true
+    },
+    {
+      "name": "frozen_target_scale_positive",
+      "passed": true,
+      "s2": 0.4013049101207052
+    },
+    {
+      "name": "input_shape_and_finiteness",
+      "passed": true
+    },
+    {
+      "name": "feature_definition",
+      "passed": true
+    },
+    {
+      "name": "unread_value_isolation_features",
+      "passed": true
+    },
+    {
+      "name": "signed_linear_output_layer",
+      "passed": true
+    },
+    {
+      "name": "optimizer_contains_only_direct_regressor",
+      "passed": true
+    },
+    {
+      "name": "no_diagnostician_parameters",
+      "passed": true
+    },
+    {
+      "name": "initial_loss_finite",
+      "passed": true,
+      "value": 0.9851797685203069
+    },
+    {
+      "name": "torch_candidate_loss_matches_float64_reference",
+      "passed": true,
+      "max_abs_difference": 1.7763568394002505e-15
+    },
+    {
+      "name": "loss_ignores_illegal_candidates",
+      "passed": true
+    },
+    {
+      "name": "best_checkpoint_objective_reproduced",
+      "passed": true
+    },
+    {
+      "name": "unread_value_isolation_prediction",
+      "passed": true
+    },
+    {
+      "name": "checkpoint_reload_exact",
+      "passed": true
+    },
+    {
+      "name": "fifty_epochs_completed_no_early_stopping",
+      "passed": true
+    },
+    {
+      "name": "all_training_losses_finite",
+      "passed": true
+    },
+    {
+      "name": "data_file_unchanged",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression_no_observed_candidate_selected",
+      "passed": true
+    },
+    {
+      "name": "ccg_no_observed_candidate_selected",
+      "passed": true
+    },
+    {
+      "name": "global_oof_no_observed_candidate_selected",
+      "passed": true
+    }
+  ]
+}

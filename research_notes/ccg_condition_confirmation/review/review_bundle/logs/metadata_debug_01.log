@@ -1,0 +1,36 @@
+{"environment": "3.15.1", "hdf5": "1.14.5", "header": {"ok": true, "value": {"source_url": "https://ndownloader.figshare.com/files/26003162", "status": 206, "content_range": "bytes 0-63/23897125720", "etag": "\"-mYbG0sAAAAAAgAAAAAAAAA\"", "last_modified": "Sat, 10 Jun 2023 08:45:51 GMT", "first_64_bytes_hex": "894844460d0a1a0a000000000008080004001000000000000000000000000000ffffffffffffffff5833619005000000ffffffffffffffff0000000000000000", "first_64_bytes_sha256": "85dff1c66e55ce14deb4bcb01ada06d5b7ad9667969edf7ff3000d13eb01fb0e", "hdf5_signature_at_zero": true, "superblock_version_byte": 0, "published_md5": "72ee75fdf6da8e59327f04fd4fd49662", "etag_is_not_assumed_to_be_file_md5": true}, "seconds": 1.365483367932029}}
+{"reader": "existing_cache", "path": "Mode2/SingleFault/SimulationCompleted/IDV6/Mode2_IDVInfo_6_100", "open": {"ok": false, "error_type": "KeyError", "error": "\"Unable to synchronously open object (object 'Mode2_IDVInfo_6_100' doesn't exist)\""}}
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py", line 221, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py", line 207, in main
+    save(out / f'{reader_name}_summary.json', reader_result)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py", line 47, in save
+    json.dump(json_value(obj), f, indent=2, ensure_ascii=False, allow_nan=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 433, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 407, in _iterencode_dict
+    yield from chunks
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 407, in _iterencode_dict
+    yield from chunks
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 407, in _iterencode_dict
+    yield from chunks
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 407, in _iterencode_dict
+    yield from chunks
+  [Previous line repeated 2 more times]
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 317, in _iterencode_list
+    yield buf + _floatstr(value)
+                ~~~~~~~~~^^^^^^^
+  File "/home/ubuntu/anaconda3/lib/python3.13/json/encoder.py", line 240, in floatstr
+    raise ValueError(
+        "Out of range float values are not JSON compliant: " +
+        repr(o))
+ValueError: Out of range float values are not JSON compliant: nan

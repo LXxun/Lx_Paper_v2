@@ -1,0 +1,25 @@
+{"status": "failed", "error_type": "FileNotFoundError", "error": "[Errno 2] No such file or directory: '/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014/report/artifact_sha256.json'", "note": "No existing input or ZIP was overwritten; a new .partial may remain for inspection."}
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_stopping_exp014.py", line 230, in <module>
+    main()
+    ~~~~^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_stopping_exp014.py", line 224, in main
+    payload, metadata, trees = collect(project)
+                               ~~~~~~~^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_stopping_exp014.py", line 113, in collect
+    payload.relative_manifest(report / "artifact_sha256.json", report)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_decision_exp012.py", line 90, in relative_manifest
+    manifest = read_json(self.add(manifest_path))
+                         ~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_decision_exp012.py", line 63, in add
+    path = self.confined(path)
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_decision_exp013.py", line 40, in confined
+    resolved = super().confined(path)
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/package_decision_exp012.py", line 46, in confined
+    resolved = path.resolve(strict=True)
+  File "/home/ubuntu/anaconda3/lib/python3.13/pathlib/_local.py", line 670, in resolve
+    return self.with_segments(os.path.realpath(self, strict=strict))
+                              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 454, in realpath
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014/report/artifact_sha256.json'

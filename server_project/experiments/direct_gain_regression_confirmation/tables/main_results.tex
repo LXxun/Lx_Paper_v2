@@ -1,0 +1,15 @@
+% DGR-003; values generated from evaluation/summary.json. Requires booktabs.
+\begin{table}[t]
+\centering
+\caption{Frozen-model shared-state comparison on the existing 560-run TEP confirmation cohort. The primary decision range is $t<16$ (3360 states).}
+\label{tab:dgr003-main}
+\begin{tabular}{lrrr}
+\toprule
+Method & MSE ($\mathrm{nats}^2$)$\downarrow$ & RMSE (nats)$\downarrow$ & Selected gain (nats)$\uparrow$ \\
+\midrule
+Direct gain regression & 0.379854 & 0.616323 & 0.368906 \\
+CCG & 0.364201 & 0.603490 & 0.393502 \\
+Global OOF & 0.364891 & 0.604062 & 0.385410 \\
+\bottomrule
+\end{tabular}
+\end{table}

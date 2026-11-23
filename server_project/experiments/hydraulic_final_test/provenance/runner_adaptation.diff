@@ -1,0 +1,170 @@
+--- research_notes\hydraulic_development_validation\scripts\run_development.py
++++ research_notes\hydraulic_final_test\scripts\run_final_test.py
+@@ -1,8 +1,9 @@
+-"""HYD-004 one-shot development comparison using frozen HYD-003 banks.
+-
+-Only the 422-cycle original development split is evaluated. The 423-cycle final
+-test split is never opened. No model fitting, parameter search or stopping-rule
+-adaptation occurs. All numerical work is restricted to the authorized server.
++"""HYD-005 one-shot final-test comparison using frozen HYD-003 banks.
++
++Only the 423-cycle original test split is evaluated after explicit authorization.
++HYD-004 settings and training-only numerical precision are reused unchanged.
++No model fitting, parameter search or stopping-rule adaptation occurs. All
++numerical work is restricted to the authorized server.
+ """
+ from __future__ import annotations
+ 
+@@ -259,7 +260,7 @@
+               "n_draws": b, "seed": BOOTSTRAP_SEED, "n_groups": len(groups),
+               "missing_class_redraws": redraws,
+               "sampling_unit": "frozen contiguous four-component-setpoint segment; proxy group, not independent experimental run",
+-              "uncertainty_scope": "fixed training-fitted models and observed development groups; not model-refit uncertainty",
++              "uncertainty_scope": "fixed training-fitted models and observed final-test groups; not model-refit uncertainty",
+               "interval_level": .95, "contrasts": contrasts,
+               "method_points": {method: {
+                   "per_task_bac_auc_0_4": {task: float(point_auc[mi, ti]) for ti, task in enumerate(TASKS)},
+@@ -273,55 +274,80 @@
+ 
+ def main():
+     p = argparse.ArgumentParser(description=__doc__)
+-    for name in ("root", "source-root", "adaptation-root", "backend-root"):
++    for name in ("root", "source-root", "adaptation-root", "backend-root", "development-root"):
+         p.add_argument("--" + name, type=Path, required=True)
+-    p.add_argument("--development-only", action="store_true", required=True)
++    p.add_argument("--final-test", action="store_true", required=True)
+     a = p.parse_args()
+-    root, source, adaptation, backend = [v.resolve() for v in
+-                                        (a.root, a.source_root, a.adaptation_root, a.backend_root)]
++    root, source, adaptation, backend, development = [v.resolve() for v in
++        (a.root, a.source_root, a.adaptation_root, a.backend_root, a.development_root)]
+     assert platform.system() == "Linux"
+-    assert all(v.is_relative_to("/home/ubuntu/lx_project") for v in (root, source, adaptation, backend))
+-    assert len({root, source, adaptation, backend}) == 4
+-    output = root / "results/development_v1"
+-    assert not output.exists(), "Never overwrite existing development evaluation."
+-    precision_path = root / "results/full_bank_precision.json"
++    assert all(v.is_relative_to("/home/ubuntu/lx_project") for v in
++               (root, source, adaptation, backend, development))
++    assert len({root, source, adaptation, backend, development}) == 5
++    output = root / "results/final_test_v1"
++    assert not output.exists(), "Never overwrite existing final-test evaluation."
++    precision_path = development / "results/full_bank_precision.json"
+     precision = read(precision_path)
+     assert precision["status"] == "PASS"
++    assert precision["model_fits"] == 0
++    assert precision["validation_test_feature_arrays_loaded"] is False
++    assert precision["model_selection_from_development_outcomes"] is False
+     samples = int(precision["selected_n"])
+-    assert samples in (8192, 16384, 32768, 65536)
++    assert samples == 8192, "Reuse the previously frozen training-audited quadrature."
+     protocol_path = root / "configs/protocol.json"
+     assert protocol_path.is_file(), "Freeze protocol before evaluation."
+     protocol = read(protocol_path)
++    assert protocol["experiment_id"] == "HYD-005"
+     assert protocol["methods"] == list(METHODS)
+     assert protocol["ccg_bandwidth"] == BANDWIDTH and protocol["ccg_kappa"] == KAPPA
+     assert protocol["knn_k"] == KNN_K and protocol["budgets"] == list(range(15))
+     assert protocol["plugin_integration"]["seed"] == PLUGIN_SEED
+     assert protocol["training_or_parameter_search"] is False
+-    assert protocol["test_set_numeric_read"] is False
+-    temporal_path = root / "data/validation_temporal.npz"
+-    original_path = source / "data/processed/validation.npz"
+-    lock = read(source / "configs/data_split_lock.json")
+-    assert sha(original_path) == lock["inputs_sha256"]["data/processed/validation.npz"]
++    assert protocol["test_set_numeric_read"] is True
++    development_protocol_path = development / "configs/protocol.json"
++    development_protocol = read(development_protocol_path)
++    # Only frozen metadata are read from HYD-004; no development predictions.
++    for key in ("methods", "ccg_bandwidth", "ccg_kappa", "knn_k", "budgets",
++                "primary_endpoint", "primary_contrast", "statistical_intervals"):
++        assert protocol[key] == development_protocol[key], key
++    assert protocol["plugin_integration"]["seed"] == development_protocol["plugin_integration"]["seed"]
++    temporal_path = root / "data/test_temporal.npz"
++    original_path = source / "data/processed/test.npz"
++    lock_path = source / "configs/data_split_lock.json"
++    lock = read(lock_path)
++    # Its historical test_evaluation_authorized=False is preserved. This round's
++    # protocol and mandatory --final-test flag record the later user authorization.
++    assert sha(original_path) == lock["inputs_sha256"]["data/processed/test.npz"]
+     data, original = load_npz(temporal_path), load_npz(original_path)
+-    assert data["X"].shape == (422, 14, 16) and original["X"].shape == (422, 14, 4)
+-    assert data["y"].shape == (422, 4) and np.isfinite(data["X"]).all()
++    assert data["X"].shape == (423, 14, 16) and original["X"].shape == (423, 14, 4)
++    assert data["y"].shape == (423, 4) and np.isfinite(data["X"]).all()
+     for key in ("cycle_ids", "group_ids", "y", "profile"):
+         assert np.array_equal(data[key], original[key]), key
+     np.testing.assert_allclose(data["X"][:, :, :4], original["X"], rtol=1e-12, atol=1e-12)
+-    assert len(np.unique(data["cycle_ids"])) == 422 and len(np.unique(data["group_ids"])) == 53
++    assert len(np.unique(data["cycle_ids"])) == 423 and len(np.unique(data["group_ids"])) == 63
++    train_path = adaptation / "data/train_temporal.npz"
++    train = load_npz(train_path)
++    assert train["X"].shape == (1360, 14, 16)
++    assert not set(data["cycle_ids"]) & set(train["cycle_ids"])
++    assert not set(data["group_ids"]) & set(train["group_ids"])
+     manifest_path = backend / "models/bank_manifest.json"
+     manifest = read(manifest_path)
++    for prior_path in (train_path, manifest_path, lock_path, development_protocol_path,
++                       backend / "scripts/lda_acquisition.py"):
++        assert sha(prior_path) == precision["source_hashes"][str(prior_path)]
+     core = import_core(backend)
+     hashes = {str(v): sha(v) for v in
+               (original_path, temporal_path, manifest_path, protocol_path, precision_path,
++               train_path, lock_path, development_protocol_path,
+                backend / "scripts/lda_acquisition.py", Path(__file__))}
+     output.mkdir(parents=True)
+     start = time.perf_counter()
+     save(output / "started.json", {
+         "started_utc": datetime.now(timezone.utc).isoformat(),
+         "command": [sys.executable, *sys.argv], "source_hashes": hashes,
+-        "scope": "Original422 development cycles only; no final-test evaluation",
+-        "models_fitted_this_round": 0, "final_test_arrays_opened": False,
++        "scope": "Original423 final-test cycles; frozen HYD-004 settings; explicit user authorization",
++        "models_fitted_this_round": 0, "final_test_arrays_opened": True,
++        "development_prediction_arrays_opened": False,
+         "python": sys.version, "numpy": np.__version__, "scipy": scipy.__version__,
+         "platform": platform.platform(), "hostname": platform.node(),
+         "compute": "CPU NumPy/SciPy with two threads on authorized4090 server",
+@@ -338,11 +364,19 @@
+             assert sha(path) == manifest[name]["sha256"]
+             bank = core.load_bank(path)
+             assert len(bank["raw"]) == 1360
++            assert sha(path) == precision["banks"][task]["sha256"]
++            for bank_key, train_key in (("source_cycle_ids", "cycle_ids"),
++                                        ("source_group_ids", "group_ids"),
++                                        ("source_fold_ids", "fold_ids")):
++                assert np.array_equal(bank[bank_key], train[train_key]), bank_key
++            assert np.array_equal(bank["raw"], train["X"])
++            assert np.array_equal(bank["y"], train["y"][:, ti])
++            assert np.array_equal(bank["fold_ids"], train["fold_ids"])
+             assert not set(data["cycle_ids"]) & set(bank["source_cycle_ids"])
+             assert not set(data["group_ids"]) & set(bank["source_group_ids"])
+             assert set(bank["source_fold_ids"].tolist()) == {0, 1, 2, 3, 4}
+             target = data["y"][:, ti]
+-            full, _ = isolated(core, data["X"], np.ones((422, 14), bool), bank)
++            full, _ = isolated(core, data["X"], np.ones((423, 14), bool), bank)
+             full_endpoints[task] = metrics(target, full)
+             save_npz(output / f"full_endpoint_{task}.npz", cycle_ids=data["cycle_ids"],
+                      group_ids=data["group_ids"], y=target, logp=full)
+@@ -361,16 +395,17 @@
+             del bank
+         bootstrap = paired_bootstrap(predictions, data["y"], data["group_ids"], output)
+     summary = {"status": "PASS", "completed_utc": datetime.now(timezone.utc).isoformat(),
+-               "scope": "One-shot original422-cycle development comparison; fixed fitted models and no parameter search",
+-               "n_cycles": 422, "n_proxy_groups": 53, "n_tasks": 4, "n_methods": 5,
++               "scope": "One-shot original423-cycle final-test comparison; HYD-004 settings and fitted models unchanged",
++               "n_cycles": 423, "n_proxy_groups": 63, "n_tasks": 4, "n_methods": 5,
+                "representation": "R1, 14 physical groups x16 statistics; unit cost per physical channel",
+                "method_results": metadata, "full14_endpoints": full_endpoints,
+                "method_points": bootstrap["method_points"],
+                "primary_comparison": next(r for r in bootstrap["contrasts"] if r["primary"]),
+                "source_hashes": hashes, "plugin_n_per_class": samples,
+                "total_seconds": time.perf_counter() - start,
+-               "models_fitted_this_round": 0, "final_test_arrays_opened": False,
+-               "interpretation": "Development comparison, distinct from final external test. Proxy-group intervals share the same resamples across four tasks and five methods."}
++               "models_fitted_this_round": 0, "final_test_arrays_opened": True,
++               "development_prediction_arrays_opened": False,
++               "interpretation": "Final external test under the protocol frozen before test feature access. Proxy-group intervals share the same resamples across four tasks and five methods; fixed-model uncertainty on held-out segments of one rig."}
+     save(output / "summary.json", summary)
+     flat_rows = []
+     for record in metadata:

@@ -1,0 +1,113 @@
+{
+  "record_id": "EXP-005",
+  "method": "CCG v1",
+  "created_utc": "2026-11-18T06:42:05.620323+00:00",
+  "raw_archive_sha256": "ce63060140e5705bd02bb0f4ee2c63444c5417bb6c9f1472ac3e9a8524da0d55",
+  "raw_payload_files_verified": 101,
+  "independent_review": {
+    "all_nine_test_metrics_recomputed": true,
+    "all_four_paired_bootstrap_comparisons_recomputed": true,
+    "reader_documents_reviewed": true
+  },
+  "visual_review": {
+    "png_figures_inspected": 3,
+    "readable_and_unclipped": true
+  },
+  "files": [
+    {
+      "path": "literature_verified.md",
+      "sha256": "2e2f5ee3febd8c157bef046c64fce4029264c4518e3e2b18fef0279ee322b626",
+      "bytes": 11562
+    },
+    {
+      "path": "prior_art_check.md",
+      "sha256": "7a1e27160e60deac42b098615e854b7f0b5b3120236db22ee2e226d8f7a187bc",
+      "bytes": 5445
+    },
+    {
+      "path": "protocol_v1.md",
+      "sha256": "0b0425d78975b348e2b812b547c1b8876667fb29a363b13d2d6087de75edda00",
+      "bytes": 6150
+    },
+    {
+      "path": "README.md",
+      "sha256": "6977415f79cef3b79c77d68820cb9d07c401d903792ce1858425cb6e55c2f2d9",
+      "bytes": 1807
+    },
+    {
+      "path": "results/action_gain_analysis.csv",
+      "sha256": "33a7b121e23712239e62c6ba51a18f0c13c91d240f4cff7afed969802703f0f6",
+      "bytes": 25298
+    },
+    {
+      "path": "results/all_methods_auc.pdf",
+      "sha256": "bd0f6651e78fa8bb2ccc4ea05dc5af642ec93e43502ff0cf38497cbc298fae55",
+      "bytes": 14867
+    },
+    {
+      "path": "results/all_methods_auc.png",
+      "sha256": "d4ee4fb62baa3004d9fd5bb8f3f2b5f25e23b6dc2cc0329408c887d35bbf5d13",
+      "bytes": 140714
+    },
+    {
+      "path": "results/bac_budget_curves.pdf",
+      "sha256": "e93096728276e7939ad05b07f8630dd55b51c6d8b2be896e1c07f3056141f064",
+      "bytes": 15276
+    },
+    {
+      "path": "results/bac_budget_curves.png",
+      "sha256": "eb1c097346c35407f284185b33859e843a6fe3f0ff7db4d090cc6af5e8b3a4a3",
+      "bytes": 162622
+    },
+    {
+      "path": "results/comparison.csv",
+      "sha256": "2834b0c2a43028dc6449c44d039c2b50a8a8c334909f024cf394e9be63276488",
+      "bytes": 6854
+    },
+    {
+      "path": "results/nll_budget_curves.pdf",
+      "sha256": "99ef9517d0f677166ae5258d4307472d7895a08e2ade6ac1917d5c35c84ee179",
+      "bytes": 14760
+    },
+    {
+      "path": "results/nll_budget_curves.png",
+      "sha256": "5783a971a8e0f12eda332b1453bd2a01a790f9789c310d6be3235bf32085902e",
+      "bytes": 158783
+    },
+    {
+      "path": "results/report_manifest.json",
+      "sha256": "85049b712cb2463f331f0c6ade20555ded7870a84dfa7b30e23d5c2dc1472c1b",
+      "bytes": 1737
+    },
+    {
+      "path": "results/report_zh.md",
+      "sha256": "a6b0598fca5f06ca9659835087623e40a2314627e9f1e51b6b3885f86a9c0b82",
+      "bytes": 5989
+    },
+    {
+      "path": "results/source_manifest.json",
+      "sha256": "ef363c505171542b66f942422609ae2d4e84710dc0c2f50f67a4233ef712c09e",
+      "bytes": 8858
+    },
+    {
+      "path": "results/summary.json",
+      "sha256": "a2580bdccc2f8a46939704ddfd68a070af4e3da79c84ecc43d59f9fe6ac2027f",
+      "bytes": 86970
+    },
+    {
+      "path": "results_copy_manifest.json",
+      "sha256": "3324e4925f3f42bbecb5d9fae57135eb6959932f7b5760abf389a6c380948793",
+      "bytes": 3133
+    },
+    {
+      "path": "实验结论与下一步.md",
+      "sha256": "71e61bd50bed3c2afb85dbbcb6e0435d5395977bcaa4310e672d2c2da29e9b98",
+      "bytes": 7277
+    },
+    {
+      "path": "方法设计.md",
+      "sha256": "9253a68c5d6052659f2aa38ea42144742b361b370cee181e487768935a701cd3",
+      "bytes": 8038
+    }
+  ]
+}

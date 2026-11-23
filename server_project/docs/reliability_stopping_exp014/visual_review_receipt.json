@@ -1,0 +1,83 @@
+{
+  "reviewed_utc": "2026-11-18T09:39:57.479236+00:00",
+  "reviewer": "independent reliability_design_review agent",
+  "method": "All four PNGs actually opened with view_image; budget8_matched_controls also inspected at original resolution. Compared plot directions, primary marker, costs and displayed intervals with recomputed.json and report_zh.md.",
+  "status": "passed_original_science_and_separate_final_layout",
+  "frozen_results_modified": false,
+  "files": [
+    {
+      "name": "clean_deployment_cost_quality.png",
+      "sha256": "8c7edc2d304c1e6f7d8a04e048b63d1f52f83aac5fae75aa84ec1d37f2277bbb",
+      "actually_viewed": true,
+      "scientific_content_passed": true,
+      "clipping_detected": false
+    },
+    {
+      "name": "raw_gain_matched_budget_intervals.png",
+      "sha256": "6976648555fd42e4ece028d6266d86fd7ded7b355f68baed682291c101bfdf87",
+      "actually_viewed": true,
+      "scientific_content_passed": true,
+      "clipping_detected": false
+    },
+    {
+      "name": "budget8_matched_controls.png",
+      "sha256": "32a1c49fc388bdab27bdd3e939219495ddd1dad2a026dddcd8737defaa4a4707",
+      "actually_viewed": true,
+      "scientific_content_passed": true,
+      "clipping_detected": false
+    },
+    {
+      "name": "confirmation_winner_calibration.png",
+      "sha256": "12b89a809b99e96aee034d66af6ec8ee79fb313406b68d0ed0cd099e0e48c8a0",
+      "actually_viewed": true,
+      "scientific_content_passed": true,
+      "clipping_detected": false
+    }
+  ],
+  "report_sha256": "8caf402bd9da5f6d748dd635f18d40b66fe9c8d591567a664cabcd9ce96b0721",
+  "recomputed_sha256": "7dec8233e722ff43e1323c09350976dc4632aa985e19e2860be0db16065d8e23",
+  "checks": {
+    "nll_difference_direction": "calibrated minus matched comparator; negative favors calibration",
+    "unique_primary": "clean B8 versus raw_joint six-policy family, star/orange marking retained",
+    "primary_nll_difference": -0.01117437271454369,
+    "primary_ci_crosses_zero": true,
+    "deployment_and_cost_accounting_separated": true,
+    "noise_conditions_described_as_paired_input_perturbations": true,
+    "calibration_bins_described_as_diagnostic_and_not_fit_on_confirmation_labels": true,
+    "confidence_advantage_and_noise_010_hull_disadvantage_visible": true,
+    "all_plot_axes_legends_titles_and_ci_endpoints_present": true,
+    "curve_overlap": "Coincident q/joint curves and dense near-zero calibration bins reflect data; methods remain listed in the legend.",
+    "primary_nll_ci95": [
+      -0.024565234105776195,
+      0.0030693104969897324
+    ]
+  },
+  "minor_layout_note": {
+    "file": "budget8_matched_controls.png",
+    "location": "Boundary between clean and sigma=0.05 panels, x-axis endpoint labels",
+    "issue": "Clean rightmost 0.05 and next panel leftmost minus 0.35 tick labels have too little horizontal separation and visually touch.",
+    "impact": "Cosmetic only; CI lines, comparison labels, data and directions are intact.",
+    "suggestion": "For a separately saved manuscript-layout version increase subplot wspace or reduce x tick count, e.g. MaxNLocator(nbins=6); do not change scientific results or overwrite frozen outputs.",
+    "resolved": true,
+    "resolution": "Separate figures_final/budget8_matched_controls.png/pdf/svg; original frozen results retained unchanged."
+  },
+  "final_layout_review": {
+    "reviewed_utc": "2026-11-18T09:45:41.291783+00:00",
+    "actually_opened_with_view_image_original_resolution": true,
+    "png": "figures_final/budget8_matched_controls.png",
+    "png_sha256": "cf691f9e568046579bbc92865967716f122c3e797704c834e90c8c59440a2e70",
+    "render_receipt_sha256": "b9cc085d2f71f3739efa9bda9ab336a5af045b0bed5cb71d59cc747802a06203",
+    "source_csv_sha256": "200423e51ac43fd360e358162a8d3e209c4021b3952f0c617311c0ea214ad98a",
+    "all_18_frozen_rows_exactly_equal": true,
+    "all_png_pdf_svg_output_hashes_verified": true,
+    "adjacent_tick_overlap_resolved": true,
+    "no_labels_titles_or_intervals_clipped": true,
+    "same_scientific_values_and_comparison_order": true,
+    "sole_clean_B8_raw_primary_star_orange": true,
+    "negative_NLL_direction_and_paired_noise_scope_correct": true,
+    "original_four_png_and_report_hashes_unchanged": true,
+    "other_three_figures_use_original_versions": true,
+    "reproduction_script": "research_notes/reliability_stopping_exp014/reproduction_scripts/render_stopping_controls_exp014.py",
+    "reproduction_script_sha256": "a418c1aad3482951f936e75bffc501163887e51ceaaf40ad35092b544004ee02"
+  }
+}

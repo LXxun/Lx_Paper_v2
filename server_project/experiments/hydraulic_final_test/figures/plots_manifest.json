@@ -1,0 +1,1203 @@
+{
+  "experiment": "HYD-005",
+  "created_utc": "2026-11-19T06:30:04.659733+00:00",
+  "script_sha256": "d8863b44a80aef427d288ed97156301f0d59157120e52a4ef37357caa85db80a",
+  "matplotlib_version": "3.10.6",
+  "inputs": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/configs/protocol.json": "1c48408348ed987b4ccf33ca434eb263cc67340f3664a0f310a4dd58af1b104e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/results/final_test_v1/summary.json": "b246e758789505864ebda0fafdf155d5f4218b882768cd1035ee6eac8be73204",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/results/final_test_v1/paired_bootstrap.json": "2c4a07e34fbdba39b670e3c45fd89f041fa99ecd6f47f0b76e091868be5dd976",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/results/final_test_v1/budget_metrics.csv": "5cd7ff889346ecfb8aa8dbe7c76f1042130b938d65ce83e4b51e04fcc5d4cb1b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/results/final_test_v1/started.json": "8673c72646c3199cce30badaf0be099c880c71db1327459c66da7d4ed2a0fa90",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/results/final_test_verification.json": "fa97c9a0189e7c13bfea02d2aa46f6c5bf9a1b552c6489122863f6aec35e791c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/full_bank_precision.json": "6c99ecc84a4ac722b4e810ae89a02b3afe8699c554c9bf1882948dbfcb857dd9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/provenance/test_feature_audit.json": "baf7d2e7801969440a815db68704f418171708c21814fe15b5fbf785db3658ee",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/development_v1/summary.json": "22c4c78bcf5528955ba434e59cf396d6bc3a10811f86ee8b69fce8718f38330f"
+  },
+  "figures": [
+    {
+      "pdf": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/figures/hydraulic_final_test_bac_curves.pdf",
+      "png_preview": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/figures/hydraulic_final_test_bac_curves.png",
+      "pdf_sha256": "860804a58c452c993e36853d9f6aeba2d8a8f12a96cc9f2ad536367ecd5303dc",
+      "png_sha256": "b4afd2eed8210c6237f29234b50290bd7cccd035d1ba6b7256b1d4c5a5e02554",
+      "preview_dpi": 300,
+      "programmatic_layout": {
+        "status": "PASS",
+        "text_artists_checked": 28,
+        "minimum_text_font_pt": 9.0,
+        "no_raster_axes_images": true,
+        "canvas_inches": [
+          7.0,
+          5.15
+        ],
+        "legend_above_panels": true,
+        "text_bounds_checked": true
+      },
+      "visual_inspection": "pending independent preview inspection",
+      "type": "four-panel budget curves",
+      "metric": "bac",
+      "scale": "linear",
+      "low_budget_shading": [
+        0,
+        4
+      ],
+      "y_axis_min": 0,
+      "y_axis_max": 100,
+      "caption": "On the hydraulic final-test cohort, the mean low-budget BAC-AUC difference between CCG and Global OOF is +0.73 percentage points (paired 95% interval [+0.04, +1.42]). The four panels show point-estimate BAC trajectories for 423 frozen final-test cycles, with one unit of cost per physical channel and joint acquisition of its 16 statistics; shading marks the prespecified budget range 0–4. All five policies share fixed training-fitted conditional-LDA models and reference sources; uncertainty for the primary contrast is displayed separately. The frozen development-stage settings were carried into this final-test evaluation without refitting or parameter changes. CCG, cross-fitted contextual gain; BAC, balanced accuracy; OOF, out-of-fold; kNN, k-nearest neighbors; EIG, expected information gain."
+    },
+    {
+      "pdf": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/figures/hydraulic_final_test_nll_curves.pdf",
+      "png_preview": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/figures/hydraulic_final_test_nll_curves.png",
+      "pdf_sha256": "5a0672009be5067e5f7aa6b16f5b78d2ce08251147e4eaddbd3ad551220e948c",
+      "png_sha256": "36ef0d75e3d3d753c8947b41c8d681816e6378b077e4f981ae8ae91f335be55a",
+      "preview_dpi": 300,
+      "programmatic_layout": {
+        "status": "PASS",
+        "text_artists_checked": 24,
+        "minimum_text_font_pt": 9.0,
+        "no_raster_axes_images": true,
+        "canvas_inches": [
+          7.0,
+          5.15
+        ],
+        "legend_above_panels": true,
+        "text_bounds_checked": true
+      },
+      "visual_inspection": "pending independent preview inspection",
+      "type": "four-panel budget curves",
+      "metric": "nll_nats",
+      "scale": "symlog",
+      "low_budget_shading": [
+        0,
+        4
+      ],
+      "y_axis_min": 0.0,
+      "y_axis_max": 1.7309411628954499,
+      "symlog_linthresh": 0.1,
+      "caption": "At four reads, the equal-task mean NLL ranges from 0.2087 to 0.3898 nats across the five frozen policies. Panels report negative log likelihood (NLL; lower is better) over all integer budgets on the same 423 final-test cycles; the shaded 0–4 range is fixed before evaluation. The shared vertical axes use a symmetric-log scale with a linear region up to 0.1 nats, so zero and near-zero losses remain visible; no values are clipped or replaced. All models and policy settings were frozen before final-test evaluation. CCG, cross-fitted contextual gain; BAC, balanced accuracy; OOF, out-of-fold; kNN, k-nearest neighbors; EIG, expected information gain."
+    },
+    {
+      "pdf": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/figures/hydraulic_final_test_primary_contrast.pdf",
+      "png_preview": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/figures/hydraulic_final_test_primary_contrast.png",
+      "pdf_sha256": "0e73edd7ec483aa10b0ab5c37bbba0dbb090b5861feeabf5ebedbf0431e25e41",
+      "png_sha256": "e07bcafc336acd3d9432f113db42ffa309370edaec4169aed5f19d9913799114",
+      "preview_dpi": 300,
+      "programmatic_layout": {
+        "status": "PASS",
+        "text_artists_checked": 19,
+        "minimum_text_font_pt": 9.0,
+        "no_raster_axes_images": true,
+        "canvas_inches": [
+          7.0,
+          3.3
+        ],
+        "legend_above_panels": false,
+        "text_bounds_checked": true
+      },
+      "visual_inspection": "pending independent preview inspection",
+      "type": "paired contrast forest plot",
+      "comparison": "CCG minus Global OOF",
+      "interval": "2000 paired proxy-group percentile bootstrap, 95%",
+      "positive_direction": "favors CCG",
+      "zero_line_shown": true,
+      "x_axis_limits": [
+        -2.312461471682651,
+        6.827171905285871
+      ],
+      "exact_points_and_intervals": [
+        {
+          "comparison": "ccg_minus_oof_global",
+          "task": "cooler",
+          "primary": false,
+          "bac_auc_0_4_difference": -0.0031179138321995037,
+          "bac_auc_0_4_95ci": [
+            -0.013694834248525653,
+            0.004237288135593214
+          ],
+          "bac_auc_0_4_difference_percentage_points": -0.31179138321995037,
+          "bac_auc_0_4_95ci_percentage_points": [
+            -1.3694834248525654,
+            0.4237288135593214
+          ],
+          "mean_realized_gain_per_read_0_4_difference_nats": -0.005016084782036467,
+          "mean_realized_gain_per_read_0_4_95ci_nats": [
+            -0.016451182918185505,
+            2.9298658841700444e-06
+          ],
+          "budget_differences": [
+            {
+              "budget": 0,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 1,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 2,
+              "bac_difference": -0.0045351473922901064,
+              "bac_95ci": [
+                -0.02314814814814814,
+                0.011204481792717052
+              ],
+              "nll_difference_nats": 0.02335820316798447,
+              "nll_95ci_nats": [
+                -0.043982613606586465,
+                0.1111109273730374
+              ]
+            },
+            {
+              "budget": 3,
+              "bac_difference": -0.006802721088435382,
+              "bac_95ci": [
+                -0.028252967196601482,
+                0.0060606060606061
+              ],
+              "nll_difference_nats": 0.034390249747026196,
+              "nll_95ci_nats": [
+                -0.004547449228729127,
+                0.11602686713822574
+              ]
+            },
+            {
+              "budget": 4,
+              "bac_difference": -0.0022675736961452753,
+              "bac_95ci": [
+                -0.007575757575757569,
+                0.0
+              ],
+              "nll_difference_nats": 0.02006433912814584,
+              "nll_95ci_nats": [
+                -1.1719463536629639e-05,
+                0.06580473167274163
+              ]
+            },
+            {
+              "budget": 5,
+              "bac_difference": -0.0022675736961452753,
+              "bac_95ci": [
+                -0.007575757575757569,
+                0.0
+              ],
+              "nll_difference_nats": 0.018777660938125464,
+              "nll_95ci_nats": [
+                -3.3092802765861296e-07,
+                0.06158261080537568
+              ]
+            },
+            {
+              "budget": 6,
+              "bac_difference": -0.0022675736961452753,
+              "bac_95ci": [
+                -0.007575757575757569,
+                0.0
+              ],
+              "nll_difference_nats": 0.011730073246827543,
+              "nll_95ci_nats": [
+                -1.4001647125924049e-08,
+                0.038469362298566845
+              ]
+            },
+            {
+              "budget": 7,
+              "bac_difference": -0.0022675736961452753,
+              "bac_95ci": [
+                -0.007575757575757569,
+                0.0
+              ],
+              "nll_difference_nats": 0.005938281616166523,
+              "nll_95ci_nats": [
+                -7.469782862219813e-11,
+                0.019474886592834164
+              ]
+            },
+            {
+              "budget": 8,
+              "bac_difference": -0.0022675736961452753,
+              "bac_95ci": [
+                -0.007575757575757569,
+                0.0
+              ],
+              "nll_difference_nats": 0.005234181273282364,
+              "nll_95ci_nats": [
+                -3.4429260182279552e-09,
+                0.017165758720178347
+              ]
+            },
+            {
+              "budget": 9,
+              "bac_difference": 0.0022675736961452753,
+              "bac_95ci": [
+                0.0,
+                0.007311016511867885
+              ],
+              "nll_difference_nats": -0.08536467475401349,
+              "nll_95ci_nats": [
+                -0.28001580027604406,
+                8.192829914095664e-05
+              ]
+            },
+            {
+              "budget": 10,
+              "bac_difference": 0.0022675736961452753,
+              "bac_95ci": [
+                0.0,
+                0.007311016511867885
+              ],
+              "nll_difference_nats": -0.017509338787581315,
+              "nll_95ci_nats": [
+                -0.0574156930796139,
+                1.1160264463227731e-06
+              ]
+            },
+            {
+              "budget": 11,
+              "bac_difference": 0.0022675736961452753,
+              "bac_95ci": [
+                0.0,
+                0.007311016511867885
+              ],
+              "nll_difference_nats": -0.005203438162480883,
+              "nll_95ci_nats": [
+                -0.017062440964377253,
+                3.472279379911388e-09
+              ]
+            },
+            {
+              "budget": 12,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.00016076472387750314,
+              "nll_95ci_nats": [
+                -1.5837123395098827e-20,
+                0.0005271571355224506
+              ]
+            },
+            {
+              "budget": 13,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -1.1734349636807331e-20,
+              "nll_95ci_nats": [
+                -3.8477665839194184e-20,
+                2.792598419361492e-31
+              ]
+            },
+            {
+              "budget": 14,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -2.910524012635984e-35,
+              "nll_95ci_nats": [
+                -9.555828676704539e-35,
+                3.227470623032894e-42
+              ]
+            }
+          ]
+        },
+        {
+          "comparison": "ccg_minus_oof_global",
+          "task": "valve",
+          "primary": false,
+          "bac_auc_0_4_difference": 0.0,
+          "bac_auc_0_4_95ci": [
+            0.0,
+            0.0
+          ],
+          "bac_auc_0_4_difference_percentage_points": 0.0,
+          "bac_auc_0_4_95ci_percentage_points": [
+            0.0,
+            0.0
+          ],
+          "mean_realized_gain_per_read_0_4_difference_nats": 0.0026726347911978365,
+          "mean_realized_gain_per_read_0_4_95ci_nats": [
+            -2.890839772146103e-08,
+            0.008763793241269541
+          ],
+          "budget_differences": [
+            {
+              "budget": 0,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 1,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 2,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 1.2943257576836231e-12,
+              "nll_95ci_nats": [
+                2.4291996742946595e-13,
+                2.6533240882198307e-12
+              ]
+            },
+            {
+              "budget": 3,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.003142120181675978,
+              "nll_95ci_nats": [
+                -2.160785038961742e-12,
+                0.010303231294632797
+              ]
+            },
+            {
+              "budget": 4,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -0.010690539164791277,
+              "nll_95ci_nats": [
+                -0.03505517296507828,
+                1.1563359083113494e-07
+              ]
+            },
+            {
+              "budget": 5,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -0.010723901424578755,
+              "nll_95ci_nats": [
+                -0.035164424524962164,
+                3.1369315833127134e-09
+              ]
+            },
+            {
+              "budget": 6,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -0.011146487406374167,
+              "nll_95ci_nats": [
+                -0.03655011013226905,
+                2.3257236784572182e-10
+              ]
+            },
+            {
+              "budget": 7,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -0.023654202868347657,
+              "nll_95ci_nats": [
+                -0.07756378149839496,
+                -6.107587202870493e-15
+              ]
+            },
+            {
+              "budget": 8,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -0.04612216561543434,
+              "nll_95ci_nats": [
+                -0.15123779887847827,
+                -8.268753248256076e-16
+              ]
+            },
+            {
+              "budget": 9,
+              "bac_difference": 0.0011737089201877549,
+              "bac_95ci": [
+                0.0,
+                0.003968253968253954
+              ],
+              "nll_difference_nats": -0.07186189032298866,
+              "nll_95ci_nats": [
+                -0.23564015198931265,
+                -3.77948263702175e-17
+              ]
+            },
+            {
+              "budget": 10,
+              "bac_difference": 0.0011737089201877549,
+              "bac_95ci": [
+                0.0,
+                0.003968253968253954
+              ],
+              "nll_difference_nats": -0.0024304286072007047,
+              "nll_95ci_nats": [
+                -0.007969544967759819,
+                0.0
+              ]
+            },
+            {
+              "budget": 11,
+              "bac_difference": 0.0011737089201877549,
+              "bac_95ci": [
+                0.0,
+                0.003968253968253954
+              ],
+              "nll_difference_nats": -0.009852993056690879,
+              "nll_95ci_nats": [
+                -0.03230865165101204,
+                2.096767707809572e-15
+              ]
+            },
+            {
+              "budget": 12,
+              "bac_difference": 0.0011737089201877549,
+              "bac_95ci": [
+                0.0,
+                0.003968253968253954
+              ],
+              "nll_difference_nats": -0.02419281232810788,
+              "nll_95ci_nats": [
+                -0.07932991949449329,
+                0.0
+              ]
+            },
+            {
+              "budget": 13,
+              "bac_difference": 0.0011737089201877549,
+              "bac_95ci": [
+                0.0,
+                0.003968253968253954
+              ],
+              "nll_difference_nats": -0.014912501684579317,
+              "nll_95ci_nats": [
+                -0.048899133430829855,
+                0.0
+              ]
+            },
+            {
+              "budget": 14,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 2.3096788526611855e-17,
+              "nll_95ci_nats": [
+                -1.5995354457521376e-201,
+                7.573618042932238e-17
+              ]
+            }
+          ]
+        },
+        {
+          "comparison": "ccg_minus_oof_global",
+          "task": "pump",
+          "primary": false,
+          "bac_auc_0_4_difference": -0.0006032327460898657,
+          "bac_auc_0_4_95ci": [
+            -0.0015960016238242031,
+            0.0
+          ],
+          "bac_auc_0_4_difference_percentage_points": -0.060323274608986566,
+          "bac_auc_0_4_95ci_percentage_points": [
+            -0.1596001623824203,
+            0.0
+          ],
+          "mean_realized_gain_per_read_0_4_difference_nats": -0.002838987845941693,
+          "mean_realized_gain_per_read_0_4_95ci_nats": [
+            -0.0081200735265764,
+            2.2191374351607887e-05
+          ],
+          "budget_differences": [
+            {
+              "budget": 0,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 1,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 2,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -4.069155679467529e-05,
+              "nll_95ci_nats": [
+                -0.0019516455893776564,
+                0.0020580668688581043
+              ]
+            },
+            {
+              "budget": 3,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 2.294993802900991e-05,
+              "nll_95ci_nats": [
+                -3.664301306162757e-07,
+                7.573342411412164e-05
+              ]
+            },
+            {
+              "budget": 4,
+              "bac_difference": -0.004825861968719147,
+              "bac_95ci": [
+                -0.012768012990593625,
+                0.0
+              ],
+              "nll_difference_nats": 0.011355951383766646,
+              "nll_95ci_nats": [
+                -8.876549740669745e-05,
+                0.03248029410630552
+              ]
+            },
+            {
+              "budget": 5,
+              "bac_difference": 0.017006802721088565,
+              "bac_95ci": [
+                0.0,
+                0.055567226890756265
+              ],
+              "nll_difference_nats": -0.025554895980649403,
+              "nll_95ci_nats": [
+                -0.08400532356756343,
+                0.000883520096683011
+              ]
+            },
+            {
+              "budget": 6,
+              "bac_difference": 0.017006802721088565,
+              "bac_95ci": [
+                0.0,
+                0.055567226890756265
+              ],
+              "nll_difference_nats": -0.023801850192900847,
+              "nll_95ci_nats": [
+                -0.07894665296785319,
+                0.001259002949672452
+              ]
+            },
+            {
+              "budget": 7,
+              "bac_difference": 0.013605442176870763,
+              "bac_95ci": [
+                0.0,
+                0.044453781512605046
+              ],
+              "nll_difference_nats": -0.013815564952359666,
+              "nll_95ci_nats": [
+                -0.04509186280878922,
+                0.00045407030195658153
+              ]
+            },
+            {
+              "budget": 8,
+              "bac_difference": 0.010204081632653184,
+              "bac_95ci": [
+                0.0,
+                0.03334033613445363
+              ],
+              "nll_difference_nats": -0.013477478565034673,
+              "nll_95ci_nats": [
+                -0.043042676697384256,
+                0.00016200072418040012
+              ]
+            },
+            {
+              "budget": 9,
+              "bac_difference": 0.003401360544217802,
+              "bac_95ci": [
+                0.0,
+                0.011113445378151208
+              ],
+              "nll_difference_nats": -0.004307512314274731,
+              "nll_95ci_nats": [
+                -0.012957836353071132,
+                0.0002700253947440254
+              ]
+            },
+            {
+              "budget": 10,
+              "bac_difference": 0.006802721088435382,
+              "bac_95ci": [
+                0.0,
+                0.022226890756302634
+              ],
+              "nll_difference_nats": -0.007755927333580229,
+              "nll_95ci_nats": [
+                -0.023936041975179855,
+                -0.00013074263527884856
+              ]
+            },
+            {
+              "budget": 11,
+              "bac_difference": -0.003401360544217802,
+              "bac_95ci": [
+                -0.011113445378151222,
+                0.0
+              ],
+              "nll_difference_nats": 0.031902916122345235,
+              "nll_95ci_nats": [
+                -0.0001506166739112939,
+                0.10342989544417051
+              ]
+            },
+            {
+              "budget": 12,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.016605287309182565,
+              "nll_95ci_nats": [
+                -1.1709184499424935e-05,
+                0.0585437179419382
+              ]
+            },
+            {
+              "budget": 13,
+              "bac_difference": 0.00366300366300365,
+              "bac_95ci": [
+                0.0,
+                0.014818976279650436
+              ],
+              "nll_difference_nats": -0.0032424054233975985,
+              "nll_95ci_nats": [
+                -0.011722838054633655,
+                2.5636041277829327e-07
+              ]
+            },
+            {
+              "budget": 14,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 2.7755575615628914e-17,
+              "nll_95ci_nats": [
+                -4.068143073962755e-18,
+                1.1102230246251565e-16
+              ]
+            }
+          ]
+        },
+        {
+          "comparison": "ccg_minus_oof_global",
+          "task": "accumulator",
+          "primary": false,
+          "bac_auc_0_4_difference": 0.03282382172723969,
+          "bac_auc_0_4_95ci": [
+            0.004924987332403977,
+            0.05884193858455786
+          ],
+          "bac_auc_0_4_difference_percentage_points": 3.2823821727239686,
+          "bac_auc_0_4_95ci_percentage_points": [
+            0.4924987332403977,
+            5.884193858455785
+          ],
+          "mean_realized_gain_per_read_0_4_difference_nats": 0.03525366234636504,
+          "mean_realized_gain_per_read_0_4_95ci_nats": [
+            0.004500689241056826,
+            0.07103018827163225
+          ],
+          "budget_differences": [
+            {
+              "budget": 0,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 1,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 2,
+              "bac_difference": 0.03547468791371228,
+              "bac_95ci": [
+                -0.0008106113051356302,
+                0.07171678961721124
+              ],
+              "nll_difference_nats": -0.13000920205712996,
+              "nll_95ci_nats": [
+                -0.2283391822195352,
+                -0.03338604436360776
+              ]
+            },
+            {
+              "budget": 3,
+              "bac_difference": 0.05158501340533106,
+              "bac_95ci": [
+                -0.011208261270125437,
+                0.11226062536746
+              ],
+              "nll_difference_nats": -0.11134050187903344,
+              "nll_95ci_nats": [
+                -0.2244362349128579,
+                -0.0022724722764817422
+              ]
+            },
+            {
+              "budget": 4,
+              "bac_difference": 0.08847117117983094,
+              "bac_95ci": [
+                0.025210686215560846,
+                0.15285846666407288
+              ],
+              "nll_difference_nats": -0.1410146493854596,
+              "nll_95ci_nats": [
+                -0.28412075308652923,
+                -0.018002756964227252
+              ]
+            },
+            {
+              "budget": 5,
+              "bac_difference": 0.09846391022269296,
+              "bac_95ci": [
+                0.04304385210476072,
+                0.15538931358610858
+              ],
+              "nll_difference_nats": -0.12095607374414552,
+              "nll_95ci_nats": [
+                -0.31527967141192104,
+                0.06838438914616583
+              ]
+            },
+            {
+              "budget": 6,
+              "bac_difference": 0.06626947863801735,
+              "bac_95ci": [
+                0.0030216143385514193,
+                0.12694167365942427
+              ],
+              "nll_difference_nats": -0.1416407562951476,
+              "nll_95ci_nats": [
+                -0.3467330908311224,
+                0.05136212936440887
+              ]
+            },
+            {
+              "budget": 7,
+              "bac_difference": 0.07809596422820864,
+              "bac_95ci": [
+                0.033104990482822325,
+                0.12502148698314586
+              ],
+              "nll_difference_nats": -0.15851136270938881,
+              "nll_95ci_nats": [
+                -0.40346174379153105,
+                0.030256578480519297
+              ]
+            },
+            {
+              "budget": 8,
+              "bac_difference": 0.04768125698423309,
+              "bac_95ci": [
+                -0.010265234420554673,
+                0.10538073073696338
+              ],
+              "nll_difference_nats": -0.13262933697248824,
+              "nll_95ci_nats": [
+                -0.33976405277988164,
+                0.0396119642017114
+              ]
+            },
+            {
+              "budget": 9,
+              "bac_difference": 0.05433254557779055,
+              "bac_95ci": [
+                0.004774091788680105,
+                0.10533570268110239
+              ],
+              "nll_difference_nats": -0.1679536702979647,
+              "nll_95ci_nats": [
+                -0.3731198961981315,
+                -0.004898428326528475
+              ]
+            },
+            {
+              "budget": 10,
+              "bac_difference": 0.036770280141280476,
+              "bac_95ci": [
+                -0.0013603515797543401,
+                0.07967800361948767
+              ],
+              "nll_difference_nats": -0.1594752748290904,
+              "nll_95ci_nats": [
+                -0.3472256351411495,
+                -0.015301712304426509
+              ]
+            },
+            {
+              "budget": 11,
+              "bac_difference": -0.0016996597048063444,
+              "bac_95ci": [
+                -0.03195122261882652,
+                0.030007865953045172
+              ],
+              "nll_difference_nats": 0.006241697567312521,
+              "nll_95ci_nats": [
+                -0.10384547243270234,
+                0.10421553558276828
+              ]
+            },
+            {
+              "budget": 12,
+              "bac_difference": -0.019911123038220957,
+              "bac_95ci": [
+                -0.044838261739901235,
+                -0.0017338267543860239
+              ],
+              "nll_difference_nats": 0.09330701484510351,
+              "nll_95ci_nats": [
+                0.011052815668489476,
+                0.19230380399913335
+              ]
+            },
+            {
+              "budget": 13,
+              "bac_difference": -0.015752819567990906,
+              "bac_95ci": [
+                -0.03482350103742223,
+                0.00011141925204426656
+              ],
+              "nll_difference_nats": 0.11940170916468529,
+              "nll_95ci_nats": [
+                -0.0035926254139786004,
+                0.30390105271447315
+              ]
+            },
+            {
+              "budget": 14,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -1.3877787807814457e-15,
+              "nll_95ci_nats": [
+                -8.659739592076221e-15,
+                5.329070518200751e-15
+              ]
+            }
+          ]
+        },
+        {
+          "comparison": "ccg_minus_oof_global",
+          "task": "four_task_equal_mean",
+          "primary": true,
+          "bac_auc_0_4_difference": 0.00727566878723758,
+          "bac_auc_0_4_95ci": [
+            0.0003591754524383109,
+            0.014229523399999477
+          ],
+          "bac_auc_0_4_difference_percentage_points": 0.7275668787237579,
+          "bac_auc_0_4_95ci_percentage_points": [
+            0.03591754524383109,
+            1.4229523399999477
+          ],
+          "mean_realized_gain_per_read_0_4_difference_nats": 0.007517806127396179,
+          "mean_realized_gain_per_read_0_4_95ci_nats": [
+            -0.0004313764402307858,
+            0.016478691750674047
+          ],
+          "budget_differences": [
+            {
+              "budget": 0,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 1,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": 0.0,
+              "nll_95ci_nats": [
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "budget": 2,
+              "bac_difference": 0.007734885130355543,
+              "bac_95ci": [
+                8.102469598076716e-05,
+                0.015722806729362604
+              ],
+              "nll_difference_nats": -0.02667292261116146,
+              "nll_95ci_nats": [
+                -0.051642530301940284,
+                -0.0037636419362875617
+              ]
+            },
+            {
+              "budget": 3,
+              "bac_difference": 0.01119557307922392,
+              "bac_95ci": [
+                -0.005245175498585055,
+                0.027957584739455768
+              ],
+              "nll_difference_nats": -0.018446295503075562,
+              "nll_95ci_nats": [
+                -0.04949022982550364,
+                0.011900543780159192
+              ]
+            },
+            {
+              "budget": 4,
+              "bac_difference": 0.02034443387874163,
+              "bac_95ci": [
+                0.004826889832391911,
+                0.03614880630371131
+              ],
+              "nll_difference_nats": -0.030071224509584597,
+              "nll_95ci_nats": [
+                -0.06591476700269636,
+                0.0017255057609230197
+              ]
+            },
+            {
+              "budget": 5,
+              "bac_difference": 0.028300784811909063,
+              "bac_95ci": [
+                0.01374187033590769,
+                0.04384963602815955
+              ],
+              "nll_difference_nats": -0.03461430255281205,
+              "nll_95ci_nats": [
+                -0.08552681654526129,
+                0.0157894262591099
+              ]
+            },
+            {
+              "budget": 6,
+              "bac_difference": 0.02025217691574016,
+              "bac_95ci": [
+                0.003415766109319747,
+                0.036507534911150524
+              ],
+              "nll_difference_nats": -0.04121475516189877,
+              "nll_95ci_nats": [
+                -0.09463335866621042,
+                0.008467165194539283
+              ]
+            },
+            {
+              "budget": 7,
+              "bac_difference": 0.02235845817723353,
+              "bac_95ci": [
+                0.009515862359422199,
+                0.03558069368235777
+              ],
+              "nll_difference_nats": -0.0475107122284824,
+              "nll_95ci_nats": [
+                -0.11024981763634345,
+                0.0030369002681652907
+              ]
+            },
+            {
+              "budget": 8,
+              "bac_difference": 0.01390444123018525,
+              "bac_95ci": [
+                -0.0009907954544549167,
+                0.02885240461671499
+              ],
+              "nll_difference_nats": -0.04674869996991872,
+              "nll_95ci_nats": [
+                -0.1043293380765948,
+                0.00422038487590394
+              ]
+            },
+            {
+              "budget": 9,
+              "bac_difference": 0.015293797184585345,
+              "bac_95ci": [
+                0.0025873825392483687,
+                0.0286704873677891
+              ],
+              "nll_difference_nats": -0.0823719369223104,
+              "nll_95ci_nats": [
+                -0.16210072771398915,
+                -0.015230554088972094
+              ]
+            },
+            {
+              "budget": 10,
+              "bac_difference": 0.011753570961512222,
+              "bac_95ci": [
+                0.0012182150603284336,
+                0.023307188090797893
+              ],
+              "nll_difference_nats": -0.046792742389363165,
+              "nll_95ci_nats": [
+                -0.09445005343334789,
+                -0.009789506110080509
+              ]
+            },
+            {
+              "budget": 11,
+              "bac_difference": -0.00041493440817277905,
+              "bac_95ci": [
+                -0.007912728545309845,
+                0.007351856861287818
+              ],
+              "nll_difference_nats": 0.005772045617621498,
+              "nll_95ci_nats": [
+                -0.025171853666070634,
+                0.03743395160368817
+              ]
+            },
+            {
+              "budget": 12,
+              "bac_difference": -0.0046843535295083005,
+              "bac_95ci": [
+                -0.011018763897780809,
+                -4.950602939127771e-05
+              ],
+              "nll_difference_nats": 0.021470063637513925,
+              "nll_95ci_nats": [
+                -0.006811364183934796,
+                0.052069500767613346
+              ]
+            },
+            {
+              "budget": 13,
+              "bac_difference": -0.002729026746199875,
+              "bac_95ci": [
+                -0.007798848558305481,
+                0.0017986854794961528
+              ],
+              "nll_difference_nats": 0.025311700514177093,
+              "nll_95ci_nats": [
+                -0.007577539700485925,
+                0.07121417887557283
+              ]
+            },
+            {
+              "budget": 14,
+              "bac_difference": 0.0,
+              "bac_95ci": [
+                0.0,
+                0.0
+              ],
+              "nll_difference_nats": -3.3423160415980123e-16,
+              "nll_95ci_nats": [
+                -2.1213787049543845e-15,
+                1.3351419365950218e-15
+              ]
+            }
+          ]
+        }
+      ],
+      "caption": "The paired interval for the prespecified equal-task CCG-minus-Global OOF contrast lies above zero: +0.73 percentage points (95% interval [+0.04, +1.42]). Points show per-task and equal-task differences in BAC-AUC, defined as the trapezoidal BAC area at integer budgets 0–4 divided by four; positive values favor CCG. Intervals use 2,000 paired percentile bootstrap draws over the 63 frozen contiguous-setpoint proxy groups covering 423 final-test cycles, with common draws across all tasks and policies and fixed fitted models. These groups belong to one hydraulic test rig and are not independent device runs; per-task intervals are secondary and have no multiplicity correction."
+    }
+  ],
+  "width_inches": 7,
+  "nll_positive_value_threshold_for_scale_decision": 1e-12,
+  "nll_positive_dynamic_range": 333138968287.56165,
+  "numerical_results_unchanged": true,
+  "paper_modified": false,
+  "final_test_evaluated": true
+}

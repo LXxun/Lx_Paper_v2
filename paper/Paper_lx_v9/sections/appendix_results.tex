@@ -1,0 +1,62 @@
+\section{Conditional Oracle and Supplementary Results}
+\label{app:additional-results}
+
+\subsection{Conditional oracle for the controlled mechanisms}
+\label{app:oracle}
+
+The linear dynamic generator implies the finite-window representation
+\begin{equation}
+X=a m_c+\varepsilon,\qquad \varepsilon\sim\mathcal N(0,\Sigma),
+\label{eq:oracle-window}
+\end{equation}
+where $c$ is the injected fault class, $a$ its random amplitude, and $m_c$ the window mean response to unit amplitude. Finite-time mean recursion gives $m_c$. Joint recursion of the process state and accumulated window sum gives $\Sigma$, including burn-in and temporal and cross-channel dependence. For observed coordinates $S$, the true posterior over class and amplitude is proportional to the class prior, amplitude density, and Gaussian likelihood of $x_S$. Gaussian conditioning then supplies the distribution of each unread $X_j$.
+
+The oracle integrates the fixed diagnostic model's true-class log-score increment against this conditional distribution. Although a generated run has a known class and amplitude, neither is substituted for their conditional distribution when evaluating acquisition value. Log-amplitude integration uses a Gaussian proposal centered at the conditional mode and scaled by its curvature, with the exact prior-times-evidence-to-proposal density ratio retained. One-dimensional Gauss--Hermite integration handles candidate-channel noise. The final 128-by-128 rule passes the 0.002-nat axis-doubling check on index-selected audit states in all six graph--quality conditions. An independent importance-Monte-Carlo check also audits the initial oracle construction. Negative oracle gains are retained. The $\pm0.002$-nat tolerance is used to interpret robust signs, not to change policy thresholds.
+
+\subsection{Independent shared-state comparison of CCG}
+
+Table~\ref{tab:ccg-shared} reports the original CCG comparison using 160 independent source runs per graph and two observation states per run. The same observations, masks, and diagnostic posterior are supplied to every acquisition rule. Both states of each source remain together in bootstrap resampling. CCG reduces oracle regret relative to posterior separation in all six conditions, while comparison with kNN gain varies with the mechanism and diagnostic quality. This establishes the value of directly estimating diagnostic gain without implying that context weighting dominates every empirical estimator.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Original shared-state selection regret in nats. Intervals describe posterior separation minus CCG, so positive values favor CCG. This cohort is separate from the later CCG-G confirmation.}
+\label{tab:ccg-shared}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Graph & Condition & Separation & CCG & kNN gain & Improvement 95\% CI \\
+\midrule
+G1 & Clean & 0.099103 & 0.003721 & 0.003319 & [0.077950, 0.113593] \\
+G1 & Perturbed & 0.217039 & 0.014377 & 0.001787 & [0.169963, 0.236727] \\
+G2 & Clean & 0.106116 & 0.000611 & 0.000880 & [0.089173, 0.121837] \\
+G2 & Perturbed & 0.131086 & 0.005237 & 0.001145 & [0.093040, 0.165980] \\
+G3 & Clean & 0.103401 & 0.000985 & 0.000945 & [0.085093, 0.120560] \\
+G3 & Perturbed & 0.094012 & 0.007331 & 0.010039 & [0.073862, 0.099960] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The complete gain-supervision ablation is given in Table~\ref{tab:scm-ablation} in the main text. Its macro confidence limits are computed from the independently resampled graph draws, not by averaging graph-specific confidence limits. The true-conditional-weight probe changes only the outer probabilities; its class-conditional empirical gain estimates can therefore remain imperfect.
+
+\subsection{Development selection of bandwidth and neighborhood size}
+\label{app:validation-selection}
+
+Table~\ref{tab:validation-selection} reproduces the original 278-run validation comparison used to freeze $h$ and $k$. Selection prioritizes normalized BAC area over budgets 0--8, followed by NLL at eight reads and then the larger parameter in an exact tie. The selected configurations are $h=0.5$ for CCG and $k=40$ for the kNN rule. Subsequent weight-gate and confirmation studies retain these values. This table documents development selection rather than an independent robustness experiment.
+
+\input{tables/tab_validation_selection}
+
+\subsection{Full-feature capacity references}
+\label{app:capacity-references}
+
+Full-feature references use the same training-only standardized 41-channel window means as the acquisition experiment. Logistic regression has regularization parameter $C=1$, the L-BFGS solver, a maximum of 2,000 iterations, and tolerance $10^{-4}$. The MLP has widths $41\!\rightarrow\!128\!\rightarrow\!64\!\rightarrow\!28$, GELU activations, dropout 0.1, and 15,452 trainable parameters. It minimizes unweighted cross entropy with AdamW, learning rate $10^{-3}$, weight decay $10^{-4}$, and batch size 128. Training lasts at most 100 epochs, with validation-NLL early stopping using patience 15 and minimum improvement $10^{-6}$. There is no learning-rate scheduler or mixed precision. Seeds 11, 23, and 47 select epochs 44, 61, and 75, respectively; all three checkpoints are fixed before a single test evaluation per model.
+
+On the original 245-run test split, the all-channel Gaussian model reaches BAC 42.52\% and NLL 2.26851; logistic regression reaches 34.26\% and 2.20927. Across the three MLP initializations, BAC is $39.02\pm2.09$\% and NLL is $1.87552\pm0.01215$, where the dispersion is the sample standard deviation across initializations. The representation is held fixed, and these models are evaluated only with complete acquisition. Their differing rankings under BAC and NLL illustrate that classification accuracy and probability scoring measure different properties of a predictor.
+
+\subsection{Original stopping comparisons and continuation accounting}
+\label{app:stopping-context}
+
+The original zero-gain CCG rule on Run61--80 averages 13.0696 reads, compared with a fixed cap of 16, a reduction of 18.31\%. Its BAC is 44.82\%, versus 45.36\% at 16 reads, while NLL is 1.81579, versus 1.83613. The NLL difference against an exact-cost mixture of fixed budgets 13 and 14 is $-0.01123$, with interval $[-0.03724,0.00698]$. Savings relative to the cap therefore need to be distinguished from an advantage over alternative allocations at the same cost.
+
+On Run101--120, zero-threshold CCG-G averages 13.4554 reads and CCG averages 13.2536. CCG-G reads more on 21 sources and fewer on none, yielding 113 additional acquisitions. Their saved realized increments are evaluated on the CCG-G trajectory between the two policies' respective stopping budgets. This accounting does not assume that the policies reach identical observed states. The deterministic case in Figure~\ref{fig:continuation-case} is the first affected source in ascending fault ID and run ID: fault~6, Run101, source seed 2981. It adds six reads after CCG stops at ten. All six stored true-label log-score increments are zero, while predicted gains are positive. Across the full cohort, 112 of the 113 extra increments are exactly zero in the saved double-precision arrays; the remaining increment is $1.51152\times10^{-7}$ nats. These are realized numerical outcomes, rather than oracle expectations under the unknown TEP conditional distribution.
+
+The later Run121--140 experiment evaluates frozen, development-calibrated stopping rules against stronger equal-cost controls. Its noise conditions share the same source runs and do not constitute three independent cohorts. The full comparison in Section~\ref{sec:results} separates continued reading, gain prediction, and final diagnosis, allowing an improvement in one component to be assessed without assuming improvement in the others.

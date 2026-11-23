@@ -1,0 +1,55 @@
+{
+  "started_utc": "2026-11-19T06:18:02.341643+00:00",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/run_final_test.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--adaptation-root",
+    "../hydraulic_diagnostic_adaptation",
+    "--backend-root",
+    "../hydraulic_partial_observation",
+    "--development-root",
+    "../hydraulic_development_validation",
+    "--final-test"
+  ],
+  "source_hashes": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/data/processed/test.npz": "6ae874260495feba741d525941cbacb20da258d82d1d71b99f7ec1025fe61fec",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/data/test_temporal.npz": "8344883d89d3203837b5351a46206691c7b156e28ce610defed399bfc3dfccf6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/bank_manifest.json": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/configs/protocol.json": "1c48408348ed987b4ccf33ca434eb263cc67340f3664a0f310a4dd58af1b104e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/full_bank_precision.json": "6c99ecc84a4ac722b4e810ae89a02b3afe8699c554c9bf1882948dbfcb857dd9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/data/train_temporal.npz": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/configs/data_split_lock.json": "c83dec9000cf5d70a52b87e3b021dba0da2f3c34126dff7b2d81232f1d7ab3b3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/configs/protocol.json": "4f54161e6aa4ddeddab79862a79212b4dc51f924b0146209559bb18ea2e6107a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/lda_acquisition.py": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_final_test/scripts/run_final_test.py": "47776db483cddbf32ddaa43961f239a14bd2d0e586743ebdb9076b80d66e2163"
+  },
+  "scope": "Original423 final-test cycles; frozen HYD-004 settings; explicit user authorization",
+  "models_fitted_this_round": 0,
+  "final_test_arrays_opened": true,
+  "development_prediction_arrays_opened": false,
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "hostname": "ubuntu",
+  "compute": "CPU NumPy/SciPy with two threads on authorized4090 server",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "NUMEXPR_NUM_THREADS": "2"
+  },
+  "frozen_settings": {
+    "bandwidth": 0.5,
+    "kappa": 8.0,
+    "knn_k": 40,
+    "plugin_n": 8192,
+    "plugin_seed": 2026112101,
+    "bootstrap_seed": 2026111904,
+    "bootstrap_draws": 2000
+  }
+}

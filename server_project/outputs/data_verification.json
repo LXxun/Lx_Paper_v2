@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "schema_version": "server_workorders_verification_v1",
+  "checked_at_utc": "2026-11-18T04:43:45.761232+00:00",
+  "checks": {
+    "all_transferred_sizes_and_sha256": true,
+    "all_18_source_workbooks_mapped_and_hashed": true,
+    "64907_unique_master_ids_and_source_coordinates": true,
+    "all_source_and_projection_links_preserved": true,
+    "all_quality_flags_match_master": true,
+    "all_244196_clause_spans_exact": true
+  },
+  "scope": "Transfer bytes, complete native workorder records, source mappings, quality and literal spans; not semantic or causal ground-truth verification.",
+  "stage": "complete",
+  "transferred_files": 43,
+  "transferred_bytes": 609821406,
+  "records": 64907,
+  "by_dataset": {
+    "saic": 23325,
+    "baolong": 36515,
+    "comac": 5067
+  },
+  "source_rows": 84407,
+  "source_relation_counts": {
+    "canonical_source_row": 64907,
+    "exact_raw_fields_copy": 15201,
+    "six_field_projection": 4289,
+    "projection_variant": 10
+  },
+  "projection_variants": 10,
+  "clauses": 244196,
+  "elapsed_seconds": 3.728
+}

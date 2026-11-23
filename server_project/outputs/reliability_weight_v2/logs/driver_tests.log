@@ -1,0 +1,12 @@
+test_all_outer_methods_have_same_gaussian_full_endpoint (test_weight_tep_driver.WeightTEPDriverTests.test_all_outer_methods_have_same_gaussian_full_endpoint) ... ok
+test_exact_cost_difference_is_zero_in_every_bootstrap_draw (test_weight_tep_driver.WeightTEPDriverTests.test_exact_cost_difference_is_zero_in_every_bootstrap_draw) ... ok
+test_identical_rollout_paired_bootstrap_is_zero (test_weight_tep_driver.WeightTEPDriverTests.test_identical_rollout_paired_bootstrap_is_zero) ... ok
+test_q_paths_and_posteriors_reproduce_frozen_v1_ccg (test_weight_tep_driver.WeightTEPDriverTests.test_q_paths_and_posteriors_reproduce_frozen_v1_ccg) ... ok
+test_query_labels_and_source_ids_never_affect_acquisition (test_weight_tep_driver.WeightTEPDriverTests.test_query_labels_and_source_ids_never_affect_acquisition) ... ok
+test_realized_gain_indices_match_already_acquired_count (test_weight_tep_driver.WeightTEPDriverTests.test_realized_gain_indices_match_already_acquired_count) ... ok
+test_stopping_indices_recover_known_read_budgets (test_weight_tep_driver.WeightTEPDriverTests.test_stopping_indices_recover_known_read_budgets) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.204s
+
+OK

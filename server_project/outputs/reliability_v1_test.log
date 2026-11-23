@@ -1,0 +1,11 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"completed": "posterior_mean_separation", "split": "test", "seconds": 0.005572462017880753}
+{"completed": "mean_separation_fixed", "split": "test", "seconds": 0.0038665170141030103}
+{"completed": "posterior_fisher", "split": "test", "seconds": 0.0056535280018579215}
+{"completed": "plugin_eig", "split": "test", "seconds": 2.0597700419893954}
+{"completed": "oof_global", "split": "test", "seconds": 0.5831406619981863}
+{"completed": "oof_fixed", "split": "test", "seconds": 0.005160266999155283}
+{"completed": "insample_contextual", "split": "test", "seconds": 0.9467823909944855}
+{"completed": "knn_empirical_gain", "split": "test", "seconds": 0.443506673007505}
+{"status": "completed", "phase": "test", "output": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test", "elapsed_seconds": 6.80253878197982}

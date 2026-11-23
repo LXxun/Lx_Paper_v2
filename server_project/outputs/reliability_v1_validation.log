@@ -1,0 +1,17 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"completed": "ccg_h0p5", "bandwidth": 0.5, "method": "ccg_h0p5", "normalized_bac_auc_0_8": 0.31239290223665217, "nll_at_8": 1.91780291602387, "bac_at_8": 0.4169126508412222}
+{"completed": "ccg_h1p0", "bandwidth": 1.0, "method": "ccg_h1p0", "normalized_bac_auc_0_8": 0.3048474219233147, "nll_at_8": 1.9559694611139313, "bac_at_8": 0.40291038326752604}
+{"completed": "ccg_h2p0", "bandwidth": 2.0, "method": "ccg_h2p0", "normalized_bac_auc_0_8": 0.3122772688620903, "nll_at_8": 1.9132903417498481, "bac_at_8": 0.4064818118389546}
+{"completed": "knn_empirical_gain_k10", "k": 10, "method": "knn_empirical_gain_k10", "normalized_bac_auc_0_8": 0.30050023141540994, "nll_at_8": 2.0580488746612975, "bac_at_8": 0.38869166547737966}
+{"completed": "knn_empirical_gain_k20", "k": 20, "method": "knn_empirical_gain_k20", "normalized_bac_auc_0_8": 0.29925150494346925, "nll_at_8": 1.9333815056251495, "bac_at_8": 0.39238598702884425}
+{"completed": "knn_empirical_gain_k40", "k": 40, "method": "knn_empirical_gain_k40", "normalized_bac_auc_0_8": 0.31271064005439, "nll_at_8": 1.8773512149563611, "bac_at_8": 0.4256166452595024}
+{"completed": "posterior_mean_separation", "split": "validation", "seconds": 0.005903198005398735}
+{"completed": "mean_separation_fixed", "split": "validation", "seconds": 0.003991932986536995}
+{"completed": "posterior_fisher", "split": "validation", "seconds": 0.0061095379933249205}
+{"completed": "plugin_eig", "split": "validation", "seconds": 2.321576660993742}
+{"completed": "oof_global", "split": "validation", "seconds": 0.6570771640108433}
+{"completed": "oof_fixed", "split": "validation", "seconds": 0.0054365489922929555}
+{"completed": "insample_contextual", "split": "validation", "seconds": 1.0605199729907326}
+{"completed": "knn_empirical_gain", "split": "validation", "seconds": 0.5173527679871768}
+{"status": "completed", "phase": "validate", "output": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation", "elapsed_seconds": 11.593858220992843}

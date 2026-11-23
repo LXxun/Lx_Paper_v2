@@ -1,0 +1,26 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"epoch": 1, "training_mse": 0.35035320694044714, "best_epoch": 1, "patience": 0, "seconds": 0.12040506000630558}
+{"epoch": 10, "training_mse": 0.3355445753200316, "best_epoch": 10, "patience": 0, "seconds": 0.8029884090065025}
+{"epoch": 20, "training_mse": 0.32682085338326544, "best_epoch": 20, "patience": 0, "seconds": 1.5661508930206764}
+{"epoch": 30, "training_mse": 0.3151055255108973, "best_epoch": 30, "patience": 0, "seconds": 2.3289614740060642}
+{"epoch": 40, "training_mse": 0.30477733687991315, "best_epoch": 40, "patience": 0, "seconds": 3.092569939995883}
+{"epoch": 50, "training_mse": 0.29706556084921065, "best_epoch": 50, "patience": 0, "seconds": 3.8559450510074385}
+{"epoch": 60, "training_mse": 0.29105268972362225, "best_epoch": 60, "patience": 0, "seconds": 4.619577725999989}
+{"epoch": 70, "training_mse": 0.2877940744103512, "best_epoch": 68, "patience": 2, "seconds": 5.382985945005203}
+{"epoch": 80, "training_mse": 0.2833191424350418, "best_epoch": 80, "patience": 0, "seconds": 6.146533627004828}
+{"epoch": 90, "training_mse": 0.2808401687273082, "best_epoch": 89, "patience": 1, "seconds": 6.909577031008666}
+{"epoch": 100, "training_mse": 0.2797447222572092, "best_epoch": 98, "patience": 2, "seconds": 7.672796263010241}
+{"epoch": 110, "training_mse": 0.27849238258821524, "best_epoch": 109, "patience": 1, "seconds": 8.434406512998976}
+{"epoch": 120, "training_mse": 0.275632912559243, "best_epoch": 115, "patience": 5, "seconds": 9.208339225006057}
+{"epoch": 130, "training_mse": 0.27251137012141224, "best_epoch": 129, "patience": 1, "seconds": 9.964651026006322}
+{"epoch": 140, "training_mse": 0.2712749005010482, "best_epoch": 139, "patience": 1, "seconds": 10.721971431019483}
+{"epoch": 150, "training_mse": 0.26834424096071774, "best_epoch": 150, "patience": 0, "seconds": 11.521017103019403}
+{"epoch": 160, "training_mse": 0.26750978326526154, "best_epoch": 159, "patience": 1, "seconds": 12.323666461015819}
+{"epoch": 170, "training_mse": 0.2669774795723087, "best_epoch": 162, "patience": 8, "seconds": 13.137564873002702}
+{"epoch": 180, "training_mse": 0.2647136472188285, "best_epoch": 176, "patience": 4, "seconds": 13.950703459006036}
+{"epoch": 190, "training_mse": 0.26318668516841337, "best_epoch": 190, "patience": 0, "seconds": 14.749936859006993}
+{"epoch": 200, "training_mse": 0.26315211170356695, "best_epoch": 197, "patience": 3, "seconds": 15.553848222014494}
+{"status": "PASS", "epochs": 200, "best_epoch": 197, "training_seconds": 15.553870229021413, "best_mse": 0.2622522250058841, "checks": 51, "fit_lock": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/fit_lock.json"}

@@ -1,0 +1,31 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+seed=11 epoch=1 val_nll=3.175695 best_epoch=1
+seed=11 epoch=10 val_nll=2.494538 best_epoch=10
+seed=11 epoch=20 val_nll=2.182403 best_epoch=20
+seed=11 epoch=30 val_nll=2.101493 best_epoch=30
+seed=11 epoch=40 val_nll=2.046420 best_epoch=40
+seed=11 epoch=50 val_nll=2.057324 best_epoch=44
+seed=11 epoch=59 val_nll=2.060785 best_epoch=44
+seed=23 epoch=1 val_nll=3.125285 best_epoch=1
+seed=23 epoch=10 val_nll=2.530479 best_epoch=10
+seed=23 epoch=20 val_nll=2.231630 best_epoch=20
+seed=23 epoch=30 val_nll=2.123708 best_epoch=30
+seed=23 epoch=40 val_nll=2.077146 best_epoch=40
+seed=23 epoch=50 val_nll=2.049846 best_epoch=50
+seed=23 epoch=60 val_nll=2.041335 best_epoch=57
+seed=23 epoch=70 val_nll=2.038509 best_epoch=61
+seed=23 epoch=76 val_nll=2.056077 best_epoch=61
+seed=47 epoch=1 val_nll=3.125079 best_epoch=1
+seed=47 epoch=10 val_nll=2.526991 best_epoch=10
+seed=47 epoch=20 val_nll=2.227961 best_epoch=20
+seed=47 epoch=30 val_nll=2.126304 best_epoch=30
+seed=47 epoch=40 val_nll=2.089495 best_epoch=40
+seed=47 epoch=50 val_nll=2.070353 best_epoch=47
+seed=47 epoch=60 val_nll=2.069790 best_epoch=56
+seed=47 epoch=70 val_nll=2.039649 best_epoch=70
+seed=47 epoch=80 val_nll=2.056302 best_epoch=75
+seed=47 epoch=90 val_nll=2.067165 best_epoch=75
+{"status": "completed", "output_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/tep_mlp_v1", "seeds": [11, 23, 47], "total_seconds": 2.6995491099951323}

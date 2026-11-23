@@ -1,0 +1,18 @@
+{
+  "device": "cuda:0",
+  "name": "NVIDIA GeForce RTX 4090",
+  "total_memory_bytes": 25243287552,
+  "compute_capability": [
+    8,
+    9
+  ],
+  "visible_device_count": 1,
+  "cuda_visible_devices_environment": "0",
+  "initial_mem_get_info": {
+    "free_bytes": 24721883136,
+    "total_bytes": 25243287552
+  },
+  "allocator_fraction_cap": 0.1,
+  "allocator_cap_is_not_a_total_process_or_CUDA_context_memory_cap": true,
+  "uuid": "17efcaaf-1dc1-b5c9-4f42-afd38d41107e"
+}

@@ -1,0 +1,83 @@
+{
+  "fig_hydraulic_budget_gap_attribution": [
+    {
+      "cohort": "development",
+      "xlim": [
+        -1.9878557194051223,
+        21.105458540469442
+      ],
+      "ylim": [
+        9.55,
+        -0.55
+      ]
+    },
+    {
+      "cohort": "test",
+      "xlim": [
+        -1.4265402701664982,
+        25.587775673108908
+      ],
+      "ylim": [
+        9.55,
+        -0.55
+      ]
+    }
+  ],
+  "fig_controlled_selection_changes": [
+    {
+      "dataset": "hydraulic_cooler_test",
+      "xlim": [
+        -0.4,
+        2.4
+      ],
+      "ylim": [
+        -0.039945521422938765,
+        0.26795026068318595
+      ]
+    },
+    {
+      "dataset": "hydraulic_valve_test",
+      "xlim": [
+        -0.4,
+        2.4
+      ],
+      "ylim": [
+        -0.02084373897038948,
+        0.024124739122297036
+      ]
+    },
+    {
+      "dataset": "hydraulic_pump_test",
+      "xlim": [
+        -0.4,
+        2.4
+      ],
+      "ylim": [
+        -0.07199031575149441,
+        0.07549329253501504
+      ]
+    },
+    {
+      "dataset": "hydraulic_accumulator_test",
+      "xlim": [
+        -0.4,
+        2.4
+      ],
+      "ylim": [
+        -0.0288689550701928,
+        0.12512497258786956
+      ]
+    },
+    {
+      "dataset": "tep_fresh",
+      "xlim": [
+        -0.4,
+        2.4
+      ],
+      "ylim": [
+        -0.029050053714218014,
+        0.01682115829960088
+      ]
+    }
+  ]
+}

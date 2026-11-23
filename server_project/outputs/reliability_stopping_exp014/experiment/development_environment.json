@@ -1,0 +1,26 @@
+{
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "device": "cuda:0",
+  "threads": 2,
+  "phase": "development",
+  "threadpools_at_start": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "started_utc": "2026-11-18T09:32:17.810209Z",
+  "torch": "2.10.0+cu128",
+  "cuda_runtime": "12.8",
+  "cuda_memory_free_before_bytes": 24721883136,
+  "cuda_peak_allocated_bytes": 0,
+  "cuda_memory_free_after_bytes": 24721883136,
+  "seconds": 1.845002988993656
+}

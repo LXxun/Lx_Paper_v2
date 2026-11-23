@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "completed_utc": "2026-11-18T07:43:16.510793+00:00",
+  "seconds": 79.90776619198732,
+  "datasets": {
+    "validation": 278,
+    "old_test": 245,
+    "confirmation_v1": 560,
+    "confirmation_v2": 560
+  },
+  "methods": [
+    "q",
+    "neighbor",
+    "half",
+    "global",
+    "temperature",
+    "gate",
+    "posterior_mean_separation",
+    "knn_empirical_gain",
+    "oof_global",
+    "plugin_eig"
+  ],
+  "primary": "gate"
+}

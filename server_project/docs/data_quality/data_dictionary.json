@@ -1,0 +1,16 @@
+{
+  "record_id": "来源内稳定主记录ID；非跨企业统一事件ID",
+  "source_file/source_sheet/source_row": "原始路径、工作表、1-based Excel行号；用manifest定位归档副本",
+  "raw_fields": "全部原表字段与原值；整数显示和文本裁边仅在规范字段发生",
+  "occurred_at": "仅可明确解析完整日期时填写，ISO格式，来源未说明时不推定时区",
+  "equipment_key": "来源内由设备文本生成的稳定标签；不是已完成设备实体消歧",
+  "record_type": "原记录类型；aggregate_record表示疑似/明确汇总记录，不拆成新事件",
+  "symptom/process_text/action_text": "按明确源列取得的原记录文本，不是已验证事实",
+  "cause_category/why_original": "原有记录者分类与Why字段，不是物理根因金标准",
+  "field_status/quality_flags": "空缺、占位、未知、待处理等各自独立保留",
+  "clauses start/end": "可返回原文的字符偏移；type为规则候选",
+  "text_origin": "source/unknown/synthetic/tool_demo等来源属性，不等于标签准确率",
+  "grouped_split/temporal_split": "实验视图分组；unassigned仍存在主数据",
+  "single_record_view_eligible": "排除汇总记录的视图条件，不证明一行是一个独立故障",
+  "references": "仅既有原字段参考，未用LLM生成"
+}

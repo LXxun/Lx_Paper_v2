@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "cohort": "training_smoke",
+  "state_artifacts": {
+    "sources": 8,
+    "methods": 11,
+    "shared_states": 56,
+    "checks": {
+      "trajectory_posterior": 7.275957614183426e-12,
+      "trajectory_gain": 6.661338147750939e-16,
+      "shared_posterior": 9.094947017729282e-13,
+      "shared_gain": 2.6645352591003757e-15
+    },
+    "mask_reconstruction": "PASS: seed-only hashes, templates and nested prefixes",
+    "full_endpoint": "PASS",
+    "policy_scores_recomputed": false,
+    "new_training": false
+  },
+  "statistics": {
+    "status": "not_requested",
+    "reason": "Training smoke or evaluation-only stage"
+  },
+  "runtime_seconds": 0.15387981804087758,
+  "utc": "2026-11-23T06:18:38.764261+00:00",
+  "independence": "NumPy reconstruction; imports no evaluator/analyzer/policy code; no scoring or model fitting",
+  "inputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/verify_conditions.py": "715573c64e9142d2c693266a014c4590bdd4c699486c4c611503b1938dc88735",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/inputs.json": "fceab1900707610f16e425d8227f0875b68bf6ab5be2df65659b3d44cf60b519",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/complete.json": "40b98f5d42986046d05ffcd1b72334a024e62fa2fe417cf995c65466055dacc8",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/plugin_reference_bank.npz": "db9b41beae8de341d1efb8f65975cc1a74aeed168ebdba3ce3c7fc539a929728",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/direct_gain_model.py": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/selection_lock.json": "bf49078e6ec99587a5ffd106b056c59d525a8566b1b461cf05b73093ea882f4b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/configs/preflight.json": "7890a90b8080c3b2e65b9e1825acad1cc329faf792f370eead557032cadbd877",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/evaluate_conditions.py": "2625abc285ec768d62208d7d387e6e5feb69711d4edc7044c8fe08f694dcd321",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/evaluate_conditions_smoke.py": "c0fd25b19491d09f3c59142a9e52c707790ec541b0bc60737becb9fba5c3c14e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112311/best_development.pt": "9a809b382f7ba56d1bfb515cf05c5e860c788127c65a33295c588084aa8c999f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112312/best_development.pt": "943a9b3e5fcb72fd61c49a639bf8c1e9c5bbc2bf3fe9dffd3a5869388a912308",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112313/best_development.pt": "68a092e3bea899f2a6461551eddd6018c5c8f13abad2adf9a69722cd110d102a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112314/best_development.pt": "4d7f7a421a7231c344e60ba5e98b52ccc69fcbb3961e1877720fd6fcdda47071",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112315/best_development.pt": "b6bff6dd45f85841c5f2696502dc2a87b09cac1de8147db49cac3ea469af9a2b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/CCG.npz": "d2d06e0cb1a77c6e92f022aeee5a0e2395b160eaccfaaac7b722456775c3114a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/CCG.json": "eb24f88fcaca8aa089cded7d00601bf399d8730616efc371f70719d2a8fd632e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/Global_OOF.npz": "0d3e571fb5a9ff7877a6c3829db4628b91c1603927d076e4456df74c56bc3bcc",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/Global_OOF.json": "f6a30775666ccdd140410ac33165318ab12aca144b93a51a48525ac40546965f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/kNN.npz": "949a988cffed7376ebc4dd20fd028b9611592b94ab6f77541a4c9c6809a6fbc5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/kNN.json": "117a8a9cc57971a38dfe28c990fce9687fe91d2f62bb4127555fcb341ceb75bb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/Plug_in_EIG.npz": "ddd9fee5224a4e6d8379f5d540fa294788266c6b41b5fa8e34985edbd64e3850",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/Plug_in_EIG.json": "d96f4f513b9f3342ae129526a5217db29e39ada896fd929d6bfcacde7d074505",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/Posterior_separation.npz": "2b51d032136757b8dd4f383719076ad4e2bbd717dcce223c8f4ecc57ec6b6182",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/Posterior_separation.json": "68bfd8728267b000caa5a786f2a518670a79d286dae1c6d21e467711916132fb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/CCG_deploy.npz": "4c28052269a2c836010157c45847f74be999749bbb3b8bc0385c77a116540f3b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/CCG_deploy.json": "d58047b618d7d2935744407ca8f65c6edc8722924fb3c6dce5736671b76d725f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112311.npz": "56335d99d7ab8dd380a3b69f2227ae5ac0eb6ae8fdeeff3c95d9cd0fb9eb686b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112311.json": "34fe5797a6294a15a4ec94e7482d5653b0ce0bc1bd5e2c16efe524bad0b6566c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112312.npz": "0799330a9cea294ea424db367f0ce31e75675aa58cab2bd6b7ff18e22ebf4610",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112312.json": "7f3020d30fc5a76abe95e0abf920a8137657c7db3b56a0de9aaeb04acc297643",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112313.npz": "616aaa8b6033416f57ac903af2584520013daa4b5a7600781c9283dd8a758216",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112313.json": "3795d30d3dc3ea0d0e79aee5642445f2b90efb9e4099e387afd05f278a6fd73d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112314.npz": "e99fb2a7828490edc24ad5962e62be8bd10dd93193934f2e5691385cbee6026e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112314.json": "5c6ff8c628fbb66bcaf5e29efb887613ac69ecb6dda0c04585f01c083f556c71",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112315.npz": "a3d386439f573e11848d5e0b1f49bc36f5f5a9b100833473df42f3fb0bdc5fed",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/trajectories/DGR_seed_2026112315.json": "64f9151fd36a9d48a2868ada7c597c515e762d42b21518babd9ea67ff5a3ccef",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/shared_states.npz": "8a5efcf331dd3b454f4892a85b3911a76f7950b05d1066a3d9b954da94202912",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/shared_states.json": "935bf06bdfdb042c019a488763b3d1433abfeffb2887d6f50846802c6c41ccf2"
+  },
+  "historical_script_mappings": [
+    {
+      "original_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/evaluate_conditions.py",
+      "recorded_sha256": "c0fd25b19491d09f3c59142a9e52c707790ec541b0bc60737becb9fba5c3c14e",
+      "current_sha256": "2625abc285ec768d62208d7d387e6e5feb69711d4edc7044c8fe08f694dcd321",
+      "verified_archived_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/smoke/training/evaluate_conditions_smoke.py",
+      "reason": "Explicit training-smoke evaluator snapshot; original manifest remains unchanged"
+    }
+  ],
+  "inputs_unchanged": true,
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/verify_conditions.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--cohort",
+    "mode1_mag50",
+    "--smoke"
+  ]
+}

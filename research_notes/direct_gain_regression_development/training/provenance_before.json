@@ -1,0 +1,55 @@
+{
+  "sources": {
+    "states": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz",
+      "sha256": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+      "bytes": 10918595
+    },
+    "nested": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz",
+      "sha256": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+      "bytes": 575593
+    },
+    "original_model": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json",
+      "sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+      "bytes": 4807
+    },
+    "original_audit": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json",
+      "sha256": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+      "bytes": 172342
+    },
+    "deployment_bank": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+      "sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+      "bytes": 10556534
+    },
+    "deployment_selection_lock": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json",
+      "sha256": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3",
+      "bytes": 4834
+    },
+    "frozen_core": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py",
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "bytes": 15687
+    },
+    "original_configuration": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/configuration_frozen_before_run.json",
+      "sha256": "c1f2331e364ac59b59bf1160dc820b4d83ce75ac798f0cd792a6ce18c4c10d4c",
+      "bytes": 1386
+    }
+  },
+  "scripts": {
+    "scripts/audit_boundary.py": "983379cadf37d2d1547fc2c385698c9e9dda8876abc2bcab14b4d2fcae8f5472",
+    "scripts/data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "scripts/direct_gain_model.py": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+    "scripts/evaluate_development.py": "2431b856c73b5d76647cce6da88c4bffcfd8b313f70955b6cf8116b0012f7eb3",
+    "scripts/train_full.py": "b9c3dc62fa2f420dd442d4cb8cd91c746e4085267d57462a8c418716df8b056d"
+  },
+  "configs": {
+    "configs/full_development_plan.json": "e4238c9252e5113edd66284d8334d7189563356b9644651fd54472c5a69f78b6"
+  },
+  "created_utc": "2026-11-19T07:18:21.984347+00:00"
+}

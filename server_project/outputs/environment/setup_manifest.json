@@ -1,0 +1,48 @@
+{
+  "started_utc": "2026-11-18T05:27:49.991588+00:00",
+  "venv": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch",
+  "host_driver_modified": false,
+  "base_environment_modified": false,
+  "scientific_package_pins_matching_existing_baselines": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2"
+  },
+  "commands": [
+    [
+      "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+      "-m",
+      "pip",
+      "--isolated",
+      "--cache-dir",
+      "/home/ubuntu/lx_project/industrial_fault_evidence/.cache/pip",
+      "install",
+      "torch==2.10.0",
+      "--index-url",
+      "https://download.pytorch.org/whl/cu128",
+      "--report",
+      "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/torch_install_report.json",
+      "--progress-bar",
+      "off"
+    ],
+    [
+      "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+      "-m",
+      "pip",
+      "--isolated",
+      "--cache-dir",
+      "/home/ubuntu/lx_project/industrial_fault_evidence/.cache/pip",
+      "install",
+      "numpy==2.3.5",
+      "scipy==1.16.3",
+      "scikit-learn==1.7.2",
+      "--index-url",
+      "https://pypi.org/simple",
+      "--report",
+      "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/environment/scientific_install_report.json",
+      "--progress-bar",
+      "off"
+    ]
+  ],
+  "official_reference": "https://pytorch.org/get-started/previous-versions/"
+}

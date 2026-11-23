@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Frozen-model transfer to two prespecified TEP conditions. Low-budget BAC-AUC uses budgets $[0,1,2,4,8]$ and is normalized by eight.}
+\label{tab:new-conditions}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Condition & Runs & CCG (\%) & Stable regression (\%) \\
+\midrule
+Mode 1, 50\% magnitude & 560 & 16.0714 & 15.2790 \\
+Mode 2, 100\% magnitude & 557 & 3.4710 & 3.5290 \\
+\midrule
+\multicolumn{4}{@{}l}{CCG minus stable regression (percentage points; source + seed 95\% CI)} \\
+Mode 1, 50\% magnitude & \multicolumn{3}{r}{$+0.79241$ $[-0.80642, 2.37517]$} \\
+Mode 2, 100\% magnitude & \multicolumn{3}{r}{$-0.05804$ $[-0.47098, 0.34375]$} \\
+\midrule
+\multicolumn{4}{@{}l}{Common frozen diagnostic endpoint with all 41 channels} \\
+Condition & & BAC (\%) & NLL (nats) \\
+Mode 1, 50\% magnitude & & 19.1071 & 939.69 \\
+Mode 2, 100\% magnitude & & 3.5714 & $1.1343\!\times\!10^{6}$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize All diagnostic parameters, references and five regression checkpoints are frozen from Mode 1 at 100\% magnitude. Conditions are reported separately. The 41-channel endpoint checks diagnostic capacity and is not a budget-matched policy.\end{minipage}
+\end{table}

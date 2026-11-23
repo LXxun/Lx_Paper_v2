@@ -1,0 +1,970 @@
+{
+  "experiment": "HYD-004",
+  "status": "PASS",
+  "scope": "no-refit training-state full-bank provenance and numerical precision preflight",
+  "started_utc": "2026-11-19T05:40:41.795120+00:00",
+  "argv": [
+    "scripts/check_full_banks.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--adaptation-root",
+    "../hydraulic_diagnostic_adaptation",
+    "--backend-root",
+    "../hydraulic_partial_observation"
+  ],
+  "model_fits": 0,
+  "validation_test_feature_arrays_loaded": false,
+  "validation_metadata_used_only_for_split_disjointness": true,
+  "model_selection_from_development_outcomes": false,
+  "source_hashes": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/configs/protocol.json": "4f54161e6aa4ddeddab79862a79212b4dc51f924b0146209559bb18ea2e6107a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/scripts/check_full_banks.py": "ab3a3f1eb4a2449058953f051154b1535eedaade47acaa3b113596a21f3b9321",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/check_lda_core.py": "6e5c3e2022aa4fcb1c0b95a756220e17ce1c1d4924a08a0f0bfe04e577554feb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/lda_acquisition.py": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/core_checks.json": "cb8c924235eb6a0f9884fe6d2019116d5a9654e181be8117a8a19be0c3ca962e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/bank_manifest.json": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/splits/cycle_manifest.csv": "105086c837e5581cbb070f9ad580d3bea7f4b66ec054ad1ab01775f5441066b0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/configs/data_split_lock.json": "c83dec9000cf5d70a52b87e3b021dba0da2f3c34126dff7b2d81232f1d7ab3b3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/data/train_temporal.npz": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/results/train_pilot_v1/pilot_query_manifest.json": "2bd36f1597469e7bd21683837cd2e29f07b559e179edc430968909d6eb57e395",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/preparation/fixed_masks.json": "0ca195f5fb32303cdf19cb45c76e6d7a3cd3832e4175657f0081d9e5654b381a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_cooler.npz": "5eb895837c635f90613ce5028e4093ceea68d7a20c45b4f258040e57135237b3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_valve.npz": "5416a97406ec36a8f07a37ca168a161421dfae56c7ed9d7e3e731c9633cc330d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_pump.npz": "b30ba311c7d4f240439fc10eb7b2a8ead48d9f436d1bfb5aea244be51ced368d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_accumulator.npz": "2008f4ef8bd559aa6c83e9c33a3ca9e0cd4e8200161da5163e4a6846628ac8fd"
+  },
+  "banks": {
+    "cooler": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_cooler.npz",
+      "sha256": "5eb895837c635f90613ce5028e4093ceea68d7a20c45b4f258040e57135237b3",
+      "n_train": 1360,
+      "n_train_proxy_groups": 78,
+      "development_cycle_overlap": 0,
+      "development_group_overlap": 0,
+      "precision_cycle_ids": [
+        349,
+        353
+      ],
+      "numerical_ridge": 0.0
+    },
+    "valve": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_valve.npz",
+      "sha256": "5416a97406ec36a8f07a37ca168a161421dfae56c7ed9d7e3e731c9633cc330d",
+      "n_train": 1360,
+      "n_train_proxy_groups": 78,
+      "development_cycle_overlap": 0,
+      "development_group_overlap": 0,
+      "precision_cycle_ids": [
+        349,
+        350
+      ],
+      "numerical_ridge": 0.0
+    },
+    "pump": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_pump.npz",
+      "sha256": "b30ba311c7d4f240439fc10eb7b2a8ead48d9f436d1bfb5aea244be51ced368d",
+      "n_train": 1360,
+      "n_train_proxy_groups": 78,
+      "development_cycle_overlap": 0,
+      "development_group_overlap": 0,
+      "precision_cycle_ids": [
+        350,
+        389
+      ],
+      "numerical_ridge": 0.0
+    },
+    "accumulator": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_accumulator.npz",
+      "sha256": "2008f4ef8bd559aa6c83e9c33a3ca9e0cd4e8200161da5163e4a6846628ac8fd",
+      "n_train": 1360,
+      "n_train_proxy_groups": 78,
+      "development_cycle_overlap": 0,
+      "development_group_overlap": 0,
+      "precision_cycle_ids": [
+        346,
+        352
+      ],
+      "numerical_ridge": 0.0
+    }
+  },
+  "precision_state_count": 32,
+  "mask_order": [
+    6,
+    5,
+    2,
+    1,
+    13,
+    9,
+    12,
+    0,
+    10,
+    3,
+    8,
+    4,
+    7,
+    11
+  ],
+  "precision_depths": [
+    0,
+    2,
+    8,
+    13
+  ],
+  "n_train_cycles": 1360,
+  "n_development_cycles_metadata_only": 422,
+  "selected_n": 8192,
+  "plugin_precision": {
+    "selected_n": 8192,
+    "max_abs_difference_nats": 0.0026792716247533432,
+    "tolerance_nats": 0.01,
+    "details": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/full_bank_precision_details.json"
+  },
+  "selection_basis": "training-state numerical integration precision only; no development labels/outcomes",
+  "checks": [
+    {
+      "name": "HYD-003 independent core audit passed",
+      "passed": true
+    },
+    {
+      "name": "frozen backend exactly matches audited code",
+      "passed": true
+    },
+    {
+      "name": "original split CSV hash unchanged",
+      "passed": true
+    },
+    {
+      "name": "frozen split sizes",
+      "passed": true
+    },
+    {
+      "name": "train and development cycles disjoint",
+      "passed": true
+    },
+    {
+      "name": "train and development proxy groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "frozen temporal training feature hash",
+      "passed": true
+    },
+    {
+      "name": "temporal source alignment cycle_ids",
+      "passed": true
+    },
+    {
+      "name": "temporal source alignment group_ids",
+      "passed": true
+    },
+    {
+      "name": "temporal source alignment fold_ids",
+      "passed": true
+    },
+    {
+      "name": "frozen label-independent channel permutation",
+      "passed": true
+    },
+    {
+      "name": "frozen precision audit depths",
+      "passed": true
+    },
+    {
+      "name": "cooler: bank hash matches frozen manifest",
+      "passed": true
+    },
+    {
+      "name": "cooler: exact source source_cycle_ids",
+      "passed": true
+    },
+    {
+      "name": "cooler: exact source source_group_ids",
+      "passed": true
+    },
+    {
+      "name": "cooler: exact source source_fold_ids",
+      "passed": true
+    },
+    {
+      "name": "cooler: exact source fold_ids",
+      "passed": true
+    },
+    {
+      "name": "cooler: all and only 1360 training rows",
+      "passed": true
+    },
+    {
+      "name": "cooler: saved manifest cycles agree",
+      "passed": true
+    },
+    {
+      "name": "cooler: saved manifest groups agree",
+      "passed": true
+    },
+    {
+      "name": "cooler: training features exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "cooler: training labels exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "cooler: zero development cycle overlap",
+      "passed": true
+    },
+    {
+      "name": "cooler: zero development group overlap",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold0 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold0 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold1 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold1 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold2 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold2 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold3 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold3 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold4 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "cooler: fold4 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "cooler: audit cycle IDs unchanged",
+      "passed": true
+    },
+    {
+      "name": "cooler: empty posterior uniform",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: first-two-read chain 1",
+      "passed": true,
+      "max_abs_difference": 1.0658141036401503e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: first-two-read independent marginal 1",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: posterior normalization 1",
+      "passed": true,
+      "max_abs_difference": 3.0357660829594124e-18,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: first-two-read chain 2",
+      "passed": true,
+      "max_abs_difference": 4.263256414560601e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: first-two-read independent marginal 2",
+      "passed": true,
+      "max_abs_difference": 2.2737367544323206e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "cooler: posterior normalization 2",
+      "passed": true,
+      "max_abs_difference": 9.253173204263189e-20,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query0 t2",
+      "passed": true,
+      "max_abs_difference": 1.521909584648047e-15,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query0 t8",
+      "passed": true,
+      "max_abs_difference": 7.957091680293875e-31,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query0 t13",
+      "passed": true,
+      "max_abs_difference": 8.546964471143935e-45,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query1 t2",
+      "passed": true,
+      "max_abs_difference": 4.587424430861986e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query1 t8",
+      "passed": true,
+      "max_abs_difference": 2.4568970751231392e-43,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "cooler: precision state qnorm query1 t13",
+      "passed": true,
+      "max_abs_difference": 1.3315934615871325e-59,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: bank hash matches frozen manifest",
+      "passed": true
+    },
+    {
+      "name": "valve: exact source source_cycle_ids",
+      "passed": true
+    },
+    {
+      "name": "valve: exact source source_group_ids",
+      "passed": true
+    },
+    {
+      "name": "valve: exact source source_fold_ids",
+      "passed": true
+    },
+    {
+      "name": "valve: exact source fold_ids",
+      "passed": true
+    },
+    {
+      "name": "valve: all and only 1360 training rows",
+      "passed": true
+    },
+    {
+      "name": "valve: saved manifest cycles agree",
+      "passed": true
+    },
+    {
+      "name": "valve: saved manifest groups agree",
+      "passed": true
+    },
+    {
+      "name": "valve: training features exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "valve: training labels exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "valve: zero development cycle overlap",
+      "passed": true
+    },
+    {
+      "name": "valve: zero development group overlap",
+      "passed": true
+    },
+    {
+      "name": "valve: fold0 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "valve: fold0 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "valve: fold1 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "valve: fold1 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "valve: fold2 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "valve: fold2 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "valve: fold3 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "valve: fold3 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "valve: fold4 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "valve: fold4 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "valve: audit cycle IDs unchanged",
+      "passed": true
+    },
+    {
+      "name": "valve: empty posterior uniform",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: first-two-read chain 1",
+      "passed": true,
+      "max_abs_difference": 1.4210854715202004e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: first-two-read independent marginal 1",
+      "passed": true,
+      "max_abs_difference": 2.842170943040401e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: posterior normalization 1",
+      "passed": true,
+      "max_abs_difference": 8.527546548130031e-17,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: first-two-read chain 2",
+      "passed": true,
+      "max_abs_difference": 1.5631940186722204e-13,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: first-two-read independent marginal 2",
+      "passed": true,
+      "max_abs_difference": 6.394884621840902e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "valve: posterior normalization 2",
+      "passed": true,
+      "max_abs_difference": 1.0587911840678754e-22,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query0 t2",
+      "passed": true,
+      "max_abs_difference": 1.0240907853177085e-15,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query0 t8",
+      "passed": true,
+      "max_abs_difference": 3.9155590930371646e-169,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query0 t13",
+      "passed": true,
+      "max_abs_difference": 1.3425475372172451e-220,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query1 t2",
+      "passed": true,
+      "max_abs_difference": 8.902516387176485e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query1 t8",
+      "passed": true,
+      "max_abs_difference": 6.567073681841511e-186,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "valve: precision state qnorm query1 t13",
+      "passed": true,
+      "max_abs_difference": 3.404143582605655e-225,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: bank hash matches frozen manifest",
+      "passed": true
+    },
+    {
+      "name": "pump: exact source source_cycle_ids",
+      "passed": true
+    },
+    {
+      "name": "pump: exact source source_group_ids",
+      "passed": true
+    },
+    {
+      "name": "pump: exact source source_fold_ids",
+      "passed": true
+    },
+    {
+      "name": "pump: exact source fold_ids",
+      "passed": true
+    },
+    {
+      "name": "pump: all and only 1360 training rows",
+      "passed": true
+    },
+    {
+      "name": "pump: saved manifest cycles agree",
+      "passed": true
+    },
+    {
+      "name": "pump: saved manifest groups agree",
+      "passed": true
+    },
+    {
+      "name": "pump: training features exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "pump: training labels exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "pump: zero development cycle overlap",
+      "passed": true
+    },
+    {
+      "name": "pump: zero development group overlap",
+      "passed": true
+    },
+    {
+      "name": "pump: fold0 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "pump: fold0 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "pump: fold1 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "pump: fold1 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "pump: fold2 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "pump: fold2 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "pump: fold3 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "pump: fold3 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "pump: fold4 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "pump: fold4 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "pump: audit cycle IDs unchanged",
+      "passed": true
+    },
+    {
+      "name": "pump: empty posterior uniform",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: first-two-read chain 1",
+      "passed": true,
+      "max_abs_difference": 4.6629367034256575e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: first-two-read independent marginal 1",
+      "passed": true,
+      "max_abs_difference": 5.995204332975845e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: posterior normalization 1",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: first-two-read chain 2",
+      "passed": true,
+      "max_abs_difference": 6.750155989720952e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: first-two-read independent marginal 2",
+      "passed": true,
+      "max_abs_difference": 2.4868995751603507e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "pump: posterior normalization 2",
+      "passed": true,
+      "max_abs_difference": 8.326672684688674e-17,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query0 t2",
+      "passed": true,
+      "max_abs_difference": 1.8735013540549517e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query0 t8",
+      "passed": true,
+      "max_abs_difference": 6.584132153399894e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query0 t13",
+      "passed": true,
+      "max_abs_difference": 1.7827143470755208e-15,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query1 t2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query1 t8",
+      "passed": true,
+      "max_abs_difference": 1.1642467860010358e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "pump: precision state qnorm query1 t13",
+      "passed": true,
+      "max_abs_difference": 1.536942491189926e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: bank hash matches frozen manifest",
+      "passed": true
+    },
+    {
+      "name": "accumulator: exact source source_cycle_ids",
+      "passed": true
+    },
+    {
+      "name": "accumulator: exact source source_group_ids",
+      "passed": true
+    },
+    {
+      "name": "accumulator: exact source source_fold_ids",
+      "passed": true
+    },
+    {
+      "name": "accumulator: exact source fold_ids",
+      "passed": true
+    },
+    {
+      "name": "accumulator: all and only 1360 training rows",
+      "passed": true
+    },
+    {
+      "name": "accumulator: saved manifest cycles agree",
+      "passed": true
+    },
+    {
+      "name": "accumulator: saved manifest groups agree",
+      "passed": true
+    },
+    {
+      "name": "accumulator: training features exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "accumulator: training labels exactly preserved",
+      "passed": true
+    },
+    {
+      "name": "accumulator: zero development cycle overlap",
+      "passed": true
+    },
+    {
+      "name": "accumulator: zero development group overlap",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold0 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold0 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold1 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold1 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold2 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold2 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold3 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold3 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold4 reference fit groups disjoint",
+      "passed": true
+    },
+    {
+      "name": "accumulator: fold4 saved fit class counts",
+      "passed": true
+    },
+    {
+      "name": "accumulator: audit cycle IDs unchanged",
+      "passed": true
+    },
+    {
+      "name": "accumulator: empty posterior uniform",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-08,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: first-two-read chain 1",
+      "passed": true,
+      "max_abs_difference": 4.440892098500626e-15,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: first-two-read independent marginal 1",
+      "passed": true,
+      "max_abs_difference": 2.3092638912203256e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: posterior normalization 1",
+      "passed": true,
+      "max_abs_difference": 1.6653345369377348e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: first-two-read chain 2",
+      "passed": true,
+      "max_abs_difference": 2.3092638912203256e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: first-two-read independent marginal 2",
+      "passed": true,
+      "max_abs_difference": 1.865174681370263e-14,
+      "atol": 1e-06,
+      "rtol": 1e-09
+    },
+    {
+      "name": "accumulator: posterior normalization 2",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query0 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query0 t2",
+      "passed": true,
+      "max_abs_difference": 5.551115123125783e-17,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query0 t8",
+      "passed": true,
+      "max_abs_difference": 2.0990154059319366e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query0 t13",
+      "passed": true,
+      "max_abs_difference": 1.6479873021779667e-17,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query1 t0",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query1 t2",
+      "passed": true,
+      "max_abs_difference": 0.0,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query1 t8",
+      "passed": true,
+      "max_abs_difference": 1.7374339814080209e-16,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "accumulator: precision state qnorm query1 t13",
+      "passed": true,
+      "max_abs_difference": 7.516295088226804e-17,
+      "atol": 1e-10,
+      "rtol": 0
+    },
+    {
+      "name": "all frozen inputs unchanged during preflight",
+      "passed": true
+    }
+  ],
+  "n_checks": 165,
+  "elapsed_seconds": 3.4718289189913776,
+  "finished_utc": "2026-11-19T05:40:45.266948+00:00"
+}

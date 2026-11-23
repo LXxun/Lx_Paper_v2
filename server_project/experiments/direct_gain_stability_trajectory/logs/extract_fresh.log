@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/tep_window_subset.py", line 18, in <module>
+    from tep_range_subset import HTTPRangeFile, SOURCE_URL, SOURCE_SIZE, SOURCE_MD5, h5py, np, jsonable
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/tep_range_subset.py", line 30, in <module>
+    import h5py
+ModuleNotFoundError: No module named 'h5py'

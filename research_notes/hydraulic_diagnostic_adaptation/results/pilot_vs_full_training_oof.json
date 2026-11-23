@@ -1,0 +1,41 @@
+{
+  "scope": "post-run descriptive summary from existing predictions; no new fit",
+  "results": [
+    {
+      "task": "cooler",
+      "old_balanced_pilot_n": 24,
+      "old_pilot_bac": 1.0,
+      "fold0_n": 330,
+      "whole_fold0_bac": 0.985,
+      "all_five_fold_n": 1360,
+      "pooled_oof_bac": 0.9081456408052153
+    },
+    {
+      "task": "valve",
+      "old_balanced_pilot_n": 24,
+      "old_pilot_bac": 0.08333333333333333,
+      "fold0_n": 330,
+      "whole_fold0_bac": 0.11625,
+      "all_five_fold_n": 1360,
+      "pooled_oof_bac": 0.15136363636363637
+    },
+    {
+      "task": "pump",
+      "old_balanced_pilot_n": 24,
+      "old_pilot_bac": 0.08333333333333333,
+      "fold0_n": 330,
+      "whole_fold0_bac": 0.13174603174603175,
+      "all_five_fold_n": 1360,
+      "pooled_oof_bac": 0.26645071403692094
+    },
+    {
+      "task": "accumulator",
+      "old_balanced_pilot_n": 24,
+      "old_pilot_bac": 0.16666666666666666,
+      "fold0_n": 330,
+      "whole_fold0_bac": 0.16625,
+      "all_five_fold_n": 1360,
+      "pooled_oof_bac": 0.18747681505034447
+    }
+  ]
+}

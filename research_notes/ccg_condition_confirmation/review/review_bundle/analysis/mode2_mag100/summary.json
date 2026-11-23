@@ -1,0 +1,318 @@
+{
+  "status": "PASS",
+  "experiment": "COND-001",
+  "cohort": "mode2_mag100",
+  "role": "Prespecified official TEP condition: Mode 2, 100% fault magnitude; frozen Mode 1/100% fitted models and references, no target adaptation. New operating condition from the same simulation dataset, not a new real-world data source.",
+  "n_sources": 557,
+  "class_counts": {
+    "0": 20,
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 20,
+    "6": 20,
+    "7": 20,
+    "8": 20,
+    "9": 20,
+    "10": 20,
+    "11": 20,
+    "12": 20,
+    "13": 20,
+    "14": 19,
+    "15": 20,
+    "16": 20,
+    "17": 19,
+    "18": 20,
+    "19": 20,
+    "20": 20,
+    "21": 20,
+    "22": 20,
+    "23": 20,
+    "24": 20,
+    "25": 20,
+    "26": 20,
+    "27": 19
+  },
+  "methods": [
+    "CCG",
+    "Global_OOF",
+    "kNN",
+    "Plug_in_EIG",
+    "Posterior_separation",
+    "CCG_deploy",
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315",
+    "DGR_seed_mean"
+  ],
+  "individual_seed_methods": [
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315"
+  ],
+  "bootstrap": {
+    "seed": 2026112342,
+    "repeats": 2000,
+    "source_sampling": "paired, source-run resampling within class; common draws for every method and budget",
+    "seed_sampling": "five model IDs sampled with replacement, independent of the common source draw",
+    "interval": "pointwise percentile 95%; no simultaneous familywise adjustment"
+  },
+  "weighting": {
+    "trajectory_BAC": "equal classes, equal source runs within class",
+    "trajectory_NLL": "equal source runs",
+    "shared_states": "equal classes, equal runs within class, equal sampled budgets within run, equal legal candidates within state",
+    "seed_mean": "mean of five individually evaluated metric values, not ensemble prediction",
+    "RMSE": "sqrt of class-balanced candidate MSE per model, followed by five-model metric mean"
+  },
+  "shared_scopes": {
+    "decision_t_lt_16": {
+      "states": 3342,
+      "sources": 557,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12
+      ]
+    },
+    "terminal_t_eq_16": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        16
+      ]
+    },
+    "all_sampled_budgets": {
+      "states": 3899,
+      "sources": 557,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12,
+        16
+      ]
+    },
+    "budget_0": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        0
+      ]
+    },
+    "budget_1": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        1
+      ]
+    },
+    "budget_2": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        2
+      ]
+    },
+    "budget_4": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        4
+      ]
+    },
+    "budget_8": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        8
+      ]
+    },
+    "budget_12": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        12
+      ]
+    },
+    "budget_16": {
+      "states": 557,
+      "sources": 557,
+      "budgets": [
+        16
+      ]
+    }
+  },
+  "validations": [
+    {
+      "method": "CCG",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "Global_OOF",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "kNN",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "Plug_in_EIG",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "Posterior_separation",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "CCG_deploy",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112311",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112312",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112313",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112314",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112315",
+      "gain_telescope_max_abs_error": 0.0
+    }
+  ],
+  "full_diagnostician_endpoint": {
+    "channels": 41,
+    "BAC_percent": 3.571428571428571,
+    "NLL_nats": 1134324.9177235807,
+    "interpretation": "Frozen diagnostic model with all 41 channels; common endpoint, not a budget-matched acquisition policy"
+  },
+  "inference_costs": [
+    {
+      "method": "CCG",
+      "scoring_seconds": 4.56401171896141,
+      "wall_seconds": 4.661044843029231,
+      "scoring_seconds_per_source": 0.008193916910164111,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/CCG.json"
+    },
+    {
+      "method": "Global_OOF",
+      "scoring_seconds": 2.8194746407680213,
+      "wall_seconds": 2.914519739104435,
+      "scoring_seconds_per_source": 0.005061893430463234,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Global_OOF.json"
+    },
+    {
+      "method": "kNN",
+      "scoring_seconds": 1.0197853678837419,
+      "wall_seconds": 1.1119140119990334,
+      "scoring_seconds_per_source": 0.0018308534432383157,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/kNN.json"
+    },
+    {
+      "method": "Plug_in_EIG",
+      "scoring_seconds": 5.284313020994887,
+      "wall_seconds": 5.3835583759937435,
+      "scoring_seconds_per_source": 0.009487096985628163,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Plug_in_EIG.json"
+    },
+    {
+      "method": "Posterior_separation",
+      "scoring_seconds": 0.004397724871523678,
+      "wall_seconds": 0.11023764999117702,
+      "scoring_seconds_per_source": 7.895376789090984e-06,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Posterior_separation.json"
+    },
+    {
+      "method": "CCG_deploy",
+      "scoring_seconds": 4.558349867234938,
+      "wall_seconds": 4.646096583921462,
+      "scoring_seconds_per_source": 0.008183752005807787,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/CCG_deploy.json"
+    },
+    {
+      "method": "DGR_seed_2026112311",
+      "scoring_seconds": 0.014784730854444206,
+      "wall_seconds": 0.1870405289810151,
+      "scoring_seconds_per_source": 2.654350243167721e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112311.json"
+    },
+    {
+      "method": "DGR_seed_2026112312",
+      "scoring_seconds": 0.01039864239282906,
+      "wall_seconds": 0.17932759609539062,
+      "scoring_seconds_per_source": 1.8669016863247866e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112312.json"
+    },
+    {
+      "method": "DGR_seed_2026112313",
+      "scoring_seconds": 0.010403684456832707,
+      "wall_seconds": 0.17568525299429893,
+      "scoring_seconds_per_source": 1.8678069042787624e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112313.json"
+    },
+    {
+      "method": "DGR_seed_2026112314",
+      "scoring_seconds": 0.010383334127254784,
+      "wall_seconds": 0.17976276599802077,
+      "scoring_seconds_per_source": 1.864153344210913e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112314.json"
+    },
+    {
+      "method": "DGR_seed_2026112315",
+      "scoring_seconds": 0.010414392221719027,
+      "wall_seconds": 0.17867454199586064,
+      "scoring_seconds_per_source": 1.8697293037197535e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112315.json"
+    }
+  ],
+  "created_utc": "2026-11-23T07:07:27.671485+00:00",
+  "inputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/complete.json": "83d6a6c7ba83bf8d7aba6a0b8396416bb958a6786e356d8412001fb2158e25e6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/inputs.json": "ae421084723d4d2d8343b217408b39bd26fc35c9cedf662e752d4b067e1d0d21",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/CCG.npz": "d08db7d38fb359d473baacaa05f97ca04d9aaa2d613e3e2f703f1b839f53193c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/CCG.json": "6ba3f36f2184c9b9e063f0f0d539593f353f7d191375c559bf78c3f88e1d0fea",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Global_OOF.npz": "7b5ef9e5e49463ad3b708cadde2f93332355c57c615f60d541060ed33c3507c3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Global_OOF.json": "189aeaa0977b080009dcbb9e56b999bbe2cc0aa9077903a62ccc1528f76d8e05",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/kNN.npz": "3d079601924ef10a2eb2d4cb47d3bd558caf9d7e13144dba0c73195777f9eff1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/kNN.json": "5d5c2baeb6ead6161ac178044548d50a6079e3e777cc50c60a016214133963fa",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Plug_in_EIG.npz": "ad5e194c93285e216c5b7d07945621116af99133f139dd8502ea7ca0beeb1b95",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Plug_in_EIG.json": "01b958af9387ab4c67bebcdea6a70edc44b7b157848e9b021184f5af3c7dce0d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Posterior_separation.npz": "061a60e866f8afaf4fe82a35b3d8b3dabab5efc1f091d0c29be80599e042e593",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/Posterior_separation.json": "07cd9f5ecdd919bc4835fd390b74aca118ba950683749f0dd93b5a71a9c9ff95",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/CCG_deploy.npz": "f3e3a9e92e2d5a30e57242d20d3d60f53c525600d3234ecdb1acb991f4e7b7a5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/CCG_deploy.json": "dacb8c82f3eadcea5840506e133a16b18dc8adba7c8f0a87d2329969b36751d0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112311.npz": "a1b61440c137fb4e14b25417d13f651f54868314c1e5d21a38ce0ccf6dd329af",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112311.json": "05bec85017787c712ce8ffef515d8c083aabfc54a88259bcb91b7d904e7f8b74",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112312.npz": "a8694d4c4ded2960c43f8b1c53ac11b7c51c5a7a022e250df8afc66213b5a388",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112312.json": "ff445def2672dd90e3ea370cd0272ccdfb316c1dd3a647f24df1de0d008c23c7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112313.npz": "e9d3b3bbc132229a1d4f600819c42dbed3091bd139f22594f98091e11ee3ebef",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112313.json": "a35286a4a391b914f85fc13963859174caff26123923f46525b046e31d11daf9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112314.npz": "be871ac5c029a03c08ca38a4430900b45074c8bb4889001de5ccebae4b7efe49",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112314.json": "8cc452d57456ffdace4a39d584ee1a1fb21349a141c722b17d378f09a6bfdc19",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112315.npz": "4748c4df6137c13154bdd4c173988c1d66c08cad4d72654e193f873926d2aef7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/trajectories/DGR_seed_2026112315.json": "545411929deb2c85a6f54b14257e1330c15ee382133e013c03e124d5d23f89df",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/evaluation/mode2_mag100/shared_states.npz": "39bc96b3e770f072bf5942546d68c5f0585bc64273df52233d0691baebcf3fa9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/configs/protocol.json": "bd23e1f1b0fd556d729cd81a4cee9bfd5995c703910cfb0232d4c4ef8710b778",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/analyze_conditions.py": "51a02fc4a85cc461e900293cab9180b8d255eadab64c55bcfc1e88f6473a3849"
+  },
+  "command": "python scripts/analyze_conditions.py --root /home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation --cohort mode2_mag100",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-23T05:18:45.266710+00:00",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "experiments/ccg_applicability_mechanisms/scripts/run_hydraulic.py",
+    "--root",
+    "experiments/ccg_applicability_mechanisms",
+    "--project-root",
+    ".",
+    "--cohort",
+    "development",
+    "--task",
+    "valve"
+  ],
+  "inputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/run_hydraulic.py": "57b215a58afd80b62e7108e6c3f3a454512fa7e099f4ccb9c0318e3eea9f4efe",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/scripts/lda_acquisition.py": "e39ba23769df8962827a807243009f76e5d915d53f4269b539e6a9ebb71902f4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation/data/train_temporal.npz": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/data/validation_temporal.npz": "f6ed83f7d63ed1e1045d8e4239bb54ad2f5ea2707ee1b12ea3867b9ea1fdf815",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/full_train_valve.npz": "5416a97406ec36a8f07a37ca168a161421dfae56c7ed9d7e3e731c9633cc330d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/bank_manifest.json": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/configs/protocol.json": "610d174d5b919a27a4903c176dde9df372e2ed3b34a801178b23dcbea506e900"
+  },
+  "smoke": false
+}

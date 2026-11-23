@@ -1,0 +1,261 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-004",
+  "created_utc": "2026-11-23T05:01:35.098764+00:00",
+  "selected_configuration": {
+    "id": "lr1e3_drop3",
+    "lr": 0.001,
+    "dropout": 0.3,
+    "width": 128
+  },
+  "training_runs": 20,
+  "training_total_seconds": 126.74944614502601,
+  "selected_epoch_range": [
+    4,
+    10
+  ],
+  "original_epoch": 197,
+  "patience_stops": 20,
+  "evaluation_costs": [
+    {
+      "cohort": "development",
+      "method": "CCG",
+      "trajectory_wall_seconds": 1.6284337569959462,
+      "trajectory_scoring_seconds": 1.548240621224977,
+      "shared_scoring_seconds": 0.6045306490268558
+    },
+    {
+      "cohort": "development",
+      "method": "Global_OOF",
+      "trajectory_wall_seconds": 1.0611617419635877,
+      "trajectory_scoring_seconds": 0.9821603295858949,
+      "shared_scoring_seconds": 0.4202853030292317
+    },
+    {
+      "cohort": "development",
+      "method": "DGR_original",
+      "trajectory_wall_seconds": 0.1607496510259807,
+      "trajectory_scoring_seconds": 0.042735868599265814,
+      "shared_scoring_seconds": 0.0018382699927315116
+    },
+    {
+      "cohort": "development",
+      "method": "DGR_seed_2026112311",
+      "trajectory_wall_seconds": 0.12307450897060335,
+      "trajectory_scoring_seconds": 0.006407332723028958,
+      "shared_scoring_seconds": 0.0012854610104113817
+    },
+    {
+      "cohort": "development",
+      "method": "DGR_seed_2026112312",
+      "trajectory_wall_seconds": 0.1232708350289613,
+      "trajectory_scoring_seconds": 0.006317133898846805,
+      "shared_scoring_seconds": 0.001286568003706634
+    },
+    {
+      "cohort": "development",
+      "method": "DGR_seed_2026112313",
+      "trajectory_wall_seconds": 0.12269174796529114,
+      "trajectory_scoring_seconds": 0.00640727998688817,
+      "shared_scoring_seconds": 0.0012473880778998137
+    },
+    {
+      "cohort": "development",
+      "method": "DGR_seed_2026112314",
+      "trajectory_wall_seconds": 0.12273960397578776,
+      "trajectory_scoring_seconds": 0.0062135441694408655,
+      "shared_scoring_seconds": 0.0012745399726554751
+    },
+    {
+      "cohort": "development",
+      "method": "DGR_seed_2026112315",
+      "trajectory_wall_seconds": 0.12508892896585166,
+      "trajectory_scoring_seconds": 0.006378383957780898,
+      "shared_scoring_seconds": 0.0012762589612975717
+    },
+    {
+      "cohort": "evaluation",
+      "method": "CCG",
+      "trajectory_wall_seconds": 3.0865613659843802,
+      "trajectory_scoring_seconds": 2.930028854054399,
+      "shared_scoring_seconds": 1.225875779055059
+    },
+    {
+      "cohort": "evaluation",
+      "method": "Global_OOF",
+      "trajectory_wall_seconds": 2.0876154199941084,
+      "trajectory_scoring_seconds": 1.9338247649138793,
+      "shared_scoring_seconds": 0.8372884609270841
+    },
+    {
+      "cohort": "evaluation",
+      "method": "DGR_original",
+      "trajectory_wall_seconds": 0.2753574529197067,
+      "trajectory_scoring_seconds": 0.04722967208363116,
+      "shared_scoring_seconds": 0.003152895951643586
+    },
+    {
+      "cohort": "evaluation",
+      "method": "DGR_seed_2026112311",
+      "trajectory_wall_seconds": 0.23668497893959284,
+      "trajectory_scoring_seconds": 0.00916159781627357,
+      "shared_scoring_seconds": 0.002778997062705457
+    },
+    {
+      "cohort": "evaluation",
+      "method": "DGR_seed_2026112312",
+      "trajectory_wall_seconds": 0.23914796498138458,
+      "trajectory_scoring_seconds": 0.008601691923104227,
+      "shared_scoring_seconds": 0.002672933042049408
+    },
+    {
+      "cohort": "evaluation",
+      "method": "DGR_seed_2026112313",
+      "trajectory_wall_seconds": 0.2391989149618894,
+      "trajectory_scoring_seconds": 0.008778595132753253,
+      "shared_scoring_seconds": 0.0021700100041925907
+    },
+    {
+      "cohort": "evaluation",
+      "method": "DGR_seed_2026112314",
+      "trajectory_wall_seconds": 0.23906383605208248,
+      "trajectory_scoring_seconds": 0.008681057835929096,
+      "shared_scoring_seconds": 0.002705999999307096
+    },
+    {
+      "cohort": "evaluation",
+      "method": "DGR_seed_2026112315",
+      "trajectory_wall_seconds": 0.2383690580027178,
+      "trajectory_scoring_seconds": 0.009181416127830744,
+      "shared_scoring_seconds": 0.002639872021973133
+    },
+    {
+      "cohort": "fresh",
+      "method": "CCG",
+      "trajectory_wall_seconds": 3.0678382240002975,
+      "trajectory_scoring_seconds": 2.9086909270845354,
+      "shared_scoring_seconds": 1.2141423670109361
+    },
+    {
+      "cohort": "fresh",
+      "method": "Global_OOF",
+      "trajectory_wall_seconds": 2.0881560309790075,
+      "trajectory_scoring_seconds": 1.934361553634517,
+      "shared_scoring_seconds": 0.8411285619949922
+    },
+    {
+      "cohort": "fresh",
+      "method": "DGR_original",
+      "trajectory_wall_seconds": 0.2787516009993851,
+      "trajectory_scoring_seconds": 0.046663573710247874,
+      "shared_scoring_seconds": 0.002700583077967167
+    },
+    {
+      "cohort": "fresh",
+      "method": "DGR_seed_2026112311",
+      "trajectory_wall_seconds": 0.2369299930287525,
+      "trajectory_scoring_seconds": 0.00877696112729609,
+      "shared_scoring_seconds": 0.0024709160206839442
+    },
+    {
+      "cohort": "fresh",
+      "method": "DGR_seed_2026112312",
+      "trajectory_wall_seconds": 0.23508106300141662,
+      "trajectory_scoring_seconds": 0.008499020244926214,
+      "shared_scoring_seconds": 0.002600354957394302
+    },
+    {
+      "cohort": "fresh",
+      "method": "DGR_seed_2026112313",
+      "trajectory_wall_seconds": 0.23614344792440534,
+      "trajectory_scoring_seconds": 0.008638797793537378,
+      "shared_scoring_seconds": 0.0025076640304178
+    },
+    {
+      "cohort": "fresh",
+      "method": "DGR_seed_2026112314",
+      "trajectory_wall_seconds": 0.23650421004276723,
+      "trajectory_scoring_seconds": 0.008531352155841887,
+      "shared_scoring_seconds": 0.002618407947011292
+    },
+    {
+      "cohort": "fresh",
+      "method": "DGR_seed_2026112315",
+      "trajectory_wall_seconds": 0.2368916339473799,
+      "trajectory_scoring_seconds": 0.008917022962123156,
+      "shared_scoring_seconds": 0.0021815269719809294
+    }
+  ],
+  "inputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/configs/protocol.json": "59abf073a2a3f00d0a4978596b7422e7f0ffd4f4747f8d2f1b56741179da16af",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/selection_lock.json": "bf49078e6ec99587a5ffd106b056c59d525a8566b1b461cf05b73093ea882f4b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/environment.json": "b898d2701794140a0571aa4726b64da34a2f34582b745a8adc0af86f01bdcecd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/boundary.json": "bd56c3552817c8791bc2b1cfe8dc3785efbaba77c6862f6491a5128d586b75d2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/fresh_boundary.json": "e43ad94ab97f1719bab3a14e4c3395c25f2ecc5928252eae7436398a7bce3746",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112311/summary.json": "02acc63583e6b9dc129c9c507d80a7b9284ef756806d07fc66925deed1fdc9e1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112311/training_curve.json": "c7c977a5233bea294b5e8a066901e7c87ec55bd1de6aeb9ae5b2309b8a267d58",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112312/summary.json": "563db3116d72dc5bb0a356e04660d9ba1a57dea7d7491db3cc1a710e4b58b21d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112312/training_curve.json": "a8f3ee19f17f88a728e4b677fc96abe4d719cbe8306058cc3c610f411bad1138",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112313/summary.json": "caebf642e53f9943130139a1b1460e40da33a49297a6bd6e42efa0bc67dd2888",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112313/training_curve.json": "0af088e5df2cfbbf281667cf909f56840664529ccff2b5e6e452f66b08414096",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112314/summary.json": "5afafd9daecb9a958623d5538f7a749b70b79a63df3b073388a28a67a11f209c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112314/training_curve.json": "efb160468a0f0c008bab6d4e102521b09f93b840c3c3340a5bad2fd207ba880c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112315/summary.json": "43ec439942e630867ea07187fc5d9ec358a5a35591d20c807147cfe6c597032c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop0_seed_2026112315/training_curve.json": "ff649adde44fb74fda7456780180dbef7ddf9bb1f7d3e9ef694596c32b24aff7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112311/summary.json": "2c1209e4c8721b08c7c3603d345eb04c84d5160162b7d74aa647efc29019b367",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112311/training_curve.json": "539d3b0747f84b97431ff16265da755a0056a399ff6cbfdac1e4b830dc2f66ed",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112312/summary.json": "a5fe5b944b5942f27680d578ccfd4e00366889a52b88e40637a17d7d0681526f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112312/training_curve.json": "890a167aa4caeec8f292cdd6aef8e97510f0dc2b2bab169fcb643f85d392a037",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112313/summary.json": "e1b6ec3d9c9346f2b0ffbc27792fe226749439d6c83db597737c65e9ef941545",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112313/training_curve.json": "3bc3228b8c51e41ba71b0ea762a58f5c3ade1c4f9f3b4177a329e21e2b457c10",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112314/summary.json": "8313f7c4f98819d48b06da62e9a1dbda4189681728459a402272471da1157c3c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112314/training_curve.json": "dbe01d48f13955a09905f9d47406b440b95f79475b78ec16f0d1ded507f4f00f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112315/summary.json": "8cd39adf4201af3c51f58366df8d8fcf500060ed97cd3b86cf529d9d3436ad66",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112315/training_curve.json": "9cf1c196738bacbbc47f0c16701c258d7c0f7939ae463a1b8d4ca94de9cbbb14",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112311/summary.json": "045a5cf8330180cca3f3f2d1a898f70668bb0a27232204cb1f8bbcfbc0cf8bf5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112311/training_curve.json": "00b58570321dbb2f34dfeb9fe04ffd1303bdb4026d23372c3f91f63086af29aa",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112312/summary.json": "a6309ac2baccaa8e02b766130efab973583238d6089032b1739c5180e50dc3c0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112312/training_curve.json": "c4f5a607ac8da90368475a657c7613132ffd58d8130c0dd9df174ea3e6e9d057",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112313/summary.json": "1a8d8dcd7470ed0c4fe769dddf3c4eb1b52eda51fcf60ce7b78da245b7d1caed",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112313/training_curve.json": "ed45ac3858d5a9e6c84b8fe6aefda2101bbca342a0359a3b84232fd046172991",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112314/summary.json": "50b40a6bdc5d9de3f9690bc80df84653a1d4e3c545345645ec6de826a9457bd0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112314/training_curve.json": "58a9b038997c839120d00197939362f8031af2758defc85a670b9d0000fdec4c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112315/summary.json": "2fb3472f117f4ae9166f0032517ee5281dfc675c6fe890aefbd74583c88818d3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop0_seed_2026112315/training_curve.json": "fff62570e80360c09a914d71863b28fdfebabf5c414b4a8470315559b88aa9b6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112311/summary.json": "e3d82150e410d50bc33daa30f022a0117ef4533052f3e7d6c750105b3c23e36d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112311/training_curve.json": "9d317ba3c600b411577486f7c0f61010098d8fcde87e1bf47f047823dff030e5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112312/summary.json": "7b89983763cdaad42a3055737a1d47b3706c7e601f3a570b151368fae962eed0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112312/training_curve.json": "dc61b4ceca5dc78b22a70a3c9de51b7e9b417fdf6a54db8a7ca83cff0aae4a34",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112313/summary.json": "af4c8f184e71c07f4e5ac98ba7be6eaa6c605a7d4700df2838f958b090f9cb47",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112313/training_curve.json": "9107f34809d07eadb50dfa56f71eee4de3e7c1b608a5ac3c475c605d33d4bea6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112314/summary.json": "aada4f8a9133d63f08ca1f999dd779c6ee8096ce98380441584257c12eac53d3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112314/training_curve.json": "d4cc92291b3625dfa74b5d7c69528c6b051b8b8c64714d38518e21694cae60ea",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112315/summary.json": "a9d8f391395c8390fc7db6ed3b0d018b526a1b30100dddc692cfa099f9501e7b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr3e4_drop3_seed_2026112315/training_curve.json": "9017f6697ac685e46786dfa923c32548ed346dbf92b2542e3b9cb77fdcc4f63d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/summary.json": "2f764ac67ea6ef7cb63a95611dde6b627d21e71a29d8ffd105d7cdedd9f958e1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/completion.json": "4cc59887421d71adb0fcaf1626722c109756453a094612e6969bfe8f907f0845",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/metrics.csv": "52afdecac00a7c74e16f6cb6805e24acf3b16e307ef107708d8b250a3e8d39c5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/paired_comparisons.csv": "0dbf81e0299d08b053262f75e5b265d7abaaf9027061a14ab11e0c08c26e9df1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/development/inputs.json": "445bda91e1397e6078b7450214b1b9ef6c4f471591e0e2f0dd1d469b58525df8",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/development/complete.json": "f28817c633054dd34f79983c59e9e91fe26077f401c5c2b582fb314a00198f20",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/evaluation/summary.json": "6958c72535a872c8843934813e288e2e48be56a1296cc476f7ebce00ec3d13c5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/evaluation/completion.json": "093cc14576a72f73b7a1a7665ff6375f8c73226584ca2e68ec985cabbda7edda",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/evaluation/metrics.csv": "78937854897f5bb5ca67224f0bff994c35c7dd77a791c012a074858be0f79454",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/evaluation/paired_comparisons.csv": "93a74a80974b96512b109a4cead2973623f4ac944bb80ca5ea2f0fc90e66e1d7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/inputs.json": "7b0a29c035beb4518b8e8dfdb7644934a3b9264ec035635576905384c02aeb0c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/complete.json": "d728a17abf673d729aff32e3de0b4d0d9e6d7b7f72629e91b3efc8f87a886db6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/fresh/summary.json": "344852d29a87686a991cfd9f70015eeb22b19360aeb03a3d4709bbc5e1783be4",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/fresh/completion.json": "6510509cc83f99f94f7448771445276b2bf20727140894cdadae6829ba7029d2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/fresh/metrics.csv": "594f9464e9dfa8f5375319aabac0e17893c3162cbd537bf270bc88efbfd70365",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/fresh/paired_comparisons.csv": "207d9c22d8ce5b979862a54463b3430ebfe1561fc843e4abe61465fbc430866e",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/fresh/inputs.json": "68bae093dd6bd98c2794dd37b900d5dd0c71932216bf8730a6ddc406852c4c47",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/fresh/complete.json": "f950e6f4d7593e9fa9affdce2d9b189322e994022f8fe517b1b7344a34443d88",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/summarize_experiment.py": "8a5f80bc7f694b3d3af2a78a8bf6a7924a5712b6377340794d330a310739635b"
+  },
+  "inputs_unchanged": true,
+  "outputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/README_zh.md": "0296612fa078f0a3ed1f0cc7b98f7cd9d44b5f4ba7bf78b4d828289b9d543e46",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/docs/training_stability_summary.csv": "68e1311584aa6e1ea01c4783504c7d2cd59e45519fe05fde73f9eda4003409e8"
+  },
+  "command": "python /home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/summarize_experiment.py --root /home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory"
+}

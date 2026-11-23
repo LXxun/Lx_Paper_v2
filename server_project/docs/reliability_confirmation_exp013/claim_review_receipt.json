@@ -1,0 +1,151 @@
+{
+  "reviewed_utc": "2026-11-18T09:09:59.215065Z",
+  "reviewer": "/root/reliability_literature",
+  "status": "passed",
+  "mandatory_corrections": [],
+  "scope": "Read-only EXP-013 aggregate consistency, numerical units, claims and execution-record review; no model fitting, new bootstrap draws or source/result modifications.",
+  "reviewed_texts": [
+    {
+      "path": "research_notes/reliability_confirmation_exp013/README.md",
+      "bytes": 2022,
+      "sha256": "7807088a240c6e86652fe230e7f98767bd33884573cd6c250cfcf806f59818e1"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/实验结论与论文用途.md",
+      "bytes": 7095,
+      "sha256": "f2ac84084894cc173ce12b65724c59f9f1cbafff50e174dfd90f50820606aaed"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/执行与复现记录.md",
+      "bytes": 5108,
+      "sha256": "78e92542e91bf3320c6a6801fea54aeae811b426a28edc13466d1a862ab5cf24"
+    },
+    {
+      "path": "research_notes/SCI研究索引.md",
+      "bytes": 2690,
+      "sha256": "a07091d05c358fa63f9623af79d3c16acc430fa90decb93add84adb4b4693bbc"
+    }
+  ],
+  "numerical_checks": {
+    "scm_csv_json_numeric_cells": 6426,
+    "tep_csv_json_numeric_cells": 225,
+    "comparison_direction": "joint_gate minus comparator",
+    "absolute_tolerance": 1e-14,
+    "relative_tolerance": 1e-13,
+    "all_checked_cells_match": true,
+    "macro_q_regret_relative_reduction_percent": 40.40208073736645,
+    "macro_nll_rmse_relative_reduction_percent": 55.980296591506736,
+    "relative_reduction_denominator": "corresponding comparator equal-graph macro mean; percentages are not percentage points",
+    "paired_macro_intervals": {
+      "joint_minus_q_selection_regret": {
+        "mean": -0.0051563693417115445,
+        "ci95": [
+          -0.009044024502008044,
+          -0.0013761661702897474
+        ]
+      },
+      "joint_minus_nll_candidate_rmse": {
+        "mean": -0.1863477481829002,
+        "ci95": [
+          -0.27698629701911714,
+          -0.09046691996106254
+        ]
+      }
+    },
+    "stopping_accounting": {
+      "runs": 560,
+      "more_read_runs": 21,
+      "fewer_read_runs": 0,
+      "equal_read_runs": 539,
+      "additional_read_count": 113,
+      "removed_read_count": 0,
+      "net_read_difference": 113,
+      "additional_realized_gain_sum": 1.51152065086535e-07,
+      "additional_exact_zero_gain_count": 112,
+      "additional_positive_gain_count": 1,
+      "additional_negative_gain_count": 0
+    },
+    "stopping_per_run_csv_rows": 560,
+    "additional_step_csv_rows": 113,
+    "stopping_aggregates_match": true
+  },
+  "claim_checks": {
+    "predefined_three_perturbed_equal_graph_estimand_preserved": true,
+    "six_condition_adverse_G2_clean_result_retained": true,
+    "TEP_BAC_percentage_point_units_correct": true,
+    "TEP_no_superiority_over_q_or_NLL_claimed": true,
+    "joint_vs_rank_does_not_establish_both_loss_components_necessary": true,
+    "stopping_own_path_accounting_not_matched_state_causal_effect": true,
+    "floating_point_zero_realized_gain_not_claimed_as_zero_true_expected_gain": true,
+    "SCM_continue_rate_100percent_not_presented_as_effective_stopping": true,
+    "execution_times_counts_and_peak_memory_match_snapshot_receipts": true,
+    "EXP014_not_started": true
+  },
+  "evidence_files": [
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/recomputed_summary.json",
+      "bytes": 555313,
+      "sha256": "b5ebea7c8c9d31c71ff02f9f5af39ed66002dbdc4d2e80aefcfb50978e0de307"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/report_zh.md",
+      "bytes": 11164,
+      "sha256": "86c5ae5717d05f26dfa1bf07598bd90fdac51ade5c6eb80b0660bd683c610129"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/scm_metrics.csv",
+      "bytes": 108559,
+      "sha256": "4b87a7f22057297de26b7d15e05ef012ad5877ed5f6fb7861c8e6cace7c85bb7"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/scm_paired_differences.csv",
+      "bytes": 91606,
+      "sha256": "3b919573b2d7d9a3763a11ba481c42a55fd0b6628b5f1d0feab4e58ac50670b4"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/tep_endpoint_metrics.csv",
+      "bytes": 3024,
+      "sha256": "551a9484fa4422ac087ece2d1ab1b254a7472785e6b79afdbfa89e424dfaa8e7"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/tep_paired_differences.csv",
+      "bytes": 1998,
+      "sha256": "a20ca764f8edf040c79c9c2ac50fbd1b54e692ccb42711bca8bca7215f0ef26d"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/stopping_path_accounting.json",
+      "bytes": 12034,
+      "sha256": "e6c1d3458b71aa0405eabb0b6458d7bbcf311bbac4caf5bcf84afdcdccf18b43"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/stopping_path_per_run.csv",
+      "bytes": 23027,
+      "sha256": "0175415386f7355eb0dc09d0301d9fc723db736d4f96c05938826f3eaa1ea315"
+    },
+    {
+      "path": "research_notes/reliability_confirmation_exp013/results/stopping_additional_steps.csv",
+      "bytes": 6626,
+      "sha256": "69ca7af4410f45d00f1b7409e3909724dd4fc839ffe98b9f634d32ee564c30a4"
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp013_snapshot/outputs/reliability_decision_exp013/experiment/completion.json",
+      "bytes": 645,
+      "sha256": "ff424337283504a7772d403d5ba5193f440478b1f12bf806b1bce3f5d29d28a1"
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp013_snapshot/outputs/reliability_decision_exp013/experiment/environment.json",
+      "bytes": 690,
+      "sha256": "d88bcaff98a99cdfce101f973313c16f9dab82b5241fda54c4c431b0add49e73"
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp013_snapshot/outputs/reliability_decision_exp013/scm_sources/completion.json",
+      "bytes": 2713,
+      "sha256": "534d9f83d5a90df527d75f48dbeddfb81018f56b212584359716f287d87a66b0"
+    },
+    {
+      "path": "outputs/sci_minimal/results/reliability_decision_exp013_snapshot/outputs/reliability_decision_exp013/report/completion.json",
+      "bytes": 405,
+      "sha256": "c0aef983e3edd503c6a91e410bceb79914cef67e411303ffee9481756cd064d3"
+    }
+  ]
+}

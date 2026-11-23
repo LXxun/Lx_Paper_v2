@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Stable-regression contrasts in separate TEP cohorts. Differences are CCG minus the five-model mean, with paired source + model-seed 95\% intervals.}
+\label{tab:stable-cohorts}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & Run101--120 & Run141--160 \\
+\midrule
+MSE (nats$^2$) & $-0.005049$ & $-0.007782$ \\
+95\% CI & $[-0.007866, -0.002594]$ & $[-0.010794, -0.005178]$ \\
+Selected gain (nats) & $+0.034204$ & $+0.023236$ \\
+95\% CI & $[0.015408, 0.053362]$ & $[0.005699, 0.042902]$ \\
+Low-budget area (pp) & $+1.4933$ & $+1.1183$ \\
+95\% CI & $[0.0712, 2.9020]$ & $[-0.3996, 2.5494]$ \\
+Full-budget area (pp) & $+0.6629$ & $+0.2779$ \\
+95\% CI & $[-0.5291, 1.9063]$ & $[-1.0380, 1.4543]$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Each cohort contains 560 sources. Run101--120 is a separate source-disjoint evaluation cohort previously used for other policies. Run141--160 is the new same-condition confirmation cohort and supplies the prespecified primary low-budget endpoint. No between-cohort improvement is calculated.\end{minipage}
+\end{table}

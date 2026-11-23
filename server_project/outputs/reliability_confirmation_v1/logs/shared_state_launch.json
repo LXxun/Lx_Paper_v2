@@ -1,0 +1,17 @@
+{
+  "pid": 168789,
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/validate_shared_state_gain.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_confirmation_v1/scm_protocol.md",
+    "--device",
+    "cuda:0"
+  ],
+  "utc": "2026-11-18T07:03:08.215771+00:00",
+  "tests_passed": 11
+}

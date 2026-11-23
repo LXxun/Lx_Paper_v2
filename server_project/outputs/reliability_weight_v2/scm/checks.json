@@ -1,0 +1,202 @@
+{
+  "training": [
+    {
+      "graph_seed": 2026111801,
+      "quality": "clean",
+      "states": 2400,
+      "source_training_runs": 480,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "held_out_fold_neighbors": 0,
+      "q_reproduced_from_frozen_oof": true,
+      "unread_values_all_nan": true,
+      "balanced_class_mass": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "graph_seed": 2026111801,
+      "quality": "perturbed",
+      "states": 2400,
+      "source_training_runs": 480,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "held_out_fold_neighbors": 0,
+      "q_reproduced_from_frozen_oof": true,
+      "unread_values_all_nan": true,
+      "balanced_class_mass": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "clean",
+      "states": 2400,
+      "source_training_runs": 480,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "held_out_fold_neighbors": 0,
+      "q_reproduced_from_frozen_oof": true,
+      "unread_values_all_nan": true,
+      "balanced_class_mass": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "perturbed",
+      "states": 2400,
+      "source_training_runs": 480,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "held_out_fold_neighbors": 0,
+      "q_reproduced_from_frozen_oof": true,
+      "unread_values_all_nan": true,
+      "balanced_class_mass": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "clean",
+      "states": 2400,
+      "source_training_runs": 480,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "held_out_fold_neighbors": 0,
+      "q_reproduced_from_frozen_oof": true,
+      "unread_values_all_nan": true,
+      "balanced_class_mass": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "perturbed",
+      "states": 2400,
+      "source_training_runs": 480,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "held_out_fold_neighbors": 0,
+      "q_reproduced_from_frozen_oof": true,
+      "unread_values_all_nan": true,
+      "balanced_class_mass": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "graph_seed": 2026111801,
+      "quality": "clean",
+      "states": 320,
+      "q_score_max_abs_error": 3.3306690738754696e-16,
+      "all_methods_share_H_and_original_logq": true,
+      "source_rows_and_masks_reproduced": true,
+      "q_score_reproduces_old_ccg": true,
+      "true_weight_probe_is_not_bound": true
+    },
+    {
+      "graph_seed": 2026111801,
+      "quality": "perturbed",
+      "states": 320,
+      "q_score_max_abs_error": 2.220446049250313e-16,
+      "all_methods_share_H_and_original_logq": true,
+      "source_rows_and_masks_reproduced": true,
+      "q_score_reproduces_old_ccg": true,
+      "true_weight_probe_is_not_bound": true
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "clean",
+      "states": 320,
+      "q_score_max_abs_error": 2.220446049250313e-16,
+      "all_methods_share_H_and_original_logq": true,
+      "source_rows_and_masks_reproduced": true,
+      "q_score_reproduces_old_ccg": true,
+      "true_weight_probe_is_not_bound": true
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "perturbed",
+      "states": 320,
+      "q_score_max_abs_error": 2.220446049250313e-16,
+      "all_methods_share_H_and_original_logq": true,
+      "source_rows_and_masks_reproduced": true,
+      "q_score_reproduces_old_ccg": true,
+      "true_weight_probe_is_not_bound": true
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "clean",
+      "states": 320,
+      "q_score_max_abs_error": 2.220446049250313e-16,
+      "all_methods_share_H_and_original_logq": true,
+      "source_rows_and_masks_reproduced": true,
+      "q_score_reproduces_old_ccg": true,
+      "true_weight_probe_is_not_bound": true
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "perturbed",
+      "states": 320,
+      "q_score_max_abs_error": 2.220446049250313e-16,
+      "all_methods_share_H_and_original_logq": true,
+      "source_rows_and_masks_reproduced": true,
+      "q_score_reproduces_old_ccg": true,
+      "true_weight_probe_is_not_bound": true
+    }
+  ],
+  "source_files_unchanged": true,
+  "code_unchanged": true,
+  "protocol_unchanged": true,
+  "calibration_artifacts_unchanged_after_evaluation": true
+}

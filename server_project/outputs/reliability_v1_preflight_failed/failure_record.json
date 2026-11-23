@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-11-18T06:32:09.062691+00:00",
+  "failure": "Nonfinite optional source metadata is not strict JSON",
+  "stage": "after training-reference numerical audit, before any validation acquisition rollout",
+  "scientific_rule_changed": false,
+  "fix": "Represent nonfinite optional source metadata as null; metrics remain strict",
+  "validation_predictions_created": false
+}

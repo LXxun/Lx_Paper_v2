@@ -1,0 +1,86 @@
+{
+  "experiment_id": "MECH-001",
+  "status": "PASS",
+  "finished_utc": "2026-11-23T05:39:49.119337+00:00",
+  "analysis_type": "exploratory mechanism analysis on previously viewed cohorts",
+  "states": 27228,
+  "state_artifacts": 16,
+  "bootstrap_replicates": 2000,
+  "final_figures": 5,
+  "figures_directory": "figures_final",
+  "state_scoring_process_seconds": [
+    {
+      "dataset": "hydraulic_accumulator_development",
+      "seconds": 105.04428541299421
+    },
+    {
+      "dataset": "hydraulic_accumulator_test",
+      "seconds": 105.96443496190477
+    },
+    {
+      "dataset": "hydraulic_cooler_development",
+      "seconds": 73.30621811293531
+    },
+    {
+      "dataset": "hydraulic_cooler_test",
+      "seconds": 73.28360322897788
+    },
+    {
+      "dataset": "hydraulic_pump_development",
+      "seconds": 75.85270885599311
+    },
+    {
+      "dataset": "hydraulic_pump_test",
+      "seconds": 76.17364255094435
+    },
+    {
+      "dataset": "hydraulic_valve_development",
+      "seconds": 107.652823137003
+    },
+    {
+      "dataset": "hydraulic_valve_test",
+      "seconds": 108.27956585097127
+    },
+    {
+      "dataset": "scm_2026111801_clean",
+      "seconds": 0.4219022720353678
+    },
+    {
+      "dataset": "scm_2026111801_perturbed",
+      "seconds": 0.4330066819675267
+    },
+    {
+      "dataset": "scm_2026111802_clean",
+      "seconds": 0.42324458702933043
+    },
+    {
+      "dataset": "scm_2026111802_perturbed",
+      "seconds": 0.4261322550009936
+    },
+    {
+      "dataset": "scm_2026111803_clean",
+      "seconds": 0.437501807929948
+    },
+    {
+      "dataset": "scm_2026111803_perturbed",
+      "seconds": 0.4278009720146656
+    },
+    {
+      "dataset": "tep_development",
+      "seconds": 5.449426961946301
+    },
+    {
+      "dataset": "tep_fresh",
+      "seconds": 10.358170891995542
+    }
+  ],
+  "analysis_seconds": 36.6715195189463,
+  "verification_seconds": 4.947915340075269,
+  "no_training": true,
+  "no_paper_changes": true,
+  "numerical_execution": "4090 server, under /home/ubuntu/lx_project",
+  "preserved_paper_files": 225,
+  "preserved_existing_project_files": 1934,
+  "main_report": "README_zh.md",
+  "review_bundle_note": "Bundle contains code, configs, tables, figures, logs and metadata. Raw arrays and all bootstrap arrays remain at the canonical server root."
+}

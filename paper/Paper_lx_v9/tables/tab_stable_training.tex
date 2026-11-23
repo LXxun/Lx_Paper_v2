@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Prespecified stability study: four configurations, each with five training seeds. Development MSE uses the 278-run selection set and the decision range $t<16$.}
+\label{tab:stable-training}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Learning rate & Dropout & Mean MSE & Seed SD & Best epoch & Stop epoch \\
+\midrule
+$10^{-3}$ & 0.0 & 0.39628496 & 0.00040800 & 4--7 & 104--107 \\
+$10^{-3}$ & 0.3 & 0.39616402 & 0.00020240 & 4--10 & 104--110 \\
+$3\times10^{-4}$ & 0.0 & 0.39642097 & 0.00035500 & 8--16 & 108--116 \\
+$3\times10^{-4}$ & 0.3 & 0.39632056 & 0.00021944 & 8--24 & 108--124 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize The selected configuration is learning rate $10^{-3}$ and dropout 0.3. All 20 fits reached the development-patience stopping rule. Means and SDs are saved server outputs; epoch ranges summarize the corresponding logged fits. MSE is in nats$^2$.\end{minipage}
+\end{table}

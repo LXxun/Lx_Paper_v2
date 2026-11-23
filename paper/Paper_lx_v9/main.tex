@@ -1,0 +1,72 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx,booktabs,multirow,tabularx,array}
+\usepackage{caption,subcaption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{algorithm,algpseudocode}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds}
+\usepackage[section]{placeins}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\graphicspath{{figures/}}
+\newcommand{\ccg}{CCG}
+\newcommand{\ccgg}{CCG-G}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\ind}{\mathbb{I}}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\TV}{TV}
+\DeclareMathOperator{\Var}{Var}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\emergencystretch}{2em}
+\setlength{\textfloatsep}{16pt plus 3pt minus 3pt}
+\setlength{\floatsep}{12pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{16pt plus 2pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\allowdisplaybreaks
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\title{Cross-Fitted Contextual Gain for Budgeted Fault Diagnosis}
+\author{}
+\date{}
+\hypersetup{pdftitle={Cross-Fitted Contextual Gain for Budgeted Fault Diagnosis},pdfauthor={},pdfsubject={Sequential evidence acquisition for fixed-model fault diagnosis}}
+
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\noindent\textbf{Keywords:} active feature acquisition; fault diagnosis; conditional diagnostic gain; cross-fitting; decision-oriented reliability; budgeted stopping.
+\medskip
+
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/method}
+\input{sections/experimental_setup}
+\input{sections/results}
+\input{sections/conclusion}
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{sections/appendix_methods}
+\input{sections/appendix_results}
+\input{sections/appendix_diagnostics}
+\input{sections/appendix_external_validation}
+\input{sections/appendix_extended_validation}
+\end{document}

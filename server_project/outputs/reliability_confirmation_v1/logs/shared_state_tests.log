@@ -1,0 +1,16 @@
+test_adaptive_amplitude_class_posterior_matches_independent_quad (__main__.SharedStateGainTests.test_adaptive_amplitude_class_posterior_matches_independent_quad) ... ok
+test_finite_window_covariance_matches_noise_impulse_sum (__main__.SharedStateGainTests.test_finite_window_covariance_matches_noise_impulse_sum) ... ok
+test_independent_random_importance_check_matches_quadrature (__main__.SharedStateGainTests.test_independent_random_importance_check_matches_quadrature) ... ok
+test_mean_obeys_original_finite_fault_onset_dynamics (__main__.SharedStateGainTests.test_mean_obeys_original_finite_fault_onset_dynamics) ... ok
+test_mechanism_oof_uses_held_out_trajectory_models (__main__.SharedStateGainTests.test_mechanism_oof_uses_held_out_trajectory_models) ... ok
+test_oracle_conditions_on_observations_not_diagnostic_class_weights (__main__.SharedStateGainTests.test_oracle_conditions_on_observations_not_diagnostic_class_weights) ... ok
+test_oracle_gaussian_amplitude_limit_matches_conditional_normal_quad (__main__.SharedStateGainTests.test_oracle_gaussian_amplitude_limit_matches_conditional_normal_quad) ... ok
+test_plugin_identical_class_density_has_zero_information (__main__.SharedStateGainTests.test_plugin_identical_class_density_has_zero_information) ... ok
+test_run_cluster_bootstrap_identical_methods_has_zero_difference (__main__.SharedStateGainTests.test_run_cluster_bootstrap_identical_methods_has_zero_difference) ... ok
+test_standardized_controls_keep_native_likelihoods_and_hidden_nan (__main__.SharedStateGainTests.test_standardized_controls_keep_native_likelihoods_and_hidden_nan) ... ok
+test_state_masks_have_balanced_budgets_and_two_states_per_run (__main__.SharedStateGainTests.test_state_masks_have_balanced_budgets_and_two_states_per_run) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.289s
+
+OK

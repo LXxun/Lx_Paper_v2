@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-11-19T07:27:31.585664+00:00",
+  "reviewer": "root agent visual inspection",
+  "figures": [
+    "development_budget_curves",
+    "paired_budget_differences",
+    "training_objective"
+  ],
+  "final_directory": "figures_v2",
+  "checks": [
+    "Top legends clear",
+    "No clipping or annotation/error-bar overlap",
+    "Raw units and full confidence intervals retained",
+    "Distinct colors and markers",
+    "Vector PDF/SVG and PNG preview",
+    "Data match original frozen outputs"
+  ],
+  "revision": "v1 retained; v2 only moves direction annotations into paired-panel titles; training and evaluation unchanged"
+}

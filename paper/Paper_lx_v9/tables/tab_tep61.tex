@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Frozen acquisition rules on the independent TEP Run61--80 cohort (560 runs). All nine frozen acquisition rules share the same diagnostic model.}
+\label{tab:tep61}
+\begin{tabular}{lrrrr}
+\toprule
+Acquisition rule & AUC$_{0:8}\uparrow$ & BAC@8 (\%)$\uparrow$ & BAC@16 (\%)$\uparrow$ & NLL@8$\downarrow$ \\
+\midrule
+Posterior separation & 0.3065 & 40.00 & 39.29 & 1.9649 \\
+Fixed separation & 0.2258 & 27.68 & 31.79 & 2.5628 \\
+Posterior Fisher & 0.2989 & 39.64 & 39.82 & 1.9762 \\
+Plug-in EIG & 0.3419 & 42.50 & 42.14 & 1.8893 \\
+kNN empirical gain & 0.3414 & 43.93 & 42.50 & 1.8149 \\
+Global OOF gain & 0.3526 & 44.46 & 45.18 & 1.8289 \\
+Fixed OOF gain & 0.2670 & 31.25 & 35.18 & 2.3487 \\
+In-sample context & 0.3453 & 42.14 & 43.57 & 1.8005 \\
+CCG & 0.3511 & 44.29 & 45.36 & 1.8187 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize AUC is the normalized trapezoidal area over budgets 0, 1, 2, 4, and 8. BAC is balanced accuracy; NLL is in nats. kNN empirical gain is a mechanism-matched nearest-neighbor baseline, not a claimed reproduction of AACO.\end{minipage}
+\end{table}

@@ -1,0 +1,22 @@
+{
+  "version": "exp014_existing_input_supplement_v1",
+  "locked_utc": "2026-11-18T09:25:01.924989+00:00",
+  "reason": "Additional pre-existing development array and extractor helper; hashes independently match archived EXP012/013 snapshots. Original before-data lock preserved. No new confirmation evaluation read.",
+  "files": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/tep/validation/validation_arrays.npz",
+      "sha256": "818ad8b3f6c39c03070897c7e7134636caa9b6b2e1f19b87f7f42100e56075ac",
+      "bytes": 87462
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/artifact_sha256.json",
+      "sha256": "e214f56a1c19f744d9dee8e312c54193fda5990d74a6219d44a68d607f271061",
+      "bytes": 12690
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_range_subset.py",
+      "sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+      "bytes": 12914
+    }
+  ]
+}

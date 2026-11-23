@@ -1,0 +1,100 @@
+{
+  "created_utc": "2026-11-23T08:08:49.645579+00:00",
+  "status": "PASS",
+  "scope": "Manuscript integration only; frozen results, no new experiments",
+  "compile": {
+    "engine": "Tectonic (XeTeX + BibTeX), cached resources",
+    "exit_code": 0,
+    "pages": 55,
+    "nonblocking_environment_notices": [
+      "Fontconfig default configuration unavailable",
+      "algorithm.sty cached comment UTF-8 replacement; no missing rendered characters"
+    ]
+  },
+  "static": {
+    "status": "PASS",
+    "missing_files": [],
+    "undefined_refs": [],
+    "undefined_citations": [],
+    "duplicate_labels": {},
+    "blocking_latex_messages": [],
+    "graphic_reuse": {},
+    "figures": 22,
+    "tables": 25,
+    "bibliography_entries": 17,
+    "cited_entries": 17
+  },
+  "original_protection": {
+    "v8_files_hashed": 225,
+    "changes": [],
+    "references_bib_identical_to_v8": true
+  },
+  "evidence_audit": {
+    "frozen_input_hashes_verified": 34,
+    "new_tables_checked": 7,
+    "old_table_values": "preserved",
+    "protocol_audit_corrections": [
+      "raw kNN outer frequencies distinguished from CCG-G neighbor distribution",
+      "source probe ceiling is a run-index ceiling, not a total probe count",
+      "precision flags attributed to audit records"
+    ],
+    "new_results_roles": [
+      "DGR-004 fresh same-condition confirmation",
+      "MECH-001 exploratory on previously observed cohorts",
+      "COND-001 separate frozen new-condition comparisons"
+    ]
+  },
+  "visual_audit": {
+    "rendered_pages": 55,
+    "body_pages_1_to_24": "PASS, including final full-size pages23-24",
+    "remaining_pages": "PASS; final rendered pages25-55 visually checked",
+    "mechanism_typography": "PASS",
+    "frozen_axis_replay": [
+      {
+        "figure": "fig_hydraulic_budget_gap_attribution",
+        "panel": "development",
+        "original_axis_limits_equal": true
+      },
+      {
+        "figure": "fig_hydraulic_budget_gap_attribution",
+        "panel": "test",
+        "original_axis_limits_equal": true
+      },
+      {
+        "figure": "fig_controlled_selection_changes",
+        "panel": "hydraulic_cooler_test",
+        "original_axis_limits_equal": true
+      },
+      {
+        "figure": "fig_controlled_selection_changes",
+        "panel": "hydraulic_valve_test",
+        "original_axis_limits_equal": true
+      },
+      {
+        "figure": "fig_controlled_selection_changes",
+        "panel": "hydraulic_pump_test",
+        "original_axis_limits_equal": true
+      },
+      {
+        "figure": "fig_controlled_selection_changes",
+        "panel": "hydraulic_accumulator_test",
+        "original_axis_limits_equal": true
+      },
+      {
+        "figure": "fig_controlled_selection_changes",
+        "panel": "tep_fresh",
+        "original_axis_limits_equal": true
+      }
+    ]
+  },
+  "overleaf_clean_import": {
+    "status": "PASS",
+    "exit_code": 0,
+    "pages": 55,
+    "pdf_text_identical": true,
+    "blocking_messages": [],
+    "compile_inputs_unchanged": 57,
+    "compiled_directory": ".build/overleaf_import_check",
+    "check": "Archive extracted into fresh directory; all manuscript sources and assets compiled without external research files"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "seed": 20261118,
+  "resamples": 2000,
+  "unit": "paired run, within-class resampling",
+  "scope": "conditional on frozen train/validation split and fitted models",
+  "comparisons": {
+    "posterior_mean_separation": {
+      "bac_auc_difference": 0.029817708333333335,
+      "bac_auc_95_percentile_ci": [
+        0.006337292729591837,
+        0.053435728458049815
+      ],
+      "nll8_difference": -0.10052835290605339,
+      "nll8_95_percentile_ci": [
+        -0.22451650003755652,
+        0.015119294595399124
+      ]
+    },
+    "plugin_eig": {
+      "bac_auc_difference": 0.012884424603174604,
+      "bac_auc_95_percentile_ci": [
+        -0.005293455924036282,
+        0.03134309452947845
+      ],
+      "nll8_difference": -0.13208224955107242,
+      "nll8_95_percentile_ci": [
+        -0.25546163739499844,
+        -0.020337459889529744
+      ]
+    },
+    "oof_global": {
+      "bac_auc_difference": 0.00013286564625850355,
+      "bac_auc_95_percentile_ci": [
+        -0.0068047140731292526,
+        0.006856398809523806
+      ],
+      "nll8_difference": -0.04814851977819795,
+      "nll8_95_percentile_ci": [
+        -0.11625052266860293,
+        -0.0037900080179470727
+      ]
+    },
+    "knn_empirical_gain": {
+      "bac_auc_difference": -0.0073979591836734705,
+      "bac_auc_95_percentile_ci": [
+        -0.03319384654903629,
+        0.018519411670918313
+      ],
+      "nll8_difference": -0.004837338231440087,
+      "nll8_95_percentile_ci": [
+        -0.07930616053276264,
+        0.08370216536582106
+      ]
+    }
+  }
+}

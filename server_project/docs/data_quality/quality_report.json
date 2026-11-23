@@ -1,0 +1,2268 @@
+{
+  "created_at": "2026-11-18T04:25:29.425418+00:00",
+  "scope": [
+    "数据",
+    "要提交数据"
+  ],
+  "output_directory": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\data_deal_later",
+  "five_steps": [
+    "全量盘点、文件与表内容去重并保留来源",
+    "字段、编号、日期、字符及数据结构规范化",
+    "有来源的症状/处理/原文字段与规则候选片段分层",
+    "质量标记、冲突和损坏数据隔离保留",
+    "原字段任务视图、分组与时间划分和全量机械校验"
+  ],
+  "archive": {
+    "source_files": 7956,
+    "source_bytes": 7178603949,
+    "source_unique_files": 3912,
+    "archive_member_entries": 4793,
+    "archive_member_statuses": {
+      "directory_entry": 237,
+      "archived_hash_verified": 4556
+    },
+    "total_unique_assets_including_zip_members": 4442,
+    "archived_unique_bytes": 5680237599,
+    "source_read_errors": [],
+    "source_read_stability_pass": true,
+    "archive_write_scope": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\data_deal_later",
+    "native_document_extraction_summary": "documents/extraction_summary.json"
+  },
+  "maintenance": {
+    "schema_version": "maintenance_v1",
+    "records": 64907,
+    "source_rows": 84407,
+    "source_files": 18,
+    "ancillary_rows": 9,
+    "clauses": 244196,
+    "equipment_keys": 1579,
+    "by_dataset": {
+      "saic": {
+        "records": 23325,
+        "raw_field_count_distribution": {
+          "78": 23325
+        },
+        "record_types": {
+          "work_order": 23325
+        },
+        "date_status_counts": {
+          "parsed": 23325
+        },
+        "date_parse_methods": {
+          "excel_serial": 23325
+        },
+        "nonempty_fields": {
+          "symptom": 20892,
+          "process_text": 20895,
+          "action_text": 0,
+          "cause_category": 1484,
+          "equipment_raw": 23325
+        },
+        "flag_counts": {
+          "missing_cause_category": 21841,
+          "why1_repeats_symptom_whitespace_normalized": 14236,
+          "missing_symptom": 2433,
+          "missing_process_text": 2430,
+          "text_contains_pending_cue": 159,
+          "text_contains_unknown_cue": 192,
+          "source_root_cause_unknown_indicator_recorded": 49,
+          "cause_category_explicit_unknown": 53,
+          "process_text_placeholder": 33
+        },
+        "date_min": "2013-01-08T09:00:00",
+        "date_max": "2021-08-02T04:24:46"
+      },
+      "baolong": {
+        "records": 36515,
+        "raw_field_count_distribution": {
+          "14": 36515
+        },
+        "record_types": {
+          "maintenance_record": 10486,
+          "aggregate_record": 26029
+        },
+        "date_status_counts": {
+          "parsed": 27110,
+          "missing": 2,
+          "invalid": 67,
+          "partial": 9336
+        },
+        "date_parse_methods": {
+          "explicit_full_date": 22269,
+          "null": 2,
+          "unrecognized_date_text": 67,
+          "year_not_recorded": 9336,
+          "excel_serial": 4841
+        },
+        "nonempty_fields": {
+          "symptom": 36462,
+          "process_text": 0,
+          "action_text": 32276,
+          "cause_category": 0,
+          "equipment_raw": 36514
+        },
+        "flag_counts": {
+          "aggregate_not_single_failure_event": 26029,
+          "missing_symptom": 53,
+          "missing_action_text": 4239,
+          "text_contains_pending_cue": 90,
+          "cumulative_count_missing_or_invalid": 34,
+          "cumulative_minutes_missing_or_invalid": 7,
+          "missing_equipment": 1,
+          "exact_other_fields_repeated_different_source_record": 18,
+          "date_missing": 2,
+          "date_invalid": 67,
+          "text_contains_unknown_cue": 2,
+          "date_partial": 9336
+        },
+        "date_min": "2020-02-21",
+        "date_max": "2021-12-30"
+      },
+      "comac": {
+        "records": 5067,
+        "raw_field_count_distribution": {
+          "10": 5067
+        },
+        "record_types": {
+          "maintenance_record": 5067
+        },
+        "date_status_counts": {
+          "parsed": 5067
+        },
+        "date_parse_methods": {
+          "excel_serial": 5067
+        },
+        "nonempty_fields": {
+          "symptom": 5066,
+          "process_text": 0,
+          "action_text": 5054,
+          "cause_category": 0,
+          "equipment_raw": 5067
+        },
+        "flag_counts": {
+          "text_contains_pending_cue": 747,
+          "text_contains_unknown_cue": 10,
+          "missing_action_text": 13,
+          "action_text_placeholder": 2,
+          "missing_symptom": 1
+        },
+        "date_min": "2018-03-19",
+        "date_max": "2023-02-19"
+      }
+    },
+    "quality_flag_counts": {
+      "missing_cause_category": 21841,
+      "why1_repeats_symptom_whitespace_normalized": 14236,
+      "missing_symptom": 2487,
+      "missing_process_text": 2430,
+      "text_contains_pending_cue": 996,
+      "text_contains_unknown_cue": 204,
+      "source_root_cause_unknown_indicator_recorded": 49,
+      "cause_category_explicit_unknown": 53,
+      "process_text_placeholder": 33,
+      "aggregate_not_single_failure_event": 26029,
+      "missing_action_text": 4252,
+      "cumulative_count_missing_or_invalid": 34,
+      "cumulative_minutes_missing_or_invalid": 7,
+      "missing_equipment": 1,
+      "exact_other_fields_repeated_different_source_record": 18,
+      "date_missing": 2,
+      "date_invalid": 67,
+      "date_partial": 9336,
+      "action_text_placeholder": 2
+    },
+    "clause_candidate_type_counts": {
+      "check_candidate": 37722,
+      "source_symptom_field": 70202,
+      "outcome_statement_candidate": 31842,
+      "action_candidate": 54744,
+      "source_why_field": 44565,
+      "unclassified_text": 30620,
+      "cause_statement_candidate": 5217,
+      "pending_statement_candidate": 1090,
+      "unknown_statement_candidate": 211,
+      "source_action_field": 44889,
+      "source_validation_field": 1241
+    },
+    "baolong_projection_mapping": {
+      "unique": 4201,
+      "unmatched_variant_preserved": 10,
+      "multiple_possible_original_records": 88
+    },
+    "same_content_different_id_groups": 9,
+    "source_files_unchanged": true,
+    "validation": {
+      "unique_record_ids": true,
+      "all_clause_spans_exact": true,
+      "all_comac_copies_matched_exact_raw_fields": true,
+      "expected_source_and_canonical_counts": true,
+      "all_baolong_projection_rows_preserved": true
+    },
+    "rules": {
+      "deduplication": "COMAC copies linked by exact full raw fields. Baolong six-column projection linked to all possible primary rows; no invented unique match. Distinct business IDs retained.",
+      "text": "Canonical fields trim edge whitespace and standardize integer-valued numeric rendering; original typed values retained in raw_fields, original headers and cell columns in source_manifest.json.",
+      "dates": "Explicit year-month-day or Excel serial only; no inferred years for partial dates.",
+      "result_text": "Empty when no dedicated result source field; outcomes inside prose remain source text and unverified clause candidates.",
+      "cause_category": "Only original SAIC cause-category field; Baolong operational category separately retained as source_category. Neither is verified physical ground truth.",
+      "record_type": "Baolong count>1, 12-hour interval or explicit shift word marked aggregate_record; not split into fabricated events.",
+      "privacy": "Complete local internal-use data. Names and other original fields are preserved for traceability; not a public-release anonymized dataset.",
+      "csv": "UTF-8 BOM, embedded objects JSON encoded; cells beginning =,+,-,@ after whitespace receive a CSV-only leading apostrophe. JSONL retains exact source values and is authoritative.",
+      "projection_variants": "Ten nonmatching small-table rows retained in projection_variants.jsonl with nonauthoritative five-of-six-field links; no overwrite of primary records and no count as new independent events."
+    },
+    "projection_variant_records": 10,
+    "csv_formula_escape_counts": {}
+  },
+  "knowledge": {
+    "version": "1.0",
+    "scope": "noncore_spreadsheets_existing_intent_annotations_rules_and_devices",
+    "source_roots": [
+      "数据",
+      "要提交数据"
+    ],
+    "tables": {
+      "excel_files_attempted_unique_bytes": 122,
+      "excel_byte_duplicate_files": 11,
+      "sheets_catalogued": 803,
+      "canonical_nonempty_tables": 221,
+      "canonical_rows": 17869,
+      "canonical_cells": 99963,
+      "table_read_failures": [],
+      "knowledge_entity_rows": 3073,
+      "explicit_relations": 4771,
+      "scenario_rows": 2065,
+      "saic_annotation_rows": 3549,
+      "saic_incomplete_annotation_rows": 1183
+    },
+    "annotations": {
+      "text_files": 52,
+      "unique_text_files": 19,
+      "baolong_intent_rows": 2000,
+      "baolong_slot_rows": 2001,
+      "baolong_joined_rows": 2000,
+      "baolong_join_status": {
+        "exact_text_unique_tag_sequence": 1945,
+        "ambiguous_conflicting_tags": 55
+      },
+      "baolong_raw_utterances": 2001,
+      "template_generated_rows": 182575,
+      "tool_demo_unique_files": 11
+    },
+    "rules": {
+      "json_source_files": 9,
+      "json_unique_byte_files": 3,
+      "json_status": {
+        "parsed_without_repair": 1,
+        "legacy_structural_recovery": 1,
+        "parsed_after_external_punctuation_repair": 1,
+        "byte_duplicate": 6
+      },
+      "legacy_comac_blocks": 5067,
+      "legacy_comac_recovered": 5067,
+      "production_rule_groups": 53,
+      "device_rows": 33,
+      "device_image_flag_counts": {
+        "image_name_device_name_mismatch_suspected": 3,
+        "referenced_image_missing": 1
+      }
+    },
+    "supplemental": {
+      "test_csv_rows": 12007,
+      "test_csv_exact_synthetic_text_matches": 10802,
+      "test_csv_unknown_rows": 1205,
+      "archive_only_files_checked": 8,
+      "archive_only_status": {
+        "project_log_text_preserved": 2,
+        "binary_project_metadata_not_plain_text": 6
+      },
+      "provenance_documents": 4,
+      "content_duplicate_counts": {
+        "scenario_rows": 2065,
+        "scenario_unique_content_rows": 1882,
+        "knowledge_rows": 3073,
+        "knowledge_unique_content_rows": 2872
+      },
+      "annotation_task_view_counts": {
+        "saic_intent_slots": {
+          "all_rows": 3549,
+          "unique_texts": 3180,
+          "unique_text_and_label_sequences": 3182,
+          "exact_text_label_conflict_groups": 2,
+          "syntax_valid_unique_rows": 3166,
+          "excluded_rows_retained_in_full_file": 18,
+          "meaning": "Syntactic quality only; no new human verification or factual gold labels."
+        },
+        "baolong_joined": {
+          "all_rows": 2000,
+          "unique_texts": 1865,
+          "unique_text_and_label_sequences": 1865,
+          "exact_text_label_conflict_groups": 0,
+          "syntax_valid_unique_rows": 1794,
+          "excluded_rows_retained_in_full_file": 100,
+          "meaning": "Syntactic quality only; no new human verification or factual gold labels."
+        },
+        "baolong_generated_intents": {
+          "all_rows": 182575,
+          "unique_texts": 79884,
+          "unique_text_and_label_sequences": 79884,
+          "exact_text_label_conflict_groups": 0,
+          "syntax_valid_unique_rows": 79761,
+          "excluded_rows_retained_in_full_file": 4395,
+          "meaning": "Syntactic quality only; no new human verification or factual gold labels."
+        }
+      }
+    },
+    "validation_pass": true,
+    "notes": [
+      "Raw cells and labels preserved. No semantic label correction was performed.",
+      "Repeated table content is canonicalized, with file aliases and per-sheet catalog provenance.",
+      "BIO alignment validation is syntactic, not expert validation of label meaning.",
+      "Unknown source layouts stay generic tables. Explicit merges are documented, not mechanically forward-filled.",
+      "Legacy COMAC rule labels are not replacements for original workbook fields.",
+      "Tool demonstration annotations are separate from industrial datasets.",
+      "No raw source was modified."
+    ]
+  },
+  "business": {
+    "source_files": 19,
+    "unique_contents": 9,
+    "csv_rows": 429788,
+    "sql_rows": 1711457,
+    "unparsed_sql_blocks": 0,
+    "note": "原值保留；未执行SQL；损坏编码保留且隔离；业务数据不计为故障事件；Excel CSV单独进行公式前缀转义。",
+    "quarantined_csv_rows": 312411
+  },
+  "documents": {
+    "unique_assets": 4442,
+    "document_targets": 675,
+    "office_lockfiles_preserved": 4,
+    "unique_status_counts": {
+      "preserved_support_file_not_executed": 557,
+      "structured_table_delegated": 144,
+      "native_text_extracted": 623,
+      "archive_preserved_see_member_manifest": 5,
+      "structured_annotation_delegated": 18,
+      "preserved_image_no_ocr": 1879,
+      "preserved_office_lockfile_not_document": 4,
+      "preserved_legacy_doc_not_parsed": 100,
+      "no_native_text": 45,
+      "preserved_cad_not_parsed": 1053,
+      "preserved_empty_file": 1,
+      "database_export_delegated": 6,
+      "structured_graph_delegated": 1,
+      "preserved_non_plaintext_plc_metadata": 6
+    },
+    "document_status_counts": {
+      "native_text_extracted": 623,
+      "no_native_text": 45,
+      "preserved_empty_file": 1,
+      "preserved_non_plaintext_plc_metadata": 6
+    },
+    "text_characters": 14024815,
+    "text_units": 26064,
+    "failed_or_partial_documents": [
+      {
+        "file_id": "32a0429c8f3422b9d5368bbd9bc16a65b96a6720e39f40cc28345e80eee83134",
+        "sha256": "32a0429c8f3422b9d5368bbd9bc16a65b96a6720e39f40cc28345e80eee83134",
+        "canonical_relative_path": "assets/source_files/32/32a0429c8f3422b9d5368bbd9bc16a65b96a6720e39f40cc28345e80eee83134.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/01_User_Manual/bal_cn/chapter_10_1_cn_CE-conformity_K135545_U173367.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/32/32a0429c8f3422b9d5368bbd9bc16a65b96a6720e39f40cc28345e80eee83134.jsonl",
+        "parse_seconds": 0.876
+      },
+      {
+        "file_id": "0a5f49671c926e6df0377384a55d38357c6a42f8d15c8c928fdbfaf64e95b7f4",
+        "sha256": "0a5f49671c926e6df0377384a55d38357c6a42f8d15c8c928fdbfaf64e95b7f4",
+        "canonical_relative_path": "assets/source_files/0a/0a5f49671c926e6df0377384a55d38357c6a42f8d15c8c928fdbfaf64e95b7f4.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/01_User_Manual/bal_cn/chapter_10_2_cn_bgva3_en60201_K135545_U173367.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 2,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 2,
+        "encrypted": false,
+        "text_relative_path": "documents/text/0a/0a5f49671c926e6df0377384a55d38357c6a42f8d15c8c928fdbfaf64e95b7f4.jsonl",
+        "parse_seconds": 0.912
+      },
+      {
+        "file_id": "e6fa55d6f82d961341ad853cfbbedf98ac6991494b048d5b3afb596bf1622295",
+        "sha256": "e6fa55d6f82d961341ad853cfbbedf98ac6991494b048d5b3afb596bf1622295",
+        "canonical_relative_path": "assets/source_files/e6/e6fa55d6f82d961341ad853cfbbedf98ac6991494b048d5b3afb596bf1622295.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/01_User_Manual/bal_en/chapter_10_1_en_CE-conformity_K135545_U173367.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/e6/e6fa55d6f82d961341ad853cfbbedf98ac6991494b048d5b3afb596bf1622295.jsonl",
+        "parse_seconds": 0.684
+      },
+      {
+        "file_id": "d7d22591fbfbaaac79eeb40e01c325965349f260ea04df910f23b1cb1e21d999",
+        "sha256": "d7d22591fbfbaaac79eeb40e01c325965349f260ea04df910f23b1cb1e21d999",
+        "canonical_relative_path": "assets/source_files/d7/d7d22591fbfbaaac79eeb40e01c325965349f260ea04df910f23b1cb1e21d999.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/01_User_Manual/bal_en/chapter_10_2_en_bgva3_en60201_K135545_U173367.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 2,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 2,
+        "encrypted": false,
+        "text_relative_path": "documents/text/d7/d7d22591fbfbaaac79eeb40e01c325965349f260ea04df910f23b1cb1e21d999.jsonl",
+        "parse_seconds": 0.707
+      },
+      {
+        "file_id": "10ae6aa85331be87e37721a290dcdc51762a41706f590473e17e1a19b92bc9e1",
+        "sha256": "10ae6aa85331be87e37721a290dcdc51762a41706f590473e17e1a19b92bc9e1",
+        "canonical_relative_path": "assets/source_files/10/10ae6aa85331be87e37721a290dcdc51762a41706f590473e17e1a19b92bc9e1.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/Eaton/Herstellererklärung.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/10/10ae6aa85331be87e37721a290dcdc51762a41706f590473e17e1a19b92bc9e1.jsonl",
+        "parse_seconds": 0.559
+      },
+      {
+        "file_id": "cd925038b410bef334188cb707a3b8c0bc93d6a2bac385cf9f38b41c25c330c6",
+        "sha256": "cd925038b410bef334188cb707a3b8c0bc93d6a2bac385cf9f38b41c25c330c6",
+        "canonical_relative_path": "assets/source_files/cd/cd925038b410bef334188cb707a3b8c0bc93d6a2bac385cf9f38b41c25c330c6.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/Eaton/Schweißpläne.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 2,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 2,
+        "encrypted": false,
+        "text_relative_path": "documents/text/cd/cd925038b410bef334188cb707a3b8c0bc93d6a2bac385cf9f38b41c25c330c6.jsonl",
+        "parse_seconds": 0.578
+      },
+      {
+        "file_id": "3959f42e54db2375dff77c20a751e81601936a3acb944ed19b490223e3647dad",
+        "sha256": "3959f42e54db2375dff77c20a751e81601936a3acb944ed19b490223e3647dad",
+        "canonical_relative_path": "assets/source_files/39/3959f42e54db2375dff77c20a751e81601936a3acb944ed19b490223e3647dad.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/Eaton/Zeichnung.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/39/3959f42e54db2375dff77c20a751e81601936a3acb944ed19b490223e3647dad.jsonl",
+        "parse_seconds": 2.82
+      },
+      {
+        "file_id": "c5dd55ff50120f48b16d2ecb53c5cf88adf00d50277553e3f50412efe1d7e1be",
+        "sha256": "c5dd55ff50120f48b16d2ecb53c5cf88adf00d50277553e3f50412efe1d7e1be",
+        "canonical_relative_path": "assets/source_files/c5/c5dd55ff50120f48b16d2ecb53c5cf88adf00d50277553e3f50412efe1d7e1be.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/FUNKE/2008290.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 5,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 5,
+        "encrypted": false,
+        "text_relative_path": "documents/text/c5/c5dd55ff50120f48b16d2ecb53c5cf88adf00d50277553e3f50412efe1d7e1be.jsonl",
+        "parse_seconds": 0.861
+      },
+      {
+        "file_id": "57eb79f9e172c2d1be1a25c12215d736d57e283f4a9d607b6c9880f4a3622cf9",
+        "sha256": "57eb79f9e172c2d1be1a25c12215d736d57e283f4a9d607b6c9880f4a3622cf9",
+        "canonical_relative_path": "assets/source_files/57/57eb79f9e172c2d1be1a25c12215d736d57e283f4a9d607b6c9880f4a3622cf9.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/H&H Gerätebau/H+H_GERÄTEBAU_WTFL18_de.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 9,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 9,
+        "encrypted": false,
+        "text_relative_path": "documents/text/57/57eb79f9e172c2d1be1a25c12215d736d57e283f4a9d607b6c9880f4a3622cf9.jsonl",
+        "parse_seconds": 0.537
+      },
+      {
+        "file_id": "3654e5bd675baea0008a0f1423bdb64e5ecd50bce9e64ca4d674086ade7bbf47",
+        "sha256": "3654e5bd675baea0008a0f1423bdb64e5ecd50bce9e64ca4d674086ade7bbf47",
+        "canonical_relative_path": "assets/source_files/36/3654e5bd675baea0008a0f1423bdb64e5ecd50bce9e64ca4d674086ade7bbf47.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/IFM_electronic/IN5225/DE-EN-FR_Z_2009_IN5225.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/36/3654e5bd675baea0008a0f1423bdb64e5ecd50bce9e64ca4d674086ade7bbf47.jsonl",
+        "parse_seconds": 0.512
+      },
+      {
+        "file_id": "739c1d798ab1c25da09ecb4315d1ba72e157af19b37b9720cab73ce081bb76ef",
+        "sha256": "739c1d798ab1c25da09ecb4315d1ba72e157af19b37b9720cab73ce081bb76ef",
+        "canonical_relative_path": "assets/source_files/73/739c1d798ab1c25da09ecb4315d1ba72e157af19b37b9720cab73ce081bb76ef.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/IFM_electronic/PN3060/DE-EN-FR_Z_2009_PN3060.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/73/739c1d798ab1c25da09ecb4315d1ba72e157af19b37b9720cab73ce081bb76ef.jsonl",
+        "parse_seconds": 0.545
+      },
+      {
+        "file_id": "08d2a32636283c8710194541db1a83e84f5d9c6bb83dede7a6464cfb1fc554f7",
+        "sha256": "08d2a32636283c8710194541db1a83e84f5d9c6bb83dede7a6464cfb1fc554f7",
+        "canonical_relative_path": "assets/source_files/08/08d2a32636283c8710194541db1a83e84f5d9c6bb83dede7a6464cfb1fc554f7.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/05_Purchased_Sub-Assemblies/IFM_electronic/TN7531/DE-EN-FR_Z_2009_TN7531.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/08/08d2a32636283c8710194541db1a83e84f5d9c6bb83dede7a6464cfb1fc554f7.jsonl",
+        "parse_seconds": 0.572
+      },
+      {
+        "file_id": "48f6092b2eb1a9726fb3e1f5186f50771d0b0a37e34e668b45e13df0dd39100c",
+        "sha256": "48f6092b2eb1a9726fb3e1f5186f50771d0b0a37e34e668b45e13df0dd39100c",
+        "canonical_relative_path": "assets/source_files/48/48f6092b2eb1a9726fb3e1f5186f50771d0b0a37e34e668b45e13df0dd39100c.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026034/028w026034ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/48/48f6092b2eb1a9726fb3e1f5186f50771d0b0a37e34e668b45e13df0dd39100c.jsonl",
+        "parse_seconds": 5.55
+      },
+      {
+        "file_id": "d4f1982e7749ee2968c3966ed1ea99f9993694ffa314a97892e52f7747253d39",
+        "sha256": "d4f1982e7749ee2968c3966ed1ea99f9993694ffa314a97892e52f7747253d39",
+        "canonical_relative_path": "assets/source_files/d4/d4f1982e7749ee2968c3966ed1ea99f9993694ffa314a97892e52f7747253d39.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026034/028w026034ta0003--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/d4/d4f1982e7749ee2968c3966ed1ea99f9993694ffa314a97892e52f7747253d39.jsonl",
+        "parse_seconds": 0.985
+      },
+      {
+        "file_id": "d72fabb8ce607597d21733f775df2120db4059c2c653827ad0cbac7a03a92f07",
+        "sha256": "d72fabb8ce607597d21733f775df2120db4059c2c653827ad0cbac7a03a92f07",
+        "canonical_relative_path": "assets/source_files/d7/d72fabb8ce607597d21733f775df2120db4059c2c653827ad0cbac7a03a92f07.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026034/028w026034ta0004--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/d7/d72fabb8ce607597d21733f775df2120db4059c2c653827ad0cbac7a03a92f07.jsonl",
+        "parse_seconds": 0.997
+      },
+      {
+        "file_id": "b39993665047ac86eafb9e947f2fd2576b62a93ea8007ca60eb7ee4d4cc90964",
+        "sha256": "b39993665047ac86eafb9e947f2fd2576b62a93ea8007ca60eb7ee4d4cc90964",
+        "canonical_relative_path": "assets/source_files/b3/b39993665047ac86eafb9e947f2fd2576b62a93ea8007ca60eb7ee4d4cc90964.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026034/028w026034ta0005--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/b3/b39993665047ac86eafb9e947f2fd2576b62a93ea8007ca60eb7ee4d4cc90964.jsonl",
+        "parse_seconds": 1.199
+      },
+      {
+        "file_id": "559656a8e5339edf232bb7a996cda3a50b3d4368eb039d109bdf989e721253b1",
+        "sha256": "559656a8e5339edf232bb7a996cda3a50b3d4368eb039d109bdf989e721253b1",
+        "canonical_relative_path": "assets/source_files/55/559656a8e5339edf232bb7a996cda3a50b3d4368eb039d109bdf989e721253b1.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026034/028w026034ta0006--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/55/559656a8e5339edf232bb7a996cda3a50b3d4368eb039d109bdf989e721253b1.jsonl",
+        "parse_seconds": 1.51
+      },
+      {
+        "file_id": "3d9cbe4926ac61b5d07fdf4d15f1de9201e857289c2a7dd199df6083b7ffcac6",
+        "sha256": "3d9cbe4926ac61b5d07fdf4d15f1de9201e857289c2a7dd199df6083b7ffcac6",
+        "canonical_relative_path": "assets/source_files/3d/3d9cbe4926ac61b5d07fdf4d15f1de9201e857289c2a7dd199df6083b7ffcac6.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026034/028w026034ta0007--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/3d/3d9cbe4926ac61b5d07fdf4d15f1de9201e857289c2a7dd199df6083b7ffcac6.jsonl",
+        "parse_seconds": 1.35
+      },
+      {
+        "file_id": "8ccf6daa988e26c443e6f05a569c0437fcad69e08e029cf6f2927c42b1c9545e",
+        "sha256": "8ccf6daa988e26c443e6f05a569c0437fcad69e08e029cf6f2927c42b1c9545e",
+        "canonical_relative_path": "assets/source_files/8c/8ccf6daa988e26c443e6f05a569c0437fcad69e08e029cf6f2927c42b1c9545e.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026035/028w026035ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/8c/8ccf6daa988e26c443e6f05a569c0437fcad69e08e029cf6f2927c42b1c9545e.jsonl",
+        "parse_seconds": 2.696
+      },
+      {
+        "file_id": "647c29e314eb89e782d08fdd8b4bbf35bf0e2710e4a460917a0df6140f27edba",
+        "sha256": "647c29e314eb89e782d08fdd8b4bbf35bf0e2710e4a460917a0df6140f27edba",
+        "canonical_relative_path": "assets/source_files/64/647c29e314eb89e782d08fdd8b4bbf35bf0e2710e4a460917a0df6140f27edba.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026036/028w026036ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/64/647c29e314eb89e782d08fdd8b4bbf35bf0e2710e4a460917a0df6140f27edba.jsonl",
+        "parse_seconds": 3.372
+      },
+      {
+        "file_id": "22c1caa18150064984f2f7d3cd138ac93c94f4c146421fadfe021e0bb71f5415",
+        "sha256": "22c1caa18150064984f2f7d3cd138ac93c94f4c146421fadfe021e0bb71f5415",
+        "canonical_relative_path": "assets/source_files/22/22c1caa18150064984f2f7d3cd138ac93c94f4c146421fadfe021e0bb71f5415.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026036/028w026036ta0003--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/22/22c1caa18150064984f2f7d3cd138ac93c94f4c146421fadfe021e0bb71f5415.jsonl",
+        "parse_seconds": 1.172
+      },
+      {
+        "file_id": "e991383745bb83614c47695772395ebed84fd54b6fd08405d40b83205a271c06",
+        "sha256": "e991383745bb83614c47695772395ebed84fd54b6fd08405d40b83205a271c06",
+        "canonical_relative_path": "assets/source_files/e9/e991383745bb83614c47695772395ebed84fd54b6fd08405d40b83205a271c06.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026036/028w026036ta0004--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/e9/e991383745bb83614c47695772395ebed84fd54b6fd08405d40b83205a271c06.jsonl",
+        "parse_seconds": 1.081
+      },
+      {
+        "file_id": "0443d84e158db295fc6249fde2fc77f2d2a0f7e3371df06105068928ece3fa1d",
+        "sha256": "0443d84e158db295fc6249fde2fc77f2d2a0f7e3371df06105068928ece3fa1d",
+        "canonical_relative_path": "assets/source_files/04/0443d84e158db295fc6249fde2fc77f2d2a0f7e3371df06105068928ece3fa1d.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026037/028w026037ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/04/0443d84e158db295fc6249fde2fc77f2d2a0f7e3371df06105068928ece3fa1d.jsonl",
+        "parse_seconds": 1.298
+      },
+      {
+        "file_id": "4ad06ed9fef743d66ea9b19522731430a5d8e06dd871dede1dc6fbe8f6c7fd88",
+        "sha256": "4ad06ed9fef743d66ea9b19522731430a5d8e06dd871dede1dc6fbe8f6c7fd88",
+        "canonical_relative_path": "assets/source_files/4a/4ad06ed9fef743d66ea9b19522731430a5d8e06dd871dede1dc6fbe8f6c7fd88.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026037/028w026037ta0003--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/4a/4ad06ed9fef743d66ea9b19522731430a5d8e06dd871dede1dc6fbe8f6c7fd88.jsonl",
+        "parse_seconds": 0.938
+      },
+      {
+        "file_id": "2ff292ab5a28727c8daf80396e67a285d0451261bcf19d286b10a5b9d20d5d9b",
+        "sha256": "2ff292ab5a28727c8daf80396e67a285d0451261bcf19d286b10a5b9d20d5d9b",
+        "canonical_relative_path": "assets/source_files/2f/2ff292ab5a28727c8daf80396e67a285d0451261bcf19d286b10a5b9d20d5d9b.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026037/028w026037ta0004--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/2f/2ff292ab5a28727c8daf80396e67a285d0451261bcf19d286b10a5b9d20d5d9b.jsonl",
+        "parse_seconds": 0.939
+      },
+      {
+        "file_id": "064d27eabfa0173daafdedc7463cce7b6fd6a77251bd5749351c6c24d3ff7cb8",
+        "sha256": "064d27eabfa0173daafdedc7463cce7b6fd6a77251bd5749351c6c24d3ff7cb8",
+        "canonical_relative_path": "assets/source_files/06/064d27eabfa0173daafdedc7463cce7b6fd6a77251bd5749351c6c24d3ff7cb8.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026037/028w026037ta0005--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/06/064d27eabfa0173daafdedc7463cce7b6fd6a77251bd5749351c6c24d3ff7cb8.jsonl",
+        "parse_seconds": 0.988
+      },
+      {
+        "file_id": "55a426fd9a2ad4500a7b81302e8f74429cd4274213ca4bcbf5d422ee978f0fbb",
+        "sha256": "55a426fd9a2ad4500a7b81302e8f74429cd4274213ca4bcbf5d422ee978f0fbb",
+        "canonical_relative_path": "assets/source_files/55/55a426fd9a2ad4500a7b81302e8f74429cd4274213ca4bcbf5d422ee978f0fbb.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026038/028w026038ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/55/55a426fd9a2ad4500a7b81302e8f74429cd4274213ca4bcbf5d422ee978f0fbb.jsonl",
+        "parse_seconds": 2.573
+      },
+      {
+        "file_id": "d4eff220ebe7e74a389f31080c2644f72a2f1020c47b2341c2f4123dd28fa546",
+        "sha256": "d4eff220ebe7e74a389f31080c2644f72a2f1020c47b2341c2f4123dd28fa546",
+        "canonical_relative_path": "assets/source_files/d4/d4eff220ebe7e74a389f31080c2644f72a2f1020c47b2341c2f4123dd28fa546.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026039/028w026039ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/d4/d4eff220ebe7e74a389f31080c2644f72a2f1020c47b2341c2f4123dd28fa546.jsonl",
+        "parse_seconds": 5.364
+      },
+      {
+        "file_id": "4aef3dfd98b33180b656c90e05c9a787e7d955222ab90d944eccd6dbbce0fb8d",
+        "sha256": "4aef3dfd98b33180b656c90e05c9a787e7d955222ab90d944eccd6dbbce0fb8d",
+        "canonical_relative_path": "assets/source_files/4a/4aef3dfd98b33180b656c90e05c9a787e7d955222ab90d944eccd6dbbce0fb8d.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026040/028w026040ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/4a/4aef3dfd98b33180b656c90e05c9a787e7d955222ab90d944eccd6dbbce0fb8d.jsonl",
+        "parse_seconds": 3.883
+      },
+      {
+        "file_id": "a5a7cbc918fce6145eb1b499e9249f3f53c607de189a856be6974dce4b681ede",
+        "sha256": "a5a7cbc918fce6145eb1b499e9249f3f53c607de189a856be6974dce4b681ede",
+        "canonical_relative_path": "assets/source_files/a5/a5a7cbc918fce6145eb1b499e9249f3f53c607de189a856be6974dce4b681ede.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026040/028w026040ta0003--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/a5/a5a7cbc918fce6145eb1b499e9249f3f53c607de189a856be6974dce4b681ede.jsonl",
+        "parse_seconds": 1.024
+      },
+      {
+        "file_id": "fd1e7d37f8aa38d09fe192bd2af6ff53c9e7aae85be0c0cafa7fa5909d383c17",
+        "sha256": "fd1e7d37f8aa38d09fe192bd2af6ff53c9e7aae85be0c0cafa7fa5909d383c17",
+        "canonical_relative_path": "assets/source_files/fd/fd1e7d37f8aa38d09fe192bd2af6ff53c9e7aae85be0c0cafa7fa5909d383c17.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026041/028w026041_00180a_012px_000picpt.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/fd/fd1e7d37f8aa38d09fe192bd2af6ff53c9e7aae85be0c0cafa7fa5909d383c17.jsonl",
+        "parse_seconds": 11.187
+      },
+      {
+        "file_id": "921d27b251131c6305538df9bb8f05c9215b4398ba6982c958d0ea6a4dbc34b5",
+        "sha256": "921d27b251131c6305538df9bb8f05c9215b4398ba6982c958d0ea6a4dbc34b5",
+        "canonical_relative_path": "assets/source_files/92/921d27b251131c6305538df9bb8f05c9215b4398ba6982c958d0ea6a4dbc34b5.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026041/028w026041_00180a_013px_000picpt.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/92/921d27b251131c6305538df9bb8f05c9215b4398ba6982c958d0ea6a4dbc34b5.jsonl",
+        "parse_seconds": 3.703
+      },
+      {
+        "file_id": "955f11f5714ce6a42512c9622a1a2ba13ff1614aafcca4d14f35a3d93d797de5",
+        "sha256": "955f11f5714ce6a42512c9622a1a2ba13ff1614aafcca4d14f35a3d93d797de5",
+        "canonical_relative_path": "assets/source_files/95/955f11f5714ce6a42512c9622a1a2ba13ff1614aafcca4d14f35a3d93d797de5.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026042/028w026042ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/95/955f11f5714ce6a42512c9622a1a2ba13ff1614aafcca4d14f35a3d93d797de5.jsonl",
+        "parse_seconds": 6.396
+      },
+      {
+        "file_id": "b324b389058255be06e3b411d5f8c8c30abc9fdfd6dbe9a8fc247368de03ffd5",
+        "sha256": "b324b389058255be06e3b411d5f8c8c30abc9fdfd6dbe9a8fc247368de03ffd5",
+        "canonical_relative_path": "assets/source_files/b3/b324b389058255be06e3b411d5f8c8c30abc9fdfd6dbe9a8fc247368de03ffd5.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026043/028w026043ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/b3/b324b389058255be06e3b411d5f8c8c30abc9fdfd6dbe9a8fc247368de03ffd5.jsonl",
+        "parse_seconds": 2.612
+      },
+      {
+        "file_id": "870bba61e58d17ccc0034a90c7c9bf50e6fedd08c9871142dbada2bda2847518",
+        "sha256": "870bba61e58d17ccc0034a90c7c9bf50e6fedd08c9871142dbada2bda2847518",
+        "canonical_relative_path": "assets/source_files/87/870bba61e58d17ccc0034a90c7c9bf50e6fedd08c9871142dbada2bda2847518.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026043/028w026043ta0003--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/87/870bba61e58d17ccc0034a90c7c9bf50e6fedd08c9871142dbada2bda2847518.jsonl",
+        "parse_seconds": 1.721
+      },
+      {
+        "file_id": "73e34d8807bdb660f6deac640631d00b83a81099535b3a7ae7a19ad413f6cb48",
+        "sha256": "73e34d8807bdb660f6deac640631d00b83a81099535b3a7ae7a19ad413f6cb48",
+        "canonical_relative_path": "assets/source_files/73/73e34d8807bdb660f6deac640631d00b83a81099535b3a7ae7a19ad413f6cb48.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026043/028w026043ta0004--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/73/73e34d8807bdb660f6deac640631d00b83a81099535b3a7ae7a19ad413f6cb48.jsonl",
+        "parse_seconds": 1.52
+      },
+      {
+        "file_id": "264213b00c92d06f4bb712b58ea0c3c559c864788488990aae4301d1fb918b19",
+        "sha256": "264213b00c92d06f4bb712b58ea0c3c559c864788488990aae4301d1fb918b19",
+        "canonical_relative_path": "assets/source_files/26/264213b00c92d06f4bb712b58ea0c3c559c864788488990aae4301d1fb918b19.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026044/028w026044ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/26/264213b00c92d06f4bb712b58ea0c3c559c864788488990aae4301d1fb918b19.jsonl",
+        "parse_seconds": 3.994
+      },
+      {
+        "file_id": "faf0a30e13646105b0af6f020ce4d845d73afad1f6d87cf57cd69000dd464f2e",
+        "sha256": "faf0a30e13646105b0af6f020ce4d845d73afad1f6d87cf57cd69000dd464f2e",
+        "canonical_relative_path": "assets/source_files/fa/faf0a30e13646105b0af6f020ce4d845d73afad1f6d87cf57cd69000dd464f2e.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026045/028w026045ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/fa/faf0a30e13646105b0af6f020ce4d845d73afad1f6d87cf57cd69000dd464f2e.jsonl",
+        "parse_seconds": 3.623
+      },
+      {
+        "file_id": "e2826d19ac499b9b9218abaeaadda103a5e470bb79611af0b34e05a200d25aec",
+        "sha256": "e2826d19ac499b9b9218abaeaadda103a5e470bb79611af0b34e05a200d25aec",
+        "canonical_relative_path": "assets/source_files/e2/e2826d19ac499b9b9218abaeaadda103a5e470bb79611af0b34e05a200d25aec.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026045/028w026045ta0003--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/e2/e2826d19ac499b9b9218abaeaadda103a5e470bb79611af0b34e05a200d25aec.jsonl",
+        "parse_seconds": 2.676
+      },
+      {
+        "file_id": "6b3bf0c5f187e7822d3b70e0fe0330c2ed831d04be86b6b894832b69638fc8d2",
+        "sha256": "6b3bf0c5f187e7822d3b70e0fe0330c2ed831d04be86b6b894832b69638fc8d2",
+        "canonical_relative_path": "assets/source_files/6b/6b3bf0c5f187e7822d3b70e0fe0330c2ed831d04be86b6b894832b69638fc8d2.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026045/028w026045ta0004--000detss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/6b/6b3bf0c5f187e7822d3b70e0fe0330c2ed831d04be86b6b894832b69638fc8d2.jsonl",
+        "parse_seconds": 2.085
+      },
+      {
+        "file_id": "483bbff720248634acc2364cb636b7173eea61a3168698c94fd308a3b09200f3",
+        "sha256": "483bbff720248634acc2364cb636b7173eea61a3168698c94fd308a3b09200f3",
+        "canonical_relative_path": "assets/source_files/48/483bbff720248634acc2364cb636b7173eea61a3168698c94fd308a3b09200f3.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026046/028w026046ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/48/483bbff720248634acc2364cb636b7173eea61a3168698c94fd308a3b09200f3.jsonl",
+        "parse_seconds": 2.762
+      },
+      {
+        "file_id": "4cbf50423193467d5fcda00efc841fdc777f6d8ad384759a789ddec583aefc86",
+        "sha256": "4cbf50423193467d5fcda00efc841fdc777f6d8ad384759a789ddec583aefc86",
+        "canonical_relative_path": "assets/source_files/4c/4cbf50423193467d5fcda00efc841fdc777f6d8ad384759a789ddec583aefc86.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/CSS Final Washer OP180A U173367/06_Drawings_and_Stocklists/Drawings and Stocklists/028W026048/028w026048ta0002--000asmss.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/4c/4cbf50423193467d5fcda00efc841fdc777f6d8ad384759a789ddec583aefc86.jsonl",
+        "parse_seconds": 7.382
+      },
+      {
+        "file_id": "7fe60d80901abd2262d33631cb9ce6971824f255ae2e3dfb58ed85fa77efe2b3",
+        "sha256": "7fe60d80901abd2262d33631cb9ce6971824f255ae2e3dfb58ed85fa77efe2b3",
+        "canonical_relative_path": "assets/source_files/7f/7fe60d80901abd2262d33631cb9ce6971824f255ae2e3dfb58ed85fa77efe2b3.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/05_Purchased_Sub-Assemblies/DEFR/MANUALS-CN/MK.135545_Ch10_Declaration of conformity-CN.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 4,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 4,
+        "encrypted": false,
+        "text_relative_path": "documents/text/7f/7fe60d80901abd2262d33631cb9ce6971824f255ae2e3dfb58ed85fa77efe2b3.jsonl",
+        "parse_seconds": 0.575
+      },
+      {
+        "file_id": "128badeafd8c122c69474d30491972df1cf67815ba16c09dd20a4a07e22f1540",
+        "sha256": "128badeafd8c122c69474d30491972df1cf67815ba16c09dd20a4a07e22f1540",
+        "canonical_relative_path": "assets/source_files/12/128badeafd8c122c69474d30491972df1cf67815ba16c09dd20a4a07e22f1540.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/05_Purchased_Sub-Assemblies/DEFR/MANUALS-DE/MK135545_Ch10_Declaration of conformity-DE.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 2,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 2,
+        "encrypted": false,
+        "text_relative_path": "documents/text/12/128badeafd8c122c69474d30491972df1cf67815ba16c09dd20a4a07e22f1540.jsonl",
+        "parse_seconds": 0.613
+      },
+      {
+        "file_id": "45dd70097cfb48bdbfd040246142628ea8f5d8c17679cac16a609f1cd50fc230",
+        "sha256": "45dd70097cfb48bdbfd040246142628ea8f5d8c17679cac16a609f1cd50fc230",
+        "canonical_relative_path": "assets/source_files/45/45dd70097cfb48bdbfd040246142628ea8f5d8c17679cac16a609f1cd50fc230.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/05_Purchased_Sub-Assemblies/DEFR/MANUALS-EN/MK.135545_Ch10_Declaration of conformity_EN.pdf",
+        "parse_status": "no_native_text",
+        "unit_count": 1,
+        "nonempty_units": 0,
+        "character_count": 0,
+        "errors": [],
+        "page_count": 1,
+        "encrypted": false,
+        "text_relative_path": "documents/text/45/45dd70097cfb48bdbfd040246142628ea8f5d8c17679cac16a609f1cd50fc230.jsonl",
+        "parse_seconds": 0.732
+      },
+      {
+        "file_id": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "canonical_relative_path": "assets/source_files/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.pdf",
+        "extension": ".pdf",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/06 Drawings and Stocklists/Stocklists/pdf/008W023343ta0001--000stkss.pdf",
+        "parse_status": "preserved_empty_file"
+      },
+      {
+        "file_id": "920449d11e40d3a47e3b1fb9d044f95835c041a596c9b15bd8d0284750b11600",
+        "sha256": "920449d11e40d3a47e3b1fb9d044f95835c041a596c9b15bd8d0284750b11600",
+        "canonical_relative_path": "assets/source_files/92/920449d11e40d3a47e3b1fb9d044f95835c041a596c9b15bd8d0284750b11600.txt",
+        "extension": ".txt",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/03_Electric/Software/Control/K135545_20130701.zip::K135545_SGM_Shanghai/Global/12e1861_1.txt",
+        "parse_status": "preserved_non_plaintext_plc_metadata",
+        "classification_basis": "PLC project member with binary header and NUL bytes; not BOM-marked UTF-16 text.",
+        "nul_byte_count": 9
+      },
+      {
+        "file_id": "6d38e7d55038d1b626bc166ea635de881b7d992e852817ef01d794413413ecd1",
+        "sha256": "6d38e7d55038d1b626bc166ea635de881b7d992e852817ef01d794413413ecd1",
+        "canonical_relative_path": "assets/source_files/6d/6d38e7d55038d1b626bc166ea635de881b7d992e852817ef01d794413413ecd1.txt",
+        "extension": ".txt",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/03_Electric/Software/Control/K135545_20130701.zip::K135545_SGM_Shanghai/Global/12e1861_3.txt",
+        "parse_status": "preserved_non_plaintext_plc_metadata",
+        "classification_basis": "PLC project member with binary header and NUL bytes; not BOM-marked UTF-16 text.",
+        "nul_byte_count": 9
+      },
+      {
+        "file_id": "c3e31868ea0eed71d163e8ed17fa943564e4bba6e88f32cedcedead13641919e",
+        "sha256": "c3e31868ea0eed71d163e8ed17fa943564e4bba6e88f32cedcedead13641919e",
+        "canonical_relative_path": "assets/source_files/c3/c3e31868ea0eed71d163e8ed17fa943564e4bba6e88f32cedcedead13641919e.txt",
+        "extension": ".txt",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/03_Electric/Software/Control/K135545_20130701.zip::K135545_SGM_Shanghai/Global/141099_1.txt",
+        "parse_status": "preserved_non_plaintext_plc_metadata",
+        "classification_basis": "PLC project member with binary header and NUL bytes; not BOM-marked UTF-16 text.",
+        "nul_byte_count": 475
+      },
+      {
+        "file_id": "c5984d6882106a3ada09e71314c0d42dffc62f115a413695967ea3f20bbf03d0",
+        "sha256": "c5984d6882106a3ada09e71314c0d42dffc62f115a413695967ea3f20bbf03d0",
+        "canonical_relative_path": "assets/source_files/c5/c5984d6882106a3ada09e71314c0d42dffc62f115a413695967ea3f20bbf03d0.txt",
+        "extension": ".txt",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/03_Electric/Software/Control/K135545_20130701.zip::K135545_SGM_Shanghai/Global/141099_14.txt",
+        "parse_status": "preserved_non_plaintext_plc_metadata",
+        "classification_basis": "PLC project member with binary header and NUL bytes; not BOM-marked UTF-16 text.",
+        "nul_byte_count": 188
+      },
+      {
+        "file_id": "732443eeb7c847009c25401fb52c071a0dcc70549c68fa8869dd8dc4821b6cbc",
+        "sha256": "732443eeb7c847009c25401fb52c071a0dcc70549c68fa8869dd8dc4821b6cbc",
+        "canonical_relative_path": "assets/source_files/73/732443eeb7c847009c25401fb52c071a0dcc70549c68fa8869dd8dc4821b6cbc.txt",
+        "extension": ".txt",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/03_Electric/Software/Control/K135545_20130701.zip::K135545_SGM_Shanghai/Global/141099_3.txt",
+        "parse_status": "preserved_non_plaintext_plc_metadata",
+        "classification_basis": "PLC project member with binary header and NUL bytes; not BOM-marked UTF-16 text.",
+        "nul_byte_count": 276
+      },
+      {
+        "file_id": "0431e2e17f20d9d78645694678e4c78bc50dceba30e68c477f63cf1803d39a92",
+        "sha256": "0431e2e17f20d9d78645694678e4c78bc50dceba30e68c477f63cf1803d39a92",
+        "canonical_relative_path": "assets/source_files/04/0431e2e17f20d9d78645694678e4c78bc50dceba30e68c477f63cf1803d39a92.txt",
+        "extension": ".txt",
+        "category": "document",
+        "first_source_path": "数据/意图识别/保隆+上汽/上汽/上汽公司提供的数据（可以用作增加数据的参考）/设备资料/L850改造前/L850_CB_Final_Washer_OP150C/03_Electric/Software/Control/K135545_20130701.zip::K135545_SGM_Shanghai/Global/141099_5.txt",
+        "parse_status": "preserved_non_plaintext_plc_metadata",
+        "classification_basis": "PLC project member with binary header and NUL bytes; not BOM-marked UTF-16 text.",
+        "nul_byte_count": 119
+      }
+    ],
+    "ocr_performed": false,
+    "semantic_facts_inferred": false,
+    "structured_processing_status_note": "Delegated statuses refer to separate task pipelines; this catalog covers source archival and native document text only.",
+    "parser_environment": {
+      "python": "3.12.14",
+      "pypdf": "6.21.4",
+      "docx_reader": "standard-library XML; paragraphs include table cells"
+    },
+    "pdf_initial_timeout_seconds": 45,
+    "pdf_resume_segment_timeout_seconds": 60,
+    "pdf_max_resume_segments": 4,
+    "pdf_resumed_documents": 8,
+    "native_text_files_by_extension": {
+      ".docx": 24,
+      ".pdf": 585,
+      ".txt": 13,
+      ".md": 1
+    },
+    "pdf_total_page_count": 12364,
+    "pdf_extracted_page_records": 12364
+  },
+  "tasks": {
+    "canonical_records": 64907,
+    "groups": 28911,
+    "repeated_symptom_groups": 3918,
+    "grouped_split_ratio_note": "70/15/15 hash buckets per group, not guaranteed record counts",
+    "split_counts": {
+      "grouped": {
+        "validation": 8162,
+        "train": 44255,
+        "test": 12490
+      },
+      "temporal": {
+        "test": 5568,
+        "train": 21753,
+        "unassigned_missing_full_date": 9405,
+        "unassigned_cross_boundary_group": 23802,
+        "validation": 4379
+      }
+    },
+    "temporal_cutoffs_by_dataset": {
+      "baolong": {
+        "train_end": "2021-07-24",
+        "validation_end": "2021-12-05"
+      },
+      "comac": {
+        "train_end": "2021-10-04",
+        "validation_end": "2022-06-15"
+      },
+      "saic": {
+        "train_end": "2017-04-06",
+        "validation_end": "2019-01-11"
+      }
+    },
+    "cross_boundary_temporal_groups": 1257,
+    "tasks": {
+      "historical_response": {
+        "description": "根据设备与故障描述重建历史处理文本；可试验RAG，但没有相关文档qrels，不能直接报告检索Recall/MRR；不证明处理有效或为唯一正确维修方案。",
+        "examples": 58164,
+        "by_dataset": {
+          "saic": 20851,
+          "baolong": 32264,
+          "comac": 5049
+        },
+        "by_record_type": {
+          "work_order": 20851,
+          "maintenance_record": 13026,
+          "aggregate_record": 24287
+        },
+        "same_input_different_references_examples": 27081,
+        "excluded_from_this_task_only": {
+          "empty_or_placeholder_symptom": 2487,
+          "empty_or_placeholder_reference": 4252,
+          "nonlinguistic_reference": 4
+        },
+        "splits": {
+          "grouped_all_records": {
+            "validation": 7248,
+            "test": 9904,
+            "train": 41012
+          },
+          "temporal_all_records": {
+            "unassigned_cross_boundary_group": 21280,
+            "train": 21057,
+            "validation": 3683,
+            "test": 3410,
+            "unassigned_missing_full_date": 8734
+          },
+          "grouped_single_record_view": {
+            "validation": 4853,
+            "test": 5470,
+            "train": 23554
+          }
+        },
+        "inputs": "tasks/historical_response_inputs.jsonl",
+        "references": "tasks/historical_response_references.jsonl"
+      },
+      "recorded_cause_category": {
+        "description": "预测上汽原表的原因归类；是记录者既有分类，不是真实物理根因金标准。",
+        "examples": 1484,
+        "by_dataset": {
+          "saic": 1484
+        },
+        "by_record_type": {
+          "work_order": 1484
+        },
+        "same_input_different_references_examples": 22,
+        "excluded_from_this_task_only": {
+          "empty_or_placeholder_reference": 19408,
+          "empty_or_placeholder_symptom": 2433,
+          "source_field_not_applicable": 41582
+        },
+        "splits": {
+          "grouped_all_records": {
+            "train": 1072,
+            "validation": 205,
+            "test": 207
+          },
+          "temporal_all_records": {
+            "train": 100,
+            "validation": 32,
+            "test": 1074,
+            "unassigned_cross_boundary_group": 278
+          },
+          "grouped_single_record_view": {
+            "train": 1072,
+            "validation": 205,
+            "test": 207
+          }
+        },
+        "inputs": "tasks/recorded_cause_category_inputs.jsonl",
+        "references": "tasks/recorded_cause_category_references.jsonl",
+        "native_label_distribution_by_split": {
+          "grouped:train": {
+            "自然损耗": 75,
+            "设计缺陷": 24,
+            "其他因素": 496,
+            "环境介质": 33,
+            "备件": 2,
+            "刀具": 8,
+            "操作不当": 5,
+            "磨损老化": 368,
+            "未找到原因": 48,
+            "温度湿度变化": 5,
+            "备件质量": 7,
+            "备件短缺": 1
+          },
+          "temporal:train": {
+            "自然损耗": 38,
+            "设计缺陷": 10,
+            "备件": 5,
+            "环境介质": 30,
+            "其他因素": 12,
+            "刀具": 5
+          },
+          "grouped:validation": {
+            "自然损耗": 11,
+            "其他因素": 100,
+            "设计缺陷": 6,
+            "环境介质": 6,
+            "磨损老化": 73,
+            "刀具": 2,
+            "未找到原因": 3,
+            "温度湿度变化": 1,
+            "备件质量": 2,
+            "毛胚问题": 1
+          },
+          "temporal:validation": {
+            "自然损耗": 22,
+            "其他因素": 6,
+            "设计缺陷": 1,
+            "环境介质": 2,
+            "操作不当": 1
+          },
+          "grouped:test": {
+            "自然损耗": 15,
+            "备件": 3,
+            "其他因素": 100,
+            "设计缺陷": 6,
+            "环境介质": 5,
+            "刀具": 2,
+            "磨损老化": 74,
+            "未找到原因": 2
+          },
+          "temporal:test": {
+            "环境介质": 4,
+            "自然损耗": 13,
+            "设计缺陷": 21,
+            "磨损老化": 435,
+            "其他因素": 529,
+            "未找到原因": 48,
+            "刀具": 6,
+            "操作不当": 3,
+            "温度湿度变化": 5,
+            "备件质量": 9,
+            "备件短缺": 1
+          },
+          "temporal:unassigned_cross_boundary_group": {
+            "自然损耗": 28,
+            "其他因素": 149,
+            "操作不当": 1,
+            "设计缺陷": 4,
+            "环境介质": 8,
+            "磨损老化": 80,
+            "刀具": 1,
+            "未找到原因": 5,
+            "温度湿度变化": 1,
+            "毛胚问题": 1
+          }
+        }
+      },
+      "recorded_why2": {
+        "description": "探索性重建上汽 Why2 原文；Why层级不保证因果关系，不能作为已验证根因评测。",
+        "examples": 14281,
+        "by_dataset": {
+          "saic": 14281
+        },
+        "by_record_type": {
+          "work_order": 14281
+        },
+        "same_input_different_references_examples": 3525,
+        "excluded_from_this_task_only": {
+          "empty_or_placeholder_reference": 6611,
+          "empty_or_placeholder_symptom": 2433,
+          "source_field_not_applicable": 41582
+        },
+        "splits": {
+          "grouped_all_records": {
+            "validation": 2310,
+            "test": 2218,
+            "train": 9753
+          },
+          "temporal_all_records": {
+            "unassigned_cross_boundary_group": 4187,
+            "train": 7038,
+            "validation": 1666,
+            "test": 1390
+          },
+          "grouped_single_record_view": {
+            "validation": 2310,
+            "test": 2218,
+            "train": 9753
+          }
+        },
+        "inputs": "tasks/recorded_why2_inputs.jsonl",
+        "references": "tasks/recorded_why2_references.jsonl"
+      }
+    },
+    "train_retrieval_corpus_records": {
+      "grouped": 44255,
+      "temporal:baolong": 6763,
+      "temporal:comac": 3548,
+      "temporal:saic": 11442
+    },
+    "validation": {
+      "all_records_have_one_split": true,
+      "grouped_no_normalized_symptom_group_crosses_partitions": true,
+      "temporal_no_normalized_symptom_group_crosses_partitions": true,
+      "historical_response_paired_ids": true,
+      "historical_response_inputs_only_equipment_symptom": true,
+      "recorded_cause_category_paired_ids": true,
+      "recorded_cause_category_inputs_only_equipment_symptom": true,
+      "recorded_why2_paired_ids": true,
+      "recorded_why2_inputs_only_equipment_symptom": true,
+      "time_dates_ordered_by_dataset": true
+    },
+    "limitations": [
+      "Only normalized exact symptom grouping; paraphrase/semantic near duplicates have not been exhaustively resolved.",
+      "Unknown or partial dates excluded from temporal protocol; groups across temporal boundaries excluded, retained in master data.",
+      "Same symptom across equipment/sources grouped conservatively; temporal dates split per source dataset, not a universal cross-source deployment chronology.",
+      "Existing targets are historical documentation, not verified root causes, causal effects, action efficacy or newly human-labelled gold.",
+      "Aggregate records kept with explicit type; filter single_record_view_eligible for individual-record experiments.",
+      "No unrestricted retrieval from all records: provided retrieval corpora contain training records only. Manuals with unknown publication dates are not certified time-safe.",
+      "Some identical inputs have different recorded targets; use provenance-aware retrieval or account for multiple plausible recorded references."
+    ]
+  },
+  "validation_files": [
+    "manifests/integrity_validation.json",
+    "maintenance/validation.json",
+    "knowledge/validation.json",
+    "business/validation.json",
+    "reports/task_independent_audit.json",
+    "reports/source_coverage_validation.json",
+    "business/wms_graph/validation.json"
+  ],
+  "completion_boundary": "完整保全全部原始文件；可解析数据已结构化，不能读取语义的文件有明确保留/隔离状态；没有AI补造事实、OCR或CAD解析，也没有训练模型。",
+  "wms_graph": {
+    "source_files": [
+      "数据/推理库/江中仓库管理系统图数据/WMS/JZ_WMS_RDF.txt",
+      "数据/推理库/江中仓库管理系统图数据/WMS/JZ_WMS_Schema.txt"
+    ],
+    "source_sha256": "3faf8d900d49b6a4cc5f85913e5ed195486e8dd211f624f95107e3229b28bf64",
+    "source_bytes": 2721651650,
+    "source_format": "UTF-8 custom tab-separated graph export, not standards-compliant RDF serialization",
+    "total_records": 27693802,
+    "entities": 10123601,
+    "relations": 17569943,
+    "anomalous_rows": 268,
+    "quarantined_rows": 258,
+    "schema_entity_types": 12,
+    "schema_relation_types": 10,
+    "entity_type_counts": {
+      "单据头": 44691,
+      "单据体": 77713,
+      "产品": 17338,
+      "配方": 411,
+      "物料": 9933337,
+      "工单": 2627,
+      "类别": 8,
+      "物料出货单": 18853,
+      "出货客户公司": 2118,
+      "库存": 8090,
+      "产品入库": 17338,
+      "出库单": 1077
+    },
+    "relation_label_counts": {
+      "涉及": 17124496,
+      "对应": 265486,
+      "计划生产": 2627,
+      "属于": 2126,
+      "出货单位": 20138,
+      "添加": 155070
+    },
+    "field_count_distributions": {
+      "entity": {
+        "4": 10123596,
+        "5": 5
+      },
+      "酯\"": {
+        "1": 257,
+        "3": 1
+      },
+      "relation": {
+        "8": 17569938,
+        "9": 4,
+        "6": 1
+      }
+    },
+    "newline_counts": {
+      "CRLF": 27693802
+    },
+    "quality_flag_counts": {
+      "unrecognized_record_kind": 258,
+      "unexpected_entity_field_count": 5,
+      "empty_entity_name": 5,
+      "unexpected_relation_field_count": 5,
+      "unexpected_relation_attribute_layout": 5
+    },
+    "schema_ambiguous_relation_label_rows": 17389982,
+    "single_schema_candidate_relation_rows": 179961,
+    "maximum_source_line_bytes": 176,
+    "anomaly_examples": [
+      {
+        "source_line": 132569,
+        "source_byte_offset": 5044335,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 139907,
+        "source_byte_offset": 5428576,
+        "source_byte_length": 27,
+        "kind": "entity",
+        "field_count": 5,
+        "flags": [
+          "unexpected_entity_field_count",
+          "empty_entity_name"
+        ],
+        "fields_preview": [
+          "entity",
+          "配方",
+          "373",
+          "",
+          "连翘"
+        ]
+      },
+      {
+        "source_line": 1902197,
+        "source_byte_offset": 99376448,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1902275,
+        "source_byte_offset": 99379781,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1903337,
+        "source_byte_offset": 99433237,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1905114,
+        "source_byte_offset": 99526434,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1905364,
+        "source_byte_offset": 99537347,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1906476,
+        "source_byte_offset": 99592466,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1909747,
+        "source_byte_offset": 99761396,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1910466,
+        "source_byte_offset": 99795410,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1911331,
+        "source_byte_offset": 99839574,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1911788,
+        "source_byte_offset": 99865089,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1911819,
+        "source_byte_offset": 99866235,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1913036,
+        "source_byte_offset": 99925559,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1913984,
+        "source_byte_offset": 99975101,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1914149,
+        "source_byte_offset": 99982555,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1914224,
+        "source_byte_offset": 99985457,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1915001,
+        "source_byte_offset": 100025575,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1916572,
+        "source_byte_offset": 100098292,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1917268,
+        "source_byte_offset": 100133369,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1917985,
+        "source_byte_offset": 100171129,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1918377,
+        "source_byte_offset": 100189139,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1919908,
+        "source_byte_offset": 100266421,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1921479,
+        "source_byte_offset": 100343903,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1924050,
+        "source_byte_offset": 100464243,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1924773,
+        "source_byte_offset": 100501007,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1925090,
+        "source_byte_offset": 100514705,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1925739,
+        "source_byte_offset": 100546155,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1925853,
+        "source_byte_offset": 100551012,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      },
+      {
+        "source_line": 1926760,
+        "source_byte_offset": 100594220,
+        "source_byte_length": 6,
+        "kind": "酯\"",
+        "field_count": 1,
+        "flags": [
+          "unrecognized_record_kind"
+        ],
+        "fields_preview": [
+          "酯\""
+        ]
+      }
+    ],
+    "output_shards": [
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00001.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 1,
+        "last_source_line": 1000001,
+        "compressed_bytes": 17802412
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00002.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 1000002,
+        "last_source_line": 2000081,
+        "compressed_bytes": 18973626
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00003.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 2000082,
+        "last_source_line": 3000133,
+        "compressed_bytes": 17218938
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00004.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 3000134,
+        "last_source_line": 4000133,
+        "compressed_bytes": 16948793
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00005.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 4000134,
+        "last_source_line": 5000257,
+        "compressed_bytes": 17266895
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00006.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 5000258,
+        "last_source_line": 6000257,
+        "compressed_bytes": 18369565
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00007.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 6000258,
+        "last_source_line": 7000257,
+        "compressed_bytes": 18274860
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00008.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 7000258,
+        "last_source_line": 8000257,
+        "compressed_bytes": 17645164
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00009.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 8000258,
+        "last_source_line": 9000257,
+        "compressed_bytes": 18235677
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00010.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 9000258,
+        "last_source_line": 10000257,
+        "compressed_bytes": 19522948
+      },
+      {
+        "kind": "entities",
+        "path": "business/wms_graph/entities_00011.tsv.gz",
+        "rows": 123601,
+        "first_source_line": 10000258,
+        "last_source_line": 10123858,
+        "compressed_bytes": 2257252
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00001.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 10123859,
+        "last_source_line": 11123858,
+        "compressed_bytes": 18438482
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00002.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 11123859,
+        "last_source_line": 12123858,
+        "compressed_bytes": 19923258
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00003.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 12123859,
+        "last_source_line": 13123858,
+        "compressed_bytes": 20135757
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00004.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 13123859,
+        "last_source_line": 14123858,
+        "compressed_bytes": 19772253
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00005.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 14123859,
+        "last_source_line": 15123858,
+        "compressed_bytes": 19910552
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00006.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 15123859,
+        "last_source_line": 16123858,
+        "compressed_bytes": 20218325
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00007.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 16123859,
+        "last_source_line": 17123858,
+        "compressed_bytes": 20206957
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00008.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 17123859,
+        "last_source_line": 18123858,
+        "compressed_bytes": 19956406
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00009.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 18123859,
+        "last_source_line": 19123858,
+        "compressed_bytes": 20147492
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00010.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 19123859,
+        "last_source_line": 20123858,
+        "compressed_bytes": 19454123
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00011.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 20123859,
+        "last_source_line": 21123858,
+        "compressed_bytes": 19925012
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00012.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 21123859,
+        "last_source_line": 22123858,
+        "compressed_bytes": 19990134
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00013.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 22123859,
+        "last_source_line": 23123858,
+        "compressed_bytes": 19963348
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00014.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 23123859,
+        "last_source_line": 24123858,
+        "compressed_bytes": 20190867
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00015.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 24123859,
+        "last_source_line": 25123858,
+        "compressed_bytes": 20138429
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00016.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 25123859,
+        "last_source_line": 26123858,
+        "compressed_bytes": 19962887
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00017.tsv.gz",
+        "rows": 1000000,
+        "first_source_line": 26123859,
+        "last_source_line": 27123858,
+        "compressed_bytes": 20128745
+      },
+      {
+        "kind": "relations",
+        "path": "business/wms_graph/relations_00018.tsv.gz",
+        "rows": 569943,
+        "first_source_line": 27123859,
+        "last_source_line": 27693802,
+        "compressed_bytes": 10885988
+      },
+      {
+        "kind": "quarantine",
+        "path": "business/wms_graph/quarantine_00001.tsv.gz",
+        "rows": 258,
+        "first_source_line": 132569,
+        "last_source_line": 27686780,
+        "compressed_bytes": 2830
+      }
+    ],
+    "output_headers": {
+      "entities": [
+        "source_line",
+        "source_byte_offset",
+        "source_byte_length",
+        "newline_style",
+        "source_field_count",
+        "entity_type",
+        "entity_id",
+        "entity_name",
+        "extra_fields_json",
+        "quality_flags"
+      ],
+      "relations": [
+        "source_line",
+        "source_byte_offset",
+        "source_byte_length",
+        "newline_style",
+        "source_field_count",
+        "relation_name",
+        "start_id",
+        "end_id",
+        "attribute_1_name",
+        "attribute_1_value",
+        "attribute_2_name",
+        "attribute_2_value",
+        "extra_fields_json",
+        "schema_relation_type_candidates",
+        "quality_flags"
+      ],
+      "quarantine": [
+        "source_line",
+        "source_byte_offset",
+        "source_byte_length",
+        "newline_style",
+        "source_field_count",
+        "raw_bytes_base64",
+        "quality_flags"
+      ]
+    },
+    "source_stable_during_processing": true,
+    "source_sha256_matches_inventory": true,
+    "validation_passed": true,
+    "semantic_scope": "Warehouse business graph records; counts are not industrial fault events. Source DB table totals are a different counting unit.",
+    "identity_policy": "Each physical source line retained independently; entity key candidates are (entity_type, entity_id). Duplicate IDs/edges are not merged or certified unique.",
+    "relation_policy": "Relation type candidates derive only from the source schema label. Endpoint existence, identity and referential integrity not resolved; no missing entities fabricated.",
+    "normalization_policy": "Lossless field serialization only; no whitespace/numeric conversion, synonym normalization, inferred fact or source-row deletion.",
+    "parse_seconds": 208.86,
+    "validation": {
+      "passed": true,
+      "checks": {
+        "all_source_bytes_covered_contiguously": true,
+        "all_source_lines_covered_exactly_once": true,
+        "reconstructed_source_sha256_matches_inventory": true,
+        "independent_binary_lf_count_matches": true,
+        "entity_counts_reconcile": true,
+        "relation_counts_reconcile": true,
+        "quarantine_counts_reconcile": true,
+        "each_shard_row_count_checked": true
+      },
+      "reconstructed_source_sha256": "3faf8d900d49b6a4cc5f85913e5ed195486e8dd211f624f95107e3229b28bf64",
+      "source_bytes": 2721651650,
+      "source_lf_count": 27693802,
+      "source_physical_line_count": 27693802,
+      "readback_records": 27693802,
+      "readback_by_kind": {
+        "entities": 10123601,
+        "quarantine": 258,
+        "relations": 17569943
+      },
+      "validation_seconds": 278.66,
+      "scope": "Proves complete lossless serialization and source-byte coverage; does not prove business truth, uniqueness or endpoint referential integrity."
+    }
+  }
+}

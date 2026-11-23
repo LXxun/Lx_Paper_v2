@@ -1,0 +1,15 @@
+{
+  "pci_nvidia_display_devices": [
+    {
+      "bus": "0000:01:00.0",
+      "device": "0x2684",
+      "class": "0x030000",
+      "driver": "nvidia"
+    }
+  ],
+  "compile_returncode": 0,
+  "compile_output": "",
+  "test": "64 integers, one kernel block, 256 bytes explicit allocation; CUDA context overhead additional; no device reset",
+  "compute_returncode": 0,
+  "compute_output": "CUDA_VISIBLE_DEVICE_COUNT=1\nDEVICE=0 NAME=NVIDIA GeForce RTX 4090\nDEVICE=0 COMPUTE_CHECK=PASS\n"
+}

@@ -1,0 +1,78 @@
+{
+  "feature_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "feature_mean": [
+    0.05849613952789855,
+    0.015733242436824897,
+    0.5581610714812113,
+    0.26619516464676185,
+    0.1951219512195122
+  ],
+  "feature_scale": [
+    0.12243109478545511,
+    0.044204306126142935,
+    0.3848728487169776,
+    0.17599764559254424,
+    0.10537789753508715
+  ],
+  "gain_scale": 0.45106938954148573,
+  "intercept": 0.023452490770922575,
+  "slopes": [
+    0.010633299761291197,
+    0.008447473541502305,
+    0.0015744723785664134,
+    0.0038303874436557295,
+    -0.007052832013155026
+  ],
+  "lambda": 1.0,
+  "fit_runs": 278,
+  "fit_states": 4170,
+  "ridge_objective": 0.931700618192452,
+  "normal_equation_max_abs_residual": 6.938893903907228e-18,
+  "finite_solution": true,
+  "version": "winner_state_stopping_exp014_v1",
+  "mode": "state",
+  "feature_names": [
+    "raw_max_gain",
+    "winner_runner_up_gap",
+    "posterior_entropy_normalized",
+    "posterior_neighbor_tv",
+    "observed_fraction"
+  ],
+  "lambda_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selected_grid_index": 3,
+  "fold_seed": 2026111814,
+  "folds": 5,
+  "training_budgets": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "dimension": 41,
+  "selection": "minimum class/run/state-balanced OOF winner MSE; exact ties stronger lambda",
+  "target": "raw maximum minus realized log-score gain of the frozen selected winner",
+  "prediction": "raw maximum minus gain_scale times fitted standardized bias; negatives retained",
+  "online_label_or_unread_input": false
+}

@@ -1,0 +1,94 @@
+{
+  "version": "reliability_outer_weight_v2",
+  "seed": 9726945283517245453,
+  "k": 40,
+  "total_pseudocount": 1.0,
+  "state_budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "classes": 4,
+  "dimensions": 12,
+  "temperature": 1.000178105101769,
+  "global_alpha": 1.0,
+  "gate_intercept": 18.706939388096124,
+  "gate_slopes": [
+    3.246301132406836e-07,
+    3.002666001902632e-06,
+    -1.5045522604229435e-07,
+    1.1299558361981878e-06,
+    2.206529018970067e-07,
+    -1.6208079539167782e-06,
+    5.544903887768964e-06
+  ],
+  "feature_names": [
+    "budget_fraction",
+    "q_entropy_normalized",
+    "neighbor_entropy_normalized",
+    "q_neighbor_total_variation",
+    "max_q",
+    "max_neighbor",
+    "log1p_mean_squared_neighbor_distance"
+  ],
+  "feature_mean": [
+    0.24999999999999917,
+    0.390196723147278,
+    0.4052420855161346,
+    0.0749242397214052,
+    0.7164544282832573,
+    0.7245426829268254,
+    0.06033347653835464
+  ],
+  "feature_scale": [
+    0.23570226039551412,
+    0.40617174179836546,
+    0.37204337497848977,
+    0.1220256007769766,
+    0.309515438963035,
+    0.3002830173422462,
+    0.11612183809599053
+  ],
+  "feature_standardization": "class/run-balanced training OOF-state weighted mean/std",
+  "slope_l2": 0.01,
+  "intercept_penalized": false,
+  "neighbor_rule": "v_c proportional to neighbor_count_c/eligible_class_count_c; (k_eff*v_c+1/C)/(k_eff+1)",
+  "training_scope": "OOF training references only; neighbor pool and scaler exclude the query's entire fold",
+  "diagnostic_update": "frozen original q; temperature and gate modify outer class weights only",
+  "optimization": {
+    "temperature": {
+      "success": true,
+      "message": "Solution found.",
+      "bounds": [
+        0.25,
+        8.0
+      ],
+      "training_nll": 0.5409462751183296
+    },
+    "global": {
+      "success": true,
+      "message": "Solution found.",
+      "bounds": [
+        0.0,
+        1.0
+      ],
+      "training_nll": 0.4990375889815022
+    },
+    "gate": {
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 24,
+      "function_evaluations": 33,
+      "max_iterations": 500,
+      "initial_alpha": 0.9999,
+      "initial_objective": 0.4990376660898588,
+      "final_objective": 0.4990375889874706,
+      "unpenalized_training_nll": 0.49903758898725137,
+      "gradient_inf_norm": 5.553793984944814e-08
+    },
+    "q_training_nll": 0.5409462767885787,
+    "neighbor_training_nll": 0.4990375889815022
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "reason": "Data contain different timestamp origins; preserve failed row-index extraction before correct fixed-physical-time mapping. No strategy evaluation was run.",
+  "items": [
+    {
+      "original": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/configs/protocol.json",
+      "archived": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/provenance/window_alignment_v1/protocol.json"
+    },
+    {
+      "original": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/extraction_authorization.json",
+      "archived": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/provenance/window_alignment_v1/extraction_authorization.json"
+    },
+    {
+      "original": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/mode1_mag50/runs",
+      "archived": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/provenance/window_alignment_v1/mode1_mag50_runs"
+    },
+    {
+      "original": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/mode1_mag50/receipts",
+      "archived": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/provenance/window_alignment_v1/mode1_mag50_receipts"
+    }
+  ]
+}

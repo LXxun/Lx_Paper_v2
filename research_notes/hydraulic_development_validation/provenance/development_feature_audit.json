@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "scope": "deterministic featuremap, nofit; no finaltestvaluesparsed",
+  "n_cycles": 422,
+  "n_groups": 53,
+  "shape": [
+    422,
+    14,
+    16
+  ],
+  "source_sha256": "9144eeb0e52abdfd1c72c26a00e151c8c394a13ed49d49fcfba05c83cf39da07",
+  "output_sha256": "f6ed83f7d63ed1e1045d8e4239bb54ad2f5ea2707ee1b12ea3867b9ea1fdf815",
+  "class_counts": {
+    "cooler": [
+      145,
+      143,
+      134
+    ],
+    "valve": [
+      70,
+      70,
+      70,
+      212
+    ],
+    "pump": [
+      217,
+      104,
+      101
+    ],
+    "accumulator": [
+      144,
+      81,
+      77,
+      120
+    ]
+  },
+  "channel_audits": [
+    {
+      "channel": "PS1",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "PS2",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "PS3",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "PS4",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "PS5",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "PS6",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "EPS1",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "FS1",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "FS2",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "TS1",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "TS2",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "TS3",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "TS4",
+      "rows": 422,
+      "base_error": 0.0
+    },
+    {
+      "channel": "VS1",
+      "rows": 422,
+      "base_error": 0.0
+    }
+  ],
+  "seconds": 1.1560273729846813,
+  "final_test_scored": false
+}

@@ -1,0 +1,205 @@
+\section{Results and Discussion}
+\label{sec:results}
+
+\subsection{Overall budgeted acquisition performance}
+
+\paragraph{Effect of additional evidence.}
+The original TEP test split provides the motivation for targeting realized diagnostic gain. Under posterior-separation acquisition, increasing the budget from 8 to 16 and then 41 channels changes balanced accuracy (BAC) from 40.60\% to 42.93\% and 42.52\%, while negative log-likelihood (NLL) increases from 1.8147 to 2.0158 and 2.2685 (Figure~\ref{fig:motivation}). Thus, more evidence can leave classification accuracy nearly unchanged while reducing the probability assigned to the true fault. At four channels, the same adaptive policy reaches 38.24\% BAC, compared with 22.40\% for fixed Fisher selection and 25.86\% averaged over three random paths. These observations support state-dependent acquisition, but also show why class separation alone is an incomplete measure of evidence value for the fixed diagnostic model.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{fig_motivation.pdf}
+\caption{Diagnostic performance is not monotone in the number of revealed channels. The posterior-separation policy uses the same diagonal Gaussian predictor and original TEP test runs throughout. Each feature is a channel-window mean. Lower NLL indicates better true-fault probability assignment.}
+\label{fig:motivation}
+\end{figure}
+
+\paragraph{Finite-budget acquisition.}
+The independent Run61--80 comparison evaluates nine frozen policies with a common predictor and common source runs. At eight channels, \ccg{} increases BAC from 40.00\% for posterior separation to 44.29\%, a paired improvement of 4.29 percentage points (95\% CI: 1.79 to 6.61). The normalized BAC area increases by 0.04464 (0.02723 to 0.06105), and NLL at eight channels decreases by 0.14616 nats (difference CI: $-0.23513$ to $-0.04159$). At 16 channels, the BAC improvement is 6.07 points (3.39 to 8.75). Table~\ref{tab:tep61} gives all methods, and Figure~\ref{fig:tep61} shows the acquisition curves.
+
+\input{tables/tab_tep61}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_tep61.pdf}
+\caption{Independent TEP acquisition curves on 560 Run61--80 sources. The displayed policies share training data and a fixed diagnostic model. The complete nine-policy comparison appears in Table~\ref{tab:tep61}. Contextual gain improves on posterior separation, while differences among strong gain estimators depend on the acquisition budget.}
+\label{fig:tep61}
+\end{figure}
+
+The gain-based controls clarify what this comparison establishes. Global cross-fitted gain has a slightly larger BAC-area point estimate than \ccg{} (0.3526 versus 0.3511), and the paired area and eight-channel BAC differences between \ccg{} and global gain, nearest-neighbor gain, or plug-in expected information gain include zero. At 16 channels, \ccg{} exceeds plug-in EIG by 3.21 BAC points (0.71 to 5.89) and nearest-neighbor gain by 2.86 points (0.18 to 5.36). The strong performance of Global OOF gain shows that much of the advantage over separation is already attainable without contextual weighting.
+
+The original shared-state mechanism comparison provides complementary evidence about the selected action. With observed values, masks, and diagnostic posteriors fixed across policies, \ccg{} reduces oracle selection regret relative to posterior separation in all six mechanism--diagnostic-quality conditions. Relative reductions range from 92.2\% to 99.4\%, with paired intervals excluding zero (Appendix~\ref{app:additional-results}). This control removes differences in the states reached by earlier acquisitions. Together, the process and mechanism experiments support empirical conditional gain as a more appropriate selection quantity than nominal mean separation under the evaluated diagnostic models.
+
+\paragraph{Direct component evidence.}
+The in-sample-context control retains the context weights, shrinkage, and outer posterior but replaces cross-fitted reference likelihoods by full-fit likelihoods. This directly tests the reference-fitting choice. Its shared-state regret comparisons are mixed: cross-fitting improves G2 perturbed, worsens G3 clean and perturbed, and has intervals spanning zero in the other conditions. On Run61--80, the AUC and NLL differences also span zero. Cross-fitting therefore supplies an explicit held-out reference construction without an established uniform performance gain. A subsequent exploratory three-way comparison of Global OOF, contextual gain with $\kappa=0$, and contextual gain with $\kappa=8$ separates context matching from shrinkage. The isolated shrinkage effect improves both metrics in G2 perturbed but increases regret in both G1 conditions and RMSE in G3 clean. Appendix~\ref{app:ess-diagnostic} reports all six conditions and the sparse low-ESS strata.
+
+\FloatBarrier
+\subsection{Stable direct-gain regression and complete acquisition trajectories}
+\label{sec:results_dgr}
+
+The learning-based comparison tests both the accuracy of candidate values and their usefulness over an adaptive reading sequence. Four fixed training configurations, each with five random seeds, strengthen the DIME-inspired frozen-diagnoser signed gain regressor while retaining its training sources, targets, weights, and candidate masks. Development MSE selects the configuration and checkpoints. The primary confirmation uses 560 new, source-disjoint Run141--160 runs under the original TEP condition. Each of the five selected models is deployed separately; the reported mean averages their metrics, not their acquisition scores. Table~\ref{tab:stable-gain} compares these models with \ccg{} and Global OOF.
+
+On the 3360 shared decision states with $t<16$, \ccg{} has candidate MSE 0.357279 versus 0.365061 for the stable-regression mean. The paired difference is $-0.007782\ \mathrm{nats}^2$ (95\% CI: $-0.010794$ to $-0.005178$). Its selected candidates also have higher realized gain, 0.381664 versus 0.358428 nats, with a difference of 0.023236 nats (0.005699 to 0.042902). These intervals resample both source runs and model seeds. The stronger regressor itself improves MSE over the original saved regressor by 0.005794 $\mathrm{nats}^2$ (0.002393 to 0.009262). Thus, the shared-state benefits of the structured estimator persist after improving the learning-based control.
+
+\input{tables/tab_stable_gain}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_stable_gain_combined.pdf}
+\caption{Stable-regression comparison on 560 new Run141--160 sources. Panels (a)--(b) show complete adaptive BAC and NLL trajectories; policies begin at a common prior and then visit their own observed states. Panels (c)--(d) compare candidate MSE and selected realized gain on common masks, posteriors, and legal candidates with $t<16$. The stable-regression mean averages five separately deployed models; thin curves retain individual seeds. Shading gives pointwise 95\% intervals from 2000 class-stratified source-run bootstrap replicates, with additional model-seed resampling for the stable-regression mean. The prespecified primary contrast is low-budget BAC-AUC; shared-state and individual-budget outcomes are auxiliary.}
+\label{fig:stable-gain}
+\end{figure}
+
+The autonomous trajectories test whether these one-step benefits accumulate into better diagnosis (Figure~\ref{fig:stable-gain}). Low-budget BAC-AUC is 36.8192\% for \ccg{} and 35.7009\% for stable regression. Their primary difference is 1.1183 percentage points ($-0.3996$ to 2.5494); the full 0--16 area difference is 0.2779 points ($-1.0380$ to 1.4543). Both intervals include zero. At eight reads the BAC point estimate favors \ccg{}, whereas at 16 reads it favors stable regression. The experiment therefore establishes an estimation and shared-state selection advantage without establishing a corresponding complete-trajectory advantage.
+
+Global OOF remains a strong structured control. On these same new runs, \ccg{} improves candidate MSE by 0.000401 $\mathrm{nats}^2$ (0.000123 to 0.000702), while its selected-gain difference is $-0.004976$ nats ($-0.012712$ to 0.002154) and its low-budget BAC-AUC difference is 0.4018 points ($-0.1451$ to 1.0491). The separate Run101--120 evaluation cohort also favors \ccg{} over stable regression in MSE and selected gain and has a positive BAC-AUC difference of 1.4933 points (0.0712 to 2.9020). That cohort had previously been used for other policy evaluations and is reported as secondary evidence, separately from the new confirmation. Appendix~\ref{app:stable-regression} retains training histories, all seeds, the original regressor comparison, and terminal-state diagnostics.
+
+\FloatBarrier
+\subsection{External validation on hydraulic component diagnosis}
+\label{sec:results_hydraulic}
+
+The hydraulic study evaluates the acquisition rules on four component-diagnosis tasks with grouped physical-channel reads and a training-fitted shrinkage-LDA diagnostic model. All five methods use the same 423 final-test cycles and 14 candidate channels. Table~\ref{tab:hydraulic-final} reports the prespecified normalized BAC area over budgets zero through four, with equal weighting of the four tasks. \ccg{} attains 79.0570\%, compared with 78.3295\% for Global OOF. The primary paired difference is 0.7276 percentage points (95\% CI: 0.0359 to 1.4230).
+
+\input{tables/tab_hydraulic_final}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_hydraulic_bac.pdf}
+\caption{Final-test BAC curves for four hydraulic component tasks on 423 held-out cycles. One read reveals all 16 statistics of one physical channel. Shading marks the prespecified low-budget range, zero to four reads; the full range contains 14 channels. All five policies share training-fitted diagnostic parameters and reference sources. The curves show point estimates; paired uncertainty for the primary four-task contrast uses 2000 bootstrap draws over 63 contiguous-setpoint proxy groups.}
+\label{fig:hydraulic-bac}
+\end{figure}
+
+The contextual gain over Global OOF is concentrated in the accumulator task: 3.2824 points (0.4925 to 5.8842), while the other three task differences are small or zero. Figure~\ref{fig:hydraulic-contrast} summarizes the task-level and four-task mean differences with paired intervals; Figure~\ref{fig:hydraulic-bac} shows where the selection rules diverge along the acquisition path. On the same four-task endpoint, kNN empirical gain and plug-in EIG exceed \ccg{}: the \ccg{}-minus-baseline differences are $-3.7781$ points ($-5.7910$ to $-1.7036$) and $-5.3115$ points ($-7.5097$ to $-3.0572$), respectively. The difference from posterior separation is 0.2962 points ($-1.1778$ to $1.9427$). These results establish a task-dependent external benefit over Global OOF while identifying strong alternatives under the hydraulic diagnostic model. NLL curves and the separate development results appear in Appendix~\ref{app:external-validation}.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.94\linewidth]{fig_hydraulic_contrast.pdf}
+\caption{CCG-minus-Global OOF differences in hydraulic low-budget BAC-AUC on the final-test set. Intervals use 2,000 paired bootstrap samples of the 63 contiguous-setting proxy groups, shared across all tasks and methods. The equal-task mean is the prespecified primary contrast; task-level intervals are auxiliary. Groups belong to one test rig, rather than independent devices.}
+\label{fig:hydraulic-contrast}
+\end{figure}
+
+\paragraph{Where the acquisition gap arises.}
+An exploratory analysis of the already evaluated trajectories locates the hydraulic differences by budget (Figure~\ref{fig:hydraulic-gap}). For the cooler task, 86.65\% of the BAC-AUC gap from EIG or kNN is contributed by the first-read BAC difference. \ccg{} and Global OOF first read PS3, whereas kNN reads TS2 and EIG reads TS1. The accumulator gap extends beyond this initial choice: budgets two and three contribute 5.284 and 5.504 percentage points, respectively, to EIG's area advantage. This decomposition identifies where the trajectories differ; the following shared-state controls examine which scoring components can change the selected evidence.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_hydraulic_budget_gap_attribution.pdf}
+\caption{Exploratory decomposition of the hydraulic low-budget acquisition gap. Colored signed segments show each budget's contribution to normalized BAC-AUC over zero to four reads; budget zero contributes nothing. The black point and interval report the total comparator-minus-CCG difference and its paired 95\% proxy-group bootstrap interval, not intervals for individual contributions. All four tasks and their equal-task mean are retained. These are decompositions of the original autonomous trajectories.}
+\label{fig:hydraulic-gap}
+\end{figure}
+
+\paragraph{Reference gains and the deployed diagnostic update.}
+At common test states with $t<4$, the four-task \ccg{}-minus-Global OOF difference is $-48.9085\ \mathrm{nats}^2$ in candidate MSE ($-57.9193$ to $-40.1476$) and 0.098390 nats in selected realized gain (0.054064 to 0.141582). The benefit of conditioning historical gains is therefore visible in both estimation and action choice. To examine the remaining gap to strong alternatives, a controlled variant substitutes deployment-model likelihoods for the OOF reference candidate likelihoods while retaining the diagnostic posterior, its gain denominator, outer weights, context kernel, and shrinkage. Figure~\ref{fig:mechanism-selection} shows the resulting paired selection changes.
+
+For the cooler, this substitution lowers MSE by 4.73341 $\mathrm{nats}^2$ (3.95259 to 5.58467) and increases selected gain by 0.168476 nats (0.091860 to 0.253955). The first read changes from PS3 to TS2, increasing first-read BAC by 15.4456 points (7.6405 to 22.9661). The shared-state gain improvement also appears on development cycles. This identifies reference-gain compatibility with the deployed diagnostic update as a consequential part of the cooler result. OOF and deployment fits differ in both fitted samples and parameters, so the comparison addresses this compatibility rather than isolating cross-fitting alone. At $t=0$, \ccg{}, Global OOF, and contextual gain with $\kappa=0$ are identical; the initial gap cannot be attributed to ESS shrinkage.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_controlled_selection_changes.pdf}
+\caption{Exploratory single-component scoring changes on common observed states. The likelihood substitution replaces OOF reference candidate likelihoods by deployment-model likelihoods. Outer-weight controls replace only the aggregation probabilities by the original kNN class frequencies, retaining the diagnostic posterior in the gain denominator. Hydraulic panels use final-test states at $t=0,1,2,3$; TEP uses Run141--160 states with $t<16$. Bars are paired source-run or proxy-group bootstrap 95\% intervals. Positive differences indicate larger selected realized gain. These shared-state substitutions do not constitute new complete acquisition trajectories.}
+\label{fig:mechanism-selection}
+\end{figure}
+
+\paragraph{Estimation error and useful choices.}
+Across the four hydraulic tasks, \ccg{} selects less realized gain than EIG by 0.132815 nats (0.093888 to 0.170622) and less than kNN by 0.122967 nats (0.091027 to 0.154762). The ordering agrees with their original trajectory advantage, but candidate MSE alone does not explain it. For the cooler, \ccg{}, kNN, and EIG have MSE 5.83481, 60.22064, and 0.298538, respectively, yet selected gains are 0.149594, 0.318328, and 0.319261 nats. kNN incurs larger errors over all candidates while selecting more useful evidence. For the accumulator, substituting empirical neighborhood frequencies for outer probabilities after fixing deployment likelihoods improves test-state gain by 0.061971 nats (0.031820 to 0.092337), while the development interval includes zero. Together, the controls identify distinct contributions of reference likelihoods and outer weights without reducing all task differences to a single error measure. Appendix~\ref{app:mechanism-analysis} provides the reference-support, ESS, and error-decomposition analyses.
+
+\FloatBarrier
+\subsection{Gain-supervised class weighting and objective ablations}
+
+\paragraph{Probability supervision and acquisition outcomes.}
+The earlier probability-weighting study reveals a mismatch between probability quality and acquisition quality. Its NLL-trained gate improves the class-distribution total-variation point estimate in all six shared-state conditions but improves selection regret in only two. In the third perturbed mechanism, TV decreases from 0.07028 to 0.03118 while regret increases from 0.00733 to 0.01526. The score-difference analysis in Section~\ref{sec:method} explains how these outcomes can coexist: weight error affects a choice through its projection onto the difference between candidate gain columns. A smaller overall probability discrepancy need not reduce the error in this decision-relevant direction.
+
+\paragraph{Benefit of gain supervision.}
+The independent confirmation evaluates the trained gates on new runs and shared diagnostic states. Its prespecified summary averages the three perturbed mechanisms equally. \ccgg{} reduces mean selection regret from 0.012763 for \ccg{} to 0.007606, a 40.40\% reduction (Table~\ref{tab:scm-macro}). The paired difference is $-0.005156$ nats, with a 95\% interval of $[-0.009044,-0.001376]$. Relative to the NLL-trained gate fitted on the same state pool, candidate-gain RMSE decreases from 0.332881 to 0.146533, a 55.98\% reduction; the difference interval is $[-0.276986,-0.090467]$.
+
+\input{tables/tab_scm_macro}
+
+\paragraph{Ablation analysis.}
+Table~\ref{tab:scm-ablation} compares the objective and mixture ablations under the same summary. Relative to the global gain-supervised mixture, the state-dependent gate reduces regret by 41.91\%, with a paired difference interval of $[-0.009254,-0.001866]$. Adaptation to the current diagnostic state therefore contributes beyond choosing a single mixture coefficient for every acquisition. The joint objective also improves both candidate RMSE and regret relative to the level-only gate. Matching the average candidate-gain level alone loses information needed to distinguish the next observation.
+
+\input{tables/tab_scm_ablation}
+
+The rank-only control minimizes centered candidate error, rather than an explicit pairwise ranking loss. Its point estimates are close to the joint objective, and both paired difference intervals include zero. Similarly, the RMSE difference between \ccgg{} and \ccg{} and the regret difference between \ccgg{} and the NLL gate include zero. These contrasts place the positive findings in context: outcome supervision improves the fitted gain values relative to probability supervision, and state-dependent weighting improves selection relative to uncorrected or globally mixed gain in the perturbed summary. The error decomposition helps distinguish improvements in candidate-value estimation from improvements in the selected action.
+
+\subsection{Condition-dependent behavior and independent process confirmation}
+
+The condition-level analysis tests whether the perturbed summary conceals conflicting behavior. Against \ccg{}, \ccgg{} improves candidate RMSE in four of the six mechanism--quality conditions, improves regret in four, and improves both in three (Figure~\ref{fig:scm-confirmation}). All three perturbed conditions have lower regret point estimates. In the clean second mechanism, however, both RMSE and regret increase with paired intervals excluding zero. The correction is consequently most convincing in the prespecified perturbed summary, rather than as a uniformly beneficial change to the acquisition rule.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_scm_confirmation.pdf}
+\caption{Condition-level gain estimation and selection on new runs from three fixed mechanism instances, each with clean and perturbed diagnostic models. Lower candidate RMSE and regret are better. Intervals use source-run clustered resampling. The perturbed equal-mechanism summary is given in Table~\ref{tab:scm-macro}; the six conditions are retained here to show variation around that summary.}
+\label{fig:scm-confirmation}
+\end{figure}
+
+The perturbed second mechanism also demonstrates why regression accuracy and selection accuracy should be reported separately: candidate RMSE increases while regret decreases. RMSE averages errors over every unread candidate, whereas regret depends on the candidate selected from their ordering. Improving the decisive score differences can therefore improve acquisition even when errors elsewhere increase. Conversely, reducing widespread small errors need not fix an incorrectly selected winner.
+
+The separate TEP Run101--120 cohort examines whether the correction improves process acquisition. Both \ccgg{} and \ccg{} achieve 46.07\% BAC at eight channels, 45.71\% at 16 channels, and a normalized BAC area of 0.36663 (Table~\ref{tab:tep101}). The matched-pool NLL gate reaches 45.18\% BAC at eight channels; the difference from \ccgg{} is 0.89 points, with a paired interval of $[-0.89,2.68]$. These results preserve the original estimator's process performance without demonstrating an incremental BAC advantage from the gate. The 44.29\% result in Table~\ref{tab:tep61} belongs to a different confirmation cohort and is not a before--after comparison with 46.07\%.
+
+\input{tables/tab_tep101}
+
+Along the \ccgg{} process trajectories, the mean mixture coefficient is approximately $9.24\times10^{-6}$. The fitted gate therefore remains close to the diagnostic probabilities on this cohort. Nevertheless, 179 of the 560 runs have a different order among their first 16 acquisitions. Small changes in aggregation can alter near-tied candidate scores without changing the reported BAC endpoints. The exploratory objective decomposition in Appendix~\ref{app:gate-diagnostic} reproduces the near-zero gate, while the development-holdout comparison in Appendix~\ref{app:gate-holdout} finds no improvement from the tested alternative mixtures.
+
+\subsection{Case analysis of near-zero-gain continuation}
+
+The saved zero-threshold stopping trajectories expose a consequence that the fixed-budget accuracy results do not reveal. \ccgg{} uses 13.4554 channels on average, compared with 13.2536 for \ccg{}. Across 21 runs it makes 113 additional acquisitions: 112 are from fault class 6 and have stored realized true-label log-score increments exactly equal to zero; the remaining step, from fault class 10, has an increment of approximately $1.51\times10^{-7}$ nats. These are negligible realized gains at the numerical scale of the other reported diagnostic differences.
+
+Figure~\ref{fig:continuation-case} visualizes these existing records. The illustrative trajectory is selected deterministically as the first additional-read case in fault/run order, fault 6, Run101, source seed 2981. Its extra steps retain positive predicted winner gains while the stored realized log-score increment is zero.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_continuation_case.pdf}
+\caption{Recorded continuation with negligible realized gain on the Run101--120 cohort. The example is the first additional-read case in fault/run order (fault 6, Run101, source seed 2981). The aggregate includes all 113 additional acquisitions made by \ccgg{} relative to \ccg{} under the original zero threshold. Positive estimated winner gains can sustain acquisition even when the realized log-score increment is zero or nearly zero.}
+\label{fig:continuation-case}
+\end{figure}
+
+The mechanism is consistent with the score-level analysis: candidate ordering depends on score differences, but a zero-threshold rule depends on their absolute level. A small positive level error may be irrelevant at a fixed budget yet repeatedly favor continuation near saturation. This finding motivates the independent matched-cost experiment below. It also suggests that avoiding redundant acquisition requires evaluating the stopping score itself, rather than inferring its reliability from BAC or regret alone.
+
+\subsection{Matched-cost stopping and input perturbation}
+
+The stopping study asks whether calibration improves budget allocation after accounting for the mean number of reads. On the clean Run121--140 cohort, the calibrated \ccgg{} policy chosen for a development target of eight reads uses 7.4161 channels on average and attains NLL 1.71895. The raw-gain family, interpolated to exactly the same mean cost, attains NLL 1.73012 (Table~\ref{tab:stopping}). The prespecified primary difference is $-0.01117$ nats, with a paired 95\% interval of $[-0.02457,0.00307]$. BAC differs by $-0.10$ percentage points, with interval $[-1.10,0.89]$. The point estimate favors calibration in NLL, but the primary comparison does not establish an incremental improvement over raw gain.
+
+\input{tables/tab_stopping121}
+
+At this same cost, the calibrated policy improves NLL by 0.29755 nats and BAC by 6.84 points over confidence stopping; both intervals exclude zero. Comparisons with affine gain calibration and the development-selected fixed-budget hull include zero on clean inputs. The large confidence-stopping contrast therefore supports gain-based stopping as an informative control, but cannot be attributed entirely to the new ridge correction.
+
+The paired input-perturbation analysis retains the same sources and applies the same frozen policy families (Figure~\ref{fig:stopping}). At noise level $\sigma=0.10$, calibrated stopping has higher NLL than the development hull by 0.05439 nats (0.00642 to 0.11089). Across the 12 non-endpoint combinations of four budgets and three input conditions, 11 raw-gain comparisons favor calibration in point NLL; only the two noisy $B=4$ comparisons have pointwise intervals entirely below zero.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.97\linewidth]{fig_stopping121.pdf}
+\caption{Stopping comparisons at exactly matched mean acquisition cost on 560 Run121--140 sources. Differences are calibrated \ccgg{} minus each control; negative NLL differences favor calibration. All input conditions use paired sources, and cost matching is recalculated within every bootstrap replicate. The clean raw-gain comparison is the prespecified primary endpoint.}
+\label{fig:stopping}
+\end{figure}
+
+Deployment diagnostics help explain the small incremental effect. Clean winner-gain RMSE changes from 0.39382 to 0.39422 after calibration, offering no corresponding improvement in this regression measure. Although out-of-fold development scores meet the target of eight reads, the refitted policy averages 7.3022 reads on the full development set, 7.4161 on clean confirmation inputs, and 8.7054 at $\sigma=0.10$. The stopping threshold is therefore sensitive to the score distribution after refitting and perturbation. These observations favor treating candidate prediction, threshold selection, and realized cost allocation as separate components of the stopping problem.
+
+\FloatBarrier
+\subsection{Frozen acquisition under new operating conditions}
+\label{sec:new-conditions}
+
+The new-condition study applies the original Mode~1, 100\%-magnitude diagnostic model, reference bank, and five stable regressors without target adaptation. It separates a fault-magnitude change within Mode~1 from a production-mode change to Mode~2. Source auditing retains 560 runs at Mode~1/50\% and 557 at Mode~2/100\%, all disjoint from earlier source seeds. Both conditions are reported in Table~\ref{tab:new-conditions}; Figure~\ref{fig:new-conditions} shows within-condition low-budget contrasts.
+
+\input{tables/tab_new_conditions}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{fig_condition_contrasts.pdf}
+\caption{Low-budget BAC-AUC differences in the two prespecified new TEP conditions. Positive values favor the method named on the left of each contrast. Thin intervals use 2000 class-stratified paired source-run bootstrap replicates; thick intervals additionally resample the five separately deployed regression models. CCG versus stable regression is the primary comparison in each condition. Models, reference rows, and policy parameters remain frozen from Mode~1/100\%; conditions are analyzed separately.}
+\label{fig:new-conditions}
+\end{figure}
+
+At Mode~1/50\%, \ccg{} attains low-budget BAC-AUC 16.0714\%, compared with 15.2790\% for stable regression. Their difference is 0.7924 percentage points (source-plus-seed 95\% CI: $-0.8064$ to 2.3752). Auxiliary contrasts favor \ccg{} over EIG by 1.4621 points (0.2229 to 2.7567) and over posterior separation by 2.8013 points (1.1825 to 4.4308). Thus, part of the classification benefit persists when fault magnitude changes. Probability quality behaves differently: at eight reads, \ccg{} has NLL 256.4997 nats versus 169.0352 for stable regression, despite the higher BAC point estimate. The complete curves in Appendix~\ref{app:new-conditions} retain this difference between classification and log-score outcomes.
+
+At Mode~2/100\%, low-budget BAC-AUC is 3.4710\% for \ccg{} and 3.5290\% for stable regression, a difference of $-0.0580$ points ($-0.4710$ to 0.3438). Even with all 41 channels observed, the frozen diagnostic model attains only 3.5714\% BAC, the 28-class chance level, with NLL $1.1343\times10^6$ nats. The full-information endpoint is a diagnostic-capability check, not a same-budget policy comparison. The failure to maintain useful diagnosis across production modes therefore extends beyond the acquisition ordering. Replacing reference candidate likelihoods by deployment likelihoods also yields no established low-budget improvement in either condition. These results locate a boundary of the frozen model and reference distribution; they do not imply that Mode~2 is intrinsically undiagnosable. Full trajectories, shared-state estimates, numerical checks, and the likelihood-substitution control are retained in Appendix~\ref{app:new-conditions}.
+
+\FloatBarrier
+\subsection{Discussion}
+\label{sec:discussion}
+
+The evidence supports a structured estimator of diagnostic gain whose value can be examined at distinct decision levels. \ccg{} improves acquisition over posterior separation in the original independent TEP comparison, and its candidate-estimation and shared-state selection benefits persist against the stabilized five-seed regressor on new same-condition runs. The hydraulic study adds a low-budget advantage over Global OOF and identifies settings in which EIG and kNN choose more useful evidence. The stronger learning-based comparison also shows that better one-step estimates need not yield a confirmed advantage over the complete acquisition trajectory. Earlier selections change later posteriors and candidate sets, while BAC depends on the winning class rather than the continuous true-class log score used to train the estimator. These distinctions explain why the paper evaluates estimation, selected gain, and autonomous diagnosis separately.
+
+The mechanism controls make the method's applicability more specific. Contextual reference weighting improves on global averaging in several hydraulic tasks, whereas the cooler's initial error is sensitive to the likelihood model used to evaluate historical candidate outcomes. Reference support matters as well: reducing retrieval to fixed 25\% subsets worsens selected gain for valve, pump, and accumulator diagnosis, but improves the cooler mean and produces nonmonotone changes across subset sizes. This is a dependence on reference composition, not a training-data-efficiency result. Moreover, $\kappa=8$ increases four-task low-budget candidate MSE by 2.74846 $\mathrm{nats}^2$ (0.88158 to 5.46047) and reduces selected gain by 0.023997 nats (0.008794 to 0.042838) relative to $\kappa=0$. ESS shrinkage has a clear support-balancing role in the construction, but the observed effects do not establish uniform low-support protection. The corresponding exploratory strata, reference subsets, and coverage checks are reported together in Appendix~\ref{app:mechanism-analysis}.
+
+Class-probability quality, candidate-gain quality, and continuation quality also require separate treatment, consistent with decision-oriented calibration \citep{zhao2021decisions}. In the controlled mechanisms, substituting the true outer posterior reduces perturbed-condition oracle regret by 0.007631 nats (0.004731 to 0.011476), supporting the role of decision-relevant class weighting. The deployable \ccgg{} gate provides its own positive evidence in the independent perturbed-SCM summary, while its incremental TEP acquisition benefit and the primary matched-cost benefit of stopping calibration remain unconfirmed. The TEP training diagnostics help explain the near-zero mixture: high-confidence states account for 99.98\% of constant-mixture curvature, and the largest 1\% account for 82.79\%. These are mixing-sensitivity contributions, not shares of the original estimator's error. Tested segmented and unregularized alternatives lower training MSE without improving development-holdout performance; the latter's large full-grid error increase is concentrated at $t=16$. Appendices~\ref{app:budget-scope}, \ref{app:gate-diagnostic}, and~\ref{app:gate-holdout} give the budget, optimization, and holdout analyses.
+
+The new-condition results further separate acquisition quality from the transfer of the diagnostic model itself. Some BAC benefits survive the Mode~1 magnitude change, whereas useful diagnosis is lost under the tested Mode~2 transfer even with full observations. Adaptation of the diagnostic model and reference distribution is therefore a concrete next question before extending acquisition claims across production modes. The acquisition rules also remain greedy with respect to immediate gain; a sequence may be useful even when its individual next observations are not, as non-greedy acquisition research makes explicit \citep{valancius2024aco}. Future work can examine this continuation value and the deployment distribution of stopping scores while retaining the distinct evaluation endpoints established here.

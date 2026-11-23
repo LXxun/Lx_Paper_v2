@@ -1,0 +1,416 @@
+{
+  "source_unchanged_after_report": true,
+  "file_count": 82,
+  "files": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1_report/summary.json",
+      "bytes": 86970,
+      "sha256": "a2580bdccc2f8a46939704ddfd68a070af4e3da79c84ecc43d59f9fe6ac2027f"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/stopping/summary.json",
+      "bytes": 65603,
+      "sha256": "f16b78a9b6d6631ddf611f9880fe68e4b4095130c879e663fbb529e4e3faff56"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/completion.json",
+      "bytes": 220,
+      "sha256": "053f04999f175ce1ab5f6fdabb348336b9ef3471085099dedd8c606830a30182"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/checksums_sha256.json",
+      "bytes": 1996,
+      "sha256": "ee28c58c7ddb26e426a4de6ecf93e58fea15fedf269c2888e2a9ac619d9d5c04"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/auc_summary.json",
+      "bytes": 1346,
+      "sha256": "9de3ab16691a474726094534ab95830593a7c7df42c342bed3a06291fd2064c5"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/ccg.npz",
+      "bytes": 961905,
+      "sha256": "31683d8b5339be688f92bf59e9770959c5cc0d4da5cd2dc0aa3b7d199a2cddcd"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/checks.json",
+      "bytes": 3066,
+      "sha256": "002e74221d2e41b40ef2144dd46146e7c48a6ab01136cbe095f66c17ca3a2d23"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/environment.json",
+      "bytes": 422,
+      "sha256": "6c6c63540f701f3d83321d6eacf03250b51b72de7740ff8e2f38dc973510e9a4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/input_audit.json",
+      "bytes": 1215,
+      "sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/insample_contextual.npz",
+      "bytes": 963879,
+      "sha256": "724dbfdcc68a978d91a8944533d47bf0d7082036e59b02115f373e554ed7938a"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/knn_empirical_gain.npz",
+      "bytes": 960175,
+      "sha256": "821944ea895a7ca701c19e22fd6d6ae0a7ce63208d398be929929584280cf1e3"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/mean_separation_fixed.npz",
+      "bytes": 908329,
+      "sha256": "5f7e7bd62b675e6bd428dc76b1dbc54ed3025127efe56978fd942075e9a75f86"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/metrics.csv",
+      "bytes": 6771,
+      "sha256": "408a463a91a27c1cf785cc54aa601cd4097d533cd3c74404b88ead71a31c78b0"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/metrics_full.json",
+      "bytes": 853965,
+      "sha256": "f578c94cf50416ad99aace1f6861fddd31b5575100d9f75015cb5d18484105b9"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/oof_fixed.npz",
+      "bytes": 904559,
+      "sha256": "26633d4182f5357293181e8334bbc977ad214c2595e379db29e63ed34c6d5ecf"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/oof_global.npz",
+      "bytes": 962259,
+      "sha256": "e4e21176d08545691794473270a0df72e050b4f4c789afa4dc6e2c80861a7ae9"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/paired_bootstrap.json",
+      "bytes": 1536,
+      "sha256": "994f2087aaef58f7dd9aa2dfe8f8b54e51c8b47149f4ddd83ac03f7ce5d05238"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/plugin_eig.npz",
+      "bytes": 962592,
+      "sha256": "aa64c2ba9c5196b7320ed93c053e7c0c8465359dd645f7f14f7653931d1d8f70"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/posterior_fisher.npz",
+      "bytes": 954116,
+      "sha256": "e2d2a1e157ce9340677d32cf9ca9f2a9c33034a302e8ee52d2cb998c01c682a5"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/posterior_mean_separation.npz",
+      "bytes": 950935,
+      "sha256": "0d5e349376432d0cdb53d6442b02fa9a961a17c634a1083c0a80d2e9c0448aaa"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/source_rows.json",
+      "bytes": 1164997,
+      "sha256": "aaf038be0b9ed5762e3f88ecec236fd9a6003b353801d1cb67e8d4ed3b8d6bef"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/start_receipt.json",
+      "bytes": 164,
+      "sha256": "2b194606198925a8c89e3474fc7ae3826848a065501b3117d7cf97b356379920"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/stopping_probe.json",
+      "bytes": 15886,
+      "sha256": "7ba26e72fc58a27cba1d8788b53f7510fbffb5cdbebc3a9fd0b813c3d62d2956"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/summary.json",
+      "bytes": 1647,
+      "sha256": "4740519f25ee8dc3070b1454849840c1a01b20f52307db14a9ada0c0f987d073"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/test/timing.json",
+      "bytes": 376,
+      "sha256": "256a1b5a39a079bf3467b193a82a13319dc01868969d2472d1717a385d63f996"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/completion.json",
+      "bytes": 156,
+      "sha256": "4e1fb1e23898b0590ec46789e75ffb045bdcb2e58cb5cde8ee91c5fa6f3825ca"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/checksums_sha256.json",
+      "bytes": 2130,
+      "sha256": "6a85ca48f02341de1c5158f64acf204898f5aad23fde6d59880283b909d7874d"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/auc_summary.json",
+      "bytes": 1315,
+      "sha256": "a52a61fda4821eea67b9d95177e500aa24f6f0df6cbee13a876d567670a048c8"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/ccg.npz",
+      "bytes": 2202124,
+      "sha256": "91d6ed2c2aca6c7347057ebc2522c83bdbf0797c2e382948bb01c285e15c9796"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/checks.json",
+      "bytes": 285,
+      "sha256": "d37c453a94176ebd2b8211dbd357a85d9f21c5b18877b8406ed1abd708c37a66"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/confirmation_arrays.npz",
+      "bytes": 174096,
+      "sha256": "dde5d87f0552a01811ea5eba9e010575cf56aa59ece89800c98f627fdd0af6fe"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/environment.json",
+      "bytes": 173,
+      "sha256": "94f3e9c00c4ddaf84e4870f07f40c19ab5331f8705d998342822f7b8add55793"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/frozen_before_evaluation.json",
+      "bytes": 1731,
+      "sha256": "8642f347a87a9fa1eadf18b936b98cb3ef22cd10a255c470ab42cf5fd53f50f9"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/input_audit.json",
+      "bytes": 688,
+      "sha256": "021e4c45591c09ab97abcd7c07be4ccf1228dde6d66e035a52c61b0b2cecde77"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/insample_contextual.npz",
+      "bytes": 2207187,
+      "sha256": "f9059d8415089395489ee588c8312bdd50580a9f3441fdf7d28ed5cff923c82e"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/knn_empirical_gain.npz",
+      "bytes": 2198263,
+      "sha256": "8fc7e83f06e0a63ee440bc8d465a190e46722cdbd250b000a31d58d8d54c61c3"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/mean_separation_fixed.npz",
+      "bytes": 2075805,
+      "sha256": "cdaa82a3907c7702fb492386ae37f3ee2f22841f6b276f5958bb47a2a234ffa6"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/metrics.csv",
+      "bytes": 7127,
+      "sha256": "1bdd1e9c59fe6edc1a7f2cbb28516608af556ac6d1052559601637bb8536f0fb"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/metrics_full.json",
+      "bytes": 855606,
+      "sha256": "168e9532749c8dd9c96c48d776e0dc42db491c756cec40cfbb782a1bcdff61ac"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/oof_fixed.npz",
+      "bytes": 2068509,
+      "sha256": "2554ad4669653ee5094ef863f77e0a32aa16b7e1a9c3a68a94bffc4eafb0893a"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/oof_global.npz",
+      "bytes": 2201754,
+      "sha256": "c19bc11d4f5c8bb2f22c43a7c9eb842a6329c2e44120fba290f1424d4d85850b"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/paired_bootstrap.json",
+      "bytes": 5557,
+      "sha256": "28929613f28f85ba0e6886558a2761b0e78ea6abe3458f259d961ce25ab48aa5"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/plugin_eig.npz",
+      "bytes": 2202836,
+      "sha256": "026671fd3caca3537ced371cf729b0f5dc8c75c9a87a261fe8c0c92cfe5baa2a"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/posterior_fisher.npz",
+      "bytes": 2189497,
+      "sha256": "7f67a8e1ab12658809501053770d4bdf9ab82c90bad2c50fe7f2d3cf707beb1d"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/posterior_mean_separation.npz",
+      "bytes": 2181412,
+      "sha256": "416de01035dfebaab22b2e3274303b11ea31332395f912d621cc519d4099b8b3"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/protocol_frozen_before_extraction.json",
+      "bytes": 2189,
+      "sha256": "2766b7dd665bdadeb84e4b30fed6c11b069d3aa3cfc7b5810c16a87d8719412e"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/source_rows.json",
+      "bytes": 266191,
+      "sha256": "f9912136b2ecae3d557d90460ad7b619c51eeb845bdbd4ddee02fb8b0a7135e1"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/stopping_probe.json",
+      "bytes": 18390,
+      "sha256": "21f3ff9614a540d744cc609ac1be359c312360dd656d7f428255eb7b77b55d48"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/tep/confirmation/timing.json",
+      "bytes": 371,
+      "sha256": "a48c7a803ef7ddc41a460fee6c1436750b86a319c0733e446eeb18896f154b7d"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/completion.json",
+      "bytes": 225,
+      "sha256": "f6893a586f69578a4bccbf0cc130d385463568c230d27978bf426819cedaf867"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/checksums_sha256.json",
+      "bytes": 2459,
+      "sha256": "f5a8ffedee9823e892dc132b0141ef61b7e74092d38b076eca7432206586fe23"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/auc_summary.json",
+      "bytes": 2234,
+      "sha256": "82527d79d506592038d830fd17df38bd021c78fa8bac33f505da35f4fae4146f"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/ccg.npz",
+      "bytes": 1094442,
+      "sha256": "d599eebf90e037d785bb41ce6e84283363b5ab6487ffa786a435594dc3091682"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/ccg_h0p5.npz",
+      "bytes": 1094442,
+      "sha256": "d599eebf90e037d785bb41ce6e84283363b5ab6487ffa786a435594dc3091682"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/ccg_h1p0.npz",
+      "bytes": 1094345,
+      "sha256": "72a6a842b16d56844654dd6c030f9db78302385610cca1d3ef6ef0d250ae9515"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/ccg_h2p0.npz",
+      "bytes": 1094212,
+      "sha256": "42cc2d37bd9580bfba38c04aa3ce4d3003d4a80dc0e58e231c0705c69acdb7f4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/checks.json",
+      "bytes": 311,
+      "sha256": "3df73cd7597fec08fd3236ba4c06e12a38879504af1c3e74345df1fcd25e485b"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/environment.json",
+      "bytes": 422,
+      "sha256": "41f01e97e3d40a7d8eec1788074efbb3e0110a9d9f42fa7769c2a3f725f9cb63"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/input_audit.json",
+      "bytes": 1215,
+      "sha256": "c8b68d690d03e41eff0e19fce8ad02bd8cf4510bee89b2ddb217a0ce54f2c555"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/insample_contextual.npz",
+      "bytes": 1097357,
+      "sha256": "3a356e2543677af196a999878bdafeccaea2f8c7ceec0c7c7b930e122f12575d"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/knn_empirical_gain.npz",
+      "bytes": 1094501,
+      "sha256": "fdba37e3e7d806e2e063ed2d918fdca47984edf673b21f0c97f9cc1abe430fc4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/knn_empirical_gain_k10.npz",
+      "bytes": 1088836,
+      "sha256": "e3c35718d5967f41cd584aba36cef58c78c6c939406e75b1e16386fe88b6c719"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/knn_empirical_gain_k20.npz",
+      "bytes": 1089830,
+      "sha256": "647dcbec3a13fb65ca367f7b2c52fea316b46caea819ecf46fc513a373ea5cbb"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/knn_empirical_gain_k40.npz",
+      "bytes": 1094501,
+      "sha256": "fdba37e3e7d806e2e063ed2d918fdca47984edf673b21f0c97f9cc1abe430fc4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/mean_separation_fixed.npz",
+      "bytes": 1031116,
+      "sha256": "c835854ca4b439ffd4bf16a9697e3306549b2d305664d74b7ab54b0e60c54ccd"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/metrics.csv",
+      "bytes": 11065,
+      "sha256": "93937121a568c9373d70f24add51bac9b7e58c1a49ca57630202a5232d74905c"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/metrics_full.json",
+      "bytes": 1335335,
+      "sha256": "f876c25a9de763f15600829ae72cfa6f01731bfeb13e9beb708e1007d487ecb3"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/oof_fixed.npz",
+      "bytes": 1028128,
+      "sha256": "6c1b53a7d1900aebc7cb9edc65a400f093a8067e2de17ac97ba0e32d1003474a"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/oof_global.npz",
+      "bytes": 1094277,
+      "sha256": "b5542975c4274ef663ccb8428e596e4d358f71975f58117621cdc842b7517ef5"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/plugin_eig.npz",
+      "bytes": 1095814,
+      "sha256": "061cde8d3b838d5b0ce6d6d3c9076bca5b9463c1c768ce759b2642a2b9056a47"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/posterior_fisher.npz",
+      "bytes": 1089048,
+      "sha256": "ada56a10c79699b33f2ab5e40322cb370a52ef3e514ba555ff18b12da70f4d47"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/posterior_mean_separation.npz",
+      "bytes": 1086451,
+      "sha256": "c1a7f338a0bc984997298bf686dd3cc7718ca16acf07fa5a8977f63240608ebd"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/source_rows.json",
+      "bytes": 1323666,
+      "sha256": "7f85e273e2573bf4ce189999a3c32f4ca40b44b9a8866f612790b28ec18606f5"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/start_receipt.json",
+      "bytes": 106,
+      "sha256": "24f7f89127761d31ed8b1cde794100ef6dfdb2ed51116a678245da20e29872d4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/stopping_probe.json",
+      "bytes": 16076,
+      "sha256": "aaa2779724ccf6f4b7511314f28359c7e2a3e862b0653fbe387993015004606a"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/summary.json",
+      "bytes": 2601,
+      "sha256": "c1354fb5c6f1bcdf015751d378af381c31f7fe1ce0527e154b3239d689010969"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/validation/timing.json",
+      "bytes": 622,
+      "sha256": "6d430e87a616963aed5ac66de5da2d2fd3cdb47b129ac32aabf24a9dcdd67ad5"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json",
+      "bytes": 4834,
+      "sha256": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/quadrature_audit.json",
+      "bytes": 27495,
+      "sha256": "6bd0a1e0ce2191e1b517961cd0780efced023d55b8ba8906d9f9d6059767aa7c"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/stopping/bootstrap_validation.npz",
+      "bytes": 1766026,
+      "sha256": "7a39c8c7bde8f50053ed8783a0207ff6b66bb1b1614e96017504e3655b4de979"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/stopping/bootstrap_test.npz",
+      "bytes": 1576864,
+      "sha256": "74070bd45e353ee78f3116f4917ee2d9b385c70018e341a454818bd206a812c4"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/stopping/bootstrap_confirmation.npz",
+      "bytes": 2401688,
+      "sha256": "63be33df1022c87c53d48009a3b15767fcb7feb4d328b55087504ca5f90f7aa1"
+    }
+  ]
+}

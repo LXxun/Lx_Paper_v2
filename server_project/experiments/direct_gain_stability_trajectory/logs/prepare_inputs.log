@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/prepare_inputs.py", line 49, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/prepare_inputs.py", line 37, in main
+    np.testing.assert_array_equal(raw['X'][tridx],nested['source_X_native']);np.testing.assert_allclose((raw['X'][tridx]-b['scaler_mean'])/b['scaler_scale'],b['X'],atol=1e-12)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         verbose=verbose, header='Arrays are not equal',
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         strict=strict)
+                         ^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 51 / 47437 (0.108%)
+Max absolute difference among violations: 1.11022302e-16
+Max relative difference among violations: 1.01154426e-14
+ ACTUAL: array([[7.201941e-01, 3.665663e+03, 4.474359e+03, ..., 1.892950e-01,
+        5.400145e+01, 4.351039e+01],
+       [7.178895e-01, 3.663021e+03, 4.481006e+03, ..., 1.886709e-01,...
+ DESIRED: array([[7.201941e-01, 3.665663e+03, 4.474359e+03, ..., 1.892950e-01,
+        5.400145e+01, 4.351039e+01],
+       [7.178895e-01, 3.663021e+03, 4.481006e+03, ..., 1.886709e-01,...

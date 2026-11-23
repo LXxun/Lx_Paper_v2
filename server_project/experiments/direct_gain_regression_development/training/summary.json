@@ -1,0 +1,233 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-002",
+  "n_states": 8099,
+  "n_sources": 1157,
+  "epochs_completed": 200,
+  "optimizer_steps": 12800,
+  "stop_reason": "max_epochs",
+  "best_epoch": 197,
+  "final_patience_counter": 3,
+  "initial_weighted_mse_nats2": 0.4028625291271146,
+  "final_weighted_mse_nats2": 0.26315211170356695,
+  "best_weighted_mse_nats2": 0.2622522250058841,
+  "initial_weighted_normalized_mse": 1.0038813853683997,
+  "final_weighted_normalized_mse": 0.6557410713574763,
+  "best_weighted_normalized_mse": 0.6534986699440168,
+  "training_objective_reduction_percent": 34.902800323944746,
+  "regularization_penalty": 0.0,
+  "training_seconds": 15.553870229021413,
+  "total_seconds": 16.841312607983127,
+  "gpu_peak_allocated_bytes": 86060032,
+  "gpu_peak_reserved_bytes": 92274688,
+  "checks_passed": 51,
+  "negative_target_count": 80582,
+  "negative_prediction_count": 98494,
+  "s2": 0.4013049101207052,
+  "metrics": [
+    {
+      "method": "direct_gain_regression",
+      "scope": "all_states",
+      "n_states": 8099,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.2622522250058841,
+      "candidate_rmse_nats": 0.5121056775763027,
+      "mean_selected_realized_gain_nats": 0.45199459249460705,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "decision_t_lt_16",
+      "n_states": 6942,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.2961428326681798,
+      "candidate_rmse_nats": 0.5441900703505897,
+      "mean_selected_realized_gain_nats": 0.46670904541312497,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "terminal_t_eq_16",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.05890857903211009,
+      "candidate_rmse_nats": 0.24271089598967346,
+      "mean_selected_realized_gain_nats": 0.3637078749835002,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_0",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 1.062439629629296,
+      "candidate_rmse_nats": 1.0307471220572464,
+      "mean_selected_realized_gain_nats": 0.7234426040683337,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_1",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.33569934741195895,
+      "candidate_rmse_nats": 0.579395674312433,
+      "mean_selected_realized_gain_nats": 0.48771098841221466,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_2",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.14255539212884122,
+      "candidate_rmse_nats": 0.3775650833019934,
+      "mean_selected_realized_gain_nats": 0.4654605321194577,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_4",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.0992809620628286,
+      "candidate_rmse_nats": 0.3150888161500319,
+      "mean_selected_realized_gain_nats": 0.3886301450192718,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_8",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.07278330438407486,
+      "candidate_rmse_nats": 0.2697838104558442,
+      "mean_selected_realized_gain_nats": 0.36997236617597706,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_12",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.06409836039207896,
+      "candidate_rmse_nats": 0.25317653997177336,
+      "mean_selected_realized_gain_nats": 0.3650376366834947,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "direct_gain_regression",
+      "scope": "budget_16",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.05890857903211009,
+      "candidate_rmse_nats": 0.24271089598967346,
+      "mean_selected_realized_gain_nats": 0.3637078749835002,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "all_states",
+      "n_states": 8099,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.33930327203172006,
+      "candidate_rmse_nats": 0.5824974437984428,
+      "mean_selected_realized_gain_nats": 0.3436520353612719,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "decision_t_lt_16",
+      "n_states": 6942,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.3735793669702238,
+      "candidate_rmse_nats": 0.6112113930304505,
+      "mean_selected_realized_gain_nats": 0.364881129844006,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "terminal_t_eq_16",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.13364670240069712,
+      "candidate_rmse_nats": 0.36557721810952215,
+      "mean_selected_realized_gain_nats": 0.2162774684648684,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_0",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 1.0633126632870402,
+      "candidate_rmse_nats": 1.0311705306529275,
+      "mean_selected_realized_gain_nats": 0.6859270361465757,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_1",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.40077677946817636,
+      "candidate_rmse_nats": 0.6330693322758387,
+      "mean_selected_realized_gain_nats": 0.36734035141442495,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_2",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.27104041678023894,
+      "candidate_rmse_nats": 0.5206154211894217,
+      "mean_selected_realized_gain_nats": 0.35952893989874773,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_4",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.1997187061263049,
+      "candidate_rmse_nats": 0.4468989887282191,
+      "mean_selected_realized_gain_nats": 0.2998909248742567,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_8",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.17890571880137832,
+      "candidate_rmse_nats": 0.42297247995747705,
+      "mean_selected_realized_gain_nats": 0.24661818847445546,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_12",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.12772191735820448,
+      "candidate_rmse_nats": 0.35738203278593134,
+      "mean_selected_realized_gain_nats": 0.2299813382555752,
+      "interpretation": "in-sample training diagnostics"
+    },
+    {
+      "method": "ccg",
+      "scope": "budget_16",
+      "n_states": 1157,
+      "n_sources": 1157,
+      "candidate_mse_nats2": 0.13364670240069712,
+      "candidate_rmse_nats": 0.36557721810952215,
+      "mean_selected_realized_gain_nats": 0.2162774684648684,
+      "interpretation": "in-sample training diagnostics"
+    }
+  ],
+  "development_numeric_reads": false,
+  "test_numeric_reads": false,
+  "diagnostic_models_fitted": 0,
+  "interpretation": "Training-only fit diagnostics; no generalization claim before separate frozen evaluation."
+}

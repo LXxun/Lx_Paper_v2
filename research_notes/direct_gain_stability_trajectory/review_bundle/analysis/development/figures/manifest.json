@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-004",
+  "cohort": "development",
+  "created_utc": "2026-11-23T04:49:00.927314+00:00",
+  "input_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/metrics.csv": "52afdecac00a7c74e16f6cb6805e24acf3b16e307ef107708d8b250a3e8d39c5",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/paired_comparisons.csv": "0dbf81e0299d08b053262f75e5b265d7abaaf9027061a14ab11e0c08c26e9df1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/summary.json": "2f764ac67ea6ef7cb63a95611dde6b627d21e71a29d8ffd105d7cdedd9f958e1",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/analysis/development/completion.json": "4cc59887421d71adb0fcaf1626722c109756453a094612e6969bfe8f907f0845",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/build_figures.py": "e744f8d009e608b2a51a77d8c4c810d1ae389c6d832e6219a974e1c83e8066d2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112311/training_curve.json": "539d3b0747f84b97431ff16265da755a0056a399ff6cbfdac1e4b830dc2f66ed",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112312/training_curve.json": "890a167aa4caeec8f292cdd6aef8e97510f0dc2b2bab169fcb643f85d392a037",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112313/training_curve.json": "3bc3228b8c51e41ba71b0ea762a58f5c3ade1c4f9f3b4177a329e21e2b457c10",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112314/training_curve.json": "dbe01d48f13955a09905f9d47406b440b95f79475b78ec16f0d1ded507f4f00f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112315/training_curve.json": "9cf1c196738bacbbc47f0c16701c258d7c0f7939ae463a1b8d4ca94de9cbbb14"
+  },
+  "inputs_unchanged": true,
+  "figures": [
+    "adaptive_bac_nll",
+    "paired_low_budget_endpoint",
+    "shared_state_gain",
+    "training_stability"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "intervals": "pointwise percentile, no simultaneous adjustment",
+  "selected_configuration": "lr1e3_drop3"
+}

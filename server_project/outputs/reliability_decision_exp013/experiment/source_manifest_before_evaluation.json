@@ -1,0 +1,896 @@
+{
+  "files": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp013/frozen_before_new_data.json",
+      "bytes": 23080,
+      "sha256": "982d7829079631e7d4e452acc710e7d78591a66a019276c5d3ea966807b38b3f",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/scm/pilot_v1/seed_11.npz",
+      "bytes": 9723811,
+      "sha256": "dcc23c359c12f563538c2988279486fd20ddf33464f8b7c4bbe78c23c7d9e847",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/scm/pilot_v1/seed_23.npz",
+      "bytes": 9722769,
+      "sha256": "1ada6e0d5e47cc0154087ab6203ae75747e002cf45df65aac948c11ab582172a",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/scm/pilot_v1/seed_47.npz",
+      "bytes": 9721357,
+      "sha256": "b64e891ebfd0d41085ace9ad9660e3b1cdb82c0d947e5b1885b5d29caeb6ffab",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v1/run_manifest.jsonl",
+      "bytes": 1569216,
+      "sha256": "cf967fc4c0711b891dc279340c935fc891b08e0bbdf2273a4bcbeb7ebe13ad18",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_v2/run_manifest.jsonl",
+      "bytes": 1569261,
+      "sha256": "d79633d3c4cf35c0f2a45b967c0633585310c34513e54592d85a2d75acbda08f",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_minimal_v1/run_manifest.jsonl",
+      "bytes": 4707285,
+      "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_confirmation_exp013/protocol.md",
+      "bytes": 7956,
+      "sha256": "56c8cc9dcd369e955220d01a9c0054dce2be3f52ede343f0c5453808dd9377d2",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "protocol"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_decision_exp012/protocol.md",
+      "bytes": 7966,
+      "sha256": "259eb49fe4b53532c2926ae560164ebdd3b97ef8fe17e10fe5ba5012bee5bf98",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/independent_state_sources.npz",
+      "bytes": 19430,
+      "sha256": "c1e4329b463bb4cf1bb9d94604d4aca51cc48c12005640b1232bb38b8e6b9e11",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/integration_lock_before_state_generation.json",
+      "bytes": 526,
+      "sha256": "7376092085cbc6f4c272aea4853a2a054836432ea3a3d8f9b74200f31bf28c94",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/oracle_audit_clean.json",
+      "bytes": 9980,
+      "sha256": "62a2fa020af13f9d773f5f3258175f439b0791f11bcafc7a5e506cce3cbdce3f",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/oracle_audit_perturbed.json",
+      "bytes": 10104,
+      "sha256": "a89188736a9d444574f12c4ec53fa671112ab11714cd15c78fb9dff4b7014441",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111801/training_and_models.npz",
+      "bytes": 5771769,
+      "sha256": "bf02b4b73d8d7dc3c12f0322a254cc02803e296bdf747b80e87ba31c91b4385b",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/independent_state_sources.npz",
+      "bytes": 19422,
+      "sha256": "4e6ab8996742e2671223cbf4c8589c19b4e41398d14d164cc343c3e88ae8bb8d",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/integration_lock_before_state_generation.json",
+      "bytes": 526,
+      "sha256": "6a06540ed2bd673ca371ddaf49ef6eb73b3eca10ccc69bd51112ba3126b38ba8",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/oracle_audit_clean.json",
+      "bytes": 9988,
+      "sha256": "664144adb1839685f7bb4f4adcc85d8c9ef496b367ebb7a7fa4607bfea9aef21",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/oracle_audit_perturbed.json",
+      "bytes": 10180,
+      "sha256": "953feb0eddce95ac6f9851a0e8a23cf620c8276e22f74f033f87eca81d216e86",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111802/training_and_models.npz",
+      "bytes": 5770426,
+      "sha256": "7540c1d4621a4c1ffa742f19e677abe9067d1cb8b0c52891d89c720b361ca5ac",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/independent_state_sources.npz",
+      "bytes": 19429,
+      "sha256": "e1d6468a803560913dbbd791becaff740397d9b54224b4dddd11d1523ab81adf",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/integration_lock_before_state_generation.json",
+      "bytes": 526,
+      "sha256": "ec2ab3af988a549ebeabec94507b641d992956e20f7d6cf69133277d0387bbe3",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/oracle_audit_clean.json",
+      "bytes": 9955,
+      "sha256": "5ed9b07549a400d2af44b8d90ff68f5cff9b4d7ac71d53be66e4e70cc3e3b571",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/oracle_audit_perturbed.json",
+      "bytes": 10172,
+      "sha256": "cf8d1df886d420c853a2dc9b2669ac9cc38e341d5900c00698e896e584f367f6",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm/seed_2026111803/training_and_models.npz",
+      "bytes": 5771010,
+      "sha256": "050953c73429306838461b863ecb3e23894a0bccb179285d68e615772ce35f35",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/fit_lock_before_evaluation.json",
+      "bytes": 9515,
+      "sha256": "3802524bc9abbf07efbf6adeb6c1352c3dbe304297b4c1296ba50b9f60c361a6",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/clean/audit.json",
+      "bytes": 77290,
+      "sha256": "733453d2dd86b99c1e2b3d55980c882500031e6b1bc9492a9977eb50efc7607a",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/clean/fit_diagnostics.json",
+      "bytes": 1936,
+      "sha256": "6785cbfaa28b9c0d1066905623f4056fc8ac8d4ae62ebb2f300ce834ca0b544b",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/clean/legacy_model.json",
+      "bytes": 2513,
+      "sha256": "3fc6339d55efbd2b5b398a586818edf3d807f8dd6153882783019a2ca2d7d2f7",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/clean/model.json",
+      "bytes": 4762,
+      "sha256": "c9ea07f937264627f682167e5abc1217804e57e8806373f1609a0600577b4986",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/clean/nested_arrays.npz",
+      "bytes": 74699,
+      "sha256": "319beedc99e549d6a9e651191f9edb12cb196e6d3c089b23922e73146a967119",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/clean/states.npz",
+      "bytes": 774971,
+      "sha256": "0ac82bb77f9aed406661981192db0127ea8ef9cc3deccad2a67be67c97b2b05b",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/perturbed/audit.json",
+      "bytes": 77298,
+      "sha256": "e2f224f541a0630e158d3f7ddbc91a7af271a21b4c7a1c3ee3b025a42ed58844",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/perturbed/fit_diagnostics.json",
+      "bytes": 1928,
+      "sha256": "11039195f5f2951e3cb102ba3725a27d5ca401911945d694e1f7bcc2f9bd117e",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/perturbed/legacy_model.json",
+      "bytes": 2508,
+      "sha256": "50311c434a137f7d3570ad30d350756157d34ac954fb89633f106460c9711222",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/perturbed/model.json",
+      "bytes": 4730,
+      "sha256": "b55515663362c1731c6ed63a5bdad36a982b345f96046e06e80c62e2272c043f",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/perturbed/nested_arrays.npz",
+      "bytes": 75309,
+      "sha256": "648001be6e6d77bf0cf0f62fc0acec0e9d7bf351fb4368de917d29600fb48ca8",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111801/perturbed/states.npz",
+      "bytes": 779307,
+      "sha256": "f22937020368e1585bbd1303b80489723e15afbc5e3160db5184d5c7d1eb9dae",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/clean/audit.json",
+      "bytes": 77301,
+      "sha256": "22f67b7c3013ccd1bc12da2eb4995fc22cda476446e3c8ca38b20c4914a559a3",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/clean/fit_diagnostics.json",
+      "bytes": 1922,
+      "sha256": "b0015781929d25214c4ea97fdf390a2f369a0f6c02336886dc42b3ac0ab2c52a",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/clean/legacy_model.json",
+      "bytes": 2509,
+      "sha256": "2c64c12936f793b7547cd01ce940bb47869e41382fdd5dc85a37193d75b674fa",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/clean/model.json",
+      "bytes": 4750,
+      "sha256": "35230fd939adafec424eb688758704bcf128a961c34a53024b82a20fbfc9afb5",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/clean/nested_arrays.npz",
+      "bytes": 74854,
+      "sha256": "08b19171fbed8da3085533edeb495768c23a386ac9fd6c6d2fac2224e6338f71",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/clean/states.npz",
+      "bytes": 772339,
+      "sha256": "45a48b2f9cfa92d812e8a9a9faeae776bdba96da99d755f2c3e961c6b4560a78",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/perturbed/audit.json",
+      "bytes": 77305,
+      "sha256": "e39ad58f2404c24c535bb49500114dd37a558d400a8fabbff1c7aac91501585f",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/perturbed/fit_diagnostics.json",
+      "bytes": 1927,
+      "sha256": "ed92501b9c1c228632f95d9dd4ee9e5e8422eed7d99be801cef41354cfdac3cc",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/perturbed/legacy_model.json",
+      "bytes": 2498,
+      "sha256": "f58e88c988de2a78fc144bc90b33912aaa59af9a63d299ec8ed584633e69495e",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/perturbed/model.json",
+      "bytes": 4751,
+      "sha256": "87c55f2ac6b74d2b76366804b4be842059f120106aa2f665633a37edf7db8c9b",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/perturbed/nested_arrays.npz",
+      "bytes": 74496,
+      "sha256": "750d3a874ad6a38448bc928a43045a81bbc0b760a4ad5e18cd3054641826fdd4",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111802/perturbed/states.npz",
+      "bytes": 778765,
+      "sha256": "52c673c1e252e227c7c8b4f79b2f0835bc4cd7643f0167499d8b6e8ccda49630",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/clean/audit.json",
+      "bytes": 77290,
+      "sha256": "eb23ea763f43b76f31a3e42d75abb40d0255159d4be01392b8240c7d47d38f29",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/clean/fit_diagnostics.json",
+      "bytes": 1931,
+      "sha256": "179b5f3fa30fa3d30934e611491fa6e203abeb58f903da9da722fdd1e57a0ca1",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/clean/legacy_model.json",
+      "bytes": 2522,
+      "sha256": "333146dc3477ad3947414a7eb8d7c2901eb6372cc0fc7b4e0f3e17aec16544e3",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/clean/model.json",
+      "bytes": 4783,
+      "sha256": "01e0deb3b401faa8b648f0e7c89a13b44306b61bc840389bfaec518692aaff89",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/clean/nested_arrays.npz",
+      "bytes": 74637,
+      "sha256": "d0c24561766bd1661c8144ed49e69d5f269fdc6d95547622589763daa26ed255",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/clean/states.npz",
+      "bytes": 769480,
+      "sha256": "849015e5378fe0b6b9b35f3666fe716e3379cadfbc94acfac0e989ed2df5aa53",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/perturbed/audit.json",
+      "bytes": 77297,
+      "sha256": "88b7eaba57c370766e3dc8e693997de4118a568dd86077509a8c69c4635e7ee7",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/perturbed/fit_diagnostics.json",
+      "bytes": 1923,
+      "sha256": "fc3f139601239ec34f2750cf1d0567860d578dc29bddabeea69b85a29f5b0c26",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/perturbed/legacy_model.json",
+      "bytes": 2492,
+      "sha256": "4ea00bb6be2b009abbf5a7b4809af68cea13e94ce89b69b050b7cf89242487e4",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/perturbed/model.json",
+      "bytes": 4744,
+      "sha256": "7cd9f64d6e3a2836ddf21919e616a0247fe330a2d484572d61df1461470d46cf",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/perturbed/nested_arrays.npz",
+      "bytes": 75165,
+      "sha256": "7bc087fe87cbf04cb68b362fd356b04540bb1a9e9de8b43cc96f09678cacb7d0",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/scm/seed_2026111803/perturbed/states.npz",
+      "bytes": 781759,
+      "sha256": "8545861da151427fbc59c891f62e54eec40ccaab59d22d665759d3c4da77821d",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/audit.json",
+      "bytes": 172342,
+      "sha256": "31173ff9d4240e77b513343b22a755edee45bfe1c331ee160cbd59856224b55a",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/fit_diagnostics.json",
+      "bytes": 1920,
+      "sha256": "7257df55ef46280addc0cf81e36e9640d38d2384151310a8f09ea249cabd10fd",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/legacy_model.json",
+      "bytes": 2514,
+      "sha256": "5c1156dfeb471bccec27e678270738d658755544587386b37dc1617104312144",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/model.json",
+      "bytes": 4807,
+      "sha256": "66e5e7bdfa89320dc1bacb513e354a18c075b737bc1a61af56377a1af3a4fb52",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz",
+      "bytes": 575593,
+      "sha256": "fb2a81f264ab4f43c0c3ab7d4e410073a5c834e630a7875f4bc74898bd17b260",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/training/tep/states.npz",
+      "bytes": 10918595,
+      "sha256": "0c06b75d4283884b9362bad6e4946739ae5d0c0824960b30289e804c7dedc7f1",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_model"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+      "bytes": 10556534,
+      "sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/selection_lock_before_test.json",
+      "bytes": 4834,
+      "sha256": "b7f5f9b405f2dc5088742d23f23e932c20106cd551c2bbb00dcd22483178eca3",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/scm/seed_2026111801/calibration_clean.json",
+      "bytes": 3278,
+      "sha256": "d15505e9e8a1037ebf3720d296a2d4e3c506d6ddf8f2e08e7489a6a0a10a8ac9",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/scm/seed_2026111801/calibration_perturbed.json",
+      "bytes": 3279,
+      "sha256": "1b1e356bc06adef25289ba8b177332f807b3aaddcc49a7e93a3f4fb54f9ec7b7",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/scm/seed_2026111802/calibration_clean.json",
+      "bytes": 3275,
+      "sha256": "7ac80eb2b3ac14f1634d5a2cd563407784519b32670ab9f4ee0d7b9c8976f6e5",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/scm/seed_2026111802/calibration_perturbed.json",
+      "bytes": 3268,
+      "sha256": "da47467b8f3f1b34a2f96ec388ee42816921f2b0edc2af4f90bc8186ee230813",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/scm/seed_2026111803/calibration_clean.json",
+      "bytes": 3289,
+      "sha256": "1313b4bbe2dcaababf1466f12989a40e908a81c192036dd7d3b8827ea896165a",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/scm/seed_2026111803/calibration_perturbed.json",
+      "bytes": 3262,
+      "sha256": "39acdfe22d1d52ffdf00a045c66be0fc6f454d7b90bdef2842ca47c5d55b2b78",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/tep/calibration_model.json",
+      "bytes": 2514,
+      "sha256": "5c1156dfeb471bccec27e678270738d658755544587386b37dc1617104312144",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_core.py",
+      "bytes": 15687,
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "role": "freeze",
+      "roles": [
+        "code",
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_decision_core.py",
+      "bytes": 21957,
+      "sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "role": "freeze",
+      "roles": [
+        "code",
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/reliability_weight_core.py",
+      "bytes": 20969,
+      "sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "role": "freeze",
+      "roles": [
+        "code",
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_decision_exp012.py",
+      "bytes": 42570,
+      "sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "role": "freeze",
+      "roles": [
+        "code",
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_reliability_v1.py",
+      "bytes": 30178,
+      "sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/scm_generate.py",
+      "bytes": 21538,
+      "sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "role": "freeze",
+      "roles": [
+        "code",
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_baselines.py",
+      "bytes": 18306,
+      "sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_range_subset.py",
+      "bytes": 12914,
+      "sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/tep_window_subset.py",
+      "bytes": 13808,
+      "sha256": "ac73ab1bfcabc1bcd77d60582b4f91d4363598ec8a103cd11e29ddc62e99727b",
+      "role": "freeze",
+      "roles": [
+        "freeze"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/test_decision_core.py",
+      "bytes": 12133,
+      "sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/test_decision_driver.py",
+      "bytes": 10693,
+      "sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "role": "freeze",
+      "roles": [
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/validate_shared_state_gain.py",
+      "bytes": 42497,
+      "sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "role": "freeze",
+      "roles": [
+        "code",
+        "freeze",
+        "frozen_training_source"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/run_decision_exp013.py",
+      "bytes": 36666,
+      "sha256": "3c516fed676d3113d8a9c6113d4f60d2c0882b96923927b9d8573791a1bffeb7",
+      "role": "code",
+      "roles": [
+        "code"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/test_decision_exp013.py",
+      "bytes": 13684,
+      "sha256": "2b259fa7076bd20285c4971feae426db353db33121c94ff1cb2528683b478ab0",
+      "role": "code",
+      "roles": [
+        "code"
+      ]
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/generate_decision_exp013_scm.py",
+      "bytes": 21659,
+      "sha256": "42684c10fd79ec207b96e7a9e8af28434dd77b076a7f1bf310ddfa0268d22978",
+      "role": "code",
+      "roles": [
+        "code"
+      ]
+    }
+  ]
+}

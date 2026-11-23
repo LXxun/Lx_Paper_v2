@@ -1,0 +1,476 @@
+{
+  "representation": "R1",
+  "model": "gaussian",
+  "task": "cooler",
+  "feature_shape": [
+    14,
+    16
+  ],
+  "oof": {
+    "n": 1360,
+    "bac": 0.9027774195859303,
+    "bac_present_classes": 0.9027774195859303,
+    "complete_class_coverage": true,
+    "class_support": [
+      440,
+      450,
+      470
+    ],
+    "confusion_matrix": [
+      [
+        370,
+        66,
+        4
+      ],
+      [
+        52,
+        398,
+        0
+      ],
+      [
+        8,
+        0,
+        462
+      ]
+    ],
+    "nll_nats": 153.99008338322736,
+    "accuracy": 0.9044117647058824
+  },
+  "mean_fold_train_bac": 0.9909418770503494,
+  "mean_fold_train_nll_nats": 6.4970455072238185,
+  "folds": [
+    {
+      "fold": 0,
+      "n_fit": 1030,
+      "n_held": 330,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1030,
+        "bac": 0.9903508771929825,
+        "bac_present_classes": 0.9903508771929825,
+        "complete_class_coverage": true,
+        "class_support": [
+          380,
+          380,
+          270
+        ],
+        "confusion_matrix": [
+          [
+            380,
+            0,
+            0
+          ],
+          [
+            11,
+            369,
+            0
+          ],
+          [
+            0,
+            0,
+            270
+          ]
+        ],
+        "nll_nats": 4.026441386257545,
+        "accuracy": 0.9893203883495145
+      },
+      "oof_held": {
+        "n": 330,
+        "bac": 0.9866666666666667,
+        "bac_present_classes": 0.9866666666666667,
+        "complete_class_coverage": true,
+        "class_support": [
+          60,
+          70,
+          200
+        ],
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            70,
+            0
+          ],
+          [
+            8,
+            0,
+            192
+          ]
+        ],
+        "nll_nats": 128.7575592818084,
+        "accuracy": 0.9757575757575757
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.010000000000000238,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0019754999957513064,
+      "prediction_seconds_train_and_held": 0.004956607997883111,
+      "total_seconds": 0.006932107993634418,
+      "warnings": []
+    },
+    {
+      "fold": 1,
+      "n_fit": 1030,
+      "n_held": 330,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1030,
+        "bac": 0.9966666666666667,
+        "bac_present_classes": 0.9966666666666667,
+        "complete_class_coverage": true,
+        "class_support": [
+          380,
+          250,
+          400
+        ],
+        "confusion_matrix": [
+          [
+            380,
+            0,
+            0
+          ],
+          [
+            0,
+            250,
+            0
+          ],
+          [
+            4,
+            0,
+            396
+          ]
+        ],
+        "nll_nats": 6.204672684703442,
+        "accuracy": 0.996116504854369
+      },
+      "oof_held": {
+        "n": 330,
+        "bac": 0.915,
+        "bac_present_classes": 0.915,
+        "complete_class_coverage": true,
+        "class_support": [
+          60,
+          200,
+          70
+        ],
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0
+          ],
+          [
+            51,
+            149,
+            0
+          ],
+          [
+            0,
+            0,
+            70
+          ]
+        ],
+        "nll_nats": 164.48787733679305,
+        "accuracy": 0.8454545454545455
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.010000000000000175,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0014844580146018416,
+      "prediction_seconds_train_and_held": 0.004033332981634885,
+      "total_seconds": 0.005517790996236727,
+      "warnings": []
+    },
+    {
+      "fold": 2,
+      "n_fit": 1180,
+      "n_held": 180,
+      "fit_group_count": 60,
+      "held_group_count": 18,
+      "train_resubstitution": {
+        "n": 1180,
+        "bac": 0.9870988446726573,
+        "bac_present_classes": 0.9870988446726573,
+        "complete_class_coverage": true,
+        "class_support": [
+          390,
+          380,
+          410
+        ],
+        "confusion_matrix": [
+          [
+            390,
+            0,
+            0
+          ],
+          [
+            11,
+            369,
+            0
+          ],
+          [
+            4,
+            0,
+            406
+          ]
+        ],
+        "nll_nats": 8.9732257773279,
+        "accuracy": 0.9872881355932204
+      },
+      "oof_held": {
+        "n": 180,
+        "bac": 1.0,
+        "bac_present_classes": 1.0,
+        "complete_class_coverage": true,
+        "class_support": [
+          50,
+          70,
+          60
+        ],
+        "confusion_matrix": [
+          [
+            50,
+            0,
+            0
+          ],
+          [
+            0,
+            70,
+            0
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ],
+        "nll_nats": -0.0,
+        "accuracy": 1.0
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.010000000000000097,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0015504109906032681,
+      "prediction_seconds_train_and_held": 0.004579605010803789,
+      "total_seconds": 0.006130016001407057,
+      "warnings": []
+    },
+    {
+      "fold": 3,
+      "n_fit": 1020,
+      "n_held": 340,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1020,
+        "bac": 0.9941239316239315,
+        "bac_present_classes": 0.9941239316239315,
+        "complete_class_coverage": true,
+        "class_support": [
+          230,
+          400,
+          390
+        ],
+        "confusion_matrix": [
+          [
+            230,
+            0,
+            0
+          ],
+          [
+            5,
+            395,
+            0
+          ],
+          [
+            0,
+            2,
+            388
+          ]
+        ],
+        "nll_nats": 4.265551461844669,
+        "accuracy": 0.9931372549019608
+      },
+      "oof_held": {
+        "n": 340,
+        "bac": 0.8888888888888888,
+        "bac_present_classes": 0.8888888888888888,
+        "complete_class_coverage": true,
+        "class_support": [
+          210,
+          50,
+          80
+        ],
+        "confusion_matrix": [
+          [
+            140,
+            66,
+            4
+          ],
+          [
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            80
+          ]
+        ],
+        "nll_nats": 328.1893250026401,
+        "accuracy": 0.7941176470588235
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.01000000000000031,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0014989049814175814,
+      "prediction_seconds_train_and_held": 0.003476504993159324,
+      "total_seconds": 0.004975409974576905,
+      "warnings": []
+    },
+    {
+      "fold": 4,
+      "n_fit": 1180,
+      "n_held": 180,
+      "fit_group_count": 60,
+      "held_group_count": 18,
+      "train_resubstitution": {
+        "n": 1180,
+        "bac": 0.9864690650955094,
+        "bac_present_classes": 0.9864690650955094,
+        "complete_class_coverage": true,
+        "class_support": [
+          380,
+          390,
+          410
+        ],
+        "confusion_matrix": [
+          [
+            379,
+            1,
+            0
+          ],
+          [
+            11,
+            379,
+            0
+          ],
+          [
+            4,
+            0,
+            406
+          ]
+        ],
+        "nll_nats": 9.01533622598553,
+        "accuracy": 0.9864406779661017
+      },
+      "oof_held": {
+        "n": 180,
+        "bac": 0.9944444444444445,
+        "bac_present_classes": 0.9944444444444445,
+        "complete_class_coverage": true,
+        "class_support": [
+          60,
+          60,
+          60
+        ],
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0
+          ],
+          [
+            1,
+            59,
+            0
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ],
+        "nll_nats": 5.950826756406148,
+        "accuracy": 0.9944444444444445
+      },
+      "variance_floor_min": 1e-08,
+      "variance_floor_max": 0.01000000000000014,
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0019946490065194666,
+      "prediction_seconds_train_and_held": 0.004024877998745069,
+      "total_seconds": 0.0060195270052645355,
+      "warnings": []
+    }
+  ],
+  "stable_flag_strata": {
+    "0": {
+      "n": 750,
+      "bac": 0.9986666666666667,
+      "bac_present_classes": 0.9986666666666667,
+      "complete_class_coverage": true,
+      "class_support": [
+        230,
+        250,
+        270
+      ],
+      "confusion_matrix": [
+        [
+          230,
+          0,
+          0
+        ],
+        [
+          1,
+          249,
+          0
+        ],
+        [
+          0,
+          0,
+          270
+        ]
+      ],
+      "nll_nats": 1.4281984215374754,
+      "accuracy": 0.9986666666666667
+    },
+    "1": {
+      "n": 610,
+      "bac": 0.7905555555555556,
+      "bac_present_classes": 0.7905555555555556,
+      "complete_class_coverage": true,
+      "class_support": [
+        210,
+        200,
+        200
+      ],
+      "confusion_matrix": [
+        [
+          140,
+          66,
+          4
+        ],
+        [
+          51,
+          149,
+          0
+        ],
+        [
+          8,
+          0,
+          192
+        ]
+      ],
+      "nll_nats": 341.56617145087887,
+      "accuracy": 0.7885245901639344
+    }
+  },
+  "elapsed_seconds": 0.03551417199196294
+}

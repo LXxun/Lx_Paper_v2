@@ -1,0 +1,123 @@
+{
+  "input_fingerprint": "5576b10eaadda2c67fca2089fadfde41798a0df72a50517dd50a6d5360345544",
+  "files_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/evaluate_trajectories.py": "1afab1a1b8ea8721186924439dcda4bcbccbf7eb8e48511e4a0d4e58b2fbf5bf",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/data_adapter.py": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/direct_gain_model.py": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/checkpoints/best_training.pt": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/selection_lock.json": "bf49078e6ec99587a5ffd106b056c59d525a8566b1b461cf05b73093ea882f4b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112311/best_development.pt": "9a809b382f7ba56d1bfb515cf05c5e860c788127c65a33295c588084aa8c999f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112312/best_development.pt": "943a9b3e5fcb72fd61c49a639bf8c1e9c5bbc2bf3fe9dffd3a5869388a912308",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112313/best_development.pt": "68a092e3bea899f2a6461551eddd6018c5c8f13abad2adf9a69722cd110d102a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112314/best_development.pt": "4d7f7a421a7231c344e60ba5e98b52ccc69fcbb3961e1877720fd6fcdda47071",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112315/best_development.pt": "b6bff6dd45f85841c5f2696502dc2a87b09cac1de8147db49cac3ea469af9a2b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/cohort_evaluation.npz": "08fa52cf8d568ef1e58f1f82c31b9badf7c2127673f7b7b2287840ca01fa3609",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/evaluation/shared_states_and_predictions.npz": "89ba18a35f8306cdd71efb752a830acef4b02ab5b49070a37c1447983a848f88"
+  },
+  "method_names": [
+    "CCG",
+    "Global_OOF",
+    "DGR_original",
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315"
+  ],
+  "cohort": "evaluation",
+  "n_sources": 560,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch_version": "2.10.0+cu128",
+  "numpy_version": "2.3.5",
+  "checkpoints": {
+    "DGR_original": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/checkpoints/best_training.pt",
+      "sha256": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd",
+      "s2": 0.4013049101207052,
+      "seed": 2026111906,
+      "epoch": 197,
+      "network_configuration": {
+        "input": 110,
+        "hidden": [
+          128,
+          128
+        ],
+        "activations": "ReLU",
+        "dropout": 0.3,
+        "output": 41,
+        "output_activation": "none",
+        "dtype": "float32"
+      }
+    },
+    "DGR_seed_2026112311": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112311/best_development.pt",
+      "sha256": "9a809b382f7ba56d1bfb515cf05c5e860c788127c65a33295c588084aa8c999f",
+      "s2": 0.4013049101207052,
+      "seed": 2026112311,
+      "epoch": 10,
+      "network_configuration": {
+        "id": "lr1e3_drop3",
+        "lr": 0.001,
+        "dropout": 0.3,
+        "width": 128
+      }
+    },
+    "DGR_seed_2026112312": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112312/best_development.pt",
+      "sha256": "943a9b3e5fcb72fd61c49a639bf8c1e9c5bbc2bf3fe9dffd3a5869388a912308",
+      "s2": 0.4013049101207052,
+      "seed": 2026112312,
+      "epoch": 8,
+      "network_configuration": {
+        "id": "lr1e3_drop3",
+        "lr": 0.001,
+        "dropout": 0.3,
+        "width": 128
+      }
+    },
+    "DGR_seed_2026112313": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112313/best_development.pt",
+      "sha256": "68a092e3bea899f2a6461551eddd6018c5c8f13abad2adf9a69722cd110d102a",
+      "s2": 0.4013049101207052,
+      "seed": 2026112313,
+      "epoch": 10,
+      "network_configuration": {
+        "id": "lr1e3_drop3",
+        "lr": 0.001,
+        "dropout": 0.3,
+        "width": 128
+      }
+    },
+    "DGR_seed_2026112314": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112314/best_development.pt",
+      "sha256": "4d7f7a421a7231c344e60ba5e98b52ccc69fcbb3961e1877720fd6fcdda47071",
+      "s2": 0.4013049101207052,
+      "seed": 2026112314,
+      "epoch": 4,
+      "network_configuration": {
+        "id": "lr1e3_drop3",
+        "lr": 0.001,
+        "dropout": 0.3,
+        "width": 128
+      }
+    },
+    "DGR_seed_2026112315": {
+      "checkpoint": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/training/runs/lr1e3_drop3_seed_2026112315/best_development.pt",
+      "sha256": "b6bff6dd45f85841c5f2696502dc2a87b09cac1de8147db49cac3ea469af9a2b",
+      "s2": 0.4013049101207052,
+      "seed": 2026112315,
+      "epoch": 8,
+      "network_configuration": {
+        "id": "lr1e3_drop3",
+        "lr": 0.001,
+        "dropout": 0.3,
+        "width": 128
+      }
+    }
+  },
+  "score_precision": "float64 CCG/Global; float32 network",
+  "model_seed_role": "repeated training fits; same evaluation sources",
+  "utc": "2026-11-23T04:48:06.931908+00:00"
+}

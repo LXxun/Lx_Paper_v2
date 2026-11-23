@@ -1,0 +1,17 @@
+test_class_independent_density_constants_cancel (__main__.ReliabilityCoreTests.test_class_independent_density_constants_cancel) ... ok
+test_class_weighting_unchanged_by_duplicating_one_class (__main__.ReliabilityCoreTests.test_class_weighting_unchanged_by_duplicating_one_class) ... ok
+test_crossfit_coverage_exclusion_and_scaler_isolation (__main__.ReliabilityCoreTests.test_crossfit_coverage_exclusion_and_scaler_isolation) ... ok
+test_full_acquisition_has_no_remaining_action (__main__.ReliabilityCoreTests.test_full_acquisition_has_no_remaining_action) ... ok
+test_full_gaussian_is_existing_28_class_baseline (__main__.ReliabilityCoreTests.test_full_gaussian_is_existing_28_class_baseline) ... ok
+test_misleading_evidence_retains_negative_expected_gain (__main__.ReliabilityCoreTests.test_misleading_evidence_retains_negative_expected_gain) ... ok
+test_no_context_equals_global_and_ess_is_class_count (__main__.ReliabilityCoreTests.test_no_context_equals_global_and_ess_is_class_count) ... ok
+test_torch_matches_numpy_and_replaced_terms_invalidate_cache (__main__.ReliabilityCoreTests.test_torch_matches_numpy_and_replaced_terms_invalidate_cache) ... /home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+ok
+test_unread_query_features_are_not_available (__main__.ReliabilityCoreTests.test_unread_query_features_are_not_available) ... ok
+test_vectorized_numpy_matches_literal_formula (__main__.ReliabilityCoreTests.test_vectorized_numpy_matches_literal_formula) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.099s
+
+OK

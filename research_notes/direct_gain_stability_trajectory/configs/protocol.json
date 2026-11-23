@@ -1,0 +1,16 @@
+{
+  "experiment_id": "DGR-004",
+  "purpose": "Stable frozen-diagnoser signed gain regression and autonomous acquisition trajectories",
+  "server_only": true,
+  "seeds": [2026112311, 2026112312, 2026112313, 2026112314, 2026112315],
+  "configurations": [
+    {"id": "lr1e3_drop0", "lr": 0.001, "dropout": 0.0, "width": 128},
+    {"id": "lr1e3_drop3", "lr": 0.001, "dropout": 0.3, "width": 128},
+    {"id": "lr3e4_drop0", "lr": 0.0003, "dropout": 0.0, "width": 128},
+    {"id": "lr3e4_drop3", "lr": 0.0003, "dropout": 0.3, "width": 128}
+  ],
+  "training": {"max_epochs": 1000, "patience": 100, "relative_tolerance": 0.00001, "batch_size": 128, "weight_decay": 0, "optimizer": "Adam", "evaluation_every_epochs": 1, "checkpoint": "exact minimum development candidate MSE at t<16", "selection": "lowest mean checkpoint development MSE over all five seeds; ties by configuration order", "objective": "unchanged EXP012 weighted candidate MSE divided by saved s2, including t=16", "diagnostician_fitted": false, "reference_fitted": false},
+  "evaluation": {"budgets": [0, 1, 2, 4, 8, 12, 16], "trajectory_steps": 16, "primary": "CCG minus mean of five selected-configuration regressors, normalized BAC-AUC at 0,1,2,4,8 divided by 8", "primary_cohort": "Run141-160, conditional on source-disjoint audit PASS", "development": "278 runs; checkpoint and configuration selection, descriptive evaluation", "existing_evaluation": "Run101-120, separate source-disjoint cohort previously used for policy evaluation; secondary", "fresh_runs": [141,160], "fresh_mask_seed": 2026112302, "bootstrap_seed": 2026112303, "bootstrap_replicates": 2000, "bootstrap": "class-stratified source-cluster paired bootstrap; separately source-only fixed-seed mean and source-plus-training-seed bootstrap", "shared_primary_range": "t<16", "shared_terminal_range": "t=16 separately", "seed_summary": "mean and SD of separately deployed models; no posterior ensemble", "no_early_stopping_policy": true},
+  "preservation": ["Paper_lx_v8", "all previous experimental products"],
+  "no_search_expansion": true
+}

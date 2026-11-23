@@ -1,0 +1,73 @@
+{
+  "version": "tep_baselines_v1",
+  "task": "28-class diagnosis conditional on known fault occurrence",
+  "not_a_causal_mechanism_validation": true,
+  "features": "41 channel means of completed [30,35) h window",
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    41
+  ],
+  "gaussian_class_prior": "uniform 1/28",
+  "scaler": "sklearn StandardScaler fitted to included TRAIN rows only",
+  "gaussian_variance": "MLE per class/channel; max with 0.01*all-training variance and absolute 1e-8 floor in standardized units",
+  "fixed_fisher": "uniform-class between-mean variance / mean floored within-class variance; stable index ties",
+  "dynamic_policy": "posterior-weighted variance of class means in standardized units; no conditional entropy or causal claim",
+  "random_seeds": [
+    11,
+    23,
+    47
+  ],
+  "random_paths": "independent feature permutations for each example; same fixed generator seed per evaluated partition",
+  "full_logistic": {
+    "C": 1.0,
+    "max_iter": 2000,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "class_weight": null,
+    "random_state": 0,
+    "note": "standard sklearn logistic regression; no explicit class-prior adjustment"
+  },
+  "evaluation_partitions": [
+    "validation",
+    "test"
+  ],
+  "hyperparameter_search": null,
+  "metrics": {
+    "BAC": "mean recall across true-supported classes; report full class coverage separately",
+    "macro_F1": "macro across true-supported classes; additionally report fixed-28 with absent support assigned zero",
+    "NLL": "negative log probability of true class among all 28 candidates",
+    "class_recall": "null if no true examples"
+  },
+  "zero_budget_tie_break": "lowest numeric class ID; report uniform probabilities and resulting deterministic argmax",
+  "test_not_used_for_scaler_parameters_ranking_or_tuning": true,
+  "input_fingerprint": {
+    "baseline_arrays.npz": {
+      "sha256": "637706db2d5425342673209aef11cdfb1c6c0af6b0a4422e2f9b990e30069310",
+      "bytes": 521488
+    },
+    "run_manifest.jsonl": {
+      "sha256": "06cef47c3a8ca8927d99c8a1aa8d8b66462feefae649b19bd91113f4498cd22b",
+      "bytes": 4707285
+    },
+    "extraction_summary.json": {
+      "sha256": "d6bb4568fcc2d53cfb876e71cb7b137ddb9bbda09ee891982d975c6a8f6865dc",
+      "bytes": 5278
+    },
+    "protocol_frozen_before_extraction.json": {
+      "sha256": "d8a469fd154a1176ca0d6a6c71e8e0b3c2b7a0deaa3a02fb47c03afb87c794de",
+      "bytes": 2677
+    }
+  },
+  "script_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "sklearn": "1.7.2"
+  }
+}

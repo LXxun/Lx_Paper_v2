@@ -1,0 +1,188 @@
+{
+  "models": {
+    "training_conditions": 7,
+    "copied_model_files": 14,
+    "original_fit_artifacts_verified": 42,
+    "no_refitting": true,
+    "prior_fit_lock_sha256": "3802524bc9abbf07efbf6adeb6c1352c3dbe304297b4c1296ba50b9f60c361a6",
+    "generation_lock_sha256": "982d7829079631e7d4e452acc710e7d78591a66a019276c5d3ea966807b38b3f"
+  },
+  "scm_sources": {
+    "2026111801": {
+      "graph_seed": 2026111801,
+      "source_runs": 320,
+      "states": 640,
+      "class_counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "budget_counts": {
+        "0": 128,
+        "1": 128,
+        "2": 128,
+        "4": 128,
+        "8": 128
+      },
+      "seed_namespaces": {
+        "trajectory": 1301,
+        "mask": 1302
+      },
+      "old_source_seed_overlap": 0,
+      "window_means_exact": true,
+      "masks_reconstructed_from_frozen_seeds": true
+    },
+    "2026111802": {
+      "graph_seed": 2026111802,
+      "source_runs": 320,
+      "states": 640,
+      "class_counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "budget_counts": {
+        "0": 128,
+        "1": 128,
+        "2": 128,
+        "4": 128,
+        "8": 128
+      },
+      "seed_namespaces": {
+        "trajectory": 1301,
+        "mask": 1302
+      },
+      "old_source_seed_overlap": 0,
+      "window_means_exact": true,
+      "masks_reconstructed_from_frozen_seeds": true
+    },
+    "2026111803": {
+      "graph_seed": 2026111803,
+      "source_runs": 320,
+      "states": 640,
+      "class_counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "budget_counts": {
+        "0": 128,
+        "1": 128,
+        "2": 128,
+        "4": 128,
+        "8": 128
+      },
+      "seed_namespaces": {
+        "trajectory": 1301,
+        "mask": 1302
+      },
+      "old_source_seed_overlap": 0,
+      "window_means_exact": true,
+      "masks_reconstructed_from_frozen_seeds": true
+    }
+  },
+  "scm_oracle_numerical_audits": [
+    {
+      "graph_seed": 2026111801,
+      "quality": "clean",
+      "passed": true,
+      "audit_states": 20,
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "tolerance_nats": 0.002,
+      "audit_rounds": 1
+    },
+    {
+      "graph_seed": 2026111801,
+      "quality": "perturbed",
+      "passed": true,
+      "audit_states": 20,
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "tolerance_nats": 0.002,
+      "audit_rounds": 1
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "clean",
+      "passed": true,
+      "audit_states": 20,
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "tolerance_nats": 0.002,
+      "audit_rounds": 1
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "perturbed",
+      "passed": true,
+      "audit_states": 20,
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "tolerance_nats": 0.002,
+      "audit_rounds": 1
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "clean",
+      "passed": true,
+      "audit_states": 20,
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "tolerance_nats": 0.002,
+      "audit_rounds": 1
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "perturbed",
+      "passed": true,
+      "audit_states": 20,
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "tolerance_nats": 0.002,
+      "audit_rounds": 1
+    }
+  ],
+  "tep": {
+    "requested_runs": 560,
+    "included_runs": 560,
+    "excluded_runs": 0,
+    "counts_by_class": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "old_unique_seeds": 2800,
+    "new_old_seed_overlap": 0,
+    "no_replacements": true,
+    "all_windows_and_means_verified": true
+  }
+}

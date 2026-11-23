@@ -1,0 +1,53 @@
+{
+  "experiment": "DGR-003",
+  "scope": "Frozen direct-regression baseline extension on the existing EXP-013 independent confirmation cohort; not a newly unopened blind cohort",
+  "project_root": "/home/ubuntu/lx_project/industrial_fault_evidence",
+  "training_root": "experiments/direct_gain_regression_development",
+  "training": {
+    "new_training": false,
+    "checkpoint": "training/checkpoints/best_training.pt",
+    "checkpoint_sha256": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd",
+    "epoch": 197,
+    "s2": 0.4013049101207052,
+    "selection": "Original exact minimum training objective; no confirmation-based selection"
+  },
+  "cohort": {
+    "dataset": "DTU TEP Mode1, magnitude100%, EXP-013 Run101-120",
+    "runs": 560,
+    "classes": 28,
+    "per_class": 20,
+    "arrays": "outputs/reliability_decision_exp013/experiment/tep/confirmation/confirmation_arrays.npz",
+    "array_sha256": "dc05678165c24d0a27a90e49e5945a05324d28f6ebf59815d63a941054110261",
+    "manifest": "data/tep/mode1_confirmation_exp013/run_manifest.jsonl",
+    "manifest_sha256": "f36129a8bb91bdb5de7d699b463ca93cc25ebd6382d86deab30e872ada1d30ea",
+    "source_rows_sha256": "7b09f5163471bc824a7b93b70c2da40d6a7bfc42ec530bd20f7fd2f5a728000d",
+    "selection_reason": "Latest existing independent TEP confirmation cohort with frozen EXP-012 deployment model; chosen before DGR confirmation predictions, no cohort comparison or pooling",
+    "historical_use": "CCG-G acquisition and stopping evaluations already reported; source-disjoint confirmation extension for the frozen DGR baseline",
+    "extractor_split_ignored": true
+  },
+  "evaluation": {
+    "methods": ["direct_gain_regression", "CCG", "Global_OOF"],
+    "budgets": [0, 1, 2, 4, 8, 12, 16],
+    "primary_scope": "t<16, 3360 states",
+    "separate_scope": "t=16, 560 states; estimator diagnostic only",
+    "primary_endpoint": "candidate MSE difference, direct_gain_regression minus CCG, t<16",
+    "secondary": ["candidate RMSE", "selected realized signed gain", "Global OOF contrasts", "per-budget and confidence strata"],
+    "aggregation": "Mean legal candidates within state; equal budgets and runs within class; equal28classes",
+    "mask_seed": 2026111908,
+    "mask_generation": "NumPy default_rng choice(41,t,replace=False), source-major then budget-major; source order from EXP013 arrays; labels, values and method outputs excluded",
+    "bootstrap_seed": 2026111909,
+    "bootstrap_repeats": 2000,
+    "bootstrap": "Paired source-run clusters stratified by class; all budgets and methods share multiplicities; percentile95CI conditional on frozen models and masks",
+    "relative_difference": "100*(method-reference)/reference with the same denominator in every bootstrap draw",
+    "confidence_strata": ["maxq<0.5", "0.5<=maxq<0.95", "maxq>=0.95"],
+    "strata_weighting": "Condition original state weights on the stratum, without within-stratum rebalancing",
+    "bandwidth": 0.5,
+    "kappa": 8,
+    "adaptive_rollout": false,
+    "conditional_oracle": false,
+    "search_or_fit": false
+  },
+  "compute": {"device": "cuda:0", "cpu_threads": 2, "cuda_memory_fraction": 0.3},
+  "preserve": ["Paper_lx_v5", "DGR-001", "DGR-002", "all existing confirmation arrays, models, results"],
+  "execution_boundary": "One frozen three-method shared-state confirmation comparison, independent arithmetic verification and archival; no retraining, stopping experiments or paper edits"
+}

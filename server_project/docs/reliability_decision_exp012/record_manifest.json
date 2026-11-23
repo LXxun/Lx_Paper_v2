@@ -1,0 +1,251 @@
+{
+  "version": "exp012_reader_records_v1",
+  "created_utc": "2026-11-18T08:39:08.824275+00:00",
+  "server_destination": "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_decision_exp012",
+  "files": [
+    {
+      "path": "diagnostic.json",
+      "sha256": "9fc168997f948f8290dd16b4b6d3bb3e04e6471e85d650881fc61a684f052776",
+      "bytes": 412654
+    },
+    {
+      "path": "protocol.md",
+      "sha256": "259eb49fe4b53532c2926ae560164ebdd3b97ef8fe17e10fe5ba5012bee5bf98",
+      "bytes": 7966
+    },
+    {
+      "path": "README.md",
+      "sha256": "07d907cc8f43827b5bb7acca3e8844d8ed0ffb6673b95e752eaa804767c465f5",
+      "bytes": 2241
+    },
+    {
+      "path": "results/artifact_sha256.json",
+      "sha256": "481459df8e17ff68c7730dcecb5914bf13af6e16cad9de915b435871b2aa44d2",
+      "bytes": 3771
+    },
+    {
+      "path": "results/checks.json",
+      "sha256": "5736852484d694adbb9b8b6330826e079bb5d26539ed0a40248fef2509f14747",
+      "bytes": 581
+    },
+    {
+      "path": "results/completion.json",
+      "sha256": "0219f40923ceed9eca26938450c0f219e407c14a2dd60661ef4e9f32398ede84",
+      "bytes": 306
+    },
+    {
+      "path": "results/recomputed_summary.json",
+      "sha256": "fae9b3ee614325920af69f3f6fe2404333e23bca8d812a0e5f1a4f1d507a55b2",
+      "bytes": 480582
+    },
+    {
+      "path": "results/report_zh.md",
+      "sha256": "f8dd5bc740ea0ca1640dbf2eaab2d8eda771133de27c060b4bfa8736880b4878",
+      "bytes": 9110
+    },
+    {
+      "path": "results/scm_centered_and_level_error.pdf",
+      "sha256": "363ff181c106b2e3f8c7dcdb83e620e6b5bea9bc2fe680acc9bda906ef86cade",
+      "bytes": 34564
+    },
+    {
+      "path": "results/scm_centered_and_level_error.png",
+      "sha256": "2be7557553b9e5c0e653a054ff71ab61c6e169ae9b8cc3a1f51c036c298f8900",
+      "bytes": 285532
+    },
+    {
+      "path": "results/scm_centered_and_level_error.svg",
+      "sha256": "0b4afb17ed430a3d9d54341e440eef3d9d044611cb9eb57307783c9ba3520125",
+      "bytes": 169047
+    },
+    {
+      "path": "results/scm_decision_regret.pdf",
+      "sha256": "cea948187d9735d8f7b9a2ccb8f958ec8664596c7ceda8eefee08bc57974e156",
+      "bytes": 34590
+    },
+    {
+      "path": "results/scm_decision_regret.png",
+      "sha256": "045b3651eb129cf9e8a939fbb20205cf6899b3d421d7481d1bc06188cd0af4f4",
+      "bytes": 283109
+    },
+    {
+      "path": "results/scm_decision_regret.svg",
+      "sha256": "cb32ba8101be9a49d300798e48843d2a9710b539ef1bd66ddc910cba7e6731cf",
+      "bytes": 179825
+    },
+    {
+      "path": "results/scm_metrics.csv",
+      "sha256": "410bde6a443349decb2ffa5aaaab133b22f89ece1d02c3ec3543c1860839de82",
+      "bytes": 108017
+    },
+    {
+      "path": "results/scm_paired_differences.csv",
+      "sha256": "a189bfb1307b90667718728c2bbba36ae2c3797b1bc016fff7fe0a3df20b448f",
+      "bytes": 90485
+    },
+    {
+      "path": "results/scm_state_metrics.csv",
+      "sha256": "f70c06a6db17ced2e94883159df84d4e670b8fd88d48157044faeed486e3a37d",
+      "bytes": 5246781
+    },
+    {
+      "path": "results/source_manifest_after.json",
+      "sha256": "b3705a2353d3412a280b3ea381d6eb922ce6b9b9b74fc025916da91d4bb0b86e",
+      "bytes": 17244
+    },
+    {
+      "path": "results/source_manifest_before.json",
+      "sha256": "b3705a2353d3412a280b3ea381d6eb922ce6b9b9b74fc025916da91d4bb0b86e",
+      "bytes": 17244
+    },
+    {
+      "path": "results/tep_budget_metrics.csv",
+      "sha256": "014f52e7c3339e921e8c115eceb29ca7270b96812f0385aebd6f064852c2d6d9",
+      "bytes": 12329
+    },
+    {
+      "path": "results/tep_endpoint_metrics.csv",
+      "sha256": "5f240ca14b596690957b3fef00e70dfb75a2ea935aca229acc23841cbb11581c",
+      "bytes": 3007
+    },
+    {
+      "path": "results/tep_paired_differences.csv",
+      "sha256": "c30eedc7e63221996fcf4cb1fd863beeb6f0f5fdead12a8246f1b4045d560df3",
+      "bytes": 1974
+    },
+    {
+      "path": "results/tep_policy_behavior.csv",
+      "sha256": "2853b71abb8fab6c6eecdb9f823d846b5d2f631cef3d9ae1db8a3d916b0b1ddb",
+      "bytes": 495
+    },
+    {
+      "path": "results/tep_stopping_per_run.csv",
+      "sha256": "a8e110f0b573d326310a90c7a67514dcd62dd3d073778310c2315eeab218294b",
+      "bytes": 261135
+    },
+    {
+      "path": "results/tep_validation_budget_curves.pdf",
+      "sha256": "f60b75461c62101e1bfb8e203b252ecd4afbf719fb1dd730fd5b41ae842bf572",
+      "bytes": 21308
+    },
+    {
+      "path": "results/tep_validation_budget_curves.png",
+      "sha256": "ba2d67dcd3b9f43633098e601389770ea1c7865e5e51cf2bf9be83e725e5301f",
+      "bytes": 168108
+    },
+    {
+      "path": "results/tep_validation_budget_curves.svg",
+      "sha256": "e840b258c94c12f52197f1922ee48265eb646c1ec99ea24a77619529de5bf7b1",
+      "bytes": 96007
+    },
+    {
+      "path": "results/tep_validation_stopping_diagnostic.pdf",
+      "sha256": "b3973a369bde8ae5e18dfbe65adc53c4a7f302d06dbcad1c1fbfbdbdbdd4425e",
+      "bytes": 18389
+    },
+    {
+      "path": "results/tep_validation_stopping_diagnostic.png",
+      "sha256": "20a4d9a637d705fff8e96d560359376407d7dcf3bf0c7f6f2912a4e88e8217a2",
+      "bytes": 103342
+    },
+    {
+      "path": "results/tep_validation_stopping_diagnostic.svg",
+      "sha256": "cd69b5e63cba5a2ca905c926feb39557f5ded051ad5ca4c8dacb7f0ee33f4f98",
+      "bytes": 77498
+    },
+    {
+      "path": "results/training_audit.json",
+      "sha256": "17684ac4999479482763d9119fb0794d0e907a1856a526bcfa348dcecd9df7ad",
+      "bytes": 16747
+    },
+    {
+      "path": "results_copy_manifest.json",
+      "sha256": "c32ebecc4da3f47e65aa2b7e7a46bf97488d427b61d86c9d3b971469cee4006b",
+      "bytes": 9757
+    },
+    {
+      "path": "review_receipt.json",
+      "sha256": "c02b03096849e2dcbf37428b846ec5d19537bde2f9c02a1041ab94d61eb4e716",
+      "bytes": 4169
+    },
+    {
+      "path": "TEP近零门控诊断.md",
+      "sha256": "1e299fefa0077ed408d0a26c2cc1811a3fcef993614fe6607ebba1a223368ffd",
+      "bytes": 6025
+    },
+    {
+      "path": "实验结论与论文用途.md",
+      "sha256": "0c776dcf9bf893ef7324e43616c303892f978da431848c4791c370aff8fd2059",
+      "bytes": 5797
+    },
+    {
+      "path": "执行与复现记录.md",
+      "sha256": "38f6bf4d59416ef3aa110401cb18dcc9103d727fffb81db04efadbce29d95821",
+      "bytes": 4925
+    },
+    {
+      "path": "方法设计.md",
+      "sha256": "d091f5f7faffd8f32d5871ead38c3cb494b88b5890de11dd4c0d58b822a73c09",
+      "bytes": 4720
+    }
+  ],
+  "hash_excludes": [
+    "record_manifest.json",
+    "sync_receipt.json"
+  ],
+  "local_independent_check_only_all_passed": true,
+  "checked_links": [
+    {
+      "file": "README.md",
+      "target": "实验结论与论文用途.md"
+    },
+    {
+      "file": "README.md",
+      "target": "方法设计.md"
+    },
+    {
+      "file": "README.md",
+      "target": "results/report_zh.md"
+    },
+    {
+      "file": "README.md",
+      "target": "TEP近零门控诊断.md"
+    },
+    {
+      "file": "README.md",
+      "target": "执行与复现记录.md"
+    },
+    {
+      "file": "README.md",
+      "target": "protocol.md"
+    },
+    {
+      "file": "README.md",
+      "target": "results/scm_decision_regret.png"
+    },
+    {
+      "file": "README.md",
+      "target": "results/scm_centered_and_level_error.png"
+    },
+    {
+      "file": "README.md",
+      "target": "results/tep_validation_budget_curves.png"
+    },
+    {
+      "file": "README.md",
+      "target": "results/tep_validation_stopping_diagnostic.png"
+    },
+    {
+      "file": "README.md",
+      "target": "../../outputs/sci_minimal/results/reliability_decision_exp012_snapshot"
+    },
+    {
+      "file": "TEP近零门控诊断.md",
+      "target": "diagnostic.json"
+    },
+    {
+      "file": "方法设计.md",
+      "target": "../reliability_weight_v2/literature_verified.md"
+    }
+  ]
+}

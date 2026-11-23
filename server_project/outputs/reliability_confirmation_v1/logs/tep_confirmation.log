@@ -1,0 +1,11 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"completed": "ccg", "normalized_bac_auc_0_8": 0.3511160714285715, "nll_at_8": 1.8187383647797422, "bac_at_8": 0.44285714285714295}
+{"completed": "posterior_mean_separation", "normalized_bac_auc_0_8": 0.3064732142857143, "nll_at_8": 1.9648954194274264, "bac_at_8": 0.39999999999999997}
+{"completed": "mean_separation_fixed", "normalized_bac_auc_0_8": 0.22578125, "nll_at_8": 2.5628420621146, "bac_at_8": 0.2767857142857143}
+{"completed": "posterior_fisher", "normalized_bac_auc_0_8": 0.29888392857142854, "nll_at_8": 1.9761653738386802, "bac_at_8": 0.3964285714285714}
+{"completed": "plugin_eig", "normalized_bac_auc_0_8": 0.34185267857142854, "nll_at_8": 1.8892796833322503, "bac_at_8": 0.42499999999999993}
+{"completed": "oof_global", "normalized_bac_auc_0_8": 0.3525669642857143, "nll_at_8": 1.8289261790512188, "bac_at_8": 0.44464285714285723}
+{"completed": "oof_fixed", "normalized_bac_auc_0_8": 0.26696428571428577, "nll_at_8": 2.3487238510355346, "bac_at_8": 0.3125}
+{"completed": "insample_contextual", "normalized_bac_auc_0_8": 0.3453125, "nll_at_8": 1.8005450292324912, "bac_at_8": 0.4214285714285714}
+{"completed": "knn_empirical_gain", "normalized_bac_auc_0_8": 0.34140624999999997, "nll_at_8": 1.814938174358196, "bac_at_8": 0.43928571428571433}

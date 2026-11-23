@@ -1,0 +1,206 @@
+{
+  "rendered_utc": "2026-11-18T09:44:12.969414+00:00",
+  "source_csv": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014/report/matched_comparisons.csv",
+  "source_sha256_before": "200423e51ac43fd360e358162a8d3e209c4021b3952f0c617311c0ea214ad98a",
+  "source_sha256_after": "200423e51ac43fd360e358162a8d3e209c4021b3952f0c617311c0ea214ad98a",
+  "script_sha256": "a418c1aad3482951f936e75bffc501163887e51ceaaf40ad35092b544004ee02",
+  "scientific_values_recomputed": false,
+  "layout_only": true,
+  "original_report_unchanged": true,
+  "selected_rows": [
+    {
+      "condition": "clean",
+      "comparator": "joint_raw_gain",
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "nll_difference": -0.01117437271454369,
+      "nll_low": -0.024565234105776195,
+      "nll_high": 0.0030693104969897324
+    },
+    {
+      "condition": "clean",
+      "comparator": "joint_confidence",
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "nll_difference": -0.297554030566221,
+      "nll_low": -0.3611448862667785,
+      "nll_high": -0.23570721601695013
+    },
+    {
+      "condition": "clean",
+      "comparator": "joint_gate_dev_hull",
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "nll_difference": 0.004886967572429457,
+      "nll_low": -0.028425705590265034,
+      "nll_high": 0.03575533949256544
+    },
+    {
+      "condition": "clean",
+      "comparator": "joint_affine",
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "nll_difference": -0.0033857158168979495,
+      "nll_low": -0.015237988086487585,
+      "nll_high": 0.009501331653616317
+    },
+    {
+      "condition": "clean",
+      "comparator": "q_calibrated",
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "nll_difference": -0.0007066564643667395,
+      "nll_low": -0.002078637431552227,
+      "nll_high": 0.00013703997724978098
+    },
+    {
+      "condition": "clean",
+      "comparator": "q_raw_gain",
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "budget": 8,
+      "target_cost": 7.416071428571429,
+      "nll_difference": -0.01117437271454369,
+      "nll_low": -0.024565234105776195,
+      "nll_high": 0.0030693104969897324
+    },
+    {
+      "condition": "noise_005",
+      "comparator": "joint_raw_gain",
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "nll_difference": -0.014275126835262109,
+      "nll_low": -0.03114405593401064,
+      "nll_high": 0.0021210984071920757
+    },
+    {
+      "condition": "noise_005",
+      "comparator": "joint_confidence",
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "nll_difference": -0.2713499722962742,
+      "nll_low": -0.3338619548849255,
+      "nll_high": -0.2119987495487217
+    },
+    {
+      "condition": "noise_005",
+      "comparator": "joint_gate_dev_hull",
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "nll_difference": -0.00562367848666212,
+      "nll_low": -0.05122095001076796,
+      "nll_high": 0.03592088963919736
+    },
+    {
+      "condition": "noise_005",
+      "comparator": "joint_affine",
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "nll_difference": -0.010078963237677208,
+      "nll_low": -0.02610346230907935,
+      "nll_high": 0.00554932568564992
+    },
+    {
+      "condition": "noise_005",
+      "comparator": "q_calibrated",
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "nll_difference": -0.0011307203021710954,
+      "nll_low": -0.0046376055016545846,
+      "nll_high": 0.0008385951226647865
+    },
+    {
+      "condition": "noise_005",
+      "comparator": "q_raw_gain",
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "budget": 8,
+      "target_cost": 7.694196428571429,
+      "nll_difference": -0.015291513307286175,
+      "nll_low": -0.03213197746134392,
+      "nll_high": 0.0009125445879783671
+    },
+    {
+      "condition": "noise_010",
+      "comparator": "joint_raw_gain",
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "nll_difference": -0.0013584234332808531,
+      "nll_low": -0.0226850389411489,
+      "nll_high": 0.02470947273737687
+    },
+    {
+      "condition": "noise_010",
+      "comparator": "joint_confidence",
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "nll_difference": -0.19622999149656173,
+      "nll_low": -0.2571455049790003,
+      "nll_high": -0.1406845083637487
+    },
+    {
+      "condition": "noise_010",
+      "comparator": "joint_gate_dev_hull",
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "nll_difference": 0.05439435983773411,
+      "nll_low": 0.006423958795608537,
+      "nll_high": 0.11088507577254511
+    },
+    {
+      "condition": "noise_010",
+      "comparator": "joint_affine",
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "nll_difference": 0.0008346186477268258,
+      "nll_low": -0.021062044617685016,
+      "nll_high": 0.026737666098155272
+    },
+    {
+      "condition": "noise_010",
+      "comparator": "q_calibrated",
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "nll_difference": 2.032944059338071e-05,
+      "nll_low": -0.0005161196638952869,
+      "nll_high": 0.0006448866879383951
+    },
+    {
+      "condition": "noise_010",
+      "comparator": "q_raw_gain",
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "budget": 8,
+      "target_cost": 8.705357142857142,
+      "nll_difference": -0.0013584234332808531,
+      "nll_low": -0.0226850389411489,
+      "nll_high": 0.02470947273737687
+    }
+  ],
+  "outputs": {
+    "budget8_matched_controls.pdf": {
+      "sha256": "4ca789f58067c8b32a149a4d0d63a10e55a03a1744b2ba7916b706afbe0ca080",
+      "bytes": 18411
+    },
+    "budget8_matched_controls.png": {
+      "sha256": "cf691f9e568046579bbc92865967716f122c3e797704c834e90c8c59440a2e70",
+      "bytes": 128578
+    },
+    "budget8_matched_controls.svg": {
+      "sha256": "6ccfe945dfdcf6158546037f8850943201b99d705a15412860a0f44ddca4ef60",
+      "bytes": 26193
+    }
+  }
+}

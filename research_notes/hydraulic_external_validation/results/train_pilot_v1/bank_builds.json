@@ -1,0 +1,102 @@
+{
+  "full_train_cooler": {
+    "seconds": 0.04323072801344097,
+    "n_train": 1360,
+    "n_folds": 5,
+    "class_counts": [
+      440,
+      450,
+      470
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/full_train_cooler.npz",
+    "model_sha256": "608ccc1ab32c4e58f607f9e761a2a96253aa7eb50cdd3ced824a7a3f14a75987"
+  },
+  "full_train_valve": {
+    "seconds": 0.061530739010777324,
+    "n_train": 1360,
+    "n_folds": 5,
+    "class_counts": [
+      220,
+      220,
+      220,
+      700
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/full_train_valve.npz",
+    "model_sha256": "8e61e1914ff5f162fe8241284e09c550f1047c518e79b884220c42635c8265ce"
+  },
+  "full_train_pump": {
+    "seconds": 0.03494964601122774,
+    "n_train": 1360,
+    "n_folds": 5,
+    "class_counts": [
+      770,
+      290,
+      300
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/full_train_pump.npz",
+    "model_sha256": "71ef725c69218c9ffafdad962d119b4d240a8785b3d9031bac3daf24acb3c100"
+  },
+  "full_train_accumulator": {
+    "seconds": 0.040194500994402915,
+    "n_train": 1360,
+    "n_folds": 5,
+    "class_counts": [
+      510,
+      240,
+      240,
+      370
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/full_train_accumulator.npz",
+    "model_sha256": "f9bc5a65efad2135e329f7a259d40ea9ef9d8d695008fdcb301b3577a0a52a61"
+  },
+  "pilot_excluding_fold0_cooler": {
+    "seconds": 0.024694927007658407,
+    "n_train": 1030,
+    "n_folds": 4,
+    "class_counts": [
+      380,
+      380,
+      270
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/pilot_excluding_fold0_cooler.npz",
+    "model_sha256": "6b7df3d514725fc58633ef6d7c063c9ddcbe5acc0281fdaa0fd5455d97439c50"
+  },
+  "pilot_excluding_fold0_valve": {
+    "seconds": 0.030458030989393592,
+    "n_train": 1030,
+    "n_folds": 4,
+    "class_counts": [
+      180,
+      180,
+      170,
+      500
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/pilot_excluding_fold0_valve.npz",
+    "model_sha256": "c8b297c46468d2c7a5f1730376c6cdb4caf5410eaaff7df0993a7f6ecf068ed9"
+  },
+  "pilot_excluding_fold0_pump": {
+    "seconds": 0.02489654000964947,
+    "n_train": 1030,
+    "n_folds": 4,
+    "class_counts": [
+      560,
+      230,
+      240
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/pilot_excluding_fold0_pump.npz",
+    "model_sha256": "b9a296fa1580bda612584b5681bf588d904eaf1ae3a10bd0e05794324b7f2ea0"
+  },
+  "pilot_excluding_fold0_accumulator": {
+    "seconds": 0.030414151988225058,
+    "n_train": 1030,
+    "n_folds": 4,
+    "class_counts": [
+      310,
+      190,
+      190,
+      340
+    ],
+    "model_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/models/pilot_excluding_fold0_accumulator.npz",
+    "model_sha256": "5a33f814b016c307ff4f39eb9830de17d58ffcdab4d020864656e843a17186b6"
+  }
+}

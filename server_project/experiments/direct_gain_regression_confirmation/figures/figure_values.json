@@ -1,0 +1,568 @@
+{
+  "experiment": "DGR-003",
+  "n_sources": 560,
+  "budget_points": [
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "budget": 0,
+      "value": 1.0377361788579784,
+      "ci95_low": 1.0204037402833974,
+      "ci95_high": 1.056937292961815
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "budget": 1,
+      "value": 0.4707565290892561,
+      "ci95_low": 0.38971875806038214,
+      "ci95_high": 0.5610805486991263
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "budget": 2,
+      "value": 0.3314316604645131,
+      "ci95_low": 0.2511355796369582,
+      "ci95_high": 0.4252991672124501
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "budget": 4,
+      "value": 0.18183476800390957,
+      "ci95_low": 0.12692822023992423,
+      "ci95_high": 0.2584704327786394
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "budget": 8,
+      "value": 0.12779130815718068,
+      "ci95_low": 0.08842790288856744,
+      "ci95_high": 0.17123759543087347
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "budget": 12,
+      "value": 0.12957107424095995,
+      "ci95_low": 0.09402499155447724,
+      "ci95_high": 0.17027713540049183
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "budget": 0,
+      "value": 1.0376955422566296,
+      "ci95_low": 1.0203747055011727,
+      "ci95_high": 1.0567411325899172
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "budget": 1,
+      "value": 0.42976767466459803,
+      "ci95_low": 0.3524920324396711,
+      "ci95_high": 0.5159656479394658
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "budget": 2,
+      "value": 0.2867502137723208,
+      "ci95_low": 0.21514250865366855,
+      "ci95_high": 0.36974821039566685
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "budget": 4,
+      "value": 0.17582677819663134,
+      "ci95_low": 0.12219818756980708,
+      "ci95_high": 0.2523767524378499
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "budget": 8,
+      "value": 0.12647314621433378,
+      "ci95_low": 0.08787832715134894,
+      "ci95_high": 0.16947714693705077
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "budget": 12,
+      "value": 0.12869113654544345,
+      "ci95_low": 0.09285359001260629,
+      "ci95_high": 0.16889211607342133
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "budget": 0,
+      "value": 1.0376955422566296,
+      "ci95_low": 1.0203747055011727,
+      "ci95_high": 1.0567411325899172
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "budget": 1,
+      "value": 0.4311344284252422,
+      "ci95_low": 0.3538728509768586,
+      "ci95_high": 0.5171035297215751
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "budget": 2,
+      "value": 0.2876334806101166,
+      "ci95_low": 0.21598134574521904,
+      "ci95_high": 0.3699344273593489
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "budget": 4,
+      "value": 0.17587735318474226,
+      "ci95_low": 0.12226697862273807,
+      "ci95_high": 0.25128950989839455
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "budget": 8,
+      "value": 0.1274775641693395,
+      "ci95_low": 0.08886903492892885,
+      "ci95_high": 0.17078751549689086
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "budget": 12,
+      "value": 0.12952956037129332,
+      "ci95_low": 0.09359390925964238,
+      "ci95_high": 0.16971944458732546
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "budget": 0,
+      "value": 0.7349862282325527,
+      "ci95_low": 0.6996520951223709,
+      "ci95_high": 0.7690588162504957
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "budget": 1,
+      "value": 0.43084628702942523,
+      "ci95_low": 0.36724188022708704,
+      "ci95_high": 0.4969254359641128
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "budget": 2,
+      "value": 0.33381805195453035,
+      "ci95_low": 0.27530527029612506,
+      "ci95_high": 0.39133078592111753
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "budget": 4,
+      "value": 0.2956249698794168,
+      "ci95_low": 0.24158503265118672,
+      "ci95_high": 0.3480564189487245
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "budget": 8,
+      "value": 0.2130207090500581,
+      "ci95_low": 0.15916153296556823,
+      "ci95_high": 0.2663300357377265
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "budget": 12,
+      "value": 0.2051399772936222,
+      "ci95_low": 0.15500430279330665,
+      "ci95_high": 0.25704705763544605
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "budget": 0,
+      "value": 0.7349862282325527,
+      "ci95_low": 0.6996520951223709,
+      "ci95_high": 0.7690588162504957
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "budget": 1,
+      "value": 0.4840371478406166,
+      "ci95_low": 0.4199931483938079,
+      "ci95_high": 0.5487014234097348
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "budget": 2,
+      "value": 0.3720702374236964,
+      "ci95_low": 0.3167087864127954,
+      "ci95_high": 0.4298796827869128
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "budget": 4,
+      "value": 0.2872615098535271,
+      "ci95_low": 0.23575160699929817,
+      "ci95_high": 0.33834533171556674
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "budget": 8,
+      "value": 0.25650220893141223,
+      "ci95_low": 0.2035020649876145,
+      "ci95_high": 0.30911617735905705
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "budget": 12,
+      "value": 0.22615258006302663,
+      "ci95_low": 0.17362575262644867,
+      "ci95_high": 0.2798964330997448
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "budget": 0,
+      "value": 0.7349862282325527,
+      "ci95_low": 0.6996520951223709,
+      "ci95_high": 0.7690588162504957
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "budget": 1,
+      "value": 0.47497725590228485,
+      "ci95_low": 0.412279548494529,
+      "ci95_high": 0.537672453197787
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "budget": 2,
+      "value": 0.3767873480335783,
+      "ci95_low": 0.3192953724654958,
+      "ci95_high": 0.4327679842795812
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "budget": 4,
+      "value": 0.29224141231839795,
+      "ci95_low": 0.2399006698499263,
+      "ci95_high": 0.3447305489509879
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "budget": 8,
+      "value": 0.23942821725287108,
+      "ci95_low": 0.18531747947449093,
+      "ci95_high": 0.2927017864106522
+    },
+    {
+      "figure": "confirmation_budget_curves",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "budget": 12,
+      "value": 0.19404070739108323,
+      "ci95_low": 0.13665133364795193,
+      "ci95_high": 0.24898223342009762
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "CCG",
+      "budget": 0,
+      "difference": 4.063660134878688e-05,
+      "ci95_low": -0.00013775753748905274,
+      "ci95_high": 0.00021031499748535012
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "CCG",
+      "budget": 1,
+      "difference": 0.04098885442465805,
+      "ci95_low": 0.022401514740718675,
+      "ci95_high": 0.060647799622193736
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "CCG",
+      "budget": 2,
+      "difference": 0.04468144669219232,
+      "ci95_low": 0.012104194856223,
+      "ci95_high": 0.0889325211968209
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "CCG",
+      "budget": 4,
+      "difference": 0.006007989807278236,
+      "ci95_low": -0.0003380182244833281,
+      "ci95_high": 0.012780826127547664
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "CCG",
+      "budget": 8,
+      "difference": 0.001318161942846896,
+      "ci95_low": -0.0010186144816480356,
+      "ci95_high": 0.0035266061836119115
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "CCG",
+      "budget": 12,
+      "difference": 0.0008799376955165028,
+      "ci95_low": -0.0014643941422946148,
+      "ci95_high": 0.0032560484342472667
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "Global_OOF",
+      "budget": 0,
+      "difference": 4.063660134878688e-05,
+      "ci95_low": -0.00013775753748905274,
+      "ci95_high": 0.00021031499748535012
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "Global_OOF",
+      "budget": 1,
+      "difference": 0.03962210066401389,
+      "ci95_low": 0.021130417133980686,
+      "ci95_high": 0.059103612551805546
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "Global_OOF",
+      "budget": 2,
+      "difference": 0.04379817985439649,
+      "ci95_low": 0.011300066917371347,
+      "ci95_high": 0.0881716834678932
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "Global_OOF",
+      "budget": 4,
+      "difference": 0.0059574148191673115,
+      "ci95_low": 9.418611107089929e-05,
+      "ci95_high": 0.012667940423780836
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "Global_OOF",
+      "budget": 8,
+      "difference": 0.0003137439878411752,
+      "ci95_low": -0.0024949355016671637,
+      "ci95_high": 0.0028829654683013733
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "candidate_mse",
+      "reference": "Global_OOF",
+      "budget": 12,
+      "difference": 4.151386966663728e-05,
+      "ci95_low": -0.0026235726013911394,
+      "ci95_high": 0.0026587384729159632
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "CCG",
+      "budget": 0,
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "CCG",
+      "budget": 1,
+      "difference": -0.05319086081119134,
+      "ci95_low": -0.10845821542730903,
+      "ci95_high": 0.0006462023605745366
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "CCG",
+      "budget": 2,
+      "difference": -0.03825218546916603,
+      "ci95_low": -0.08328087035199139,
+      "ci95_high": 0.0038783846820784986
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "CCG",
+      "budget": 4,
+      "difference": 0.008363460025889669,
+      "ci95_low": -0.03141705146311693,
+      "ci95_high": 0.0477894616244589
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "CCG",
+      "budget": 8,
+      "difference": -0.043481499881354135,
+      "ci95_low": -0.0795672177835606,
+      "ci95_high": -0.011189947769561797
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "CCG",
+      "budget": 12,
+      "difference": -0.02101260276940442,
+      "ci95_low": -0.06157888891257369,
+      "ci95_high": 0.019036378804289062
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "Global_OOF",
+      "budget": 0,
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "Global_OOF",
+      "budget": 1,
+      "difference": -0.04413096887285961,
+      "ci95_low": -0.09895435385761016,
+      "ci95_high": 0.011005310948435595
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "Global_OOF",
+      "budget": 2,
+      "difference": -0.042969296079047925,
+      "ci95_low": -0.08543718302169492,
+      "ci95_high": -0.0006606964357570578
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "Global_OOF",
+      "budget": 4,
+      "difference": 0.003383557561018824,
+      "ci95_low": -0.03789788297929277,
+      "ci95_high": 0.044957205687647876
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "Global_OOF",
+      "budget": 8,
+      "difference": -0.026407508202812985,
+      "ci95_low": -0.0625490239145638,
+      "ci95_high": 0.006694416761254784
+    },
+    {
+      "figure": "paired_budget_differences",
+      "metric": "selected_realized_gain",
+      "reference": "Global_OOF",
+      "budget": 12,
+      "difference": 0.011099269902538983,
+      "ci95_low": -0.03724985924805383,
+      "ci95_high": 0.06483571878905409
+    }
+  ],
+  "primary_contrasts": {
+    "candidate_mse__CCG": {
+      "difference": 0.015652837860639535,
+      "ci95_low": 0.008743532473818618,
+      "ci95_high": 0.023820533357440242
+    },
+    "candidate_mse__Global_OOF": {
+      "difference": 0.014962264966071781,
+      "ci95_low": 0.008081052192247333,
+      "ci95_high": 0.023168988197103866
+    },
+    "selected_realized_gain__CCG": {
+      "difference": -0.02459561481753797,
+      "ci95_low": -0.04067841114049573,
+      "ci95_high": -0.008095612625110627
+    },
+    "selected_realized_gain__Global_OOF": {
+      "difference": -0.016504157615194193,
+      "ci95_low": -0.03328253531500003,
+      "ci95_high": 8.404340269369897e-05
+    }
+  }
+}

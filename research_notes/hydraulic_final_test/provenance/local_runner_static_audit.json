@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "identical_functions": {
+    "sha": true,
+    "read": true,
+    "save": true,
+    "save_npz": true,
+    "load_npz": true,
+    "emit": true,
+    "import_core": true,
+    "metrics": true,
+    "low_budget_auc": true,
+    "isolated": true,
+    "rollout": true,
+    "make_bootstrap_group_counts": true
+  },
+  "bootstrap_change": "Descriptive cohort wording only; same random seed, draws and arithmetic. Source diff retained.",
+  "local_numerical_execution": false,
+  "old_runner_sha256": "b39caa4efbb4d94e0c47aa128f3d13fb7f62d3a2b78894d179623da2e270bc81",
+  "new_runner_sha256": "47776db483cddbf32ddaa43961f239a14bd2d0e586743ebdb9076b80d66e2163"
+}

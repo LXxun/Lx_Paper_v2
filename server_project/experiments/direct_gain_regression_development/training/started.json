@@ -1,0 +1,16 @@
+{
+  "experiment": "DGR-002",
+  "created_utc": "2026-11-19T07:18:21.984416+00:00",
+  "argv": [
+    "experiments/direct_gain_regression_development/scripts/train_full.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence"
+  ],
+  "development_numeric_reads": false,
+  "test_numeric_reads": false,
+  "diagnostic_models_fitted": 0,
+  "reference_models_fitted": 0,
+  "provenance_sha256": "67d63a074aa05cb47efa382b8732985ad381b94d6cb2d3faa0649a52021c2c58"
+}

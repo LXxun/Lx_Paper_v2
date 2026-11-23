@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "before_after_identical": true,
+  "verified_utc": "2026-11-19T07:53:20.684857+00:00",
+  "files": [
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/audit/boundary.json",
+      "sha256": "df36089140ce8de9dda4c295e64cee1009b6211c6107c206fc53457042ea1254",
+      "bytes": 222959,
+      "role": "source_dependency_boundary"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/completion.json",
+      "sha256": "30ed953e2d4aac8a072ec81b8aa572e711478ca06812aa24d79cbaf19da42acc",
+      "bytes": 515,
+      "role": "completed_original_training"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/fit_lock.json",
+      "sha256": "81cbe2124d6b11310941d51576563f574da0741a14ec92aca37d6d1398412392",
+      "bytes": 2299,
+      "role": "original_training_fit_lock"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/training/checkpoints/best_training.pt",
+      "sha256": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd",
+      "bytes": 148061,
+      "role": "frozen_original_checkpoint"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_development/configs/full_development_plan.json",
+      "sha256": "e4238c9252e5113edd66284d8334d7189563356b9644651fd54472c5a69f78b6",
+      "bytes": 3482,
+      "role": "original_training_protocol"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/configs/confirmation_plan.json",
+      "sha256": "674afc0da8dc06756a98260ce08b58f25e63bcb1c314ab9e8f593fafe6ee20a1",
+      "bytes": 3451,
+      "role": "new_confirmation_protocol"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/frozen_inputs/masks_frozen.json",
+      "sha256": "9f27a89ae63a8d7c731afc6b64384d3f877a32fdfd8e16df73bb55ecbed5d2b0",
+      "bytes": 23369,
+      "role": "confirmation_mask_freeze"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/frozen_inputs/masks.npy",
+      "sha256": "8fa569c8beec40f1a705fcbfb0861087cbc5eb9f7400a728d90ec14cdaa5296d",
+      "bytes": 160848,
+      "role": "confirmation_shared_masks"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/scripts/data_adapter.py",
+      "sha256": "df1f08f87b5b1a2bbae03f6791affcb9980a3dabf824fb306bb632f78181140d",
+      "bytes": 5367,
+      "role": "unchanged_original_model_or_adapter_code"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/scripts/direct_gain_model.py",
+      "sha256": "8591ee2bbbcd2ef264a4afad72c99ce9420a78bfd0ebeee4387cb85623f94d1c",
+      "bytes": 3680,
+      "role": "unchanged_original_model_or_adapter_code"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_regression_confirmation/scripts/evaluate_confirmation.py",
+      "sha256": "eacddef0769b478c3220ac44b449c110524e387da9e4c1ed3f882c0a7d6ef37c",
+      "bytes": 29596,
+      "role": "new_confirmation_evaluation_source"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp012/experiment/code_frozen_before_run/reliability_core.py",
+      "sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "bytes": 15687,
+      "role": "frozen_ccg_source_code"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/data/tep/mode1_confirmation_exp013/run_manifest.jsonl",
+      "sha256": "f36129a8bb91bdb5de7d699b463ca93cc25ebd6382d86deab30e872ada1d30ea",
+      "bytes": 1570340,
+      "role": "original_source_manifest"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp013/experiment/tep/confirmation/confirmation_arrays.npz",
+      "sha256": "dc05678165c24d0a27a90e49e5945a05324d28f6ebf59815d63a941054110261",
+      "bytes": 175311,
+      "role": "original_560_confirmation_arrays"
+    },
+    {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_v1/reference_bank.npz",
+      "sha256": "b38112bd43e101016517b3280083919a75b016c70200d99ca8524237b4bcdaca",
+      "bytes": 10556534,
+      "role": "frozen_deployment_diagnoser_and_reference_bank"
+    }
+  ]
+}

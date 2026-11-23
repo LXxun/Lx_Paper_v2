@@ -1,0 +1,28 @@
+Audited PS1
+Audited PS2
+Audited PS3
+Audited PS4
+Audited PS5
+Audited PS6
+Audited EPS1
+Audited FS1
+Audited FS2
+Audited TS1
+Audited TS2
+Audited TS3
+Audited TS4
+Audited VS1
+Audited CE
+Audited CP
+Audited SE
+Traceback (most recent call last):
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/prepare_data.py", line 196, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/prepare_data.py", line 152, in main
+    fold_ids,fold_info=balanced_group_assignment(profile[train],groups[train],[.2]*5,SEED+1)
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/prepare_data.py", line 88, in balanced_group_assignment
+    assert np.array_equal(np.unique(labels[row_answer==s,j]),np.unique(labels[:,j])), (s,j)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (2, 4)

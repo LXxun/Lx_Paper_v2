@@ -1,0 +1,270 @@
+{
+  "status": "PASS",
+  "experiment": "DGR-004",
+  "cohort": "evaluation",
+  "role": "Separate source-disjoint TEP evaluation cohort, Run101-120; previously inspected for other policies.",
+  "n_sources": 560,
+  "class_counts": {
+    "0": 20,
+    "1": 20,
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 20,
+    "6": 20,
+    "7": 20,
+    "8": 20,
+    "9": 20,
+    "10": 20,
+    "11": 20,
+    "12": 20,
+    "13": 20,
+    "14": 20,
+    "15": 20,
+    "16": 20,
+    "17": 20,
+    "18": 20,
+    "19": 20,
+    "20": 20,
+    "21": 20,
+    "22": 20,
+    "23": 20,
+    "24": 20,
+    "25": 20,
+    "26": 20,
+    "27": 20
+  },
+  "methods": [
+    "CCG",
+    "Global_OOF",
+    "DGR_original",
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315",
+    "DGR_seed_mean"
+  ],
+  "individual_seed_methods": [
+    "DGR_seed_2026112311",
+    "DGR_seed_2026112312",
+    "DGR_seed_2026112313",
+    "DGR_seed_2026112314",
+    "DGR_seed_2026112315"
+  ],
+  "bootstrap": {
+    "seed": 2026112303,
+    "repeats": 2000,
+    "source_sampling": "paired, source-run resampling within class; common draws for every method and budget",
+    "seed_sampling": "five model IDs sampled with replacement, independent of the common source draw",
+    "interval": "pointwise percentile 95%; no simultaneous familywise adjustment"
+  },
+  "weighting": {
+    "trajectory_BAC": "equal classes, equal source runs within class",
+    "trajectory_NLL": "equal source runs",
+    "shared_states": "equal classes, equal runs within class, equal sampled budgets within run, equal legal candidates within state",
+    "seed_mean": "mean of five individually evaluated metric values, not ensemble prediction",
+    "RMSE": "sqrt of class-balanced candidate MSE per model, followed by five-model metric mean"
+  },
+  "shared_scopes": {
+    "decision_t_lt_16": {
+      "states": 3360,
+      "sources": 560,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12
+      ]
+    },
+    "terminal_t_eq_16": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        16
+      ]
+    },
+    "all_sampled_budgets": {
+      "states": 3920,
+      "sources": 560,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12,
+        16
+      ]
+    },
+    "budget_0": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        0
+      ]
+    },
+    "budget_1": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        1
+      ]
+    },
+    "budget_2": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        2
+      ]
+    },
+    "budget_4": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        4
+      ]
+    },
+    "budget_8": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        8
+      ]
+    },
+    "budget_12": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        12
+      ]
+    },
+    "budget_16": {
+      "states": 560,
+      "sources": 560,
+      "budgets": [
+        16
+      ]
+    }
+  },
+  "validations": [
+    {
+      "method": "CCG",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "Global_OOF",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_original",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112311",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112312",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112313",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112314",
+      "gain_telescope_max_abs_error": 0.0
+    },
+    {
+      "method": "DGR_seed_2026112315",
+      "gain_telescope_max_abs_error": 0.0
+    }
+  ],
+  "inference_costs": [
+    {
+      "method": "CCG",
+      "scoring_seconds": 2.930028854054399,
+      "wall_seconds": 3.0865613659843802,
+      "scoring_seconds_per_source": 0.005232194382239998,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/CCG.json"
+    },
+    {
+      "method": "Global_OOF",
+      "scoring_seconds": 1.9338247649138793,
+      "wall_seconds": 2.0876154199941084,
+      "scoring_seconds_per_source": 0.0034532585087747847,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/Global_OOF.json"
+    },
+    {
+      "method": "DGR_original",
+      "scoring_seconds": 0.04722967208363116,
+      "wall_seconds": 0.2753574529197067,
+      "scoring_seconds_per_source": 8.433870014934135e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_original.json"
+    },
+    {
+      "method": "DGR_seed_2026112311",
+      "scoring_seconds": 0.00916159781627357,
+      "wall_seconds": 0.23668497893959284,
+      "scoring_seconds_per_source": 1.6359996100488518e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112311.json"
+    },
+    {
+      "method": "DGR_seed_2026112312",
+      "scoring_seconds": 0.008601691923104227,
+      "wall_seconds": 0.23914796498138458,
+      "scoring_seconds_per_source": 1.5360164148400403e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112312.json"
+    },
+    {
+      "method": "DGR_seed_2026112313",
+      "scoring_seconds": 0.008778595132753253,
+      "wall_seconds": 0.2391989149618894,
+      "scoring_seconds_per_source": 1.567606273705938e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112313.json"
+    },
+    {
+      "method": "DGR_seed_2026112314",
+      "scoring_seconds": 0.008681057835929096,
+      "wall_seconds": 0.23906383605208248,
+      "scoring_seconds_per_source": 1.5501888992730527e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112314.json"
+    },
+    {
+      "method": "DGR_seed_2026112315",
+      "scoring_seconds": 0.009181416127830744,
+      "wall_seconds": 0.2383690580027178,
+      "scoring_seconds_per_source": 1.63953859425549e-05,
+      "resource_record": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112315.json"
+    }
+  ],
+  "fresh_boundary_status": null,
+  "created_utc": "2026-11-23T04:49:01.086494+00:00",
+  "inputs_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/complete.json": "d728a17abf673d729aff32e3de0b4d0d9e6d7b7f72629e91b3efc8f87a886db6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/data/cohort_evaluation.npz": "08fa52cf8d568ef1e58f1f82c31b9badf7c2127673f7b7b2287840ca01fa3609",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/CCG.npz": "4182577e47f53a11ebdfd7607a92dcbf946041b6a29127b8acfb949e3341b1a6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/CCG.json": "ed0b991d4b2a19fac6e48b6fb62f74007ec8bb0ff2f90384c6a4e1d4531b328b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/Global_OOF.npz": "73c8344a376a25695bd0f1a6b55cad84b19c065f2007b0a901c9483dcea21a91",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/Global_OOF.json": "d9abfad8ba794236dd0c28a5f88f6656ae8d9a369f470cbd53cb71006393358a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_original.npz": "bf2dcfaf300adbfaab13ccd867898d8495c0e996680afd449492f195e9688d38",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_original.json": "af37b57724cd76074d117270bc7614ec3ecfac426ecc3de506b363fa7ba42746",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112311.npz": "ef61d1703d3f78904f3a1e1537c76104133b00641bd60c99870019cc39dae788",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112311.json": "d74ad5c1af9561fc1c71b5ef891e0164bf066bcb768b689706fc25dc86948607",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112312.npz": "8a1838558d099f42e48ae0b111b8431d746ad8a421fc95c776db47dbebb5b83b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112312.json": "ed801f870c5203b916d740016c25d913863820bb2c1036957f219e3fc3f3b965",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112313.npz": "e9580d59dff644be2f6f128baa411cb543f34426b4cb34791305294821079705",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112313.json": "229f9ed45ce0be71e96fdbdd1f83acd47bfe88f84cde782ae38716f7612c0d32",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112314.npz": "b4da71ba177ba5a5a1e79750196e8a9d563ecc1faefe8486d17b4aa85fe67928",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112314.json": "f142368203552804e591c5cafd1ad01a14e7303b6d5ba2d0869474e45b9b3ebd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112315.npz": "568eae005671d69c00a0cb102047ac8da4de318ee023b2a5a73602c44ac5b8ef",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/trajectories/DGR_seed_2026112315.json": "515e43d6321c714414d9087cb177b872136ac0cac9be5663594a28bd388a2beb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/evaluation/evaluation/shared_states.npz": "0079ce9703af538a1ce69194645ec8f9ed3e4cfa7f94ebb6216424b1cb6f0b4c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory/scripts/analyze_results.py": "d28718ef5b501e56eaaccf964cc47d6a42a3d0fbaef4fa766a28793118da7ea0"
+  },
+  "command": "python scripts/analyze_results.py --root /home/ubuntu/lx_project/industrial_fault_evidence/experiments/direct_gain_stability_trajectory --cohort evaluation",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Stable direct-regression comparison on 560 new same-condition TEP runs (Run141--160). Candidate metrics use the shared decision states $t<16$; BAC-AUC evaluates each policy's own acquisition trajectory.}
+\label{tab:stable-gain}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Metric & CCG & Global OOF & Stable regression \\
+\midrule
+Candidate MSE (nats$^2$) & 0.357279 & 0.357680 & 0.365061 \\
+Selected realized gain (nats) & 0.381664 & 0.386640 & 0.358428 \\
+Low-budget BAC-AUC (\%) & 36.8192 & 36.4174 & 35.7009 \\
+Full 0--16 BAC-AUC (\%) & 41.1998 & 41.3225 & 40.9219 \\
+\midrule
+\multicolumn{4}{@{}l}{CCG minus stable regression: paired differences and 95\% intervals} \\
+Candidate MSE (nats$^2$) & \multicolumn{3}{r}{$-0.007782$ $[-0.010794, -0.005178]$} \\
+Selected realized gain (nats) & \multicolumn{3}{r}{$+0.023236$ $[0.005699, 0.042902]$} \\
+Low-budget BAC-AUC (pp) & \multicolumn{3}{r}{$+1.1183$ $[-0.3996, 2.5494]$} \\
+Full 0--16 BAC-AUC (pp) & \multicolumn{3}{r}{$+0.2779$ $[-1.0380, 1.4543]$} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Stable regression is the mean of five separately deployed models, not an ensemble. Intervals jointly resample class-stratified source runs and model seeds (2,000 replicates). The prespecified primary endpoint is low-budget BAC-AUC; shared-state metrics and full-budget area are auxiliary.\end{minipage}
+\end{table}

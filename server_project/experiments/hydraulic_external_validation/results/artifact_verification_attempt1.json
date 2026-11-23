@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "checked_utc": "2026-11-19T05:01:35.968461+00:00",
+  "hostname": "ubuntu",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/verify_artifacts.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation"
+  ],
+  "script_sha256": "00237605b3d2eaabfa8d28045199e310ee5033ca1688e0c38c991cda045bdb83",
+  "checks": {},
+  "decoded_array_files": [],
+  "remaining_blockers": [],
+  "failure": {
+    "type": "FileNotFoundError",
+    "message": "[Errno 2] No such file or directory: '/home/ubuntu/lx_project/industrial_fault_evidence/outputs/sci_minimal/scripts/reliability_core.py'",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/verify_artifacts.py\", line 379, in main\n    verify(root, report)\n    ~~~~~~^^^^^^^^^^^^^^\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/verify_artifacts.py\", line 126, in verify\n    require(digest(original_project / relative) == expected, f\"Original source changed: {relative}\")\n            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/scripts/verify_artifacts.py\", line 33, in digest\n    with Path(path).open(\"rb\") as handle:\n         ~~~~~~~~~~~~~~~^^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/pathlib/_local.py\", line 537, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/ubuntu/lx_project/industrial_fault_evidence/outputs/sci_minimal/scripts/reliability_core.py'\n"
+  },
+  "elapsed_seconds": 0.003546919993823394
+}

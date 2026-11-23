@@ -1,0 +1,15 @@
+{
+  "path": "Mode2/SingleFault/SimulationStopped/IDV12/Mode2_IDVInfo_12_100",
+  "fault": 12,
+  "branch": "SimulationStopped",
+  "exists": {
+    "ok": true,
+    "value": false,
+    "seconds": 3.34220239892602e-05
+  },
+  "open": {
+    "ok": false,
+    "error_type": "KeyError",
+    "error": "'Unable to synchronously open object (component not found)'"
+  }
+}

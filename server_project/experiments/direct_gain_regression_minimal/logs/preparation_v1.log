@@ -1,0 +1,10 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"stage": "frozen_outer_bank_forward_complete", "fold": 0, "states": 196, "elapsed_seconds": 0.970815617009066}
+{"stage": "frozen_outer_bank_forward_complete", "fold": 1, "states": 196, "elapsed_seconds": 1.0564531800046097}
+{"stage": "frozen_outer_bank_forward_complete", "fold": 2, "states": 189, "elapsed_seconds": 1.137439601996448}
+{"stage": "frozen_outer_bank_forward_complete", "fold": 3, "states": 112, "elapsed_seconds": 1.1905735809996258}
+{"stage": "frozen_outer_bank_forward_complete", "fold": 4, "states": 91, "elapsed_seconds": 1.2358088000037242}
+{"status": "PASS", "states": 784, "source_runs": 112, "check_count": 48, "seconds": 1.2788040559971705, "gpu_peak_allocated_bytes": 296911872}

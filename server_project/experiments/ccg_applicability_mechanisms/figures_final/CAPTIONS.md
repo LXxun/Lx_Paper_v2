@@ -1,0 +1,19 @@
+## hydraulic_budget_gap_attribution
+
+Exploratory attribution of the previously evaluated hydraulic acquisition gap. Colored signed segments are the contributions of budgets 1–4 to normalized BAC-AUC over budgets 0–4; budget 0 contributes zero. The black point and line show the TOTAL method-minus-CCG difference and its paired 95% proxy-group bootstrap interval, not component intervals. All four tasks and the equal-task mean are retained. Contributions locate when a gap appears along each autonomous policy trajectory; they do not isolate the causal effect of a single action.
+
+## controlled_estimation_changes
+
+Exploratory paired changes on identical observed states. The reference-likelihood replacement exchanges OOF for full-deployment likelihoods while retaining diagnostic q, outer weights, kernel and shrinkage. The other controls replace only outer class weights q by the original kNN neighborhood class frequencies r; q in the gain denominator remains fixed. Hydraulic tasks use test cycles at decision budgets 0–3, and TEP uses Run141–160 states at t<16. Error bars are paired source/proxy-group bootstrap 95% intervals. Panels use their own vertical scales; raw error magnitudes are not a cross-dataset ranking. Candidate MSE decomposes exactly into squared state-level mean error plus candidate-centered error MSE; the two plotted quantities must not be added.
+
+## controlled_selection_changes
+
+Exploratory paired changes on identical observed states. The reference-likelihood replacement exchanges OOF for full-deployment likelihoods while retaining diagnostic q, outer weights, kernel and shrinkage. The other controls replace only outer class weights q by the original kNN neighborhood class frequencies r; q in the gain denominator remains fixed. Hydraulic tasks use test cycles at decision budgets 0–3, and TEP uses Run141–160 states at t<16. Error bars are paired source/proxy-group bootstrap 95% intervals. Panels use their own vertical scales; raw error magnitudes are not a cross-dataset ranking. Selected actual gain is the realized log-score improvement of the chosen candidate. It is not conditional-oracle regret and does not by itself establish improvement along an autonomous trajectory.
+
+## reference_support_sensitivity
+
+Exploratory sensitivity to reference retrieval support. Within each panel and method, candidate MSE is divided by that method's observed full-reference MSE. At 25% and 50%, points are means across five fixed nested reference-subset seeds and bars are between-subset-seed standard deviations, NOT bootstrap confidence intervals. The full bank is represented once, with zero subset SD. TEP uses class-stratified reference subsets; hydraulic subsets retain whole training proxy groups and append the earliest groups required for class coverage, so actual row/group counts can differ from nominal fractions and are preserved in the result metadata. The diagnostic model, OOF likelihoods, scaler, bandwidth, kappa and k remain fixed. This measures reference-retrieval sensitivity, not training-data efficiency.
+
+## scm_true_outer_probability_probe
+
+Retrospective SCM mechanism probe on six fixed conditions. Only the outer class probabilities are replaced by the known true conditional class posterior; the deployed diagnostic posterior in the gain denominator, observed context, class-conditional reference weights and shrinkage remain fixed. OOF and deployment-reference versions are shown separately. Points and bars are paired changes in conditional-oracle selection regret and source-cluster bootstrap 95% intervals. The final row averages the three fixed mechanisms equally and does not represent a population of industrial systems. This true-posterior probe is not deployable on TEP or hydraulic records. All signed differences are shown; effects near 1e-7 nats require numerical-precision review against the original oracle audit.

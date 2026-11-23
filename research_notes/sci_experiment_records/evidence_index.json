@@ -1,0 +1,1749 @@
+{
+  "schema_version": "sci_evidence_register_v1",
+  "generated_by": "build_experiment_register.py",
+  "created_utc": "2026-11-18T06:07:22.572331+00:00",
+  "scope": "retrospective record of completed experiments; no new training, no parameter selection, no rewritten raw results",
+  "path_convention": "source_path/result_dir/protocol_path/entry_script are relative to --snapshot-root; table paths are relative to this register; server paths appear only in source_manifest.json",
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "title_zh": "受控 SCM 首轮策略与固定分歧惩罚对照",
+      "status": "completed",
+      "protocol_path": "docs/minimal_protocol_v1.md",
+      "config_path": "configs/pilot_v1.json",
+      "entry_script": "scripts/run_scm_pilot.py",
+      "result_dir": "outputs/pilot_v1/scm",
+      "design": {
+        "seeds": [
+          11,
+          23,
+          47
+        ],
+        "scenarios": [
+          "clean",
+          "perturbed"
+        ],
+        "channels": 12,
+        "classes": 4,
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          12
+        ],
+        "policies": [
+          "random",
+          "fixed",
+          "single_cmi",
+          "ensemble_cmi",
+          "mean_separation",
+          "penalized_cmi"
+        ],
+        "lambda_candidates": [
+          0,
+          0.1,
+          0.3,
+          1
+        ],
+        "selection": "maximum validation BAC AUC over budget 0–6; ties choose smaller lambda",
+        "test_runs_total": 960,
+        "same_test_runs_reused_across_scenarios_and_methods": true,
+        "primary_metric": "normalized trapezoidal BAC AUC over budget 0–6",
+        "quadrature_nodes": 641
+      },
+      "result_rows": 216,
+      "summary_rows": 36,
+      "completed_utc": "2026-11-18T05:06:32.583844+00:00",
+      "finding_ids": [
+        "C01"
+      ],
+      "integrity_source": "outputs/pilot_v1/scm/checks.json"
+    },
+    {
+      "id": "EXP-002",
+      "title_zh": "公开 TEP 预算曲线与全特征传统基线",
+      "status": "completed",
+      "protocol_path": "docs/tep_baseline_protocol_v1.md",
+      "frozen_run_protocol": "outputs/pilot_v1/tep/protocol_frozen_before_evaluation.json",
+      "entry_script": "scripts/tep_baselines.py",
+      "result_dir": "outputs/pilot_v1/tep",
+      "design": {
+        "dataset": "DTU extended TEP v1",
+        "dataset_doi": "10.11583/DTU.13385936.v1",
+        "mode": 1,
+        "fault_magnitude_percent": 100,
+        "classes": 28,
+        "requested_runs": 1680,
+        "included_runs": 1680,
+        "excluded_runs": 0,
+        "split_counts": {
+          "train": 1157,
+          "validation": 278,
+          "test": 245
+        },
+        "true_seed_cross_split_violations": 0,
+        "features": "41 measured channel means of complete [30,35) hour window",
+        "budgets": [
+          0,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          41
+        ],
+        "random_path_seeds": [
+          11,
+          23,
+          47
+        ],
+        "diagnosis_condition": "fault already known to have occurred; 28 fault classes, no normal class",
+        "source_full_file_md5_verified": false
+      },
+      "result_rows": 84,
+      "finding_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F05"
+      ],
+      "integrity_source": "outputs/pilot_v1/tep/input_audit.json"
+    },
+    {
+      "id": "EXP-003",
+      "title_zh": "独立 SCM 样本上的分歧、预测偏差与信息收益诊断",
+      "status": "completed",
+      "protocol_path": "docs/diagnostic_protocol_v2.md",
+      "config_path": "configs/diagnostic_v2.json",
+      "entry_script": "scripts/diagnose_scm_v2.py",
+      "result_dir": "outputs/diagnostic_v2",
+      "design": {
+        "independent_new_runs": 960,
+        "seeds": [
+          11,
+          23,
+          47
+        ],
+        "runs_per_class_per_seed": 80,
+        "classes": 4,
+        "channels": 12,
+        "cohort_namespace": 205,
+        "prior_scenarios": [
+          "clean",
+          "perturbed"
+        ],
+        "fixed_contexts": [
+          [],
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "same_cohort_reused_across_scenarios": true,
+        "parameter_selection": false,
+        "old_run_or_performance_arrays_read": false
+      },
+      "completion": {
+        "complete": true,
+        "completed_utc": "2026-11-18T05:40:45.995113+00:00",
+        "elapsed_seconds": 12.45047354901908,
+        "independent_runs": 960,
+        "conditions": 6,
+        "contexts": 18,
+        "channel_csv_rows": 198,
+        "state_csv_rows": 5760,
+        "action_csv_rows": 23040,
+        "no_parameter_selection": true
+      },
+      "finding_ids": [
+        "F04"
+      ],
+      "integrity_source": "outputs/diagnostic_v2/checks.json"
+    },
+    {
+      "id": "EXP-004",
+      "title_zh": "GPU MLP 全特征容量参照",
+      "status": "completed",
+      "protocol_path": "docs/tep_torch_protocol_v1.md",
+      "frozen_run_protocol": "outputs/tep_mlp_v1/protocol_frozen_before_training.json",
+      "entry_script": "scripts/tep_torch_baseline.py",
+      "result_dir": "outputs/tep_mlp_v1",
+      "design": {
+        "data_and_split": "same as EXP-002",
+        "input_channels": 41,
+        "architecture": [
+          41,
+          128,
+          64,
+          28
+        ],
+        "training_seeds": [
+          11,
+          23,
+          47
+        ],
+        "checkpoint_selection": "validation NLL only",
+        "test_passes_per_seed": {
+          "11": 1,
+          "23": 1,
+          "47": 1
+        },
+        "parameter_count": 15452,
+        "device": "NVIDIA GeForce RTX 4090",
+        "training_selection_test_seconds": 2.6995491099951323
+      },
+      "result_rows": 6,
+      "completed_utc": "2026-11-18T05:54:59.678739+00:00",
+      "finding_ids": [
+        "F05"
+      ],
+      "integrity_source": "outputs/tep_mlp_v1/input_audit.json",
+      "role": "flexible model capacity reference, not a representation ceiling or mechanism-policy test"
+    },
+    {
+      "id": "ENV-001",
+      "title_zh": "项目独立 PyTorch CUDA 工程验证",
+      "status": "passed",
+      "entry_script": "scripts/verify_torch_gpu.py",
+      "result_dir": "outputs/environment",
+      "source_ref": {
+        "source_path": "outputs/environment/torch_gpu_check.json"
+      },
+      "values": {
+        "timestamp_utc": "2026-11-18T05:39:48.348338+00:00",
+        "torch": "2.10.0+cu128",
+        "torch_bundled_cuda": "12.8",
+        "cuda_available": true,
+        "visible_device_count": 1,
+        "device_name": "NVIDIA GeForce RTX 4090",
+        "host_driver_changes": false,
+        "matmul_max_abs_error": 6.67572021484375e-06,
+        "optimizer_backward_passed": true,
+        "passed": true
+      },
+      "role": "engineering reproducibility only; not scientific performance evidence"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "title_zh": "相同预算下，后验引导选择改善故障分类表现",
+      "experiment_ids": [
+        "EXP-002"
+      ],
+      "values": [
+        {
+          "split": "validation",
+          "budget": 4,
+          "posterior_bac": 0.3155465566179852,
+          "fisher_bac": 0.21618223046794477,
+          "random_three_path_mean_bac": 0.24695608624180052,
+          "posterior_minus_fisher_pp": 9.936432615004042,
+          "posterior_minus_random_pp": 6.859047037618468,
+          "random_path_values": {
+            "random_11": 0.25539619111047684,
+            "random_23": 0.2453514739229025,
+            "random_47": 0.24012059369202224
+          }
+        },
+        {
+          "split": "test",
+          "budget": 4,
+          "posterior_bac": 0.38238378684807256,
+          "fisher_bac": 0.22399376417233557,
+          "random_three_path_mean_bac": 0.25863610595753456,
+          "posterior_minus_fisher_pp": 15.839002267573699,
+          "posterior_minus_random_pp": 12.3747680890538,
+          "random_path_values": {
+            "random_11": 0.2543663677592249,
+            "random_23": 0.2650651927437642,
+            "random_47": 0.2564767573696145
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "posterior_mean_separation",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "fisher_fixed",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "random_11",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "random_23",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "random_47",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "posterior_mean_separation",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "fisher_fixed",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "random_11",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "random_23",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "random_47",
+            "budget": 4
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        }
+      ],
+      "calculation": "random mean = arithmetic mean of seeds 11/23/47; percentage-point difference = 100 * (posterior BAC - comparator BAC)",
+      "paper_use": "motivation and baseline comparison",
+      "scope": "same fixed TEP split, Gaussian diagnostic model, and 4 equal-cost measured channels; posterior mean separation is a baseline, not the proposed contribution"
+    },
+    {
+      "id": "F02",
+      "title_zh": "少量经过选择的通道接近全通道分类表现",
+      "experiment_ids": [
+        "EXP-002"
+      ],
+      "values": [
+        {
+          "split": "validation",
+          "selected_channels": 8,
+          "full_channels": 41,
+          "channel_reduction_fraction": 0.8048780487804879,
+          "selected_bac": 0.3863158666730095,
+          "full_bac": 0.41745556031270314,
+          "bac_loss_pp": 3.1139693639693657,
+          "bac_retention_ratio": 0.9254059674846159
+        },
+        {
+          "split": "test",
+          "selected_channels": 8,
+          "full_channels": 41,
+          "channel_reduction_fraction": 0.8048780487804879,
+          "selected_bac": 0.40603741496598644,
+          "full_bac": 0.42519841269841274,
+          "bac_loss_pp": 1.91609977324263,
+          "bac_retention_ratio": 0.9549363375774949
+        }
+      ],
+      "source_refs": [
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "posterior_mean_separation",
+            "budget": 8
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "posterior_mean_separation",
+            "budget": 41
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "posterior_mean_separation",
+            "budget": 8
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "posterior_mean_separation",
+            "budget": 41
+          },
+          "fields": [
+            "balanced_accuracy_observed_classes"
+          ]
+        }
+      ],
+      "calculation": "channel reduction = (41 - 8) / 41; BAC loss in percentage points = 100 * (BAC41 - BAC8)",
+      "paper_use": "budget-performance trade-off",
+      "scope": "equal unit cost per acquired channel; this percentage describes channel counts, not measured industrial labor/time/currency savings"
+    },
+    {
+      "id": "F03",
+      "title_zh": "新增证据不保证当前模型的概率评分持续改善",
+      "experiment_ids": [
+        "EXP-002"
+      ],
+      "values": [
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 0,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.03571428571428571,
+          "macro_f1_observed_classes": 0.001998001998001998,
+          "nll_all_28_classes": 3.3322045101752034,
+          "accuracy": 0.02877697841726619
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 1,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.140007215007215,
+          "macro_f1_observed_classes": 0.1230416535723441,
+          "nll_all_28_classes": 2.801118975737521,
+          "accuracy": 0.1474820143884892
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 2,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.28731704803133373,
+          "macro_f1_observed_classes": 0.27755149224890346,
+          "nll_all_28_classes": 2.493267547646037,
+          "accuracy": 0.3057553956834532
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 4,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.3155465566179852,
+          "macro_f1_observed_classes": 0.31886106151862453,
+          "nll_all_28_classes": 2.1571256931007614,
+          "accuracy": 0.31654676258992803
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 8,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.3863158666730095,
+          "macro_f1_observed_classes": 0.3905373136588536,
+          "nll_all_28_classes": 2.041544597340029,
+          "accuracy": 0.38489208633093525
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 16,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.3844163772735201,
+          "macro_f1_observed_classes": 0.3897615570090275,
+          "nll_all_28_classes": 2.1700838921936683,
+          "accuracy": 0.38489208633093525
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 32,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.41368353868353863,
+          "macro_f1_observed_classes": 0.41563914918659534,
+          "nll_all_28_classes": 2.344461345955143,
+          "accuracy": 0.4172661870503597
+        },
+        {
+          "split": "validation",
+          "method": "posterior_mean_separation",
+          "budget": 41,
+          "n": 278,
+          "balanced_accuracy_observed_classes": 0.41745556031270314,
+          "macro_f1_observed_classes": 0.4227270506083883,
+          "nll_all_28_classes": 2.3753507023270077,
+          "accuracy": 0.420863309352518
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 0,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.03571428571428571,
+          "macro_f1_observed_classes": 0.0035991140642303433,
+          "nll_all_28_classes": 3.3322045101752025,
+          "accuracy": 0.053061224489795916
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 1,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.17359693877551016,
+          "macro_f1_observed_classes": 0.1315875540847732,
+          "nll_all_28_classes": 2.6912942964761406,
+          "accuracy": 0.21224489795918366
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 2,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.2901218820861678,
+          "macro_f1_observed_classes": 0.2575839610055065,
+          "nll_all_28_classes": 2.291541185073706,
+          "accuracy": 0.3306122448979592
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 4,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.38238378684807256,
+          "macro_f1_observed_classes": 0.36825147797777547,
+          "nll_all_28_classes": 1.9555556042244673,
+          "accuracy": 0.40816326530612246
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 8,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.40603741496598644,
+          "macro_f1_observed_classes": 0.4122012638555997,
+          "nll_all_28_classes": 1.8146733354342832,
+          "accuracy": 0.43673469387755104
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 16,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.4293083900226757,
+          "macro_f1_observed_classes": 0.42168704311561445,
+          "nll_all_28_classes": 2.015812057958097,
+          "accuracy": 0.4489795918367347
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 32,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.4212301587301588,
+          "macro_f1_observed_classes": 0.42547049032410916,
+          "nll_all_28_classes": 2.1997631314231065,
+          "accuracy": 0.45714285714285713
+        },
+        {
+          "split": "test",
+          "method": "posterior_mean_separation",
+          "budget": 41,
+          "n": 245,
+          "balanced_accuracy_observed_classes": 0.42519841269841274,
+          "macro_f1_observed_classes": 0.43035852129318547,
+          "nll_all_28_classes": 2.2685059717470715,
+          "accuracy": 0.46122448979591835
+        }
+      ],
+      "changes": [
+        {
+          "split": "validation",
+          "budget_from": 8,
+          "budget_to": 16,
+          "bac_change_pp": -0.18994893994893625,
+          "nll_change": 0.12853929485363924
+        },
+        {
+          "split": "validation",
+          "budget_from": 16,
+          "budget_to": 41,
+          "bac_change_pp": 3.3039183039183015,
+          "nll_change": 0.20526681013333947
+        },
+        {
+          "split": "validation",
+          "budget_from": 8,
+          "budget_to": 41,
+          "bac_change_pp": 3.1139693639693657,
+          "nll_change": 0.3338061049869787
+        },
+        {
+          "split": "test",
+          "budget_from": 8,
+          "budget_to": 16,
+          "bac_change_pp": 2.327097505668924,
+          "nll_change": 0.2011387225238137
+        },
+        {
+          "split": "test",
+          "budget_from": 16,
+          "budget_to": 41,
+          "bac_change_pp": -0.41099773242629367,
+          "nll_change": 0.25269391378897454
+        },
+        {
+          "split": "test",
+          "budget_from": 8,
+          "budget_to": 41,
+          "bac_change_pp": 1.91609977324263,
+          "nll_change": 0.45383263631278825
+        }
+      ],
+      "source_refs": [
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "validation",
+            "method": "posterior_mean_separation"
+          },
+          "fields": [
+            "budget",
+            "balanced_accuracy_observed_classes",
+            "nll_all_28_classes"
+          ]
+        },
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "split": "test",
+            "method": "posterior_mean_separation"
+          },
+          "fields": [
+            "budget",
+            "balanced_accuracy_observed_classes",
+            "nll_all_28_classes"
+          ]
+        }
+      ],
+      "calculation": "differences between pre-specified budgets; NLL lower is better",
+      "paper_use": "motivation for acquisition reliability and stopping",
+      "scope": "observed budget curves; no cause attributed to redundancy, model error, or miscalibration, and no optimal stopping threshold selected from test results"
+    },
+    {
+      "id": "F04",
+      "title_zh": "扰动机制先验下，模型分歧与模型平均预测偏差相关",
+      "experiment_ids": [
+        "EXP-003"
+      ],
+      "values": [
+        {
+          "seed": 11,
+          "scenario": "clean",
+          "channel_count": 12,
+          "associations": {
+            "U_vs_B_mix": {
+              "pearson": {
+                "n": 12,
+                "value": 0.345884597878363,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.5034965034965035,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.3965092124821334,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.5594405594405595,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_V_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.48684473559518476,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.7202797202797203,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_mix_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.19903788027948202,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.40559440559440557,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.29363082799380813,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.4405594405594406,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL": {
+              "pearson": {
+                "n": 12,
+                "value": 0.3914554889355967,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.5664335664335665,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL_standardized_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.6021314172403279,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.5524475524475524,
+                "undefined_reason": null
+              }
+            }
+          },
+          "source_ref": {
+            "source_path": "outputs/diagnostic_v2/metrics.json",
+            "json_pointer": "/all_conditions/0/initial_primary_associations"
+          }
+        },
+        {
+          "seed": 11,
+          "scenario": "perturbed",
+          "channel_count": 12,
+          "associations": {
+            "U_vs_B_mix": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7590995166344388,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.951048951048951,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7886155395151969,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9440559440559441,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_V_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7985703099048408,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9230769230769231,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_mix_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.8410787955046564,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9090909090909091,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.9156225225973754,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.951048951048951,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL": {
+              "pearson": {
+                "n": 12,
+                "value": 0.9022222701398274,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8671328671328671,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL_standardized_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.13116568996185332,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.027972027972027972,
+                "undefined_reason": null
+              }
+            }
+          },
+          "source_ref": {
+            "source_path": "outputs/diagnostic_v2/metrics.json",
+            "json_pointer": "/all_conditions/1/initial_primary_associations"
+          }
+        },
+        {
+          "seed": 23,
+          "scenario": "clean",
+          "channel_count": 12,
+          "associations": {
+            "U_vs_B_mix": {
+              "pearson": {
+                "n": 12,
+                "value": 0.47205533222199636,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.3706293706293706,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.4604457481355956,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.3986013986013986,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_V_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.3750099740913905,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.4755244755244755,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_mix_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.22759792645936947,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.14685314685314685,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.3006525599411191,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.20279720279720279,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL": {
+              "pearson": {
+                "n": 12,
+                "value": 0.5447139496340492,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.6153846153846154,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL_standardized_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.6348903887954281,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.7482517482517482,
+                "undefined_reason": null
+              }
+            }
+          },
+          "source_ref": {
+            "source_path": "outputs/diagnostic_v2/metrics.json",
+            "json_pointer": "/all_conditions/2/initial_primary_associations"
+          }
+        },
+        {
+          "seed": 23,
+          "scenario": "perturbed",
+          "channel_count": 12,
+          "associations": {
+            "U_vs_B_mix": {
+              "pearson": {
+                "n": 12,
+                "value": 0.6385197409868991,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8391608391608392,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7446574623877508,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9020979020979021,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_V_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.8133035174863074,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9230769230769231,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_mix_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7368021992199806,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8251748251748252,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.9263559819612184,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8391608391608392,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL": {
+              "pearson": {
+                "n": 12,
+                "value": 0.8939474443846074,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9020979020979021,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL_standardized_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.20892270658685336,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.006993006993006993,
+                "undefined_reason": null
+              }
+            }
+          },
+          "source_ref": {
+            "source_path": "outputs/diagnostic_v2/metrics.json",
+            "json_pointer": "/all_conditions/3/initial_primary_associations"
+          }
+        },
+        {
+          "seed": 47,
+          "scenario": "clean",
+          "channel_count": 12,
+          "associations": {
+            "U_vs_B_mix": {
+              "pearson": {
+                "n": 12,
+                "value": 0.4295607866251243,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.23076923076923078,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.45643816057816433,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.3356643356643357,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_V_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7036833446765758,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8251748251748252,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_mix_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": -0.16176713623474384,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": -0.16083916083916083,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": -0.1056467501397347,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": -0.16083916083916083,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7060929394153823,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.7342657342657343,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL_standardized_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7345473163958134,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.7272727272727273,
+                "undefined_reason": null
+              }
+            }
+          },
+          "source_ref": {
+            "source_path": "outputs/diagnostic_v2/metrics.json",
+            "json_pointer": "/all_conditions/4/initial_primary_associations"
+          }
+        },
+        {
+          "seed": 47,
+          "scenario": "perturbed",
+          "channel_count": 12,
+          "associations": {
+            "U_vs_B_mix": {
+              "pearson": {
+                "n": 12,
+                "value": 0.6118220834137797,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.7202797202797203,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7189773813870985,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8881118881118881,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_V_member": {
+              "pearson": {
+                "n": 12,
+                "value": 0.8663774338999127,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.9440559440559441,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_mix_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.7019674405888223,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.6153846153846154,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_B_member_scaled_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": 0.8957949790450639,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.7552447552447552,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL": {
+              "pearson": {
+                "n": 12,
+                "value": 0.8943691335630135,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": 0.8321678321678322,
+                "undefined_reason": null
+              }
+            },
+            "U_vs_NLL_standardized_auxiliary": {
+              "pearson": {
+                "n": 12,
+                "value": -0.06521419735365772,
+                "undefined_reason": null
+              },
+              "spearman": {
+                "n": 12,
+                "value": -0.04895104895104895,
+                "undefined_reason": null
+              }
+            }
+          },
+          "source_ref": {
+            "source_path": "outputs/diagnostic_v2/metrics.json",
+            "json_pointer": "/all_conditions/5/initial_primary_associations"
+          }
+        }
+      ],
+      "definitions": {
+        "U": "I(M; X_j | Y, O)",
+        "B_mix": "mean_c (mean_m mu_mcj - oracle_mu_cj)^2",
+        "B_member": "mean_mc (mu_mcj - oracle_mu_cj)^2",
+        "V_member": "mean_c Var_m(mu_mcj)",
+        "decomposition": "B_member = B_mix + V_member",
+        "fixed_scale_s2": "mean_mc fitted variance_mcj",
+        "scaled_bias": "raw bias / fixed_scale_s2",
+        "standardized_nll": "raw conditional density NLL - 0.5 * log(fixed_scale_s2)"
+      },
+      "source_refs": [
+        {
+          "source_path": "outputs/diagnostic_v2/metrics.json",
+          "json_pointer": "/all_conditions"
+        },
+        {
+          "source_path": "outputs/diagnostic_v2/channel_metrics.csv",
+          "csv_selector": {
+            "context": "initial"
+          }
+        }
+      ],
+      "paper_use": "mechanism signal analysis; rationale for reliability-aware acquisition",
+      "scope": "six separately reported seed/prior conditions, 12 channel pairs each, 960 new independent runs reused across the two prior scenarios; no p-values or pooled independent-mechanism claim"
+    },
+    {
+      "id": "F05",
+      "title_zh": "分类表现与对数概率评分反映不同评价侧面",
+      "experiment_ids": [
+        "EXP-002",
+        "EXP-004"
+      ],
+      "values": [
+        {
+          "split": "validation",
+          "budget": 41,
+          "gaussian": {
+            "split": "validation",
+            "method": "gaussian_full_reference",
+            "budget": 41,
+            "n": 278,
+            "balanced_accuracy_observed_classes": 0.41745556031270314,
+            "macro_f1_observed_classes": 0.4227270506083883,
+            "nll_all_28_classes": 2.375350702327008,
+            "accuracy": 0.420863309352518
+          },
+          "logistic": {
+            "split": "validation",
+            "method": "logistic_full_reference",
+            "budget": 41,
+            "n": 278,
+            "balanced_accuracy_observed_classes": 0.3413651824366109,
+            "macro_f1_observed_classes": 0.32945925564894074,
+            "nll_all_28_classes": 2.369851025383716,
+            "accuracy": 0.33093525179856115
+          },
+          "mlp_three_seed": {
+            "balanced_accuracy_observed_classes": {
+              "mean": 0.3794109990538561,
+              "sample_sd": 0.013324084367510536
+            },
+            "macro_f1_observed_classes": {
+              "mean": 0.369964437125385,
+              "sample_sd": 0.012560863368660637
+            },
+            "macro_f1_fixed_28_zero_for_unsupported": {
+              "mean": 0.369964437125385,
+              "sample_sd": 0.012560863368660637
+            },
+            "nll_all_28_classes": {
+              "mean": 2.0372760415847875,
+              "sample_sd": 0.004275607153662753
+            },
+            "accuracy": {
+              "mean": 0.3788968824940048,
+              "sample_sd": 0.014537596706213593
+            }
+          },
+          "mlp_per_seed": [
+            {
+              "seed": 11,
+              "split": "validation",
+              "method": "mlp_full_capacity_reference",
+              "budget": 41,
+              "n": 278,
+              "balanced_accuracy_observed_classes": 0.3644789734075448,
+              "macro_f1_observed_classes": 0.355719458211821,
+              "nll_all_28_classes": 2.0422121369047086,
+              "accuracy": 0.36330935251798563
+            },
+            {
+              "seed": 23,
+              "split": "validation",
+              "method": "mlp_full_capacity_reference",
+              "budget": 41,
+              "n": 278,
+              "balanced_accuracy_observed_classes": 0.3900874918732061,
+              "macro_f1_observed_classes": 0.3794503394492403,
+              "nll_all_28_classes": 2.034891891343987,
+              "accuracy": 0.3920863309352518
+            },
+            {
+              "seed": 47,
+              "split": "validation",
+              "method": "mlp_full_capacity_reference",
+              "budget": 41,
+              "n": 278,
+              "balanced_accuracy_observed_classes": 0.38366653188081756,
+              "macro_f1_observed_classes": 0.3747235137150939,
+              "nll_all_28_classes": 2.0347240965056668,
+              "accuracy": 0.381294964028777
+            }
+          ],
+          "mlp_minus_gaussian_bac_pp": -3.804456125884703,
+          "mlp_minus_gaussian_nll": -0.3380746607422207
+        },
+        {
+          "split": "test",
+          "budget": 41,
+          "gaussian": {
+            "split": "test",
+            "method": "gaussian_full_reference",
+            "budget": 41,
+            "n": 245,
+            "balanced_accuracy_observed_classes": 0.42519841269841274,
+            "macro_f1_observed_classes": 0.43035852129318547,
+            "nll_all_28_classes": 2.2685059717470724,
+            "accuracy": 0.46122448979591835
+          },
+          "logistic": {
+            "split": "test",
+            "method": "logistic_full_reference",
+            "budget": 41,
+            "n": 245,
+            "balanced_accuracy_observed_classes": 0.34264455782312925,
+            "macro_f1_observed_classes": 0.3391144867238753,
+            "nll_all_28_classes": 2.209268040116801,
+            "accuracy": 0.3795918367346939
+          },
+          "mlp_three_seed": {
+            "balanced_accuracy_observed_classes": {
+              "mean": 0.39016439909297046,
+              "sample_sd": 0.020876403563828787
+            },
+            "macro_f1_observed_classes": {
+              "mean": 0.3778180049627728,
+              "sample_sd": 0.012238170358249477
+            },
+            "macro_f1_fixed_28_zero_for_unsupported": {
+              "mean": 0.3778180049627728,
+              "sample_sd": 0.012238170358249477
+            },
+            "nll_all_28_classes": {
+              "mean": 1.8755176618009717,
+              "sample_sd": 0.01214766454281549
+            },
+            "accuracy": {
+              "mean": 0.40952380952380957,
+              "sample_sd": 0.012469593727771004
+            }
+          },
+          "mlp_per_seed": [
+            {
+              "seed": 11,
+              "split": "test",
+              "method": "mlp_full_capacity_reference",
+              "budget": 41,
+              "n": 245,
+              "balanced_accuracy_observed_classes": 0.3748582766439909,
+              "macro_f1_observed_classes": 0.36733892793778916,
+              "nll_all_28_classes": 1.8895004100407673,
+              "accuracy": 0.39591836734693875
+            },
+            {
+              "seed": 23,
+              "split": "test",
+              "method": "mlp_full_capacity_reference",
+              "budget": 41,
+              "n": 245,
+              "balanced_accuracy_observed_classes": 0.4139455782312925,
+              "macro_f1_observed_classes": 0.39126817817946874,
+              "nll_all_28_classes": 1.8694895205665414,
+              "accuracy": 0.4204081632653061
+            },
+            {
+              "seed": 47,
+              "split": "test",
+              "method": "mlp_full_capacity_reference",
+              "budget": 41,
+              "n": 245,
+              "balanced_accuracy_observed_classes": 0.3816893424036281,
+              "macro_f1_observed_classes": 0.37484690877106047,
+              "nll_all_28_classes": 1.8675630547956064,
+              "accuracy": 0.4122448979591837
+            }
+          ],
+          "mlp_minus_gaussian_bac_pp": -3.5034013605442285,
+          "mlp_minus_gaussian_nll": -0.3929883099461007
+        }
+      ],
+      "source_refs": [
+        {
+          "source_path": "outputs/pilot_v1/tep/metrics.csv",
+          "csv_selector": {
+            "budget": 41
+          }
+        },
+        {
+          "source_path": "outputs/tep_mlp_v1/metrics.csv"
+        },
+        {
+          "source_path": "outputs/tep_mlp_v1/aggregate_three_seeds.json"
+        }
+      ],
+      "calculation": "MLP mean and sample SD recomputed from seeds 11/23/47 on the same data split",
+      "paper_use": "full-feature model reference and dual-metric evaluation rationale",
+      "scope": "MLP has lower BAC and lower NLL than Gaussian; NLL is a log-probability score, not a standalone calibration measure; Gaussian uniform prior differs from unweighted MLP/logistic fitting"
+    }
+  ],
+  "method_controls": [
+    {
+      "id": "C01",
+      "title_zh": "固定线性分歧惩罚的首轮受控对照",
+      "experiment_ids": [
+        "EXP-001"
+      ],
+      "primary_comparison": {
+        "clean": {
+          "comparison": "penalized_cmi minus ensemble_cmi",
+          "metric": "balanced_accuracy_auc_0_6",
+          "seed_differences": {
+            "11": 0.0,
+            "23": 0.0,
+            "47": 0.0
+          },
+          "mean_difference": 0.0,
+          "paired_run_bootstrap_95_percentile_ci": [
+            0.0,
+            0.0
+          ],
+          "conditional_on_fixed_trained_models": true,
+          "repetitions": 2000
+        },
+        "perturbed": {
+          "comparison": "penalized_cmi minus ensemble_cmi",
+          "metric": "balanced_accuracy_auc_0_6",
+          "seed_differences": {
+            "11": -0.0015625,
+            "23": 0.0,
+            "47": 0.0
+          },
+          "mean_difference": -0.0005208333333333333,
+          "paired_run_bootstrap_95_percentile_ci": [
+            -0.0013020833333333333,
+            0.0
+          ],
+          "conditional_on_fixed_trained_models": true,
+          "repetitions": 2000
+        }
+      },
+      "selected_lambdas_all_six_conditions": [
+        {
+          "seed": "11",
+          "scenario": "clean",
+          "selected_lambda": "0.0",
+          "selected_validation_auc": "0.8859374999999999",
+          "test_penalized_auc": "0.8924479166666667",
+          "test_ensemble_auc": "0.8924479166666667",
+          "test_auc_difference": "0.0"
+        },
+        {
+          "seed": "11",
+          "scenario": "perturbed",
+          "selected_lambda": "1.0",
+          "selected_validation_auc": "0.8843749999999999",
+          "test_penalized_auc": "0.8908854166666667",
+          "test_ensemble_auc": "0.8924479166666667",
+          "test_auc_difference": "-0.0015625000000000222"
+        },
+        {
+          "seed": "23",
+          "scenario": "clean",
+          "selected_lambda": "0.0",
+          "selected_validation_auc": "0.896875",
+          "test_penalized_auc": "0.8942708333333333",
+          "test_ensemble_auc": "0.8942708333333333",
+          "test_auc_difference": "0.0"
+        },
+        {
+          "seed": "23",
+          "scenario": "perturbed",
+          "selected_lambda": "0.0",
+          "selected_validation_auc": "0.8958333333333334",
+          "test_penalized_auc": "0.8924479166666667",
+          "test_ensemble_auc": "0.8924479166666667",
+          "test_auc_difference": "0.0"
+        },
+        {
+          "seed": "47",
+          "scenario": "clean",
+          "selected_lambda": "0.0",
+          "selected_validation_auc": "0.8906249999999999",
+          "test_penalized_auc": "0.8924479166666668",
+          "test_ensemble_auc": "0.8924479166666668",
+          "test_auc_difference": "0.0"
+        },
+        {
+          "seed": "47",
+          "scenario": "perturbed",
+          "selected_lambda": "0.0",
+          "selected_validation_auc": "0.8927083333333333",
+          "test_penalized_auc": "0.88984375",
+          "test_ensemble_auc": "0.88984375",
+          "test_auc_difference": "0.0"
+        }
+      ],
+      "source_refs": [
+        {
+          "source_path": "outputs/pilot_v1/scm/primary_comparison.json"
+        },
+        {
+          "source_path": "outputs/pilot_v1/scm/test_summary.csv"
+        },
+        {
+          "source_path": "outputs/pilot_v1/scm/selected_lambdas.csv"
+        }
+      ],
+      "paper_use": "method-development record and complete controlled comparison",
+      "interpretation": "The tested fixed penalty did not improve the prespecified mean BAC AUC. Signal association in F04 and policy benefit are distinct questions; preserve this result when designing the next method."
+    }
+  ],
+  "tables": [
+    {
+      "path": "tables/exp-001_aggregated_test_metrics.csv",
+      "experiment_id": "EXP-001",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/scm/aggregated_test_metrics.csv",
+      "sha256": "b8b2d349e05eec77081d7c95e0dda25220c652b66691d1eac6cf65f573a74fef",
+      "bytes": 8752
+    },
+    {
+      "path": "tables/exp-001_aggregated_test_summary.csv",
+      "experiment_id": "EXP-001",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/scm/aggregated_test_summary.csv",
+      "sha256": "82596f134b0f6c540e69c397e5ea8daabba35e757cf9eb06a26758e8b9250e19",
+      "bytes": 1961
+    },
+    {
+      "path": "tables/exp-001_selected_lambdas.csv",
+      "experiment_id": "EXP-001",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/scm/selected_lambdas.csv",
+      "sha256": "5beb0ad0c84035ccf24c013fda34ec293eaba8b317910ac0dff426c2f40e771e",
+      "bytes": 570
+    },
+    {
+      "path": "tables/exp-001_test_metrics.csv",
+      "experiment_id": "EXP-001",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/scm/test_metrics.csv",
+      "sha256": "8098234e4dc20688b48998dfa77ce386c4548f2de0dc0f95f26ef3ee150cf0a4",
+      "bytes": 15837
+    },
+    {
+      "path": "tables/exp-001_test_summary.csv",
+      "experiment_id": "EXP-001",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/scm/test_summary.csv",
+      "sha256": "051d8aed647859bae3298342ede285952b5acfd8c56299f76309ac04bfc0ec85",
+      "bytes": 4588
+    },
+    {
+      "path": "tables/exp-001_validation_metrics.csv",
+      "experiment_id": "EXP-001",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/scm/validation_metrics.csv",
+      "sha256": "e90a30adb79878c4419878e3666d68db9293628b3737b29231570b7630ad188d",
+      "bytes": 1311
+    },
+    {
+      "path": "tables/exp-002_metrics.csv",
+      "experiment_id": "EXP-002",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/pilot_v1/tep/metrics.csv",
+      "sha256": "6045abe53661ff24203678fa031d66493e54e8184486fee7eb690fb9d07b2fa7",
+      "bytes": 11535
+    },
+    {
+      "path": "tables/exp-003_actions.csv",
+      "experiment_id": "EXP-003",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/diagnostic_v2/actions.csv",
+      "sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+      "bytes": 1856223
+    },
+    {
+      "path": "tables/exp-003_channel_metrics.csv",
+      "experiment_id": "EXP-003",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/diagnostic_v2/channel_metrics.csv",
+      "sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+      "bytes": 54032
+    },
+    {
+      "path": "tables/exp-003_state_metrics.csv",
+      "experiment_id": "EXP-003",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/diagnostic_v2/state_metrics.csv",
+      "sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+      "bytes": 1080527
+    },
+    {
+      "path": "tables/exp-004_metrics.csv",
+      "experiment_id": "EXP-004",
+      "kind": "byte_identical_source_csv",
+      "source_path": "outputs/tep_mlp_v1/metrics.csv",
+      "sha256": "8c214809cfee7e32fa696e7df868bee6b676fedff14ae5519c22dfcc2cabf9e9",
+      "bytes": 1156
+    },
+    {
+      "path": "tables/f01_strategy_comparison.csv",
+      "kind": "derived_from_existing_results",
+      "rows": 2,
+      "sha256": "539a2ed4ef83ddbb663486a65fcde2a6dc7e0082595733b3d613071a29f21ca7",
+      "bytes": 331
+    },
+    {
+      "path": "tables/f02_budget_tradeoff.csv",
+      "kind": "derived_from_existing_results",
+      "rows": 2,
+      "sha256": "339ede98c8c3bb7315092a48b6824991a9646bd2a931fc3e7a123afa1e787ef2",
+      "bytes": 339
+    },
+    {
+      "path": "tables/f03_posterior_budget_curve.csv",
+      "kind": "derived_from_existing_results",
+      "rows": 16,
+      "sha256": "5f093b4a633fc8708929b8a27c2fbb72f21da740bad6eb5688ca09c5479a899d",
+      "bytes": 2000
+    },
+    {
+      "path": "tables/f03_budget_changes.csv",
+      "kind": "derived_from_existing_results",
+      "rows": 6,
+      "sha256": "502d04f69c8156c81f105eaead3ff9dd4b2efde76ccf77a2fbfe65797f45146c",
+      "bytes": 369
+    },
+    {
+      "path": "tables/f04_all_associations.csv",
+      "kind": "derived_from_existing_results",
+      "rows": 84,
+      "sha256": "293dbadc49b89c42342cfbe98f2175dbe79f087284a99a219d6e88d8f644902a",
+      "bytes": 15136
+    },
+    {
+      "path": "tables/f05_full_feature_models.csv",
+      "kind": "derived_from_existing_results",
+      "rows": 12,
+      "sha256": "587f29a76ee7228cff9cd2b2a72a059dc290fa0eb5095ca253a5c4702ede5615",
+      "bytes": 2214
+    }
+  ],
+  "source_manifest": "source_manifest.json",
+  "validation": "register_validation.json"
+}

@@ -1,0 +1,198 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-19T05:02:04.375752+00:00",
+  "hostname": "ubuntu",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/verify_artifacts.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation"
+  ],
+  "script_sha256": "ab6e86ec6fb95105e9f2d7badc37307b9154bc0ac0782c6b3e647e81ac16bd9e",
+  "checks": {
+    "frozen_inputs_and_provenance": {
+      "passed": true,
+      "frozen_file_count": 5,
+      "run_script_count": 5,
+      "scripts_added_after_run": [
+        "build_record.py",
+        "check_pilot_full_endpoint.py",
+        "verify_artifacts.py"
+      ],
+      "start_utc": "2026-11-19T04:56:33.338451+00:00",
+      "completed_utc": "2026-11-19T04:57:35.608878+00:00",
+      "wall_clock_interval_seconds": 62.270427,
+      "reported_monotonic_seconds": 62.27046695997706,
+      "validation_test_access": "byte-stream hashes only; arrays never decoded"
+    },
+    "split_and_training_manifest": {
+      "passed": true,
+      "splits": {
+        "train": {
+          "cycles": 1360,
+          "groups": 78,
+          "class_counts": {
+            "cooler": {
+              "3": 440,
+              "20": 450,
+              "100": 470
+            },
+            "valve": {
+              "73": 220,
+              "80": 220,
+              "90": 220,
+              "100": 700
+            },
+            "pump": {
+              "0": 770,
+              "1": 290,
+              "2": 300
+            },
+            "accumulator": {
+              "90": 510,
+              "100": 240,
+              "115": 240,
+              "130": 370
+            }
+          }
+        },
+        "validation": {
+          "cycles": 422,
+          "groups": 53,
+          "class_counts": {
+            "cooler": {
+              "3": 145,
+              "20": 143,
+              "100": 134
+            },
+            "valve": {
+              "73": 70,
+              "80": 70,
+              "90": 70,
+              "100": 212
+            },
+            "pump": {
+              "0": 217,
+              "1": 104,
+              "2": 101
+            },
+            "accumulator": {
+              "90": 144,
+              "100": 81,
+              "115": 77,
+              "130": 120
+            }
+          }
+        },
+        "test": {
+          "cycles": 423,
+          "groups": 63,
+          "class_counts": {
+            "cooler": {
+              "3": 147,
+              "20": 139,
+              "100": 137
+            },
+            "valve": {
+              "73": 70,
+              "80": 70,
+              "90": 70,
+              "100": 213
+            },
+            "pump": {
+              "0": 234,
+              "1": 98,
+              "2": 91
+            },
+            "accumulator": {
+              "90": 154,
+              "100": 78,
+              "115": 82,
+              "130": 109
+            }
+          }
+        }
+      },
+      "training_fold_counts": [
+        330,
+        330,
+        180,
+        340,
+        180
+      ]
+    },
+    "saved_model_source_isolation": {
+      "passed": true,
+      "banks_checked": 8,
+      "full_rows_per_task": 1360,
+      "pilot_fit_rows_per_task": 1030
+    },
+    "plugin_precision_records": {
+      "passed": true,
+      "precision_status": "passed",
+      "samples_per_class": 8192,
+      "tolerance_nats": 0.01,
+      "maximum_prefix_difference_nats": 0.0009177803748506574,
+      "maximum_scramble_difference_nats": 0.0007618772335398205
+    },
+    "saved_rollouts_and_metrics": {
+      "passed": true,
+      "rollouts_checked": 20,
+      "shared_state_files_checked": 4,
+      "budget_metric_rows_checked": 100,
+      "maximum_log_normalization_error": 1.0880185620626824e-14,
+      "maximum_gain_telescoping_error": 1.1368683772161603e-13,
+      "four_task_mean_bac_auc_0_4": {
+        "ccg": 0.33203125,
+        "oof_global": 0.31901041666666663,
+        "knn_empirical_gain": 0.36458333333333337,
+        "plugin_eig": 0.35546875,
+        "posterior_mean_separation": 0.3567708333333333
+      }
+    },
+    "pilot_artifact_integrity": {
+      "passed": true,
+      "hashed_pilot_artifacts_checked": 48,
+      "saved_models_checked": 8,
+      "decoded_array_count": 33
+    }
+  },
+  "decoded_array_files": [
+    "data/processed/train.npz",
+    "models/full_train_cooler.npz",
+    "models/full_train_valve.npz",
+    "models/full_train_pump.npz",
+    "models/full_train_accumulator.npz",
+    "models/pilot_excluding_fold0_cooler.npz",
+    "models/pilot_excluding_fold0_valve.npz",
+    "models/pilot_excluding_fold0_pump.npz",
+    "models/pilot_excluding_fold0_accumulator.npz",
+    "results/train_pilot_v1/rollout_cooler_ccg.npz",
+    "results/train_pilot_v1/rollout_cooler_oof_global.npz",
+    "results/train_pilot_v1/rollout_cooler_knn_empirical_gain.npz",
+    "results/train_pilot_v1/rollout_cooler_plugin_eig.npz",
+    "results/train_pilot_v1/rollout_cooler_posterior_mean_separation.npz",
+    "results/train_pilot_v1/shared_state_cooler.npz",
+    "results/train_pilot_v1/rollout_valve_ccg.npz",
+    "results/train_pilot_v1/rollout_valve_oof_global.npz",
+    "results/train_pilot_v1/rollout_valve_knn_empirical_gain.npz",
+    "results/train_pilot_v1/rollout_valve_plugin_eig.npz",
+    "results/train_pilot_v1/rollout_valve_posterior_mean_separation.npz",
+    "results/train_pilot_v1/shared_state_valve.npz",
+    "results/train_pilot_v1/rollout_pump_ccg.npz",
+    "results/train_pilot_v1/rollout_pump_oof_global.npz",
+    "results/train_pilot_v1/rollout_pump_knn_empirical_gain.npz",
+    "results/train_pilot_v1/rollout_pump_plugin_eig.npz",
+    "results/train_pilot_v1/rollout_pump_posterior_mean_separation.npz",
+    "results/train_pilot_v1/shared_state_pump.npz",
+    "results/train_pilot_v1/rollout_accumulator_ccg.npz",
+    "results/train_pilot_v1/rollout_accumulator_oof_global.npz",
+    "results/train_pilot_v1/rollout_accumulator_knn_empirical_gain.npz",
+    "results/train_pilot_v1/rollout_accumulator_plugin_eig.npz",
+    "results/train_pilot_v1/rollout_accumulator_posterior_mean_separation.npz",
+    "results/train_pilot_v1/shared_state_accumulator.npz"
+  ],
+  "remaining_blockers": [],
+  "scope": "verification of saved training-only artifacts; no new fit, score, validation or test evaluation",
+  "elapsed_seconds": 0.10415090402239002
+}

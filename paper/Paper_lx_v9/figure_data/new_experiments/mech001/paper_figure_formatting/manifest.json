@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-23T08:06:46.155065+00:00",
+  "operation": "Manuscript-only typography/layout from frozen rows; no new statistics or experiments",
+  "original_script": "source_figures\\mechanism_original_imports\\build_figures_original.py",
+  "original_script_sha256": "dac5999584a312894eaa9be561617bd22d538358f19abd3afc6dea86b56ff81d",
+  "script_sha256": "2306069e82031e6a212cf0478c05d60b0693efaa541b91cebada374f68eafc0f",
+  "input_sha256": {
+    "hydraulic_budget_gap_contributions.csv": "cda600f271bf98edf7c11b7c958d4b0336d769b975e39cf9ed81353ae7c9f410",
+    "hydraulic_trajectory_summary.csv": "a130ebfd56d7c79a513d3b41125497d09c14c06169e98acfae29d1652fe1a120",
+    "paired_comparisons.csv": "a6263c275b453bb2bf1d956c5de9d731a9531d1d40841116e15ab21bae388985"
+  },
+  "original_imported_pdf_sha256": {
+    "fig_hydraulic_budget_gap_attribution": "0af357658a0a26ad7c34662387b9e3dbf02a56bb30a43c481966f0f70f89e6d6",
+    "fig_controlled_selection_changes": "760b3cabe508526e6a7d5a5bb85126b051fc448b59910def855f8d9949d9f2e3"
+  },
+  "output_sha256": {
+    "fig_hydraulic_budget_gap_attribution.pdf": "0071b678eb740e74fe0ae1a11e4b6d2bbf1eae6a39adc24a51e79171cb36669c",
+    "fig_hydraulic_budget_gap_attribution.svg": "36f37e3f75fb48c56cd012182d9174155c06500d5decdaaf6233e921db316024",
+    "fig_controlled_selection_changes.pdf": "6057e49dc0ded4afb7b5dc79b494f9072cabc5d8aee8f64bad6bc65ef56dfd8e",
+    "fig_controlled_selection_changes.svg": "282a05b846f73bf58dee9a9db03c7f33ffd4404ca6ffcaaa91319405f44ff78e"
+  },
+  "font_sizes_pt": {
+    "ticks": 8.3,
+    "legend": 8.3,
+    "axis_labels": 8.6,
+    "titles": 9.2
+  },
+  "physical_width_inches": 6.45,
+  "final_scale_note": "Included at manuscript linewidth, approx. 466 pt",
+  "layout": {
+    "fig_hydraulic_budget_gap_attribution": "2 rows x 1 column, height 6.4 in",
+    "fig_controlled_selection_changes": "3 rows x 2 columns, height 6.6 in"
+  },
+  "preserved": [
+    "all point estimates",
+    "all confidence intervals",
+    "signed contributions",
+    "original colors",
+    "task order",
+    "panel-specific autoscaled axis limits",
+    "zero references"
+  ],
+  "numpy_version": "2.2.6",
+  "matplotlib_version": "3.10.9",
+  "original_artist_replay_axis_checks": [
+    {
+      "figure": "fig_hydraulic_budget_gap_attribution",
+      "panel": "development",
+      "original_axis_limits_equal": true
+    },
+    {
+      "figure": "fig_hydraulic_budget_gap_attribution",
+      "panel": "test",
+      "original_axis_limits_equal": true
+    },
+    {
+      "figure": "fig_controlled_selection_changes",
+      "panel": "hydraulic_cooler_test",
+      "original_axis_limits_equal": true
+    },
+    {
+      "figure": "fig_controlled_selection_changes",
+      "panel": "hydraulic_valve_test",
+      "original_axis_limits_equal": true
+    },
+    {
+      "figure": "fig_controlled_selection_changes",
+      "panel": "hydraulic_pump_test",
+      "original_axis_limits_equal": true
+    },
+    {
+      "figure": "fig_controlled_selection_changes",
+      "panel": "hydraulic_accumulator_test",
+      "original_axis_limits_equal": true
+    },
+    {
+      "figure": "fig_controlled_selection_changes",
+      "panel": "tep_fresh",
+      "original_axis_limits_equal": true
+    }
+  ],
+  "plotted_frozen_rows": {
+    "fig_hydraulic_budget_gap_attribution": 100,
+    "fig_controlled_selection_changes": 15
+  }
+}

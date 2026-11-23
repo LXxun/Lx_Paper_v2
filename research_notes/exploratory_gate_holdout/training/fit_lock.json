@@ -1,0 +1,141 @@
+{
+  "frozen_at_utc": "2026-11-18T12:56:17.699773+00:00",
+  "started_utc": "2026-11-18T12:56:16.110829+00:00",
+  "runtime_seconds": 1.589250599994557,
+  "fit_count": 6,
+  "validation_accessed": false,
+  "input_hashes_unchanged": true,
+  "model_candidates_sha256": "58666dca2fded31851e3ab211fd0b482143097436a1946ecc8e47cc8f1e39e0e",
+  "configuration_sha256": "134c1a9c273506a41621dea2163b5e1a9a287458087a9228b744b819f7559a7e",
+  "protocol_sha256": "aaf569de1c338f41efa84038630feed2e502c18aa9d7ef8833816d97e5b63021",
+  "output_manifest": [
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\all_six_fits.json",
+      "sha256": "89f54361cac018136e08c9abced89413866aaee1ca99da574ddcbc08896c6c86"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\confidence_segments.csv",
+      "sha256": "0b6fb4694647b950d5354099591366828695db2e0d7b7617c31a582af64e1a88"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\configuration_frozen_before_fit.json",
+      "sha256": "134c1a9c273506a41621dea2163b5e1a9a287458087a9228b744b819f7559a7e"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\environment.json",
+      "sha256": "6462f5869738d2d2173b9ed404409f1947861d48f0c5844423eb0cf05d216fbb"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\fit_checks.json",
+      "sha256": "ad0f5f6260482f96d4bb8e64b55538e78881d33748a612e7112cf5b323bc98d2"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\fit_gates.py",
+      "sha256": "729956482ca32cb408b395b6e3743e3cacdfe496dd01e6f32afb526dad6817d7"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\inputs_after.json",
+      "sha256": "d66e2d1869955e7a28b411e292e386d0b6e18c9edb7c9c4f50b8db8047dcd856"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\inputs_before.json",
+      "sha256": "d66e2d1869955e7a28b411e292e386d0b6e18c9edb7c9c4f50b8db8047dcd856"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.01.json",
+      "sha256": "b2c2e1ec35f408d8c44dc9af3b5248abb743daf6e41fc64674efb2d5cb76328e"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.01_evaluations.csv",
+      "sha256": "ef2c3e0fda3d2500bc2421b0d319f0f159e586ab6cc0b5738bb2d93698be9936"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.01_iterations.csv",
+      "sha256": "f4dd05d8cfad355261d2326f0553f584db4dd3d900e3bb9feba483ee3d45f541"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.1.json",
+      "sha256": "e9847db9bff92a6f3519117bcdb84bb1330b1ec083e29ee95048e4c4455194b1"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.1_evaluations.csv",
+      "sha256": "4ddf48baec7675d4f9425fce3075f9398ee08d7b601d33425edc8bcc8980f03e"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.1_iterations.csv",
+      "sha256": "00a6ca5dc6b50edbb7ecfb343264d5a4f7e2494751d370bc26a7f142702db598"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.5.json",
+      "sha256": "1aaa612bab903a2d4b113ccf75222c4b24caf8233c87c49666177d1adf3f1336"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.5_evaluations.csv",
+      "sha256": "9d77c7a863265f8d9734087d856d471c382103c9ce31e4cc98d8dd5dad99b487"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0.01_init_0.5_iterations.csv",
+      "sha256": "97f07a26400c34ae12fc7b06c80c0a01c2cbbc0e5308048adb5cba64f51bcb9b"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.01.json",
+      "sha256": "37c2f0027b8b05f6ad8ec99baca9a9baca4b00c52d27871404945e1523eedda5"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.01_evaluations.csv",
+      "sha256": "4d5a5923d840d5d12a0310185063940d8c4116df3114c71bc995e0359c824bf6"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.01_iterations.csv",
+      "sha256": "91329de657793ca6cb1437d3841e1c5950d79af69cf29b1a2d88e4edad2fdba4"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.1.json",
+      "sha256": "ad7db543ac27c558975a8aec4022ccfe6e307c406a90dfe96d38da415aa6266f"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.1_evaluations.csv",
+      "sha256": "a9d59018b352dd2bb8dcbc436dabff7003b3f70c7f8f10f5127261d712235fb6"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.1_iterations.csv",
+      "sha256": "ce700fb292fa575468d1e7f95c02e10719dabc77e55e02e1418bf7604034a421"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.5.json",
+      "sha256": "cc8965c38d507dc304699ab703018d47a192c4a1428e95cefce4ba70ab104617"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.5_evaluations.csv",
+      "sha256": "4454cbc3bc793c7e8bb3642fd3cc78bb2d45fb152475d679de5f41e333b6619e"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\lambda_0_init_0.5_iterations.csv",
+      "sha256": "2e57782bb541b1798ec48daa476d09125b5511bb28480a82cd5c7fb304b360a6"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\model_candidates.json",
+      "sha256": "58666dca2fded31851e3ab211fd0b482143097436a1946ecc8e47cc8f1e39e0e"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\optimizer_run_started.json",
+      "sha256": "f37dd8aeb6f0bd5a08f042cf5606435759609b6d21fbb4861a264f3a42afdbdf"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\pre_fit_checks.json",
+      "sha256": "2df035b001ee727574b4725492b2f192c8c9b136b976c365adbf07d7a1114467"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\training_alphas.npz",
+      "sha256": "879c549f7690fe2580afc778917660b4ed86624c6b3ecda4f5e61c26a8b3a760"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\training_comparison.csv",
+      "sha256": "5c5f12e0ad9199673208ddda324b1c7623b08367ef5abacb8c5aa3ba43d15716"
+    },
+    {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\exploratory_gate_holdout\\training\\training_metrics.json",
+      "sha256": "505265282aa95fa516c2e6ae3ee29dd30230876edcee78d595c78e7cbe4b4ba9"
+    }
+  ]
+}

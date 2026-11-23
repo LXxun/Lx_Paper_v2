@@ -1,0 +1,19 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"replayed_budget": 0, "gate_positive": 560, "gate_positive_q_nonpositive": 0}
+{"replayed_budget": 1, "gate_positive": 560, "gate_positive_q_nonpositive": 0}
+{"replayed_budget": 2, "gate_positive": 560, "gate_positive_q_nonpositive": 0}
+{"replayed_budget": 3, "gate_positive": 560, "gate_positive_q_nonpositive": 0}
+{"replayed_budget": 4, "gate_positive": 560, "gate_positive_q_nonpositive": 0}
+{"replayed_budget": 5, "gate_positive": 560, "gate_positive_q_nonpositive": 0}
+{"replayed_budget": 6, "gate_positive": 560, "gate_positive_q_nonpositive": 11}
+{"replayed_budget": 7, "gate_positive": 560, "gate_positive_q_nonpositive": 20}
+{"replayed_budget": 8, "gate_positive": 560, "gate_positive_q_nonpositive": 20}
+{"replayed_budget": 9, "gate_positive": 560, "gate_positive_q_nonpositive": 23}
+{"replayed_budget": 10, "gate_positive": 560, "gate_positive_q_nonpositive": 25}
+{"replayed_budget": 11, "gate_positive": 560, "gate_positive_q_nonpositive": 29}
+{"replayed_budget": 12, "gate_positive": 560, "gate_positive_q_nonpositive": 33}
+{"replayed_budget": 13, "gate_positive": 560, "gate_positive_q_nonpositive": 43}
+{"replayed_budget": 14, "gate_positive": 560, "gate_positive_q_nonpositive": 48}
+{"replayed_budget": 15, "gate_positive": 560, "gate_positive_q_nonpositive": 93}
+{"status": "completed", "runs": 560, "checks": {"gate_paths_identical": true, "saved_tail_identical": true, "all_replay_checks_passed": true, "max_absolute_errors": {"saved_logp": 0.0, "outer_weight_shift_identity": 6.730727086790012e-16, "saved_maxgain": 0.0, "saved_selected_gain": 0.0, "saved_gate_outer": 0.0, "saved_alpha": 0.0, "saved_realized_gain": 0.0, "saved_full_endpoint": 0.0, "direct_full_endpoint": 2.9103830456733704e-11}, "all_input_and_code_hashes_unchanged": true}, "output_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_weight_v2/stopping_diagnostics"}

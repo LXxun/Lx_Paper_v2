@@ -1,0 +1,110 @@
+{
+  "files": {
+    "actions.csv": {
+      "sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+      "bytes": 1856223
+    },
+    "channel_metrics.csv": {
+      "sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+      "bytes": 54032
+    },
+    "checks.json": {
+      "sha256": "1f588a50646c4d0d6cdeb178063f65e8c69a152040be6fa19f0decb7b612a256",
+      "bytes": 1817
+    },
+    "cohort_seed_11.npz": {
+      "sha256": "d9191f9df0cc410acc39ea82800995584a964864ce5ac49c28c80f008e9223b7",
+      "bytes": 2880845
+    },
+    "cohort_seed_23.npz": {
+      "sha256": "205409464e114bbb3dcb073e442bcf4492b41a1debff23474a54b107e34a2d5f",
+      "bytes": 2879766
+    },
+    "cohort_seed_47.npz": {
+      "sha256": "01dc8a9407b5e1eb4a40095e407a2bef17536213487986710ca2c13ed3eaa4f1",
+      "bytes": 2879782
+    },
+    "completion.json": {
+      "sha256": "4f37e0f183beba02bd526bde63313ff188ee9d7ab960da5802d65f4d4f31d9b1",
+      "bytes": 297
+    },
+    "diagnostic_protocol_v2.md": {
+      "sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+      "bytes": 10345
+    },
+    "diagnostic_report_zh.md": {
+      "sha256": "df6ed8155f05c6405650e0d4c6ba243c580875ada4f012bcca843ac066d98689",
+      "bytes": 9600
+    },
+    "diagnostics_seed_11_clean.npz": {
+      "sha256": "05d6c4081434e8e3c56cb35be2dcbef18e4879940a07b1ef8d9416ab6db5433e",
+      "bytes": 491732
+    },
+    "diagnostics_seed_11_perturbed.npz": {
+      "sha256": "76ce016c04002adaa9f5489b1eb9bd328ea26a66deb6e472d4459af1f467a952",
+      "bytes": 493631
+    },
+    "diagnostics_seed_23_clean.npz": {
+      "sha256": "92d326d471803f66d71bc4044e38b0b931e82f5c835c15fa02f8f23606e8b6a7",
+      "bytes": 491608
+    },
+    "diagnostics_seed_23_perturbed.npz": {
+      "sha256": "a89c3d9092f49e74af1e3d68a708962940fa7aa05daccc4dbe3080097b395071",
+      "bytes": 493377
+    },
+    "diagnostics_seed_47_clean.npz": {
+      "sha256": "6eaa300be7b75eb231aa48b88e66c031fa060d398905fa6aaaaafa97b9aad0e2",
+      "bytes": 492349
+    },
+    "diagnostics_seed_47_perturbed.npz": {
+      "sha256": "3365a69a6d1d3c411c6b584d48f10190e854bcf2493f560f30dad8a87d8f661a",
+      "bytes": 494273
+    },
+    "frozen_config.json": {
+      "sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+      "bytes": 895
+    },
+    "frozen_manifest.json": {
+      "sha256": "de3b1476e2cde5a151549ea983245879fb2123e860551675be5e9867b9ebe271",
+      "bytes": 2881
+    },
+    "metrics.json": {
+      "sha256": "5c2124ad2cbf33115e8ac977d5534de7d3947ebd16eacb7ad300c3a8b6cf4e06",
+      "bytes": 303907
+    },
+    "metrics_seed_11_clean.json": {
+      "sha256": "0e6267117e7934f703914cc0b09ebae544b0b820eb83345b0ff4b2616549a698",
+      "bytes": 44441
+    },
+    "metrics_seed_11_perturbed.json": {
+      "sha256": "2d9f9fd19446e822d4422d13584d4d62146eb98b1b1f988acc3c9f654dd3feb9",
+      "bytes": 44462
+    },
+    "metrics_seed_23_clean.json": {
+      "sha256": "290baef3b229de3cfcab50ae20d8fe3c2639172074f62c734879b2ff2a9563b8",
+      "bytes": 44451
+    },
+    "metrics_seed_23_perturbed.json": {
+      "sha256": "50eea4e7869ccb973f5644126dbf27767910269a696ddd44a24cca17c1affbc9",
+      "bytes": 44472
+    },
+    "metrics_seed_47_clean.json": {
+      "sha256": "db0c8990074405d5e2a3105146cf8931aa83c7cda22a0f45151a2b457a2d869e",
+      "bytes": 44445
+    },
+    "metrics_seed_47_perturbed.json": {
+      "sha256": "50841bf9f4b2cd81ab8084b8ae64012d85ff61d3364cb911eee140806e4581f5",
+      "bytes": 44530
+    },
+    "state_metrics.csv": {
+      "sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+      "bytes": 1080527
+    }
+  },
+  "created_utc": "2026-11-18T05:40:46.002118+00:00",
+  "input_hashes": {
+    "11": "dcc23c359c12f563538c2988279486fd20ddf33464f8b7c4bbe78c23c7d9e847",
+    "23": "1ada6e0d5e47cc0154087ab6203ae75747e002cf45df65aac948c11ab582172a",
+    "47": "b64e891ebfd0d41085ace9ad9660e3b1cdb82c0d947e5b1885b5d29caeb6ffab"
+  }
+}

@@ -1,0 +1,1913 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-23T05:29:01.712404+00:00",
+  "analysis_type": "exploratory mechanism diagnosis on previously observed cohorts",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 2026112330,
+  "datasets": [
+    {
+      "dataset": "hydraulic_accumulator_development",
+      "states": 2532,
+      "sources": 422,
+      "clusters": 53,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "5a565c83b4a8781fafc75120eba241151df46357c1aa73d9fabfddf430617858"
+    },
+    {
+      "dataset": "hydraulic_accumulator_test",
+      "states": 2538,
+      "sources": 423,
+      "clusters": 63,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "f181860a9bc5c4dd2f49c16ad92af9c25a832bcc67592d9f9ff20ead8c6472fd"
+    },
+    {
+      "dataset": "hydraulic_cooler_development",
+      "states": 2532,
+      "sources": 422,
+      "clusters": 53,
+      "classes": 3,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "396218bc85ee8b0dff9e8db0e7f736ddfd1b4241b28f9d28d6c98ccf22e9d5dc"
+    },
+    {
+      "dataset": "hydraulic_cooler_test",
+      "states": 2538,
+      "sources": 423,
+      "clusters": 63,
+      "classes": 3,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "db2f9e0c166f1e0cb24613c7e5afcd1125896f1d0d303d7353eb905f4240eadd"
+    },
+    {
+      "dataset": "hydraulic_pump_development",
+      "states": 2532,
+      "sources": 422,
+      "clusters": 53,
+      "classes": 3,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "47b2bc5405d87bc0e9060c9a3e79020d6b2b8ceba20dea6c1242651bc87161f9"
+    },
+    {
+      "dataset": "hydraulic_pump_test",
+      "states": 2538,
+      "sources": 423,
+      "clusters": 63,
+      "classes": 3,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "bb16503b1706f5d1003a61d027d5455fb4dfd58298cecb8c203d097b6cda8726"
+    },
+    {
+      "dataset": "hydraulic_valve_development",
+      "states": 2532,
+      "sources": 422,
+      "clusters": 53,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "b9a232c08aeeab2feb495077c0aa27128115ccefc76601021bb15ff435626cc7"
+    },
+    {
+      "dataset": "hydraulic_valve_test",
+      "states": 2538,
+      "sources": 423,
+      "clusters": 63,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_gain",
+      "source_sha256": "c8547bb7acefa0d7857efca664ddca8505925be1261332e459cccb7cbdaf282a"
+    },
+    {
+      "dataset": "scm_2026111801_clean",
+      "states": 320,
+      "sources": 160,
+      "clusters": 160,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0",
+        "ccg_true_outer",
+        "ccg_deploy_true_outer"
+      ],
+      "target_kind": "conditional_oracle_log_score_gain",
+      "source_sha256": "83e2aa4979a053f1fe33fb524e89bacc4a1ef284778cdaa9ec94e28b40f03ece"
+    },
+    {
+      "dataset": "scm_2026111801_perturbed",
+      "states": 320,
+      "sources": 160,
+      "clusters": 160,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0",
+        "ccg_true_outer",
+        "ccg_deploy_true_outer"
+      ],
+      "target_kind": "conditional_oracle_log_score_gain",
+      "source_sha256": "a616049dc57f2ab76fa45d396948b6fe495ba05c5b1beacb9f158d94bd87d43d"
+    },
+    {
+      "dataset": "scm_2026111802_clean",
+      "states": 320,
+      "sources": 160,
+      "clusters": 160,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0",
+        "ccg_true_outer",
+        "ccg_deploy_true_outer"
+      ],
+      "target_kind": "conditional_oracle_log_score_gain",
+      "source_sha256": "e572ad54c83298c7f4fd06b4dfc315b8ea9c389d591421bafcf742042d815435"
+    },
+    {
+      "dataset": "scm_2026111802_perturbed",
+      "states": 320,
+      "sources": 160,
+      "clusters": 160,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0",
+        "ccg_true_outer",
+        "ccg_deploy_true_outer"
+      ],
+      "target_kind": "conditional_oracle_log_score_gain",
+      "source_sha256": "1d1a7eb05764e6d48df7a1a44a043467fc050b8f2b9150e88b586435d1b24670"
+    },
+    {
+      "dataset": "scm_2026111803_clean",
+      "states": 320,
+      "sources": 160,
+      "clusters": 160,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0",
+        "ccg_true_outer",
+        "ccg_deploy_true_outer"
+      ],
+      "target_kind": "conditional_oracle_log_score_gain",
+      "source_sha256": "3a7dd2e1f29cbd4ec4143fc7da399f7c298081ab83ad1e45c13a15bedc210c8c"
+    },
+    {
+      "dataset": "scm_2026111803_perturbed",
+      "states": 320,
+      "sources": 160,
+      "clusters": 160,
+      "classes": 4,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0",
+        "ccg_true_outer",
+        "ccg_deploy_true_outer"
+      ],
+      "target_kind": "conditional_oracle_log_score_gain",
+      "source_sha256": "3d92c55ec59b1954c9c7ce9db2e95ed3b9239d8735205ceeacac229f004d84c3"
+    },
+    {
+      "dataset": "tep_development",
+      "states": 1668,
+      "sources": 278,
+      "clusters": 278,
+      "classes": 28,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_log_score_gain",
+      "source_sha256": "30dc0eed41d90ee0e6eb8435eb8ccea998f91dc048c16a2a94c458acd688a2dc"
+    },
+    {
+      "dataset": "tep_fresh",
+      "states": 3360,
+      "sources": 560,
+      "clusters": 560,
+      "classes": 28,
+      "methods": [
+        "ccg",
+        "global",
+        "knn",
+        "eig",
+        "separation",
+        "ccg_deploy",
+        "global_deploy",
+        "ccg_outer_r",
+        "ccg_deploy_outer_r",
+        "ccg_k0"
+      ],
+      "target_kind": "realized_log_score_gain",
+      "source_sha256": "074a0efb3c35bdc54938d5763e3979a6e21c544a5d410c5ba5db23319c5b2b16"
+    }
+  ],
+  "hydraulic_bootstrap": {
+    "hydraulic_development": {
+      "groups": 53,
+      "tasks": 4,
+      "rejected": null
+    },
+    "hydraulic_test": {
+      "groups": 63,
+      "tasks": 4,
+      "rejected": null
+    }
+  },
+  "aggregate_status": [
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "all_states",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "low_budget_t_lt_4",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_0",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_1",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_2",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_3",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_7",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_13",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_0__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_0__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_0__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_1__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_1__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_1__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_2__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_2__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_2__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_3__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_3__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_3__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_7__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_7__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_7__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_13__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_13__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "budget_13__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "q_lt_05",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "q_05_to_08",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "q_08_to_095",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "q_ge_095",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "diagnosis_correct_posthoc",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "diagnosis_wrong_posthoc",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "mahal_lt_05",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "mahal_05_to_2",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_development",
+      "scope": "mahal_ge_2",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_development",
+        "hydraulic_cooler_development",
+        "hydraulic_pump_development",
+        "hydraulic_valve_development"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "all_states",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "low_budget_t_lt_4",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_0",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_1",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_2",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_3",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_7",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_13",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_0__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_0__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_0__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_1__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_1__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_1__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_2__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_2__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_2__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_3__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_3__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_3__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_7__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_7__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_7__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_13__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_13__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "budget_13__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "q_lt_05",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "q_05_to_08",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "q_08_to_095",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "q_ge_095",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "diagnosis_correct_posthoc",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "diagnosis_wrong_posthoc",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "mahal_lt_05",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "mahal_05_to_2",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "hydraulic_macro_test",
+      "scope": "mahal_ge_2",
+      "status": "PASS",
+      "components": [
+        "hydraulic_accumulator_test",
+        "hydraulic_cooler_test",
+        "hydraulic_pump_test",
+        "hydraulic_valve_test"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "all_states",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_0",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_1",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_2",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_4",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_0__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_0__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_0__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_1__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_1__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_1__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_2__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_2__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_2__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_4__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_4__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_4__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_8__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_8__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "budget_8__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "q_lt_05",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "q_05_to_08",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "q_08_to_095",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "q_ge_095",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "diagnosis_correct_posthoc",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "diagnosis_wrong_posthoc",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "mahal_lt_05",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "mahal_05_to_2",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_clean",
+      "scope": "mahal_ge_2",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_clean",
+        "scm_2026111802_clean",
+        "scm_2026111803_clean"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "all_states",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_0",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_1",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_2",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_4",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_0__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_0__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_0__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_1__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_1__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_1__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_2__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_2__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_2__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_4__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_4__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_4__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_8__ess_lt_8",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_8__ess_8_to_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "budget_8__ess_ge_40",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "q_lt_05",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "q_05_to_08",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "q_08_to_095",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "q_ge_095",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "diagnosis_correct_posthoc",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "diagnosis_wrong_posthoc",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "mahal_lt_05",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "mahal_05_to_2",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    },
+    {
+      "dataset": "scm_equal_mechanism_perturbed",
+      "scope": "mahal_ge_2",
+      "status": "PASS",
+      "components": [
+        "scm_2026111801_perturbed",
+        "scm_2026111802_perturbed",
+        "scm_2026111803_perturbed"
+      ]
+    }
+  ],
+  "estimand": "legal candidates averaged within state; selected budgets averaged within source; equal nonempty classes; hydraulic aggregate equal four tasks",
+  "subgroup_estimand": "class-balanced over classes present in the observed subgroup; bootstrap missing any such class is NaN, counted and retained",
+  "mahal_stratum": "mean legal-candidate Mahalanobis-squared / candidate dimension; strata fixed at 0.5 and 2",
+  "calibration": "10 equal-width confidence bins; source-then-class-balanced masses; ECE=sum abs(confidence mass-correct mass); not unweighted population ECE",
+  "separation_score": "not a gain estimate; no candidate MSE, bias or centered-error metric",
+  "scm_precision_note": "absolute paired differences below 1e-7 flagged; larger differences still require original oracle precision context",
+  "support_note": "reference retrieval subset intervention with frozen diagnostic; not a training-data-efficiency experiment; variance term is subset sensitivity, mean-error term includes realized outcome noise",
+  "elapsed_seconds": 36.6715195189463,
+  "input_sha256": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_development.npz": "5a565c83b4a8781fafc75120eba241151df46357c1aa73d9fabfddf430617858",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_test.npz": "f181860a9bc5c4dd2f49c16ad92af9c25a832bcc67592d9f9ff20ead8c6472fd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_development.npz": "396218bc85ee8b0dff9e8db0e7f736ddfd1b4241b28f9d28d6c98ccf22e9d5dc",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_test.npz": "db2f9e0c166f1e0cb24613c7e5afcd1125896f1d0d303d7353eb905f4240eadd",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_development.npz": "47b2bc5405d87bc0e9060c9a3e79020d6b2b8ceba20dea6c1242651bc87161f9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_test.npz": "bb16503b1706f5d1003a61d027d5455fb4dfd58298cecb8c203d097b6cda8726",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_development.npz": "b9a232c08aeeab2feb495077c0aa27128115ccefc76601021bb15ff435626cc7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_test.npz": "c8547bb7acefa0d7857efca664ddca8505925be1261332e459cccb7cbdaf282a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_clean.npz": "83e2aa4979a053f1fe33fb524e89bacc4a1ef284778cdaa9ec94e28b40f03ece",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_perturbed.npz": "a616049dc57f2ab76fa45d396948b6fe495ba05c5b1beacb9f158d94bd87d43d",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_clean.npz": "e572ad54c83298c7f4fd06b4dfc315b8ea9c389d591421bafcf742042d815435",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_perturbed.npz": "1d1a7eb05764e6d48df7a1a44a043467fc050b8f2b9150e88b586435d1b24670",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_clean.npz": "3a7dd2e1f29cbd4ec4143fc7da399f7c298081ab83ad1e45c13a15bedc210c8c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_perturbed.npz": "3d92c55ec59b1954c9c7ce9db2e95ed3b9239d8735205ceeacac229f004d84c3",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_development.npz": "30dc0eed41d90ee0e6eb8435eb8ccea998f91dc048c16a2a94c458acd688a2dc",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_fresh.npz": "074a0efb3c35bdc54938d5763e3979a6e21c544a5d410c5ba5db23319c5b2b16",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/scripts/analyze_mechanisms.py": "d1de793eb96aa84bbb3857badafd140432b9ab2361b880bb35754ffa3d323345",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_development.json": "bda66918d6aadac98a86e0c0c8e28c85d40af1ffde1dca000c7c66abd4393457",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_accumulator_test.json": "31afb14c9d8334ea5ad34c794cf827a7a2ec1ad38d0a9ff89824e3b65e44965c",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_development.json": "6d44b2863e691742e97326aac09e43c29a77ba54127c5fe321132fe2ca24ca04",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_cooler_test.json": "7a5b2615563ef14f378f32ca7e96444c803600e7a704c306bedb39ddcedcccc6",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_development.json": "7f1ed49e7af352840864bfa94c75c80a609cfde57d507a0e936bda582f9dd141",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_pump_test.json": "b2e5ceeded97a043f505276e7ee6ddcc70741a617a86e0e50da6f7027568a3e0",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_development.json": "46de924d5649ef709dd1b0efaab972df98d7ae82d50df97dc2de5e415eb07220",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/hydraulic_valve_test.json": "6bfbf989ee4d6967dadb1ae39c1f4dfa272984a1a1e23d348a470c4f5cec3121",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_clean.json": "6663e2e487f554efb8db6b9c0f5e3e5b22d08aa356a16a65cd9161ddb0f2f45a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111801_perturbed.json": "217b75885da69fe470d798a4797511c4befc0c109db4fb192701c9807a02b434",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_clean.json": "bf52a0979734538316e560e091b24f5f92a8e028f9072e22f72263db114be432",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111802_perturbed.json": "ccb9b320c3a7d3d18e03bb958a8d29206976e3725c94510f08977c44a507213b",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_clean.json": "f060b0e7f2f4e4989ecea12b13e5e576db6f485fe1b7aaf1407a432d24853ed7",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/scm_2026111803_perturbed.json": "47b8cdcf3e6f0b78cae59a6b5aa19816b0393c95e1ae1d7ce67c93380afb17d2",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_development.json": "7b64c4f2baabd9ffabbe72c86591efe8f5001f1273e7f22eef32503dd99c43eb",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/states/tep_fresh.json": "4d8c5cbe126a256a949c93dfdb2fa4f4fc0c10f16636cd1cb4a741a16c7dbeec",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/configs/protocol.json": "610d174d5b919a27a4903c176dde9df372e2ed3b34a801178b23dcbea506e900",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/results/hydraulic_trajectory_bootstrap_development.npz": "608b3b48956fc0ca4bdc6a0b4d4dfca2559d8b92db780f9c59aff2511cac3d90",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_applicability_mechanisms/results/hydraulic_trajectory_bootstrap_test.npz": "ae2e3df70c9414f08d95d164bd29e77520d93509c0732d26e1982053c13d4ab6"
+  }
+}

@@ -1,0 +1,1374 @@
+[
+  {
+    "policy_id": "joint_calibrated_B1",
+    "path": "joint_gate",
+    "family": "joint_calibrated",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "joint_calibrated_B4",
+    "path": "joint_gate",
+    "family": "joint_calibrated",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.0675916075201281
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.0675916075201281
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "joint_calibrated_B8",
+    "path": "joint_gate",
+    "family": "joint_calibrated",
+    "budget": 8,
+    "probability_high": 0.25000000000001543,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.003998465695199932
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.003997645171808553
+      },
+      "probability_high": 0.25000000000001543,
+      "development_low_cost": 8.007194244604317,
+      "development_high_cost": 7.97841726618705,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "joint_calibrated_B12",
+    "path": "joint_gate",
+    "family": "joint_calibrated",
+    "budget": 12,
+    "probability_high": 0.1111111111111233,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.0074008458710803846
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.007379135017083262
+      },
+      "probability_high": 0.1111111111111233,
+      "development_low_cost": 12.003597122302159,
+      "development_high_cost": 11.971223021582734,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "joint_calibrated_B14",
+    "path": "joint_gate",
+    "family": "joint_calibrated",
+    "budget": 14,
+    "probability_high": 0.8333333333333196,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.008897762012228815
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.008881862502281125
+      },
+      "probability_high": 0.8333333333333196,
+      "development_low_cost": 14.017985611510792,
+      "development_high_cost": 13.996402877697841,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "joint_calibrated_B16",
+    "path": "joint_gate",
+    "family": "joint_calibrated",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "q_calibrated_B1",
+    "path": "q",
+    "family": "q_calibrated",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "q_calibrated_B4",
+    "path": "q",
+    "family": "q_calibrated",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.06758969526000302
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.06758969526000302
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "q_calibrated_B8",
+    "path": "q",
+    "family": "q_calibrated",
+    "budget": 8,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.003962962326422546
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.003962962326422546
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 8.0,
+      "development_high_cost": 8.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "q_calibrated_B12",
+    "path": "q",
+    "family": "q_calibrated",
+    "budget": 12,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.007323300234832597
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.007323300234832597
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 12.0,
+      "development_high_cost": 12.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "q_calibrated_B14",
+    "path": "q",
+    "family": "q_calibrated",
+    "budget": 14,
+    "probability_high": 0.45454545454547085,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.008929523882375216
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.008919742355936693
+      },
+      "probability_high": 0.45454545454547085,
+      "development_low_cost": 14.017985611510792,
+      "development_high_cost": 13.978417266187051,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "q_calibrated_B16",
+    "path": "q",
+    "family": "q_calibrated",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "joint_affine_B1",
+    "path": "joint_gate",
+    "family": "joint_affine",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "joint_affine_B4",
+    "path": "joint_gate",
+    "family": "joint_affine",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.07066290678043546
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.07066290678043546
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "joint_affine_B8",
+    "path": "joint_gate",
+    "family": "joint_affine",
+    "budget": 8,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.00502103639053875
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.00502103639053875
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 8.0,
+      "development_high_cost": 8.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "joint_affine_B12",
+    "path": "joint_gate",
+    "family": "joint_affine",
+    "budget": 12,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.006392481530784219
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.006392481530784219
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 12.0,
+      "development_high_cost": 12.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "joint_affine_B14",
+    "path": "joint_gate",
+    "family": "joint_affine",
+    "budget": 14,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.008264188154000509
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.008264188154000509
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 14.0,
+      "development_high_cost": 14.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "joint_affine_B16",
+    "path": "joint_gate",
+    "family": "joint_affine",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "selected-lambda OOF scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "joint_raw_gain_B1",
+    "path": "joint_gate",
+    "family": "joint_raw_gain",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "joint_raw_gain_B4",
+    "path": "joint_gate",
+    "family": "joint_raw_gain",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.08255794559924483
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.08255794559924483
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "joint_raw_gain_B8",
+    "path": "joint_gate",
+    "family": "joint_raw_gain",
+    "budget": 8,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.0019296257894626044
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.0019296257894626044
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 8.0,
+      "development_high_cost": 8.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "joint_raw_gain_B12",
+    "path": "joint_gate",
+    "family": "joint_raw_gain",
+    "budget": 12,
+    "probability_high": 0.3333333333333333,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 6.2581831099708405e-06
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 6.263382078079544e-06
+      },
+      "probability_high": 0.3333333333333333,
+      "development_low_cost": 12.003597122302159,
+      "development_high_cost": 11.992805755395683,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "joint_raw_gain_B14",
+    "path": "joint_gate",
+    "family": "joint_raw_gain",
+    "budget": 14,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.0005082435591975272
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.0005082435591975272
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 14.0,
+      "development_high_cost": 14.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "joint_raw_gain_B16",
+    "path": "joint_gate",
+    "family": "joint_raw_gain",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "q_raw_gain_B1",
+    "path": "q",
+    "family": "q_raw_gain",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "q_raw_gain_B4",
+    "path": "q",
+    "family": "q_raw_gain",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.08255702020132662
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.08255702020132662
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "q_raw_gain_B8",
+    "path": "q",
+    "family": "q_raw_gain",
+    "budget": 8,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.0019297479393498504
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.0019297479393498504
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 8.0,
+      "development_high_cost": 8.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "q_raw_gain_B12",
+    "path": "q",
+    "family": "q_raw_gain",
+    "budget": 12,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 1.333097505092736e-42
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 1.333097505092736e-42
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 12.0,
+      "development_high_cost": 12.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "q_raw_gain_B14",
+    "path": "q",
+    "family": "q_raw_gain",
+    "budget": 14,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": -0.000509005939355362
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": -0.000509005939355362
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 14.0,
+      "development_high_cost": 14.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "q_raw_gain_B16",
+    "path": "q",
+    "family": "q_raw_gain",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "joint_confidence_B1",
+    "path": "joint_gate",
+    "family": "joint_confidence",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "joint_confidence_B4",
+    "path": "joint_gate",
+    "family": "joint_confidence",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.912629700180698
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.912629700180698
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "joint_confidence_B8",
+    "path": "joint_gate",
+    "family": "joint_confidence",
+    "budget": 8,
+    "probability_high": 0.7142857142856941,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.8853868734702826
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.8854748274389026
+      },
+      "probability_high": 0.7142857142856941,
+      "development_low_cost": 8.017985611510792,
+      "development_high_cost": 7.992805755395683,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "joint_confidence_B12",
+    "path": "joint_gate",
+    "family": "joint_confidence",
+    "budget": 12,
+    "probability_high": 0.5,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.001723501679020023
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.0017731784249996885
+      },
+      "probability_high": 0.5,
+      "development_low_cost": 12.003597122302159,
+      "development_high_cost": 11.996402877697841,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "joint_confidence_B14",
+    "path": "joint_gate",
+    "family": "joint_confidence",
+    "budget": 14,
+    "probability_high": 0.25000000000003086,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 5.329070518200751e-15
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 6.217248937900877e-15
+      },
+      "probability_high": 0.25000000000003086,
+      "development_low_cost": 14.003597122302159,
+      "development_high_cost": 13.989208633093526,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "joint_confidence_B16",
+    "path": "joint_gate",
+    "family": "joint_confidence",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "q_confidence_B1",
+    "path": "q",
+    "family": "q_confidence",
+    "budget": 1,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 1.0,
+      "low": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_stop",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 1.0,
+      "development_high_cost": 1.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 1.0
+    }
+  },
+  {
+    "policy_id": "q_confidence_B4",
+    "path": "q",
+    "family": "q_confidence",
+    "budget": 4,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 4.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.912629700180698
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.912629700180698
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 4.0,
+      "development_high_cost": 4.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 4.0
+    }
+  },
+  {
+    "policy_id": "q_confidence_B8",
+    "path": "q",
+    "family": "q_confidence",
+    "budget": 8,
+    "probability_high": 0.7142857142856941,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 8.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.8853868734702826
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.8854748274389026
+      },
+      "probability_high": 0.7142857142856941,
+      "development_low_cost": 8.017985611510792,
+      "development_high_cost": 7.992805755395683,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 8.0
+    }
+  },
+  {
+    "policy_id": "q_confidence_B12",
+    "path": "q",
+    "family": "q_confidence",
+    "budget": 12,
+    "probability_high": 0.5,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 12.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 0.001723501679020023
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 0.0017731784249996885
+      },
+      "probability_high": 0.5,
+      "development_low_cost": 12.003597122302159,
+      "development_high_cost": 11.996402877697841,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 12.0
+    }
+  },
+  {
+    "policy_id": "q_confidence_B14",
+    "path": "q",
+    "family": "q_confidence",
+    "budget": 14,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 14.0,
+      "low": {
+        "rule": "score_leq",
+        "threshold": 1.865174681370263e-14
+      },
+      "high": {
+        "rule": "score_leq",
+        "threshold": 1.865174681370263e-14
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 14.0,
+      "development_high_cost": 14.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 14.0
+    }
+  },
+  {
+    "policy_id": "q_confidence_B16",
+    "path": "q",
+    "family": "q_confidence",
+    "budget": 16,
+    "probability_high": 0.0,
+    "policy": {
+      "version": "winner_state_stopping_exp014_v1",
+      "target_budget": 16.0,
+      "low": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "high": {
+        "rule": "always_continue",
+        "threshold": null
+      },
+      "probability_high": 0.0,
+      "development_low_cost": 16.0,
+      "development_high_cost": 16.0,
+      "development_runs": 278,
+      "calibrated_from": "frozen original development scores",
+      "randomization": "one threshold choice per run; not independent choices at each state",
+      "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+      "development_expected_cost": 16.0
+    }
+  },
+  {
+    "policy_id": "q_fixed_1",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 1,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_2",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 2,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_3",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 3,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_4",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 4,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_5",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 5,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_6",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 6,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_7",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 7,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_8",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 8,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_9",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 9,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_10",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 10,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_11",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 11,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_12",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 12,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_13",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 13,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_14",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 14,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_15",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 15,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_fixed_16",
+    "path": "q",
+    "family": "q_fixed",
+    "budget": 16,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "q_tau0",
+    "path": "q",
+    "family": "q_tau0",
+    "budget": null,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_1",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 1,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_2",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 2,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_3",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 3,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_4",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 4,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_5",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 5,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_6",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 6,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_7",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 7,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_8",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 8,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_9",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 9,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_10",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 10,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_11",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 11,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_12",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 12,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_13",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 13,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_14",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 14,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_15",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 15,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_fixed_16",
+    "path": "joint_gate",
+    "family": "joint_gate_fixed",
+    "budget": 16,
+    "probability_high": 0.0
+  },
+  {
+    "policy_id": "joint_gate_tau0",
+    "path": "joint_gate",
+    "family": "joint_gate_tau0",
+    "budget": null,
+    "probability_high": 0.0
+  }
+]

@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "n_checks": 51,
+  "checks": [
+    {
+      "name": "deployment_bank_matches_original_lock",
+      "passed": true
+    },
+    {
+      "name": "all_training_states_retained",
+      "passed": true
+    },
+    {
+      "name": "source_labels_match_frozen_bank",
+      "passed": true
+    },
+    {
+      "name": "source_folds_match_frozen_bank",
+      "passed": true
+    },
+    {
+      "name": "mask_and_budget_definitions",
+      "passed": true
+    },
+    {
+      "name": "all_1157_sources_seven_states",
+      "passed": true
+    },
+    {
+      "name": "each_source_seven_original_budgets",
+      "passed": true
+    },
+    {
+      "name": "state_source_labels_and_folds",
+      "passed": true
+    },
+    {
+      "name": "all28classes",
+      "passed": true
+    },
+    {
+      "name": "legal_targets_finite_and_masked_targets_nan",
+      "passed": true
+    },
+    {
+      "name": "original_weights_unchanged",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "original_weights_sum_one",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "frozen_s2_positive",
+      "passed": true
+    },
+    {
+      "name": "original_s2_recomputed",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "q_matches_original_logq",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "q_normalized",
+      "passed": true,
+      "max_absolute_error": 2.55351295663786e-15
+    },
+    {
+      "name": "source_native_reconstruction",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "observed_network_common_coordinates",
+      "passed": true,
+      "max_absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "name": "unread_values_nan_at_network_boundary",
+      "passed": true
+    },
+    {
+      "name": "observed_only110feature_definition",
+      "passed": true
+    },
+    {
+      "name": "unread_mutation_feature_isolation",
+      "passed": true
+    },
+    {
+      "name": "outer0_fit_excludes_query_sources",
+      "passed": true
+    },
+    {
+      "name": "outer0_posterior_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer0_signed_target_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer1_fit_excludes_query_sources",
+      "passed": true
+    },
+    {
+      "name": "outer1_posterior_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer1_signed_target_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer2_fit_excludes_query_sources",
+      "passed": true
+    },
+    {
+      "name": "outer2_posterior_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer2_signed_target_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer3_fit_excludes_query_sources",
+      "passed": true
+    },
+    {
+      "name": "outer3_posterior_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer3_signed_target_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer4_fit_excludes_query_sources",
+      "passed": true
+    },
+    {
+      "name": "outer4_posterior_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "outer4_signed_target_original",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "linear_signed_output",
+      "passed": true
+    },
+    {
+      "name": "optimizer_only_regressor",
+      "passed": true
+    },
+    {
+      "name": "initial_objective_finite",
+      "passed": true
+    },
+    {
+      "name": "candidate_loss_float64_reference",
+      "passed": true,
+      "max_absolute_error": 7.105427357601002e-15
+    },
+    {
+      "name": "candidate_loss_ignores_observed_outputs",
+      "passed": true
+    },
+    {
+      "name": "best_checkpoint_objective_reproduced",
+      "passed": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "name": "unread_mutation_prediction_isolation",
+      "passed": true
+    },
+    {
+      "name": "checkpoint_reload_exact",
+      "passed": true
+    },
+    {
+      "name": "training_steps_and_history_consistent",
+      "passed": true
+    },
+    {
+      "name": "all_training_losses_finite",
+      "passed": true
+    },
+    {
+      "name": "direct_gain_regression_selects_legal_candidates",
+      "passed": true
+    },
+    {
+      "name": "ccg_selects_legal_candidates",
+      "passed": true
+    },
+    {
+      "name": "all_original_inputs_unchanged",
+      "passed": true
+    },
+    {
+      "name": "all_fit_scripts_unchanged",
+      "passed": true
+    },
+    {
+      "name": "all_fit_configs_unchanged",
+      "passed": true
+    }
+  ]
+}

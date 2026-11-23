@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Exploratory hydraulic mechanism contrasts on the 423 test cycles, using shared states $t=0,1,2,3$. Each row gives the named left-minus-right contrast.}
+\label{tab:mechanism-probes}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast & MSE difference (nats$^2$) & Selected gain difference (nats) \\
+\midrule
+\multicolumn{3}{@{}l}{Four-task mean: CCG -- Global OOF} \\
+Difference & $-48.90848$ & $+0.098390$ \\
+95\% CI & $[-57.91934, -40.14757]$ & $[0.054064, 0.141582]$ \\
+\multicolumn{3}{@{}l}{Four-task mean: CCG -- EIG} \\
+Difference & $+8.19227$ & $-0.132815$ \\
+95\% CI & $[5.54784, 11.72055]$ & $[-0.170622, -0.093888]$ \\
+\multicolumn{3}{@{}l}{Four-task mean: CCG -- kNN} \\
+Difference & $-12.07552$ & $-0.122967$ \\
+95\% CI & $[-45.88672, 3.31008]$ & $[-0.154762, -0.091027]$ \\
+\multicolumn{3}{@{}l}{Four-task mean: $\kappa=8$ -- $\kappa=0$} \\
+Difference & $+2.74846$ & $-0.023997$ \\
+95\% CI & $[0.88158, 5.46047]$ & $[-0.042838, -0.008794]$ \\
+\multicolumn{3}{@{}l}{Cooler: deployment likelihood -- CCG} \\
+Difference & $-4.73341$ & $+0.168476$ \\
+95\% CI & $[-5.58467, -3.95259]$ & $[0.091860, 0.253955]$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize Intervals use 2,000 paired resamples of the 63 proxy groups, synchronized across tasks; four-task means give each task equal weight. The deployment-likelihood probe changes only reference candidate likelihoods, retaining the diagnostic posterior, outer weights, kernel and shrinkage rules. These are shared-state probes, not new adaptive-policy evaluations.\end{minipage}
+\end{table}

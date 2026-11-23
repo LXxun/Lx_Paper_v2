@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{CCG-G matches CCG on the prespecified classification endpoints in the separate Run101--120 confirmation cohort (560 runs).}
+\label{tab:tep101}
+\begin{tabular}{lrrrrr}
+\toprule
+Outer-weight rule & AUC$_{0:8}$ & BAC@8 (\%) & BAC@16 (\%) & NLL@8 & NLL@16 \\
+\midrule
+CCG & 0.3666 & 46.07 & 45.71 & 1.7486 & 1.7897 \\
+Neighbor weights & 0.3483 & 43.04 & 44.46 & 1.8446 & 1.8776 \\
+Legacy NLL gate & 0.3627 & 45.18 & 45.89 & 1.7780 & 1.8081 \\
+NLL gate & 0.3627 & 45.18 & 45.89 & 1.7780 & 1.8081 \\
+Rank-only gate & 0.3666 & 46.07 & 45.71 & 1.7486 & 1.7897 \\
+Level-only gate & 0.3666 & 46.07 & 45.71 & 1.7486 & 1.7897 \\
+Global gain mixture & 0.3666 & 46.07 & 45.71 & 1.7486 & 1.7897 \\
+CCG-G & 0.3666 & 46.07 & 45.71 & 1.7486 & 1.7897 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize This cohort is not pooled with Run61--80. All eight rules use frozen models; CCG-G denotes the joint gain-loss gate and NLL gate the matched-pool probability-loss control. Full-precision endpoints and intervals are retained in the accompanying data.\end{minipage}
+\end{table}

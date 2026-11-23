@@ -1,0 +1,469 @@
+{
+  "experiment_id": "HYD-004",
+  "status": "COMPLETE_DEVELOPMENT_EVALUATION",
+  "completed_utc": "2026-11-19T05:55:29.838368+00:00",
+  "n_development_cycles": 422,
+  "n_proxy_groups": 53,
+  "models_fitted_this_round": 0,
+  "final_test_evaluated": false,
+  "paper_modified": false,
+  "dime_started": false,
+  "primary_comparison": {
+    "comparison": "ccg_minus_oof_global",
+    "task": "four_task_equal_mean",
+    "primary": true,
+    "bac_auc_0_4_difference": 0.007343291391478685,
+    "bac_auc_0_4_95ci": [
+      0.0024503581162581287,
+      0.012924908238251454
+    ],
+    "bac_auc_0_4_difference_percentage_points": 0.7343291391478685,
+    "bac_auc_0_4_95ci_percentage_points": [
+      0.24503581162581287,
+      1.2924908238251454
+    ],
+    "mean_realized_gain_per_read_0_4_difference_nats": 0.00918995929854358,
+    "mean_realized_gain_per_read_0_4_95ci_nats": [
+      0.001804099420504819,
+      0.016324267138151497
+    ],
+    "budget_differences": [
+      {
+        "budget": 0,
+        "bac_difference": 0.0,
+        "bac_95ci": [
+          0.0,
+          0.0
+        ],
+        "nll_difference_nats": 0.0,
+        "nll_95ci_nats": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "budget": 1,
+        "bac_difference": 0.0,
+        "bac_95ci": [
+          0.0,
+          0.0
+        ],
+        "nll_difference_nats": 0.0,
+        "nll_95ci_nats": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "budget": 2,
+        "bac_difference": 0.006932151634019473,
+        "bac_95ci": [
+          -0.003234875609205595,
+          0.018498028002988817
+        ],
+        "nll_difference_nats": -0.003580664289088417,
+        "nll_95ci_nats": [
+          -0.027461916318571096,
+          0.021967132798508062
+        ]
+      },
+      {
+        "budget": 3,
+        "bac_difference": 0.013382568501102948,
+        "bac_95ci": [
+          0.0020260986451372054,
+          0.02703252241406044
+        ],
+        "nll_difference_nats": -0.0119196396553553,
+        "nll_95ci_nats": [
+          -0.045242126104731384,
+          0.03401698607602889
+        ]
+      },
+      {
+        "budget": 4,
+        "bac_difference": 0.018116890861584245,
+        "bac_95ci": [
+          0.004676084978116733,
+          0.032782743924967044
+        ],
+        "nll_difference_nats": -0.036759837194174486,
+        "nll_95ci_nats": [
+          -0.06529706855260624,
+          -0.0072163976820193605
+        ]
+      },
+      {
+        "budget": 5,
+        "bac_difference": 0.02398580870553363,
+        "bac_95ci": [
+          0.01042383783438445,
+          0.04131159153366118
+        ],
+        "nll_difference_nats": -0.05293532436148318,
+        "nll_95ci_nats": [
+          -0.08604887491504697,
+          -0.01834005740530591
+        ]
+      },
+      {
+        "budget": 6,
+        "bac_difference": 0.017965136715136748,
+        "bac_95ci": [
+          0.004820642821804224,
+          0.03277462796767709
+        ],
+        "nll_difference_nats": -0.03859903062093406,
+        "nll_95ci_nats": [
+          -0.07172968755265656,
+          -0.002984935460129094
+        ]
+      },
+      {
+        "budget": 7,
+        "bac_difference": 0.01189763168929836,
+        "bac_95ci": [
+          -0.0032211795333761456,
+          0.029173449392566404
+        ],
+        "nll_difference_nats": -0.016207984454088564,
+        "nll_95ci_nats": [
+          -0.05281500506168215,
+          0.024567226919494083
+        ]
+      },
+      {
+        "budget": 8,
+        "bac_difference": 0.01659190539398875,
+        "bac_95ci": [
+          0.0007672255739617731,
+          0.0335477176222517
+        ],
+        "nll_difference_nats": -0.011146603527714386,
+        "nll_95ci_nats": [
+          -0.04558832604332591,
+          0.024825321507519593
+        ]
+      },
+      {
+        "budget": 9,
+        "bac_difference": 0.01222708523141694,
+        "bac_95ci": [
+          -0.002986915377481234,
+          0.02901821500072531
+        ],
+        "nll_difference_nats": -0.012823296793079406,
+        "nll_95ci_nats": [
+          -0.04510744683816925,
+          0.02250555578581892
+        ]
+      },
+      {
+        "budget": 10,
+        "bac_difference": 0.0074295872047522304,
+        "bac_95ci": [
+          -0.0025833696316459685,
+          0.018305383367459252
+        ],
+        "nll_difference_nats": -0.01686146803954614,
+        "nll_95ci_nats": [
+          -0.04403924748240923,
+          0.006958146557680483
+        ]
+      },
+      {
+        "budget": 11,
+        "bac_difference": -0.0036712525419208553,
+        "bac_95ci": [
+          -0.013801706412774515,
+          0.004196095951485528
+        ],
+        "nll_difference_nats": 0.004557031082806111,
+        "nll_95ci_nats": [
+          -0.03099828924961743,
+          0.030858901018219347
+        ]
+      },
+      {
+        "budget": 12,
+        "bac_difference": -0.004408311529360387,
+        "bac_95ci": [
+          -0.010088928057418045,
+          0.001180091863787868
+        ],
+        "nll_difference_nats": 0.01562790931617574,
+        "nll_95ci_nats": [
+          -0.015194147546840014,
+          0.03953026962787825
+        ]
+      },
+      {
+        "budget": 13,
+        "bac_difference": -0.009270524026608995,
+        "bac_95ci": [
+          -0.018218554484434712,
+          -0.0016028444055713985
+        ],
+        "nll_difference_nats": 0.01915354497844012,
+        "nll_95ci_nats": [
+          -0.020285786307156443,
+          0.05468464702050579
+        ]
+      },
+      {
+        "budget": 14,
+        "bac_difference": 0.0,
+        "bac_95ci": [
+          0.0,
+          0.0
+        ],
+        "nll_difference_nats": -4.232725281383409e-15,
+        "nll_95ci_nats": [
+          -1.1709535251147595e-14,
+          2.518807308625372e-16
+        ]
+      }
+    ]
+  },
+  "method_points": {
+    "ccg": {
+      "per_task_bac_auc_0_4": {
+        "cooler": 0.8890563459528976,
+        "valve": 0.90625,
+        "pump": 0.8946155432850976,
+        "accumulator": 0.5506148413700498
+      },
+      "four_task_equal_weight_bac_auc_0_4": 0.8101341826520112,
+      "four_task_equal_weight_bac_auc_0_4_95ci": [
+        0.7874916727769186,
+        0.833749098417714
+      ]
+    },
+    "oof_global": {
+      "per_task_bac_auc_0_4": {
+        "cooler": 0.8902057712402539,
+        "valve": 0.9061025943396226,
+        "pump": 0.8950161843107387,
+        "accumulator": 0.5198390151515151
+      },
+      "four_task_equal_weight_bac_auc_0_4": 0.8027908912605326,
+      "four_task_equal_weight_bac_auc_0_4_95ci": [
+        0.7798472621964089,
+        0.8271027088088141
+      ]
+    },
+    "knn_empirical_gain": {
+      "per_task_bac_auc_0_4": {
+        "cooler": 0.9163793103448276,
+        "valve": 0.90625,
+        "pump": 0.8909502729119065,
+        "accumulator": 0.6209084896584897
+      },
+      "four_task_equal_weight_bac_auc_0_4": 0.833622018228806,
+      "four_task_equal_weight_bac_auc_0_4_95ci": [
+        0.8129755075754054,
+        0.8537936094759633
+      ]
+    },
+    "plugin_eig": {
+      "per_task_bac_auc_0_4": {
+        "cooler": 0.9160919540229885,
+        "valve": 0.90625,
+        "pump": 0.898562452399086,
+        "accumulator": 0.6852461244388327
+      },
+      "four_task_equal_weight_bac_auc_0_4": 0.8515376327152269,
+      "four_task_equal_weight_bac_auc_0_4_95ci": [
+        0.8341258532402867,
+        0.8690794057043967
+      ]
+    },
+    "posterior_mean_separation": {
+      "per_task_bac_auc_0_4": {
+        "cooler": 0.9166666666666666,
+        "valve": 0.8337727425876011,
+        "pump": 0.890962173140391,
+        "accumulator": 0.578558777256694
+      },
+      "four_task_equal_weight_bac_auc_0_4": 0.8049900899128382,
+      "four_task_equal_weight_bac_auc_0_4_95ci": [
+        0.7815076752537018,
+        0.8284919918069424
+      ]
+    }
+  },
+  "full14_endpoints": {
+    "cooler": {
+      "bac": 0.9977011494252874,
+      "nll_nats": 0.009382663733799758,
+      "n_cycles": 422,
+      "class_counts": [
+        145,
+        143,
+        134
+      ],
+      "confusion_matrix": [
+        [
+          144,
+          1,
+          0
+        ],
+        [
+          0,
+          143,
+          0
+        ],
+        [
+          0,
+          0,
+          134
+        ]
+      ]
+    },
+    "valve": {
+      "bac": 1.0,
+      "nll_nats": 1.683750558673223e-16,
+      "n_cycles": 422,
+      "class_counts": [
+        70,
+        70,
+        70,
+        212
+      ],
+      "confusion_matrix": [
+        [
+          70,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          70,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          70,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          212
+        ]
+      ]
+    },
+    "pump": {
+      "bac": 0.9867986798679867,
+      "nll_nats": 0.7332522485726376,
+      "n_cycles": 422,
+      "class_counts": [
+        217,
+        104,
+        101
+      ],
+      "confusion_matrix": [
+        [
+          217,
+          0,
+          0
+        ],
+        [
+          0,
+          104,
+          0
+        ],
+        [
+          1,
+          3,
+          97
+        ]
+      ]
+    },
+    "accumulator": {
+      "bac": 0.9175154320987655,
+      "nll_nats": 0.39230197950414625,
+      "n_cycles": 422,
+      "class_counts": [
+        144,
+        81,
+        77,
+        120
+      ],
+      "confusion_matrix": [
+        [
+          130,
+          14,
+          0,
+          0
+        ],
+        [
+          4,
+          77,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          77,
+          0
+        ],
+        [
+          0,
+          0,
+          22,
+          98
+        ]
+      ]
+    }
+  },
+  "total_evaluation_seconds": 676.6755644379882,
+  "verification_status": "PASS",
+  "verification_checks": 6841,
+  "record_script_sha256": "f10cc504ce8f41c761659862ec18e6d2f68cd5e9a71d3f304223e5b93398b0ec",
+  "record_command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/build_record_and_figures.py",
+    "--root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--adaptation-root",
+    "../hydraulic_diagnostic_adaptation",
+    "--backend-root",
+    "../hydraulic_partial_observation"
+  ],
+  "inputs": {
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/configs/protocol.json": "4f54161e6aa4ddeddab79862a79212b4dc51f924b0146209559bb18ea2e6107a",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/development_v1/summary.json": "22c4c78bcf5528955ba434e59cf396d6bc3a10811f86ee8b69fce8718f38330f",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/development_v1/paired_bootstrap.json": "0d47a18f854b7717a99d097123ee8dfe9198204e03cf76ba455a1ae40436e2d9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/development_v1/budget_metrics.csv": "2d93cd81d4d193bbfe71327bf3efa8be76a29b7e09e029dc01bb0cb3be3ef233",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/development_v1/started.json": "57dcb3837655317b5cfcd2c379d86c5a2f7288131daf05ec0ed7e22c6ce8ca25",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/development_verification.json": "0f8977efb1213fbcce6844f7663f5f615c6c62de4e391e1c3ca027db28af04f8",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/results/full_bank_precision.json": "6c99ecc84a4ac722b4e810ae89a02b3afe8699c554c9bf1882948dbfcb857dd9",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_development_validation/provenance/development_feature_audit.json": "248c07a75593db1e4a2d6baebb7395763742c51f26f7da40108838bebcfb2ad4"
+  },
+  "outputs": {
+    "README.md": "cf6034aa068afe7cd5addf380c5964bc2f284f68e675a578e0388851628910cb",
+    "figure_design.md": "e60d2cc9d02b5ffe00e893717c52a028bfdaa39cfbbd1138ae06924b2871cfff",
+    "figures/captions_en.md": "cbde10e9476a10e1d8e429a1d472aa69dc7638b0e4d1b79adb379bfa32cc30b0",
+    "figures/hydraulic_development_bac_curves.pdf": "df2325db2e6c59e9cbda48dfd75f3b7f4b2c241a99beac730083ff6b4ef399e5",
+    "figures/hydraulic_development_bac_curves.png": "f801f563ac81680602284cf8ea0aabbfa6930c26244a8b18fdccc976a24de4a5",
+    "figures/hydraulic_development_nll_curves.pdf": "1a9aece083ed351d06b8525e19ab1abed48d2711e6f97b6b0f226c5218d030eb",
+    "figures/hydraulic_development_nll_curves.png": "6229f7ac6c7080736c8dab8cfb1821270041c541841457439acd6aa02f05da4d",
+    "figures/hydraulic_development_primary_contrast.pdf": "5e57e9294c77f630febff3cf47f927eadeabf7ca714147241261185123366bf5",
+    "figures/hydraulic_development_primary_contrast.png": "1dab73599efded7bd6d5f8ad2ed583aae08f3b589b63c9cf87477cc41af01e66",
+    "figures/plots_manifest.json": "3a6812a3ba71caa298e0f128f059a5bf0b27a2e204b2578b65cb757087e17f52",
+    "report_tables/budget4_metrics.csv": "07b16235bc59b11198a10dc814064c502e4e57c560ca41c67548f3cbcb66f527",
+    "report_tables/full14_endpoints.csv": "84fa58e416c679f678f00033d957964013ef5584a40095c78e3d67aed8935ec2",
+    "report_tables/macro_contrasts.csv": "72b888a351a5424c2fe946b997fcf9ea397f297ab7b90ea1c3c534c50640a85a",
+    "report_tables/primary_metrics.csv": "241c62e4f7030fc9e733b5b82cdd4908f848a8460e159fe058c6025544ce42e6"
+  },
+  "visual_inspection": "pending independent preview inspection; programmatic bounds passed",
+  "next_step": "Stop for advisor review; no automatic new training, search, or final-test evaluation."
+}

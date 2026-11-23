@@ -1,0 +1,17 @@
+{
+  "pid": 171034,
+  "started_utc": "2026-11-18T08:55:35.758965+00:00",
+  "command": [
+    "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/bin/python",
+    "-B",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/scripts/generate_decision_exp013_scm.py",
+    "--project-root",
+    "/home/ubuntu/lx_project/industrial_fault_evidence",
+    "--output-dir",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp013/scm_sources",
+    "--protocol-file",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/docs/reliability_confirmation_exp013/protocol.md",
+    "--freeze-lock",
+    "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_decision_exp013/frozen_before_new_data.json"
+  ]
+}

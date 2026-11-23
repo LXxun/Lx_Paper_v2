@@ -1,0 +1,926 @@
+{
+  "schema_version": 1,
+  "workspace_root": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT",
+  "normalization_rules": {
+    "xls_headers_and_values": "str(value).strip(); an empty resulting string is missing",
+    "why_distinct_and_problem_comparison": "Python re.sub(r'\\s+', '', value); Unicode whitespace removed; punctuation/case/digits unchanged",
+    "containment": "Either normalized nonempty text contains the other; equality is included; denominator requires both source fields nonempty",
+    "singletons": "Number of normalized values occurring exactly once (also the number of rows carrying those values)",
+    "category_and_line": "Leading/trailing whitespace trimmed; original text labels retained; blank cause categories excluded from category distributions",
+    "date_year": "Column named 发生时间 interpreted as Excel serial date using each workbook's date mode",
+    "intent_deduplication": "Exact raw text/row equality; no whitespace or punctuation normalization; the first worksheet has no header and row 1 is data",
+    "counting_unit": "Nonempty worksheet row; work-order IDs separately counted; no claim of independent physical failure events"
+  },
+  "saic": {
+    "file_count": 12,
+    "nonempty_rows": 23325,
+    "unique_nonempty_work_order_ids": 23325,
+    "blank_work_order_id_rows": 0,
+    "sources": [
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (1).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (1).xls",
+        "sha256": "028a50816919302eca3592860db1a66b28ccac0cd2ce7f7546e33a4a8069a9df",
+        "sheet": "rwpt15 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          3642
+        ],
+        "nonempty_data_rows": 3641,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (2).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (2).xls",
+        "sha256": "dac233ae592379564070837664a0e1782546894a2a837b9624322a2141cebac9",
+        "sheet": "rwpt15 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          8771
+        ],
+        "nonempty_data_rows": 8770,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (3).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (3).xls",
+        "sha256": "a1d8aa0a9f61162977314550d293970d650371d9885035d61c0f14911ce13cd9",
+        "sheet": "rwpt15 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          3130
+        ],
+        "nonempty_data_rows": 3129,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (4).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (4).xls",
+        "sha256": "82292949af92c45a37d16b46c2bbb570e30cc85f661f0b222f03c988a003dc46",
+        "sheet": "rwpt15 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          1405
+        ],
+        "nonempty_data_rows": 1404,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04.xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04.xls",
+        "sha256": "fc3db97d595be0ab15611b74eada2e6b99c96eca527af572bf8a1cf0c017ae70",
+        "sheet": "rwpt15 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          3332
+        ],
+        "nonempty_data_rows": 3331,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (1).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (1).xls",
+        "sha256": "baadf80676f516dd02f121b21ff70a87feef19feb21c6362594d96f9dc3eea3d",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          314
+        ],
+        "nonempty_data_rows": 313,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (2).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (2).xls",
+        "sha256": "9bbb5890c5f2d9de3a92fb9b040ed9387c16fb56c14f834786733f07b832eecc",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          316
+        ],
+        "nonempty_data_rows": 315,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (3).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (3).xls",
+        "sha256": "ea0219a342706c660011bbb795f5be20a67c0dca70a1fb72c382077f049f3fa6",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          267
+        ],
+        "nonempty_data_rows": 266,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (4).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (4).xls",
+        "sha256": "30e2231303bbd80f7cfe7c17280eab8be320e165a084a574c89a8a8a569b23b9",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          303
+        ],
+        "nonempty_data_rows": 302,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (5).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (5).xls",
+        "sha256": "267f8963db8b15c507d8d06fc25e3bac1e5ab8ceec20e8fa10bf9b3ce2de2c13",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          499
+        ],
+        "nonempty_data_rows": 498,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (6).xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (6).xls",
+        "sha256": "d7fe2619ab9593c4dd533498d99a42b354218c688ebf1e2ebe71d37e6182aef7",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          1086
+        ],
+        "nonempty_data_rows": 1085,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      },
+      {
+        "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04.xls",
+        "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04.xls",
+        "sha256": "8a6223b1e3fbdb68f94f91bab7ef0f275dbcebaf737fcfd897465f6b246ff1b3",
+        "sheet": "rwptme003 2021-08-04",
+        "header_row": 1,
+        "inspected_excel_rows": [
+          2,
+          272
+        ],
+        "nonempty_data_rows": 271,
+        "columns": {
+          "工单号": "A",
+          "发生时间": "H",
+          "生产线": "J",
+          "设备": "N",
+          "问题描述": "T",
+          "过程描述": "AJ",
+          "原因归类": "AK",
+          "Why1": "AL",
+          "Why2": "AM",
+          "Why3": "AN",
+          "Why4": "AO",
+          "Why5": "AP"
+        },
+        "excel_date_mode": 0,
+        "unparsed_occurred_at_excel_rows": []
+      }
+    ],
+    "field_nonempty_rows": {
+      "工单号": 23325,
+      "发生时间": 23325,
+      "生产线": 23325,
+      "设备": 23325,
+      "问题描述": 20892,
+      "过程描述": 20895,
+      "原因归类": 1484,
+      "Why1": 20900,
+      "Why2": 14321,
+      "Why3": 6037,
+      "Why4": 2547,
+      "Why5": 705
+    },
+    "problem_why1_comparison": {
+      "joint_nonempty_rows": 20889,
+      "whitespace_normalized_equal_rows": 14236,
+      "whitespace_normalized_either_contains_other_rows_including_equal": 15724,
+      "equal_fraction_of_joint_nonempty": 0.6815070132605677,
+      "containment_fraction_of_joint_nonempty": 0.752740676911293
+    },
+    "why_fields": {
+      "Why1": {
+        "nonempty_rows": 20900,
+        "unique_whitespace_normalized_values": 11131,
+        "singleton_values": 9327,
+        "rows_with_repeated_values": 11573,
+        "top_20": [
+          [
+            "机械手故障",
+            315
+          ],
+          [
+            "机床报警",
+            310
+          ],
+          [
+            "机床跳电",
+            188
+          ],
+          [
+            "密封件坏",
+            175
+          ],
+          [
+            "定位检测报警",
+            162
+          ],
+          [
+            "CNC报警",
+            154
+          ],
+          [
+            "定位检测故障",
+            117
+          ],
+          [
+            "跳电",
+            110
+          ],
+          [
+            "换刀故障",
+            102
+          ],
+          [
+            "测量头故障",
+            93
+          ],
+          [
+            "门故障",
+            88
+          ],
+          [
+            "刀具检测报警",
+            87
+          ],
+          [
+            "机床故障",
+            78
+          ],
+          [
+            "反冲泵故障",
+            76
+          ],
+          [
+            "照相机故障",
+            71
+          ],
+          [
+            "机床漏液",
+            67
+          ],
+          [
+            "测量头报警",
+            67
+          ],
+          [
+            "CNC故障",
+            67
+          ],
+          [
+            "夹具故障",
+            66
+          ],
+          [
+            "精过滤堵",
+            63
+          ]
+        ]
+      },
+      "Why2": {
+        "nonempty_rows": 14321,
+        "unique_whitespace_normalized_values": 9746,
+        "singleton_values": 8612,
+        "rows_with_repeated_values": 5709,
+        "top_20": [
+          [
+            "传感器脏",
+            209
+          ],
+          [
+            "通讯故障",
+            155
+          ],
+          [
+            "误报警",
+            102
+          ],
+          [
+            "毛胚有差异",
+            63
+          ],
+          [
+            "Y轴超程误报警",
+            59
+          ],
+          [
+            "夹具定位气测孔有铝屑",
+            54
+          ],
+          [
+            "密封件损坏",
+            51
+          ],
+          [
+            "工件探测孔超差报警",
+            50
+          ],
+          [
+            "换刀臂刀夹上粘屑",
+            48
+          ],
+          [
+            "毛胚不好",
+            48
+          ],
+          [
+            "原因不明",
+            44
+          ],
+          [
+            "密封件坏",
+            40
+          ],
+          [
+            "夹具有铝屑",
+            40
+          ],
+          [
+            "精过滤堵塞",
+            38
+          ],
+          [
+            "毛坯不好",
+            34
+          ],
+          [
+            "N/A",
+            33
+          ],
+          [
+            "程序出错",
+            31
+          ],
+          [
+            "通讯传输故障",
+            31
+          ],
+          [
+            "传感器坏",
+            30
+          ],
+          [
+            "刀夹有铝屑",
+            30
+          ]
+        ]
+      },
+      "Why3": {
+        "nonempty_rows": 6037,
+        "unique_whitespace_normalized_values": 5172,
+        "singleton_values": 4838,
+        "rows_with_repeated_values": 1199,
+        "top_20": [
+          [
+            "工件探测孔内粘屑",
+            49
+          ],
+          [
+            "精过滤堵塞",
+            24
+          ],
+          [
+            "传感器损坏",
+            23
+          ],
+          [
+            "传感器坏",
+            22
+          ],
+          [
+            "电量耗尽",
+            22
+          ],
+          [
+            "密封件损坏",
+            20
+          ],
+          [
+            "原因不明",
+            18
+          ],
+          [
+            "传感器位置不好",
+            18
+          ],
+          [
+            "通讯故障",
+            16
+          ],
+          [
+            "刀夹粘屑",
+            15
+          ],
+          [
+            "传感器位置不佳",
+            15
+          ],
+          [
+            "磨损",
+            14
+          ],
+          [
+            "主轴损坏",
+            13
+          ],
+          [
+            "传送链过松",
+            12
+          ],
+          [
+            "传感器脏",
+            11
+          ],
+          [
+            "刀库刀夹损坏",
+            11
+          ],
+          [
+            "刀夹弹簧损坏",
+            11
+          ],
+          [
+            "同步皮带松动",
+            11
+          ],
+          [
+            "流量传感器卡死",
+            10
+          ],
+          [
+            "铝屑堆积",
+            8
+          ]
+        ]
+      },
+      "Why4": {
+        "nonempty_rows": 2547,
+        "unique_whitespace_normalized_values": 2338,
+        "singleton_values": 2221,
+        "rows_with_repeated_values": 326,
+        "top_20": [
+          [
+            "传感器损坏",
+            10
+          ],
+          [
+            "密封件损坏",
+            9
+          ],
+          [
+            "工作环境差",
+            8
+          ],
+          [
+            "正常损耗",
+            7
+          ],
+          [
+            "毛坯不好",
+            7
+          ],
+          [
+            "长久工作正常损耗",
+            7
+          ],
+          [
+            "原因不明",
+            6
+          ],
+          [
+            "传感器线损坏",
+            6
+          ],
+          [
+            "磨损",
+            6
+          ],
+          [
+            "传感器位置不好",
+            6
+          ],
+          [
+            "主轴损坏",
+            5
+          ],
+          [
+            "传感器坏",
+            5
+          ],
+          [
+            "磨损老化",
+            5
+          ],
+          [
+            "正常磨损",
+            4
+          ],
+          [
+            "传感器线坏",
+            4
+          ],
+          [
+            "使用中疲劳断裂",
+            4
+          ],
+          [
+            "皮带老化拉伸，导致长度过长",
+            4
+          ],
+          [
+            "磨损老化。",
+            4
+          ],
+          [
+            "传感器故障",
+            3
+          ],
+          [
+            "电机进水",
+            3
+          ]
+        ]
+      },
+      "Why5": {
+        "nonempty_rows": 705,
+        "unique_whitespace_normalized_values": 662,
+        "singleton_values": 635,
+        "rows_with_repeated_values": 70,
+        "top_20": [
+          [
+            "正常损耗",
+            8
+          ],
+          [
+            "磨损",
+            5
+          ],
+          [
+            "原因不明",
+            4
+          ],
+          [
+            "磨损老化",
+            4
+          ],
+          [
+            "长久使用磨损",
+            3
+          ],
+          [
+            "根本原因不明",
+            3
+          ],
+          [
+            "磨损老化。",
+            3
+          ],
+          [
+            "编码器内部进水",
+            2
+          ],
+          [
+            "传感器线磨损",
+            2
+          ],
+          [
+            "设计缺陷",
+            2
+          ],
+          [
+            "更换模块",
+            2
+          ],
+          [
+            "等待三座标",
+            2
+          ],
+          [
+            "罩壳密封垫少有破损",
+            2
+          ],
+          [
+            "管接头损坏",
+            2
+          ],
+          [
+            "X轴光栅尺安装环境恶劣，进水严重",
+            2
+          ],
+          [
+            "STOP限位锁紧螺母松掉",
+            2
+          ],
+          [
+            "驱动滚道的电机变速箱卡死",
+            2
+          ],
+          [
+            "长久工作正常损耗",
+            2
+          ],
+          [
+            "密封件损坏",
+            2
+          ],
+          [
+            "丝杆磨损",
+            2
+          ]
+        ]
+      }
+    },
+    "cause_categories": {
+      "nonempty_rows": 1484,
+      "distinct_categories": 13,
+      "frequencies": {
+        "其他因素": 696,
+        "磨损老化": 515,
+        "自然损耗": 101,
+        "未找到原因": 53,
+        "环境介质": 44,
+        "设计缺陷": 36,
+        "刀具": 12,
+        "备件质量": 9,
+        "温度湿度变化": 6,
+        "备件": 5,
+        "操作不当": 5,
+        "备件短缺": 1,
+        "毛胚问题": 1
+      },
+      "joint_nonempty_rows_by_field": {
+        "问题描述": 1484,
+        "过程描述": 1484,
+        "Why1": 1484,
+        "Why2": 1427,
+        "Why3": 996,
+        "Why4": 562,
+        "Why5": 178
+      },
+      "occurred_at_year_frequencies": {
+        "2020": 659,
+        "2019": 326,
+        "2021": 323,
+        "2014": 76,
+        "2016": 32,
+        "2017": 25,
+        "2018": 23,
+        "2015": 20
+      },
+      "production_line_frequencies": {
+        "SGM1-PT-EN3-2802": 580,
+        "SGM1-PT-EN3-2801": 507,
+        "JQPTTRA2GF91TC_": 73,
+        "JQPTTRA2GF91TCH": 71,
+        "SGM1-PT-EN1-0802": 70,
+        "SGM1-PT-T11-1011": 33,
+        "SGM1-PT-EN2-1101": 28,
+        "JQPTTRA2GF91VB_": 27,
+        "SGM1-PT-T11-1007": 25,
+        "SGM1-PT-EN2-1102": 19,
+        "JQPTTRA2GF91SLB": 16,
+        "SGM1-PT-T11-1009": 11,
+        "SGM1-PT-EN1-0801": 7,
+        "SGM1-PT-T11-1008": 7,
+        "SGM1-PT-T12-2121": 5,
+        "JQPTTRA2GF91ASR": 3,
+        "JQPTTRA2GF91AGV": 2
+      },
+      "source_file_frequencies": {
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (1).xls": 298,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (2).xls": 282,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04.xls": 258,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (3).xls": 248,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (6).xls": 197,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (2).xls": 76,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (4).xls": 70,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04.xls": 28,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (1).xls": 19,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwpt15 2021-08-04 (3).xls": 7,
+        "数据\\意图识别\\保隆+上汽\\上汽\\上汽公司提供的数据（可以用作增加数据的参考）\\设备问题解决报告\\rwptme003 2021-08-04 (4).xls": 1
+      },
+      "unique_equipment_values": 278
+    }
+  },
+  "saic_intent": {
+    "source": {
+      "path": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\数据\\意图识别\\保隆+上汽\\上汽\\上汽意图识别数据集（意图类别+槽填充）.xlsx",
+      "relative_path": "数据\\意图识别\\保隆+上汽\\上汽\\上汽意图识别数据集（意图类别+槽填充）.xlsx",
+      "sha256": "0f26f69225036063e2f69895acbe4b60062c7f61f0753a57bb95f55e62912b80",
+      "sheet": "Sheet1",
+      "header_row": null,
+      "inspected_excel_rows": [
+        1,
+        3549
+      ],
+      "columns": {
+        "text": "A",
+        "intent": "B",
+        "space_separated_BIO_slots": "C"
+      }
+    },
+    "nonempty_rows": 3549,
+    "intent_frequencies": {
+      "失效影响": 1185,
+      "失效原因": 1182,
+      "失效模式": 1182
+    },
+    "unique_text_raw": 3180,
+    "unique_full_rows_raw": 3183,
+    "exact_duplicate_rows_beyond_first": 366,
+    "texts_with_multiple_intent_or_slot_annotations": 3,
+    "char_slot_length_mismatch_rows": 0,
+    "rows_missing_string_text_or_slots": 0
+  },
+  "verification": {
+    "source_file_count": 13,
+    "all_source_sha256_unchanged_after_read": true
+  }
+}

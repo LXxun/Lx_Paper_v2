@@ -1,0 +1,128 @@
+{
+  "path": "Mode2/SingleFault/SimulationCompleted/IDV18/Mode2_IDVInfo_18_100",
+  "fault": 18,
+  "branch": "SimulationCompleted",
+  "exists": {
+    "ok": true,
+    "value": true,
+    "seconds": 7.170510821975768
+  },
+  "open": {
+    "ok": true
+  },
+  "object_address": {
+    "ok": true,
+    "value": 3480,
+    "seconds": 1.80720380297862
+  },
+  "len_group": {
+    "ok": false,
+    "error_type": "RuntimeError",
+    "error": "Unable to get group info (bad symbol table node signature)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 175, in <lambda>\n    item['len_group'] = call(lambda: len(group))\n                                     ~~~^^^^^^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 504, in __len__\n    return self.id.get_num_objs()\n           ~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+    "seconds": 1.7880442179739475
+  },
+  "list_group_keys": {
+    "ok": false,
+    "error_type": "RuntimeError",
+    "error": "Unable to get group info (bad symbol table node signature)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 176, in <lambda>\n    item['list_group_keys'] = call(lambda: list(group.keys()))\n                                           ~~~~^^^^^^^^^^^^^^\n  File \"<frozen _collections_abc>\", line 854, in __len__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 504, in __len__\n    return self.id.get_num_objs()\n           ~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+    "seconds": 0.0013507650000974536
+  },
+  "keys_without_length_hint": {
+    "ok": false,
+    "error_type": "RuntimeError",
+    "error": "Unable to get group info (bad symbol table node signature)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 177, in <lambda>\n    item['keys_without_length_hint'] = call(lambda: [name for name in group])\n                                                                      ^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 509, in __iter__\n    for x in self.id.__iter__():\n             ~~~~~~~~~~~~~~~~^^\n  File \"h5py/h5g.pyx\", line 476, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 477, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 109, in h5py.h5g.GroupIter.__init__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+    "seconds": 0.0012410630006343126
+  },
+  "list_explicit_iterator": {
+    "ok": false,
+    "error_type": "RuntimeError",
+    "error": "Unable to get group info (bad symbol table node signature)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 178, in <lambda>\n    item['list_explicit_iterator'] = call(lambda: list(iter(group)))\n                                                  ~~~~^^^^^^^^^^^^^\n  File \"/home/ubuntu/anaconda3/lib/python3.13/site-packages/h5py/_hl/group.py\", line 509, in __iter__\n    for x in self.id.__iter__():\n             ~~~~~~~~~~~~~~~~^^\n  File \"h5py/h5g.pyx\", line 476, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 477, in h5py.h5g.GroupID.__iter__\n  File \"h5py/h5g.pyx\", line 109, in h5py.h5g.GroupIter.__init__\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+    "seconds": 0.0012161789927631617
+  },
+  "lowlevel_links_iterate": {
+    "ok": false,
+    "error_type": "RuntimeError",
+    "error": "Link iteration failed (bad symbol table node signature)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 185, in lowlevel_iterate\n    result = group.id.links.iterate(visitor)\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5l.pyx\", line 320, in h5py.h5l.LinkProxy.iterate\nRuntimeError: Link iteration failed (bad symbol table node signature)\n",
+    "seconds": 3.6158902070019394
+  },
+  "lowlevel_get_num_objs": {
+    "ok": false,
+    "error_type": "RuntimeError",
+    "error": "Unable to get group info (bad symbol table node signature)",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 57, in call\n    value = fn()\n  File \"/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/debug_hdf_metadata.py\", line 189, in <lambda>\n    item['lowlevel_get_num_objs'] = call(lambda: int(group.id.get_num_objs()))\n                                                     ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"h5py/_objects.pyx\", line 54, in h5py._objects.with_phil.wrapper\n  File \"h5py/_objects.pyx\", line 55, in h5py._objects.with_phil.wrapper\n  File \"h5py/h5g.pyx\", line 343, in h5py.h5g.GroupID.get_num_objs\nRuntimeError: Unable to get group info (bad symbol table node signature)\n",
+    "seconds": 0.001036261091940105
+  },
+  "direct_run_metadata": {
+    "1": {
+      "ok": true,
+      "value": {
+        "attrs": {
+          "meanOpCost": [
+            181.20000035404863
+          ],
+          "meanProduction": [
+            22.729592949493327
+          ],
+          "meanQuality": [
+            11.673180831657058
+          ],
+          "modeAtInit": [
+            2.0
+          ],
+          "seed": [
+            37937.0
+          ],
+          "simTerminatedSuccessfully": [
+            1
+          ],
+          "tRampSetpoint": [
+            1.0
+          ]
+        },
+        "processdata_shape_only": [
+          2001,
+          54
+        ]
+      },
+      "seconds": 1.798487886087969
+    },
+    "20": {
+      "ok": true,
+      "value": {
+        "attrs": {
+          "meanOpCost": [
+            181.23155281818023
+          ],
+          "meanProduction": [
+            22.728225048503628
+          ],
+          "meanQuality": [
+            11.661517400860603
+          ],
+          "modeAtInit": [
+            2.0
+          ],
+          "seed": [
+            38536.0
+          ],
+          "simTerminatedSuccessfully": [
+            1
+          ],
+          "tRampSetpoint": [
+            1.0
+          ]
+        },
+        "processdata_shape_only": [
+          2001,
+          54
+        ]
+      },
+      "seconds": 5.405697615002282
+    }
+  }
+}

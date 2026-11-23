@@ -1,0 +1,47 @@
+{
+  "start_utc": "2026-11-19T04:56:33.338451+00:00",
+  "command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "scripts/run_train_pilot.py",
+    "--train-only",
+    "--projection-validation-count",
+    "422",
+    "--projection-test-count",
+    "423"
+  ],
+  "input_train_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation/data/processed/train.npz",
+  "train_sha256": "d88927ad61336c301a79b8dea35141766835d9fd7b66cf0876b167e72dcb0555",
+  "scripts_sha256": {
+    "check_grouped_core.py": "59ca0eaa07b899893659b960fb2b7986b88fff8cf6a8088444838c5399965a0f",
+    "download_uci.py": "843aeaa1c6a9bbd79d26ce19a7f9ccb153e9a88c85a9a34b99f3d64565aa5c66",
+    "grouped_acquisition.py": "95ebea2d3ed72173416ad38815cc979f4e0e208c7e18e7165eb10cecb288029c",
+    "prepare_data.py": "e08184b4234ad21681157cb112b9d215cd51233014da75618616f5e8f6cc8aad",
+    "run_train_pilot.py": "7b524b050f1d32f862d99371a45d6775487a2fe545344a22db6d5f596c9f589b"
+  },
+  "protocol_sha256": "adf750ac68de186fd8771863fea5118dc9651ad87f0dde038136faf7e151a175",
+  "split_lock_sha256": "c83dec9000cf5d70a52b87e3b021dba0da2f3c34126dff7b2d81232f1d7ab3b3",
+  "core_checks_sha256": "0c71f64134ad5ab4231997102a61138ca1da707d88fbe3c24cdcd72304d20f43",
+  "preflight_locks_passed": true,
+  "environment": {
+    "hostname": "ubuntu",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+    "python_executable": "/home/ubuntu/anaconda3/bin/python",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "cpu_count": 32,
+    "gpu_inventory": {
+      "returncode": 18,
+      "stdout": "Failed to initialize NVML: Driver/library version mismatch\nNVML library version: 595.99",
+      "stderr": ""
+    },
+    "actual_compute": "CPU NumPy/SciPy on the 4090 server; no GPU training",
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "2",
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2"
+    }
+  },
+  "validation_or_test_arrays_opened": false
+}

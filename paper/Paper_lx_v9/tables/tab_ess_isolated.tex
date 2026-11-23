@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Exploratory isolated ESS shrinkage effects on the original shared states: $\kappa=8$ minus $\kappa=0$, with paired 95\% intervals. Both metrics and their intervals are multiplied by $10^3$ for display; negative differences favor shrinkage.}
+\label{tab:ess-isolated}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Mechanism & Condition & $10^3\,\Delta$RMSE [95\% CI] & $10^3\,\Delta$regret [95\% CI] \\
+\midrule
+G1 & Clean & 1.5138 [-0.084186, 4.1362] & 1.3733 [0.03144, 3.8921] \\
+G1 & Perturbed & -0.58953 [-1.3022, 0.005778] & 0.47107 [0.041839, 1.2531] \\
+G2 & Clean & 0.052655 [-0.64397, 0.96354] & -0.69529 [-1.9446, 1.4618e-06] \\
+G2 & Perturbed & -0.56533 [-1.2091, -0.008116] & -0.67483 [-1.5274, -0.038099] \\
+G3 & Clean & 1.9954 [0.83068, 3.4789] & 0.070278 [-0.096754, 0.3078] \\
+G3 & Perturbed & 0.5401 [-0.015045, 1.0729] & -0.049977 [-0.15979, 0.0065719] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,223 @@
+{
+  "experiment_id": "HYD-003",
+  "status": "COMPLETE",
+  "completed_utc": "2026-11-19T05:41:30.786717+00:00",
+  "scope": "Training-source integration pilot only; formal development evaluation is separate HYD-004",
+  "source_root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_external_validation",
+  "adaptation_root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_diagnostic_adaptation",
+  "root": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation",
+  "validation_test_numeric_arrays_opened": false,
+  "paper_modified": false,
+  "dime_started": false,
+  "core_checks_passed": 342,
+  "pilot_verification_checks_passed": 3559,
+  "original_source_files_preserved": {
+    "hydraulic_external_validation": 124,
+    "hydraulic_diagnostic_adaptation": 77
+  },
+  "four_task_equal_weight_bac_auc_0_4": {
+    "ccg": 0.8333333333333333,
+    "oof_global": 0.8229166666666666,
+    "knn_empirical_gain": 0.8216145833333333,
+    "plugin_eig": 0.8450520833333333,
+    "posterior_mean_separation": 0.7356770833333333
+  },
+  "full14_endpoints": {
+    "cooler": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": -0.0,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "valve": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": -0.0,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "pump": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 2.892411495499421e-10,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "accumulator": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.07814327557869533,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "plugin_q_per_class": 8192,
+  "preparation_seconds": 1.472339853993617,
+  "core_check_seconds": 3.8571504449937493,
+  "pilot_seconds": 50.88750165098463,
+  "verification_seconds": 0.5295304479950573,
+  "record_command": [
+    "/home/ubuntu/anaconda3/bin/python",
+    "../hydraulic_partial_observation/scripts/build_record.py",
+    "--root",
+    "../hydraulic_partial_observation",
+    "--source-root",
+    "../hydraulic_external_validation",
+    "--adaptation-root",
+    "../hydraulic_diagnostic_adaptation"
+  ],
+  "record_script_sha256": "65b906aa61dde914959c4e2a9afd0df5ec3ad0c6033918448f04fffe0c98edb8",
+  "evidence": {
+    "protocol": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/configs/protocol.json",
+      "sha256": "4db27f429af83df874e34cfabed673781232fcf30e33f0517e4ad9accc008e0a"
+    },
+    "method_adaptation": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/METHOD_ADAPTATION.md",
+      "sha256": "be57779e665e6b5c4546030181092cf19a31be3415891b546337cfbf079c227e"
+    },
+    "preparation": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/preparation/summary.json",
+      "sha256": "172b1b8b55019d4c063044fb5dee43c6b027d476c0f18fed8a27211bf9083fca"
+    },
+    "core_checks": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/core_checks.json",
+      "sha256": "cb8c924235eb6a0f9884fe6d2019116d5a9654e181be8117a8a19be0c3ca962e"
+    },
+    "plugin_precision": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/plugin_precision.json",
+      "sha256": "47bd6847456a3589d6850e804cdcd721c263c730052382e5a3b1687745e10fe9"
+    },
+    "pilot_summary": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/train_pilot_v1/pilot_summary.json",
+      "sha256": "cec665cc82fb947fd9f4b8144ae86760db836de0ae7b0d4998f6dd73a2715b94"
+    },
+    "cost_projection": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/train_pilot_v1/cost_projection.json",
+      "sha256": "81f156815f7be08216b72769efc7f0f5462fbd00b6e0ecd237390ccdfa5e553e"
+    },
+    "pilot_verification": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/pilot_verification.json",
+      "sha256": "c8e4512b90e071f624a9f3e5c9128e77af75687ea72615d7dc8122022dea762a"
+    },
+    "source_preservation": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/provenance/source_preservation_before.json",
+      "sha256": "28a27b5888c439b11be4607b0e65da05637a40492eb5f5c150cef5ab6b6bc1ac"
+    },
+    "bank_manifest": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/models/bank_manifest.json",
+      "sha256": "f582c5308ffaf3b05feca53bfa8bc8010280538fdfcb290926427c16f81f781e"
+    },
+    "pilot_started": {
+      "path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/train_pilot_v1/started.json",
+      "sha256": "8c85eaad549e920d3383ed2f102ad218bc0fd2edb7f51cfa050e6a5102b7fa38"
+    }
+  },
+  "readme_path": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/README.md",
+  "readme_sha256": "ea1362e55438b3e7ffcb8f37666d8d6be6defeae20dd598055419077af793fc5"
+}

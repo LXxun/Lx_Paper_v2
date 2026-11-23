@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-11-23T06:34:46.931408+00:00",
+  "faults": [
+    6,
+    12,
+    13,
+    18,
+    28
+  ],
+  "metadata_sha256": "0e8e0edbae0238312479b1d0d02dc85388409c5540680117e4a3a2f3d6202522",
+  "source": {
+    "id": 26003162,
+    "name": "TEP_Mode2.h5",
+    "size": 23897125720,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/26003162",
+    "supplied_md5": "72ee75fdf6da8e59327f04fd4fd49662",
+    "computed_md5": "72ee75fdf6da8e59327f04fd4fd49662",
+    "mimetype": "undefined"
+  },
+  "legacy_module_sha256": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+  "h5py_version": "3.15.1",
+  "hdf5_version": "1.14.5",
+  "hdf5_build_info": "Summary of the h5py configuration\n---------------------------------\n\nh5py    3.15.1\nHDF5    1.14.5\nPython  3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]\nsys.platform    linux\nsys.maxsize     9223372036854775807\nnumpy   2.3.5\ncython (built with) 3.1.4\nnumpy (built against) 2.1.3\nHDF5 (built against) 1.14.5\n",
+  "python_version": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "processdata_values_read": false,
+  "old_cache_readonly": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/data/http_cache/4d94a76db85cf22f",
+  "independent_http_header_probe": {
+    "ok": true,
+    "value": {
+      "source_url": "https://ndownloader.figshare.com/files/26003162",
+      "status": 206,
+      "content_range": "bytes 0-63/23897125720",
+      "etag": "\"-mYbG0sAAAAAAgAAAAAAAAA\"",
+      "last_modified": "Sat, 10 Jun 2023 08:45:51 GMT",
+      "first_64_bytes_hex": "894844460d0a1a0a000000000008080004001000000000000000000000000000ffffffffffffffff5833619005000000ffffffffffffffff0000000000000000",
+      "first_64_bytes_sha256": "85dff1c66e55ce14deb4bcb01ada06d5b7ad9667969edf7ff3000d13eb01fb0e",
+      "hdf5_signature_at_zero": true,
+      "superblock_version_byte": 0,
+      "published_md5": "72ee75fdf6da8e59327f04fd4fd49662",
+      "etag_is_not_assumed_to_be_file_md5": true
+    },
+    "seconds": 1.365483367932029
+  },
+  "readers": {}
+}

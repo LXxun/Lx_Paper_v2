@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-11-23T07:25:59.050892+00:00",
+  "inspection": "Root agent visually inspected all four final PNG exports; labels, legends, axes and intervals are visible without clipping.",
+  "layout_change_only": "savefig bbox_inches=tight and pad_inches=0.12; original figure exports preserved",
+  "plot_values_identical_to_original": true,
+  "captions_identical_to_original": true,
+  "formats": [
+    "vector PDF",
+    "SVG",
+    "PNG"
+  ],
+  "script_sha256": "45e45a159990f73683b6d305efabdfe3ae6ae7df71ab1078b0ac8ae1949bca73",
+  "actual_command": "/home/ubuntu/anaconda3/bin/python -B /home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation/scripts/build_figures_final.py --root /home/ubuntu/lx_project/industrial_fault_evidence/experiments/ccg_condition_confirmation --output-name figures_final",
+  "manifest_command_note": "Inherited command text in figures_final/manifest.json names build_figures.py; the actual command is recorded here and in final reproduction instructions. Its script input hash binds the executed final script.",
+  "local_paper_audit": {
+    "status": "PASS",
+    "checked_files": 225,
+    "unchanged": true,
+    "checked_utc": "2026-11-23T07:25:19.3089166Z",
+    "changes": []
+  }
+}

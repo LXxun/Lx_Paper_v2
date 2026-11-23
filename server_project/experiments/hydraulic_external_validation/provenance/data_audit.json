@@ -1,0 +1,436 @@
+{
+  "source": "UCI 447 official archive",
+  "cycles": 2205,
+  "complete_cycle_seconds": 60,
+  "physical_channels": [
+    "PS1",
+    "PS2",
+    "PS3",
+    "PS4",
+    "PS5",
+    "PS6",
+    "EPS1",
+    "FS1",
+    "FS2",
+    "TS1",
+    "TS2",
+    "TS3",
+    "TS4",
+    "VS1"
+  ],
+  "excluded_virtual_channels": [
+    "CE",
+    "CP",
+    "SE"
+  ],
+  "statistics": [
+    "mean",
+    "std_ddof0",
+    "min",
+    "max"
+  ],
+  "features_shape": [
+    2205,
+    14,
+    4
+  ],
+  "channels": [
+    {
+      "channel": "PS1",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "168e2e663bb511043a15a9c978b93a6e0280b27b113133d0a26f738170af39c0",
+      "audit_elapsed_seconds": 0.49573942300048657
+    },
+    {
+      "channel": "PS2",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "2c283dac9a874828ac98badd172a136d52b1de580afb05311c47dc02e5e420c5",
+      "audit_elapsed_seconds": 0.47004118098993786
+    },
+    {
+      "channel": "PS3",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "e671e83d99f37bcfe001fed22cb429002a9da8cad026f8abe4c1b7b284c8637f",
+      "audit_elapsed_seconds": 0.4456279730075039
+    },
+    {
+      "channel": "PS4",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 1238,
+      "source_sha256": "fb58417e4a2c4f11d5614b31813b6942eb97f50690688d045090e3e4db2b252f",
+      "audit_elapsed_seconds": 0.3764148420013953
+    },
+    {
+      "channel": "PS5",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "42b08cddc1fda06ae0b1c665e208680deb7ad1fff9b9cd9b9879a5820fdf4eca",
+      "audit_elapsed_seconds": 0.47821024601580575
+    },
+    {
+      "channel": "PS6",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "9588d363210ab250cf179d930b6b8831643b55bfd8460e54374df18f37456573",
+      "audit_elapsed_seconds": 0.47974286100361496
+    },
+    {
+      "channel": "EPS1",
+      "kind": "physical",
+      "rate_hz": 100,
+      "shape": [
+        2205,
+        6000
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "2a8d13ca793bb36c0ec4afd27b0103b97b3c1b5a176677be5e7a2ae98c277ab9",
+      "audit_elapsed_seconds": 0.4678385159932077
+    },
+    {
+      "channel": "FS1",
+      "kind": "physical",
+      "rate_hz": 10,
+      "shape": [
+        2205,
+        600
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "7ff09b17047f776befc136b7902bc7bd4419f96dc107a7ae94d8c412effe0375",
+      "audit_elapsed_seconds": 0.04333322899765335
+    },
+    {
+      "channel": "FS2",
+      "kind": "physical",
+      "rate_hz": 10,
+      "shape": [
+        2205,
+        600
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "5ee983f88e15ee054846b183224ebcab568b07e3bbe70a4f7f838e603cf1177f",
+      "audit_elapsed_seconds": 0.0440789439890068
+    },
+    {
+      "channel": "TS1",
+      "kind": "physical",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "49cae5e9013d8e230698d95f53a98bb77fedfe3c86985b812cf701dcc9ef06d8",
+      "audit_elapsed_seconds": 0.005430714023532346
+    },
+    {
+      "channel": "TS2",
+      "kind": "physical",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "34115a5b86886d83c0592c1ed259605634a8c83d3a051e97bf3e5790f1db58fa",
+      "audit_elapsed_seconds": 0.005357315996661782
+    },
+    {
+      "channel": "TS3",
+      "kind": "physical",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "cc271852b4caad39a3b8f5c36d948b57f6cab761dad8b4c7bdd7cb7e99c0b980",
+      "audit_elapsed_seconds": 0.005392052000388503
+    },
+    {
+      "channel": "TS4",
+      "kind": "physical",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "548b903f7cd4ea7f2497c0063bdda4bdf8793d55ff43a7d694b8cb835eaf2f55",
+      "audit_elapsed_seconds": 0.00533325198921375
+    },
+    {
+      "channel": "VS1",
+      "kind": "physical",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "a6227d9bcb807ee9835c32e73834d3eb9262f0f5cad1b176ca10c473ced25e99",
+      "audit_elapsed_seconds": 0.004789472004631534
+    },
+    {
+      "channel": "CE",
+      "kind": "virtual_derived",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "2adc6e258be8e3b7a303b7962f485a7984099cea21248c3bf9f18c7d87283c09",
+      "audit_elapsed_seconds": 0.004149851010879502
+    },
+    {
+      "channel": "CP",
+      "kind": "virtual_derived",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "63f60132cb5a30879c6f5c73640a39c69e416013195fe62dafe5133b0747baf4",
+      "audit_elapsed_seconds": 0.0038528399891220033
+    },
+    {
+      "channel": "SE",
+      "kind": "virtual_derived",
+      "rate_hz": 1,
+      "shape": [
+        2205,
+        60
+      ],
+      "missing_nonfinite": 0,
+      "constant_cycles": 0,
+      "source_sha256": "4c04994cb28b82c001b4931acecf8099e9fe5c864f361c0a7435fbf8745361a1",
+      "audit_elapsed_seconds": 0.0037453719996847212
+    }
+  ],
+  "cycle_order": "One-based original row order retained; no independent timestamp, machine ID, experiment-run ID or batch file is provided.",
+  "group_definition": "Maximal consecutive rows with identical four component setpoints; exact duplicate physical cycles join groups if needed. Stable flag does not split groups.",
+  "group_interpretation": "Setting segments are observable grouping proxies, not certified independent runs; adjacent segments may retain thermal/temporal dependence.",
+  "n_segments": 194,
+  "n_groups": 194,
+  "exact_duplicate_cycle_sets": [],
+  "adjacent_split_boundary_count": 125,
+  "purging": "No cycles purged; all cycles, including stable_flag=1, retained.",
+  "split_summary": {
+    "train": {
+      "cycles": 1360,
+      "groups": 78,
+      "labels": {
+        "cooler": {
+          "3": 440,
+          "20": 450,
+          "100": 470
+        },
+        "valve": {
+          "73": 220,
+          "80": 220,
+          "90": 220,
+          "100": 700
+        },
+        "pump": {
+          "0": 770,
+          "1": 290,
+          "2": 300
+        },
+        "accumulator": {
+          "90": 510,
+          "100": 240,
+          "115": 240,
+          "130": 370
+        }
+      },
+      "stable_flag": {
+        "0": 750,
+        "1": 610
+      }
+    },
+    "validation": {
+      "cycles": 422,
+      "groups": 53,
+      "labels": {
+        "cooler": {
+          "3": 145,
+          "20": 143,
+          "100": 134
+        },
+        "valve": {
+          "73": 70,
+          "80": 70,
+          "90": 70,
+          "100": 212
+        },
+        "pump": {
+          "0": 217,
+          "1": 104,
+          "2": 101
+        },
+        "accumulator": {
+          "90": 144,
+          "100": 81,
+          "115": 77,
+          "130": 120
+        }
+      },
+      "stable_flag": {
+        "0": 350,
+        "1": 72
+      }
+    },
+    "test": {
+      "cycles": 423,
+      "groups": 63,
+      "labels": {
+        "cooler": {
+          "3": 147,
+          "20": 139,
+          "100": 137
+        },
+        "valve": {
+          "73": 70,
+          "80": 70,
+          "90": 70,
+          "100": 213
+        },
+        "pump": {
+          "0": 234,
+          "1": 98,
+          "2": 91
+        },
+        "accumulator": {
+          "90": 154,
+          "100": 78,
+          "115": 82,
+          "130": 109
+        }
+      },
+      "stable_flag": {
+        "0": 349,
+        "1": 74
+      }
+    }
+  },
+  "split_algorithm": {
+    "seed": 2026111901,
+    "target_fractions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "objective": 0.08260661032959585,
+    "greedy_passes": 1,
+    "local_move_passes": 3,
+    "model_performance_used": false,
+    "group_counts": [
+      78,
+      53,
+      63
+    ]
+  },
+  "train_oof_algorithm": {
+    "seed": 2026111902,
+    "target_fractions": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "objective": 0.8142469272489863,
+    "greedy_passes": 1,
+    "local_move_passes": 2,
+    "model_performance_used": false,
+    "group_counts": [
+      14,
+      14,
+      18,
+      14,
+      18
+    ]
+  },
+  "training_fold_summary": [
+    {
+      "fold": 0,
+      "cycles": 330,
+      "groups": 14
+    },
+    {
+      "fold": 1,
+      "cycles": 330,
+      "groups": 14
+    },
+    {
+      "fold": 2,
+      "cycles": 180,
+      "groups": 18
+    },
+    {
+      "fold": 3,
+      "cycles": 340,
+      "groups": 14
+    },
+    {
+      "fold": 4,
+      "cycles": 180,
+      "groups": 18
+    }
+  ],
+  "metadata_only_split": true,
+  "validation_test_predictions_computed": false,
+  "elapsed_seconds": 3.6323956600099336,
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "numpy": "2.3.5"
+}

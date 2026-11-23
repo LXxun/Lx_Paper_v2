@@ -1,0 +1,154 @@
+{
+  "status": "exploratory read-only scope diagnostic; no optimization, training, new predictions, or parameter replacement",
+  "created_utc": "2026-11-18T13:20:27.824243+00:00",
+  "environment": {
+    "source": "local frozen snapshot; no server connection",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "definition": {
+    "d": "GNN-Gq on original legal unread candidates",
+    "e": "Gq-Delta on original legal unread candidates",
+    "a": "candidate mean d^2",
+    "b": "candidate mean e*d",
+    "c": "candidate mean e^2",
+    "contribution": "sum of original w times a/b/c over selected states",
+    "conditional": "contribution divided by sum of original weights over selected states",
+    "objective": "MSE(alpha)=A alpha^2+2B alpha+C (unnormalized nats^2 data MSE)",
+    "alpha": "clip(-B/A,0,1); descriptive constant optimum, never installed in a model",
+    "rounding": "IEEE754 float64; print sufficient digits for roundtrip; independent rank+level and fsum checks retained"
+  },
+  "source_dimension": 41,
+  "original_training_s2_unchanged": 0.4013049101207052,
+  "sample_weight_policy": "preserve original class/run/budget/candidate weighting; condition remaining states by a single common normalization; no reweighting within remaining population",
+  "rows": [
+    {
+      "scope": "all_budgets",
+      "states": 8099,
+      "source_runs": 1157,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12,
+        16
+      ],
+      "state_fraction": 1.0,
+      "original_weight_sum": 1.0,
+      "candidate_pairs": 282308,
+      "A_original_weight_contribution": 264.3807933762619,
+      "B_original_weight_contribution": -0.002441478886347939,
+      "C_original_weight_contribution": 0.33930327203172006,
+      "A_conditional": 264.3807933762619,
+      "B_conditional": -0.002441478886347939,
+      "C_conditional": 0.33930327203172006,
+      "alpha_unclipped": 9.234705952611583e-06,
+      "alpha_clipped": 9.234705952611583e-06,
+      "conditional_MSE_at_alpha0": 0.33930327203172006,
+      "conditional_MSE_at_closed_form_alpha": 0.33930324948538043,
+      "conditional_MSE_direct_check": 0.3393032494853804,
+      "conditional_MSE_reduction_absolute": 2.2546339628615186e-08,
+      "conditional_MSE_reduction_percent": 6.644893075628054e-06,
+      "original_rank_plus_level_coefficients": [
+        264.38079337626186,
+        -0.002441478886347939,
+        0.33930327203172
+      ],
+      "original_rank_plus_level_alpha": 9.234705952611586e-06,
+      "fsum_original_weight_coefficients": [
+        264.3807933762619,
+        -0.002441478886347941,
+        0.33930327203172
+      ],
+      "fsum_alpha": 9.234705952611591e-06,
+      "max_abs_original_reconstruction_difference": 5.684341886080802e-14,
+      "max_abs_fsum_difference": 5.551115123125783e-17
+    },
+    {
+      "scope": "decision_scope_t_lt16",
+      "states": 6942,
+      "source_runs": 1157,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12
+      ],
+      "state_fraction": 0.8571428571428571,
+      "original_weight_sum": 0.8571428571428572,
+      "candidate_pairs": 253383,
+      "A_original_weight_contribution": 145.4244731043938,
+      "B_original_weight_contribution": -0.0019086367233953755,
+      "C_original_weight_contribution": 0.3202108859744776,
+      "A_conditional": 169.66188528845942,
+      "B_conditional": -0.0022267428439612714,
+      "C_conditional": 0.37357936697022387,
+      "alpha_unclipped": 1.3124590948493585e-05,
+      "alpha_clipped": 1.3124590948493585e-05,
+      "conditional_MSE_at_alpha0": 0.37357936697022387,
+      "conditional_MSE_at_closed_form_alpha": 0.3735793377451349,
+      "conditional_MSE_direct_check": 0.37357933774513485,
+      "conditional_MSE_reduction_absolute": 2.9225088959972112e-08,
+      "conditional_MSE_reduction_percent": 7.82299332990237e-06,
+      "original_rank_plus_level_coefficients": [
+        145.4244731043938,
+        -0.001908636723395376,
+        0.3202108859744776
+      ],
+      "original_rank_plus_level_alpha": 1.3124590948493587e-05,
+      "fsum_original_weight_coefficients": [
+        145.4244731043938,
+        -0.0019086367233953762,
+        0.3202108859744776
+      ],
+      "fsum_alpha": 1.3124590948493588e-05,
+      "max_abs_original_reconstruction_difference": 4.336808689942018e-19,
+      "max_abs_fsum_difference": 6.505213034913027e-19
+    },
+    {
+      "scope": "terminal_state_t_eq16",
+      "states": 1157,
+      "source_runs": 1157,
+      "budgets": [
+        16
+      ],
+      "state_fraction": 0.14285714285714285,
+      "original_weight_sum": 0.14285714285714285,
+      "candidate_pairs": 28925,
+      "A_original_weight_contribution": 118.95632027186812,
+      "B_original_weight_contribution": -0.0005328421629525649,
+      "C_original_weight_contribution": 0.019092386057242446,
+      "A_conditional": 832.6942419030769,
+      "B_conditional": -0.0037298951406679547,
+      "C_conditional": 0.13364670240069712,
+      "alpha_unclipped": 4.479309394698688e-06,
+      "alpha_clipped": 4.479309394698688e-06,
+      "conditional_MSE_at_alpha0": 0.13364670240069712,
+      "conditional_MSE_at_closed_form_alpha": 0.1336466856933428,
+      "conditional_MSE_direct_check": 0.13364668569334281,
+      "conditional_MSE_reduction_absolute": 1.6707354333345137e-08,
+      "conditional_MSE_reduction_percent": 1.2501134733016794e-05,
+      "original_rank_plus_level_coefficients": [
+        118.95632027186812,
+        -0.0005328421629525649,
+        0.019092386057242443
+      ],
+      "original_rank_plus_level_alpha": 4.479309394698688e-06,
+      "fsum_original_weight_coefficients": [
+        118.95632027186814,
+        -0.0005328421629525649,
+        0.019092386057242443
+      ],
+      "fsum_alpha": 4.4793093946986874e-06,
+      "max_abs_original_reconstruction_difference": 3.469446951953614e-18,
+      "max_abs_fsum_difference": 1.4210854715202004e-14
+    }
+  ],
+  "preserved_holdout_results": "exploratory_gate_holdout/evaluation/summary.json remains unchanged; full-seven-budget MSE and t<16 diagnostics are retained separately",
+  "input_hashes_unchanged": true
+}

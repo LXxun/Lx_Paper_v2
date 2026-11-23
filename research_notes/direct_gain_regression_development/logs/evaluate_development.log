@@ -1,0 +1,7 @@
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"stage": "frozen_scores_complete", "method": "CCG", "states": 1946, "seconds": 0.7021230700192973}
+{"stage": "frozen_scores_complete", "method": "Global_OOF", "states": 1946, "seconds": 0.4161024689965416}
+/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/torch/cuda/__init__.py:1007: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+{"stage": "development_evaluation_complete", "status": "PASS", "seconds": 2.2035893559805118, "primary_states": 1668}

@@ -1,0 +1,56 @@
+{
+  "version": "stopping_exp014_v1",
+  "seed": 2026111814,
+  "bootstrap_resamples": 2000,
+  "budgets": [
+    1,
+    4,
+    8,
+    12,
+    14,
+    16
+  ],
+  "families": {
+    "joint_calibrated": "joint_gate",
+    "q_calibrated": "q",
+    "joint_affine": "joint_gate",
+    "joint_raw_gain": "joint_gate",
+    "q_raw_gain": "q",
+    "joint_confidence": "joint_gate",
+    "q_confidence": "q"
+  },
+  "conditions": {
+    "clean": 0.0,
+    "noise_005": 0.05,
+    "noise_010": 0.1
+  },
+  "paths": [
+    "q",
+    "joint_gate"
+  ],
+  "protocol_sha256": "0b95ba458e8ba49db1c8ec8e858339ab2a41901bbdf061d3315a4768049dd44d",
+  "before_generation_lock_sha256": "1a27f874eb033dd51c64d8e7845dacfb900d5d9129b9424be5a014573d0873cf",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "device": "cuda:0",
+    "threads": 2,
+    "phase": "development",
+    "threadpools_at_start": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "started_utc": "2026-11-18T09:32:17.810209Z",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_memory_free_before_bytes": 24721883136
+  }
+}

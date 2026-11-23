@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Reference-support sensitivity with the diagnostic models frozen. The 25\% reference subset uses five prespecified subset seeds; the full reference bank is a single deterministic comparator.}
+\label{tab:reference-support}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Dataset/task & Full-bank MSE & 25\% MSE: mean $\pm$ SD & Selected-gain difference \\
+\midrule
+TEP Run141--160 & 0.3573 & $0.3584\pm0.0007$ & $-0.006376$ \\
+95\% CI for gain & & & $[-0.014770, 0.002266]$ \\
+Hydraulic cooler & 5.8348 & $4.0792\pm2.4227$ & $+0.129834$ \\
+95\% CI for gain & & & $[0.070626, 0.196867]$ \\
+Hydraulic valve & 1.4441 & $2.7452\pm0.5603$ & $-0.037232$ \\
+95\% CI for gain & & & $[-0.086335, -0.006755]$ \\
+Hydraulic pump & 25.2055 & $102.6294\pm94.4220$ & $-0.044134$ \\
+95\% CI for gain & & & $[-0.093447, -0.000642]$ \\
+Hydraulic accumulator & 3.0876 & $7.0856\pm0.8446$ & $-0.082945$ \\
+95\% CI for gain & & & $[-0.150925, -0.014722]$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize MSE is in nats$^2$; gain differences are 25\% subset mean minus full-bank CCG, in nats. TEP uses $t<16$; hydraulic tasks use $t<4$. Reference-subset SD describes subset variability, not new diagnostic fits. Cooler behavior is nonmonotone: the 50\% subset MSE is $7.5168\pm4.9110$. Intervals use paired source/group resampling under the saved subset protocol.\end{minipage}
+\end{table}

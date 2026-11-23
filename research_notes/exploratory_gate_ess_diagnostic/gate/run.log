@@ -1,0 +1,304 @@
+{
+  "exploratory": true,
+  "no_training_performed": true,
+  "n_states": 8099,
+  "n_sources": 1157,
+  "A": 264.3807933762619,
+  "B": -0.002441478886347939,
+  "C": 0.33930327203172006,
+  "alpha_constant_unclipped": 9.234705952611583e-06,
+  "alpha_constant_clipped": 9.234705952611583e-06,
+  "global_constant_MSE": 0.33930324948538043,
+  "saved_gate_MSE": 0.33930324946705626,
+  "neighbor_MSE": 264.71521369052095,
+  "saved_gate_normalized_data_loss": 0.845499870323042,
+  "realized_state_oracle_mse_reduction": 0.008530232339939093,
+  "realized_state_oracle_remaining_MSE": 0.33077303969178096,
+  "realized_state_oracle_uses_training_outcomes_not_a_deployable_rule": true,
+  "slope_L2_penalty": 2.3053840129277645e-11,
+  "slope_L2_norm": 6.790263636896236e-05,
+  "optimization": {
+    "success": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 32,
+    "function_evaluations": 38,
+    "initial_objective": 165.54011292119327,
+    "final_objective": 0.8454998703460959,
+    "gradient_inf_norm": 1.2353010313041488e-08,
+    "settings": {
+      "maxiter": 500,
+      "ftol": 1e-12,
+      "gtol": 1e-08,
+      "maxls": 40
+    }
+  },
+  "alpha_distributions": {
+    "training": {
+      "states": 8099,
+      "weighted_mean": 9.241889066043049e-06,
+      "unweighted_mean": 9.241911303348332e-06,
+      "min": 9.23663613831741e-06,
+      "p10": 9.24055384368236e-06,
+      "median": 9.242214199872682e-06,
+      "p90": 9.242405914671976e-06,
+      "max": 9.242833344702703e-06,
+      "fraction_below_1e_minus_5": 1.0,
+      "state_scope": "all training mask budgets"
+    },
+    "validation": {
+      "states": 4448,
+      "weighted_mean": 9.24153429164051e-06,
+      "unweighted_mean": 9.241534291640507e-06,
+      "min": 9.238081774758711e-06,
+      "p10": 9.239831227999954e-06,
+      "median": 9.242025646195998e-06,
+      "p90": 9.242279258090133e-06,
+      "max": 9.24273853362974e-06,
+      "fraction_below_1e_minus_5": 1.0,
+      "state_scope": "all saved prefixes 0..15, including states after an optional stop"
+    },
+    "EXP013_confirmation": {
+      "states": 8960,
+      "weighted_mean": 9.24149496985902e-06,
+      "unweighted_mean": 9.24149496985902e-06,
+      "min": 9.236896310085811e-06,
+      "p10": 9.239805868383464e-06,
+      "median": 9.242014171413223e-06,
+      "p90": 9.242298734839108e-06,
+      "max": 9.242682662758471e-06,
+      "fraction_below_1e_minus_5": 1.0,
+      "state_scope": "all saved prefixes 0..15, including states after an optional stop"
+    }
+  },
+  "beneficial_groups": [
+    {
+      "definition": "negative_derivative_b_lt_0",
+      "positive_states": 3666,
+      "negative_states": 4433,
+      "positive_weight": 0.4476791879754576,
+      "negative_weight": 0.5523208120245424,
+      "realized_reduction_global_contribution": 0.008530232339939093,
+      "realized_reduction_conditional_mean": 0.019054341968666035,
+      "realized_reduction_conditional_p10_median_p90": [
+        7.313122724825508e-17,
+        0.000330979704966168,
+        0.01739391854172904
+      ]
+    },
+    {
+      "definition": "pure_neighbor_better_a_plus_2b_lt_0",
+      "positive_states": 2122,
+      "negative_states": 5977,
+      "positive_weight": 0.2575497070996294,
+      "negative_weight": 0.7424502929003706,
+      "realized_reduction_global_contribution": 0.008085895709299113,
+      "realized_reduction_conditional_mean": 0.031395476237801354,
+      "realized_reduction_conditional_p10_median_p90": [
+        6.701647724719462e-17,
+        0.0014499855837849106,
+        0.03679784805473787
+      ]
+    }
+  ],
+  "concentration": [
+    {
+      "metric": "curvature_A",
+      "fraction": 0.01,
+      "states": 81,
+      "unique_sources": 34,
+      "actual_state_share": 0.010001234720335844,
+      "weight_share": 0.01215486194477791,
+      "contribution": 218.89282433700717,
+      "contribution_share": 0.8279452585857205,
+      "smallest_included_state_contribution": 1.1138147940965093
+    },
+    {
+      "metric": "curvature_A",
+      "fraction": 0.05,
+      "states": 405,
+      "unique_sources": 111,
+      "actual_state_share": 0.05000617360167922,
+      "weight_share": 0.05615047369610795,
+      "contribution": 264.0351457046881,
+      "contribution_share": 0.9986926142888074,
+      "smallest_included_state_contribution": 0.0018961790490682133
+    },
+    {
+      "metric": "q_error_C",
+      "fraction": 0.01,
+      "states": 81,
+      "unique_sources": 74,
+      "actual_state_share": 0.010001234720335844,
+      "weight_share": 0.011203273120575492,
+      "contribution": 0.10063961636980256,
+      "contribution_share": 0.2966066780528842,
+      "smallest_included_state_contribution": 0.000781501535962178
+    },
+    {
+      "metric": "q_error_C",
+      "fraction": 0.05,
+      "states": 405,
+      "unique_sources": 250,
+      "actual_state_share": 0.05000617360167922,
+      "weight_share": 0.05206601280173154,
+      "contribution": 0.22221978450833815,
+      "contribution_share": 0.6549296833411137,
+      "smallest_included_state_contribution": 0.0002003884182652262
+    },
+    {
+      "metric": "neighbor_error",
+      "fraction": 0.01,
+      "states": 81,
+      "unique_sources": 34,
+      "actual_state_share": 0.010001234720335844,
+      "weight_share": 0.01215486194477791,
+      "contribution": 218.89282433700717,
+      "contribution_share": 0.8268992978730538,
+      "smallest_included_state_contribution": 1.113814794096509
+    },
+    {
+      "metric": "neighbor_error",
+      "fraction": 0.05,
+      "states": 405,
+      "unique_sources": 110,
+      "actual_state_share": 0.05000617360167922,
+      "weight_share": 0.056206843961537446,
+      "contribution": 264.04553789680716,
+      "contribution_share": 0.9974702028478926,
+      "smallest_included_state_contribution": 0.002105858873178264
+    }
+  ],
+  "near_zero_b_weights": {
+    "0.0": 0.005402160864345738,
+    "1e-12": 0.20576826308702156,
+    "1e-08": 0.22227597862016407,
+    "1e-06": 0.23440258968755104
+  },
+  "budget_zero_numerical_null": {
+    "states": 1157,
+    "max_abs_GNN_minus_Gq": 3.3306690738754696e-16,
+    "max_abs_q_minus_neighbor": 6.938893903907228e-18,
+    "max_state_realized_reduction": 4.842945146219831e-16,
+    "negative_derivative_state_fraction": 0.7899740708729472,
+    "note": "analytic empty-state q and pNN are uniform; formal clipped optimum is numerically unidentified"
+  },
+  "checks": {
+    "weight_sum": {
+      "value": 1.0,
+      "target": 1.0,
+      "absolute_error": 0.0
+    },
+    "C_matches_saved_q_MSE": {
+      "value": 0.33930327203172006,
+      "target": 0.33930327203172,
+      "absolute_error": 5.551115123125783e-17
+    },
+    "neighbor_MSE_matches_saved": {
+      "value": 264.71521369052095,
+      "target": 264.7152136905209,
+      "absolute_error": 5.684341886080802e-14
+    },
+    "gate_MSE_matches_saved": {
+      "value": 0.33930324946705626,
+      "target": 0.33930324946705626,
+      "absolute_error": 0.0
+    },
+    "closed_form_alpha_matches_saved": {
+      "value": 9.234705952611583e-06,
+      "target": 9.234705952611578e-06,
+      "absolute_error": 5.082197683525802e-21
+    },
+    "A_matches_saved": {
+      "value": 264.3807933762619,
+      "target": 264.38079337626266,
+      "absolute_error": 7.389644451905042e-13
+    },
+    "B_matches_saved": {
+      "value": -0.002441478886347939,
+      "target": -0.0024414788863479442,
+      "absolute_error": 5.204170427930421e-18
+    },
+    "total_objective_matches_saved": {
+      "value": 0.8454998703460959,
+      "target": 0.8454998703460959,
+      "absolute_error": 0.0
+    },
+    "s2_recomputed": {
+      "value": 0.4013049101207052,
+      "target": 0.4013049101207052,
+      "absolute_error": 0.0
+    },
+    "budget_weight_share_conservation": {
+      "value": 1.0,
+      "target": 1.0,
+      "absolute_error": 0.0
+    },
+    "budget_A_global_contribution_conservation": {
+      "value": 264.3807933762619,
+      "target": 264.3807933762619,
+      "absolute_error": 0.0
+    },
+    "budget_B_global_contribution_conservation": {
+      "value": -0.002441478886347941,
+      "target": -0.002441478886347939,
+      "absolute_error": 2.168404344971009e-18
+    },
+    "budget_C_global_contribution_conservation": {
+      "value": 0.33930327203172006,
+      "target": 0.33930327203172006,
+      "absolute_error": 0.0
+    },
+    "fault_id_weight_share_conservation": {
+      "value": 1.0,
+      "target": 1.0,
+      "absolute_error": 0.0
+    },
+    "fault_id_A_global_contribution_conservation": {
+      "value": 264.380793376262,
+      "target": 264.3807933762619,
+      "absolute_error": 5.684341886080802e-14
+    },
+    "fault_id_B_global_contribution_conservation": {
+      "value": -0.002441478886347941,
+      "target": -0.002441478886347939,
+      "absolute_error": 2.168404344971009e-18
+    },
+    "fault_id_C_global_contribution_conservation": {
+      "value": 0.33930327203172,
+      "target": 0.33930327203172006,
+      "absolute_error": 5.551115123125783e-17
+    },
+    "max_q_weight_share_conservation": {
+      "value": 1.0,
+      "target": 1.0,
+      "absolute_error": 0.0
+    },
+    "max_q_A_global_contribution_conservation": {
+      "value": 264.3807933762619,
+      "target": 264.3807933762619,
+      "absolute_error": 0.0
+    },
+    "max_q_B_global_contribution_conservation": {
+      "value": -0.0024414788863479395,
+      "target": -0.002441478886347939,
+      "absolute_error": 4.336808689942018e-19
+    },
+    "max_q_C_global_contribution_conservation": {
+      "value": 0.33930327203172006,
+      "target": 0.33930327203172006,
+      "absolute_error": 0.0
+    }
+  },
+  "inputs_unchanged": true,
+  "runtime_seconds": 0.8680213999759872,
+  "started_utc": "2026-11-18T12:32:59.210924+00:00",
+  "finished_utc": "2026-11-18T12:33:00.078796+00:00",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "executable": "C:\\Users\\HONOR\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "device": "CPU"
+  },
+  "script_sha256": "42b32fa742d283d780166cca4a91b2f65ff5eae64029541eba0a8f3ebe00a4d2"
+}

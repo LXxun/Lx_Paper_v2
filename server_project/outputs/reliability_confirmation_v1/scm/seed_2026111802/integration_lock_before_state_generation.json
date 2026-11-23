@@ -1,0 +1,19 @@
+{
+  "locked_utc": "2026-11-18T07:03:32.062070Z",
+  "qualities": {
+    "clean": {
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "selected_plugin_nodes": 128
+    },
+    "perturbed": {
+      "selected_amplitude_nodes": 128,
+      "selected_noise_nodes": 128,
+      "selected_plugin_nodes": 512
+    }
+  },
+  "audit_sha256": {
+    "clean": "664144adb1839685f7bb4f4adcc85d8c9ef496b367ebb7a7fa4607bfea9aef21",
+    "perturbed": "953feb0eddce95ac6f9851a0e8a23cf620c8276e22f74f033f87eca81d216e86"
+  }
+}

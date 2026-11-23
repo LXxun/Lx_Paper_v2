@@ -1,0 +1,4019 @@
+{
+  "version": "shared_state_posterior_diagnostics_v1",
+  "completed_utc": "2026-11-18T07:10:12.003516+00:00",
+  "role": "post-hoc associative diagnosis of frozen shared-state scores; no model fitting or tuning",
+  "gap_direction": "CCG regret minus KNN regret; positive favors KNN",
+  "knn_k": 40,
+  "neighborhood": "saved full-training mean/std; stable row-order ties; all references if S empty",
+  "correlation_scope": "descriptive shared-state associations; no independent-state p-values",
+  "source_hash_file": "source_sha256.json",
+  "script_sha256": "e64564739ca39aa0ee532a898dda0634f4478cc64e6e0378a9b5e3880477c5b7",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5"
+  },
+  "conditions": [
+    {
+      "graph_seed": 2026111801,
+      "quality": "clean",
+      "checks": {
+        "n_states": 320,
+        "n_source_runs": 160,
+        "classes": 4,
+        "saved_diagnostic_and_true_posteriors_normalized": true,
+        "source_labels_aligned": true,
+        "same_choice_has_zero_regret_gap": true,
+        "unread_observations_remain_nan": true,
+        "k40_only_on_nonempty_context": true,
+        "all_reference_rows_on_empty_context": true
+      },
+      "strata": {
+        "all": {
+          "n_states": 320,
+          "n_source_runs": 160,
+          "known_class_state_counts": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "known_class_source_run_counts": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "diagnostic_class_counts": [
+            127,
+            56,
+            70,
+            67
+          ],
+          "mean_tv_diagnostic_to_truth": 0.021567233926312553,
+          "mean_tv_knn_to_truth": 0.02706364247671226,
+          "mean_tv_advantage_knn": -0.005496408550399708,
+          "mean_kl_truth_to_diagnostic": 0.022609007026179094,
+          "mean_posterior_overconfidence_gap": 0.0034269140454879026,
+          "mean_diagnostic_confidence": 0.7418584267357432,
+          "mean_true_mass_of_diagnostic_class": 0.7384315126902553,
+          "mean_ccg_regret": 0.0037209301154997043,
+          "mean_knn_regret": 0.0033186759225817737,
+          "mean_regret_gap_ccg_minus_knn": 0.00040225419291793055,
+          "same_selection_rate": 0.515625,
+          "different_selection_count": 155,
+          "knn_closer_to_true_class_posterior_rate": 0.271875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.4625,
+          "knn_near_zero_gain_rate": 0.46875,
+          "signed_gap_sum": 0.12872134173373778,
+          "gap_contribution_per_all_condition_states": 0.00040225419291793055,
+          "fraction_of_total_signed_gap": 1.0,
+          "fraction_of_total_absolute_state_gap": 1.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 320,
+              "pearson": 0.06481912972359598,
+              "spearman": 0.09004996657401759
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 320,
+              "pearson": -0.13010095001984093,
+              "spearman": 0.32179004194026645
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 320,
+              "pearson": 0.029561302280043344,
+              "spearman": -0.2500134877340014
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 320,
+              "pearson": 0.00022913865112081852,
+              "spearman": 0.22741674070120335
+            }
+          }
+        },
+        "high_confidence_wrong": {
+          "n_states": 1,
+          "n_source_runs": 1,
+          "known_class_state_counts": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "known_class_source_run_counts": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "diagnostic_class_counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.865576457734704,
+          "mean_tv_knn_to_truth": 0.5496221800555492,
+          "mean_tv_advantage_knn": 0.31595427767915485,
+          "mean_kl_truth_to_diagnostic": 2.005514063054091,
+          "mean_posterior_overconfidence_gap": 0.8655764577347044,
+          "mean_diagnostic_confidence": 0.8659542776791549,
+          "mean_true_mass_of_diagnostic_class": 0.0003778199444505561,
+          "mean_ccg_regret": 0.08422125512843781,
+          "mean_knn_regret": 0.08422125512843781,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 1.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": 0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "diagnostic_correct": {
+          "n_states": 234,
+          "n_source_runs": 156,
+          "known_class_state_counts": [
+            72,
+            51,
+            55,
+            56
+          ],
+          "known_class_source_run_counts": [
+            40,
+            38,
+            38,
+            40
+          ],
+          "diagnostic_class_counts": [
+            72,
+            51,
+            55,
+            56
+          ],
+          "mean_tv_diagnostic_to_truth": 0.01597696848465858,
+          "mean_tv_knn_to_truth": 0.02347981990271016,
+          "mean_tv_advantage_knn": -0.007502851418051579,
+          "mean_kl_truth_to_diagnostic": 0.015421252889393536,
+          "mean_posterior_overconfidence_gap": -0.0055626499289815065,
+          "mean_diagnostic_confidence": 0.8793761937573833,
+          "mean_true_mass_of_diagnostic_class": 0.8849388436863649,
+          "mean_ccg_regret": 0.004427213905230004,
+          "mean_knn_regret": 0.003087168898055449,
+          "mean_regret_gap_ccg_minus_knn": 0.0013400450071745546,
+          "same_selection_rate": 0.38461538461538464,
+          "different_selection_count": 144,
+          "knn_closer_to_true_class_posterior_rate": 0.29914529914529914,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.6324786324786325,
+          "knn_near_zero_gain_rate": 0.6410256410256411,
+          "signed_gap_sum": 0.31357053167884574,
+          "gap_contribution_per_all_condition_states": 0.000979907911496393,
+          "fraction_of_total_signed_gap": 2.436041509942241,
+          "fraction_of_total_absolute_state_gap": 0.6492177478689851,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 234,
+              "pearson": 0.18230468967971591,
+              "spearman": 0.15288423666509704
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 234,
+              "pearson": -0.20761239204353205,
+              "spearman": 0.430014183311114
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 234,
+              "pearson": 0.1095501671984132,
+              "spearman": -0.2585906208317372
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 234,
+              "pearson": -0.09944012722304638,
+              "spearman": -0.0049930311134526815
+            }
+          }
+        },
+        "diagnostic_wrong": {
+          "n_states": 86,
+          "n_source_runs": 82,
+          "known_class_state_counts": [
+            8,
+            29,
+            25,
+            24
+          ],
+          "known_class_source_run_counts": [
+            8,
+            27,
+            23,
+            24
+          ],
+          "diagnostic_class_counts": [
+            55,
+            5,
+            15,
+            11
+          ],
+          "mean_tv_diagnostic_to_truth": 0.036777956174533825,
+          "mean_tv_knn_to_truth": 0.036814973666438905,
+          "mean_tv_advantage_knn": -3.7017491905082295e-05,
+          "mean_kl_truth_to_diagnostic": 0.04216638456115376,
+          "mean_posterior_overconfidence_gap": 0.02788689044113723,
+          "mean_diagnostic_confidence": 0.3676821769326761,
+          "mean_true_mass_of_diagnostic_class": 0.33979528649153884,
+          "mean_ccg_regret": 0.001799181199256797,
+          "mean_knn_regret": 0.00394859038466503,
+          "mean_regret_gap_ccg_minus_knn": -0.0021494091854082327,
+          "same_selection_rate": 0.872093023255814,
+          "different_selection_count": 11,
+          "knn_closer_to_true_class_posterior_rate": 0.19767441860465115,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": -0.18484918994510802,
+          "gap_contribution_per_all_condition_states": -0.0005776537185784626,
+          "fraction_of_total_signed_gap": -1.436041509942241,
+          "fraction_of_total_absolute_state_gap": 0.3507822521310148,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 86,
+              "pearson": -0.0543986056796072,
+              "spearman": -0.18163355368447442
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 86,
+              "pearson": 0.036115445597707706,
+              "spearman": -0.1399588929178742
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 86,
+              "pearson": -0.026149159886852416,
+              "spearman": -0.054749414852602284
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 86,
+              "pearson": -0.09207803335506438,
+              "spearman": -0.04670066062729323
+            }
+          }
+        },
+        "diagnostic_wrong_below_0p8": {
+          "n_states": 85,
+          "n_source_runs": 81,
+          "known_class_state_counts": [
+            8,
+            29,
+            25,
+            23
+          ],
+          "known_class_source_run_counts": [
+            8,
+            27,
+            23,
+            23
+          ],
+          "diagnostic_class_counts": [
+            55,
+            5,
+            14,
+            11
+          ],
+          "mean_tv_diagnostic_to_truth": 0.027027385567943582,
+          "mean_tv_knn_to_truth": 0.03078194770891996,
+          "mean_tv_advantage_knn": -0.0037545621409763763,
+          "mean_kl_truth_to_diagnostic": 0.019068176578883902,
+          "mean_posterior_overconfidence_gap": 0.018031719061212908,
+          "mean_diagnostic_confidence": 0.3618201522180116,
+          "mean_true_mass_of_diagnostic_class": 0.3437884331567987,
+          "mean_ccg_regret": 0.0008295097412664321,
+          "mean_knn_regret": 0.0030042060935618203,
+          "mean_regret_gap_ccg_minus_knn": -0.0021746963522953884,
+          "same_selection_rate": 0.8705882352941177,
+          "different_selection_count": 11,
+          "knn_closer_to_true_class_posterior_rate": 0.18823529411764706,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": -0.18484918994510802,
+          "gap_contribution_per_all_condition_states": -0.0005776537185784626,
+          "fraction_of_total_signed_gap": -1.436041509942241,
+          "fraction_of_total_absolute_state_gap": 0.3507822521310148,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 85,
+              "pearson": -0.10325950215680527,
+              "spearman": -0.18802532095390603
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 85,
+              "pearson": 0.03236191188370757,
+              "spearman": -0.1453435915983357
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 85,
+              "pearson": -0.059913110731592126,
+              "spearman": -0.05835204784892448
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 85,
+              "pearson": -0.10453469192762392,
+              "spearman": -0.05015611975853973
+            }
+          }
+        },
+        "budget_0": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0,
+          "mean_tv_knn_to_truth": 0.0,
+          "mean_tv_advantage_knn": 0.0,
+          "mean_kl_truth_to_diagnostic": 0.0,
+          "mean_posterior_overconfidence_gap": 0.0,
+          "mean_diagnostic_confidence": 0.25,
+          "mean_true_mass_of_diagnostic_class": 0.25,
+          "mean_ccg_regret": 0.0,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": 0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "budget_1": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            10,
+            20,
+            18
+          ],
+          "mean_tv_diagnostic_to_truth": 0.037897050253984,
+          "mean_tv_knn_to_truth": 0.05776323577917539,
+          "mean_tv_advantage_knn": -0.019866185525191378,
+          "mean_kl_truth_to_diagnostic": 0.012268809986219093,
+          "mean_posterior_overconfidence_gap": 0.016663934349647688,
+          "mean_diagnostic_confidence": 0.6253953072056517,
+          "mean_true_mass_of_diagnostic_class": 0.6087313728560042,
+          "mean_ccg_regret": 0.007838061077797685,
+          "mean_knn_regret": 0.00453764834063202,
+          "mean_regret_gap_ccg_minus_knn": 0.003300412737165666,
+          "same_selection_rate": 0.6875,
+          "different_selection_count": 20,
+          "knn_closer_to_true_class_posterior_rate": 0.359375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.15625,
+          "knn_near_zero_gain_rate": 0.15625,
+          "signed_gap_sum": 0.21122641517860263,
+          "gap_contribution_per_all_condition_states": 0.0006600825474331332,
+          "fraction_of_total_signed_gap": 1.6409587744628078,
+          "fraction_of_total_absolute_state_gap": 0.7714432116406076,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.28990996364377397,
+              "spearman": -0.26928096851839095
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.2875238957399184,
+              "spearman": 0.012287959591617752
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.05597801819164869,
+              "spearman": -0.227235856873272
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.05975678363684875,
+              "spearman": 0.29279128419174616
+            }
+          }
+        },
+        "budget_2": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            15,
+            14,
+            18,
+            17
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0330104584117903,
+          "mean_tv_knn_to_truth": 0.03894704928033348,
+          "mean_tv_advantage_knn": -0.00593659086854318,
+          "mean_kl_truth_to_diagnostic": 0.027154346251009424,
+          "mean_posterior_overconfidence_gap": -0.016964110768587195,
+          "mean_diagnostic_confidence": 0.8539824587735274,
+          "mean_true_mass_of_diagnostic_class": 0.8709465695421146,
+          "mean_ccg_regret": 0.009434849953406751,
+          "mean_knn_regret": 0.010186001170855604,
+          "mean_regret_gap_ccg_minus_knn": -0.0007511512174488516,
+          "same_selection_rate": 0.34375,
+          "different_selection_count": 42,
+          "knn_closer_to_true_class_posterior_rate": 0.46875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.390625,
+          "knn_near_zero_gain_rate": 0.390625,
+          "signed_gap_sum": -0.0480736779167265,
+          "gap_contribution_per_all_condition_states": -0.00015023024348977031,
+          "fraction_of_total_signed_gap": -0.37347091996731746,
+          "fraction_of_total_absolute_state_gap": 0.1834259254128936,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.0542589414155825,
+              "spearman": -0.17999980957339656
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.0958972809480347,
+              "spearman": 0.2599607690008202
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.05381493628296888,
+              "spearman": -0.11498426064608995
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.07542319513526016,
+              "spearman": 0.29509882053024294
+            }
+          }
+        },
+        "budget_4": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.036927030265180794,
+          "mean_tv_knn_to_truth": 0.029623554384773897,
+          "mean_tv_advantage_knn": 0.007303475880406897,
+          "mean_kl_truth_to_diagnostic": 0.07362024238108417,
+          "mean_posterior_overconfidence_gap": 0.01743637532162208,
+          "mean_diagnostic_confidence": 0.9799159984927053,
+          "mean_true_mass_of_diagnostic_class": 0.9624796231710832,
+          "mean_ccg_regret": 0.0013317099646338682,
+          "mean_knn_regret": 0.0018697301014212473,
+          "mean_regret_gap_ccg_minus_knn": -0.0005380201367873789,
+          "same_selection_rate": 0.265625,
+          "different_selection_count": 47,
+          "knn_closer_to_true_class_posterior_rate": 0.375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.765625,
+          "knn_near_zero_gain_rate": 0.796875,
+          "signed_gap_sum": -0.03443328875439225,
+          "gap_contribution_per_all_condition_states": -0.00010760402735747578,
+          "fraction_of_total_signed_gap": -0.2675025624392424,
+          "fraction_of_total_absolute_state_gap": 0.04512850087634061,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.004004521305434994,
+              "spearman": 0.28199472933103303
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.34721991532155577,
+              "spearman": 0.6574238273315142
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.04401060406433415,
+              "spearman": -0.41329339115018215
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.023201560740542276,
+              "spearman": -0.3047311811337896
+            }
+          }
+        },
+        "budget_8": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 1.6307006076482924e-06,
+          "mean_tv_knn_to_truth": 0.00898437293927853,
+          "mean_tv_advantage_knn": -0.008982742238670884,
+          "mean_kl_truth_to_diagnostic": 1.6365125827870529e-06,
+          "mean_posterior_overconfidence_gap": -1.6286752430542256e-06,
+          "mean_diagnostic_confidence": 0.9999983692068317,
+          "mean_true_mass_of_diagnostic_class": 0.9999999978820748,
+          "mean_ccg_regret": 2.9581660218468982e-08,
+          "mean_knn_regret": 3.8797043714266644e-19,
+          "mean_regret_gap_ccg_minus_knn": 2.958166021808101e-08,
+          "same_selection_rate": 0.28125,
+          "different_selection_count": 46,
+          "knn_closer_to_true_class_posterior_rate": 0.15625,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 1.0,
+          "knn_near_zero_gain_rate": 1.0,
+          "signed_gap_sum": 1.8932262539571847e-06,
+          "gap_contribution_per_all_condition_states": 5.916332043616202e-09,
+          "fraction_of_total_signed_gap": 1.4707943752430381e-05,
+          "fraction_of_total_absolute_state_gap": 2.3620701584047494e-06,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.1389446331877461,
+              "spearman": 0.3963950025585937
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.1250714372610755,
+              "spearman": 0.395171205972166
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.13715394895174518,
+              "spearman": -0.36623304784754296
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.13898293968080197,
+              "spearman": -0.5618930273654655
+            }
+          }
+        }
+      }
+    },
+    {
+      "graph_seed": 2026111801,
+      "quality": "perturbed",
+      "checks": {
+        "n_states": 320,
+        "n_source_runs": 160,
+        "classes": 4,
+        "saved_diagnostic_and_true_posteriors_normalized": true,
+        "source_labels_aligned": true,
+        "same_choice_has_zero_regret_gap": true,
+        "unread_observations_remain_nan": true,
+        "k40_only_on_nonempty_context": true,
+        "all_reference_rows_on_empty_context": true
+      },
+      "strata": {
+        "all": {
+          "n_states": 320,
+          "n_source_runs": 160,
+          "known_class_state_counts": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "known_class_source_run_counts": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "diagnostic_class_counts": [
+            125,
+            55,
+            62,
+            78
+          ],
+          "mean_tv_diagnostic_to_truth": 0.07141721832399035,
+          "mean_tv_knn_to_truth": 0.02706364247671226,
+          "mean_tv_advantage_knn": 0.0443535758472781,
+          "mean_kl_truth_to_diagnostic": 0.09071838064445178,
+          "mean_posterior_overconfidence_gap": 0.009838932987152112,
+          "mean_diagnostic_confidence": 0.7240442355275268,
+          "mean_true_mass_of_diagnostic_class": 0.7142053025403747,
+          "mean_ccg_regret": 0.014376836776602836,
+          "mean_knn_regret": 0.0017865536113287634,
+          "mean_regret_gap_ccg_minus_knn": 0.012590283165274071,
+          "same_selection_rate": 0.525,
+          "different_selection_count": 152,
+          "knn_closer_to_true_class_posterior_rate": 0.384375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.434375,
+          "knn_near_zero_gain_rate": 0.4375,
+          "signed_gap_sum": 4.028890612887703,
+          "gap_contribution_per_all_condition_states": 0.012590283165274071,
+          "fraction_of_total_signed_gap": 1.0,
+          "fraction_of_total_absolute_state_gap": 1.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 320,
+              "pearson": 0.4876862832750733,
+              "spearman": 0.27501729844368394
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 320,
+              "pearson": 0.4858127450772957,
+              "spearman": 0.3791057890212005
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 320,
+              "pearson": 0.31334386022498106,
+              "spearman": -0.12635968047496907
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 320,
+              "pearson": -0.053209814989449114,
+              "spearman": 0.13566218682242806
+            }
+          }
+        },
+        "high_confidence_wrong": {
+          "n_states": 7,
+          "n_source_runs": 7,
+          "known_class_state_counts": [
+            0,
+            0,
+            6,
+            1
+          ],
+          "known_class_source_run_counts": [
+            0,
+            0,
+            6,
+            1
+          ],
+          "diagnostic_class_counts": [
+            1,
+            1,
+            0,
+            5
+          ],
+          "mean_tv_diagnostic_to_truth": 0.4632054900216274,
+          "mean_tv_knn_to_truth": 0.11002841482857559,
+          "mean_tv_advantage_knn": 0.35317707519305186,
+          "mean_kl_truth_to_diagnostic": 0.7959148257622607,
+          "mean_posterior_overconfidence_gap": 0.4466851142534888,
+          "mean_diagnostic_confidence": 0.8347530687202729,
+          "mean_true_mass_of_diagnostic_class": 0.38806795446678416,
+          "mean_ccg_regret": 0.06334319655477204,
+          "mean_knn_regret": 0.00018833074550131786,
+          "mean_regret_gap_ccg_minus_knn": 0.06315486580927072,
+          "same_selection_rate": 0.7142857142857143,
+          "different_selection_count": 2,
+          "knn_closer_to_true_class_posterior_rate": 1.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.44208406066489503,
+          "gap_contribution_per_all_condition_states": 0.0013815126895777969,
+          "fraction_of_total_signed_gap": 0.10972848437501552,
+          "fraction_of_total_absolute_state_gap": 0.10489723232957342,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 7,
+              "pearson": -0.0601064015222178,
+              "spearman": -0.222717701593687
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 7,
+              "pearson": 0.040596431096685474,
+              "spearman": -0.08908708063747481
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 7,
+              "pearson": -0.21633076464000414,
+              "spearman": -0.5790660241435863
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 7,
+              "pearson": -0.20134364908082522,
+              "spearman": -0.08908708063747481
+            }
+          }
+        },
+        "diagnostic_correct": {
+          "n_states": 221,
+          "n_source_runs": 153,
+          "known_class_state_counts": [
+            68,
+            50,
+            46,
+            57
+          ],
+          "known_class_source_run_counts": [
+            40,
+            38,
+            36,
+            39
+          ],
+          "diagnostic_class_counts": [
+            68,
+            50,
+            46,
+            57
+          ],
+          "mean_tv_diagnostic_to_truth": 0.04703019599219552,
+          "mean_tv_knn_to_truth": 0.018792567313997244,
+          "mean_tv_advantage_knn": 0.028237628678198286,
+          "mean_kl_truth_to_diagnostic": 0.049123884803395294,
+          "mean_posterior_overconfidence_gap": -0.02574417527263994,
+          "mean_diagnostic_confidence": 0.8657993609390522,
+          "mean_true_mass_of_diagnostic_class": 0.8915435362116922,
+          "mean_ccg_regret": 0.007390538880479375,
+          "mean_knn_regret": 0.0006608640623243454,
+          "mean_regret_gap_ccg_minus_knn": 0.0067296748181550296,
+          "same_selection_rate": 0.3936651583710407,
+          "different_selection_count": 134,
+          "knn_closer_to_true_class_posterior_rate": 0.3936651583710407,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.6289592760180995,
+          "knn_near_zero_gain_rate": 0.6334841628959276,
+          "signed_gap_sum": 1.4872581348122615,
+          "gap_contribution_per_all_condition_states": 0.004647681671288317,
+          "fraction_of_total_signed_gap": 0.3691483035192834,
+          "fraction_of_total_absolute_state_gap": 0.3697960307920693,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 221,
+              "pearson": 0.45538743179079333,
+              "spearman": 0.2747509038683138
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 221,
+              "pearson": 0.3102374676535741,
+              "spearman": 0.38750394508999736
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 221,
+              "pearson": 0.021597162646655527,
+              "spearman": -0.20913964281391215
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 221,
+              "pearson": -0.20379041378016305,
+              "spearman": -0.09918962937832763
+            }
+          }
+        },
+        "diagnostic_wrong": {
+          "n_states": 99,
+          "n_source_runs": 92,
+          "known_class_state_counts": [
+            12,
+            30,
+            34,
+            23
+          ],
+          "known_class_source_run_counts": [
+            12,
+            28,
+            30,
+            22
+          ],
+          "diagnostic_class_counts": [
+            57,
+            5,
+            16,
+            21
+          ],
+          "mean_tv_diagnostic_to_truth": 0.12585693484244143,
+          "mean_tv_knn_to_truth": 0.04552735571873265,
+          "mean_tv_advantage_knn": 0.08032957912370882,
+          "mean_kl_truth_to_diagnostic": 0.18357074004721427,
+          "mean_posterior_overconfidence_gap": 0.08927193223375861,
+          "mean_diagnostic_confidence": 0.40760097577048543,
+          "mean_true_mass_of_diagnostic_class": 0.31832904353672675,
+          "mean_ccg_regret": 0.029972511878050154,
+          "mean_knn_regret": 0.004299456543954787,
+          "mean_regret_gap_ccg_minus_knn": 0.025673055334095366,
+          "same_selection_rate": 0.8181818181818182,
+          "different_selection_count": 18,
+          "knn_closer_to_true_class_posterior_rate": 0.36363636363636365,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 2.5416324780754413,
+          "gap_contribution_per_all_condition_states": 0.007942601493985754,
+          "fraction_of_total_signed_gap": 0.6308516964807166,
+          "fraction_of_total_absolute_state_gap": 0.6302039692079308,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 99,
+              "pearson": 0.48980356750484666,
+              "spearman": 0.3851008271596101
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 99,
+              "pearson": 0.5596432831781101,
+              "spearman": 0.41085106257112486
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 99,
+              "pearson": 0.40667119387048994,
+              "spearman": 0.24390435423167636
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 99,
+              "pearson": 0.2912985787367718,
+              "spearman": 0.3239098276839925
+            }
+          }
+        },
+        "diagnostic_wrong_below_0p8": {
+          "n_states": 92,
+          "n_source_runs": 87,
+          "known_class_state_counts": [
+            12,
+            30,
+            28,
+            22
+          ],
+          "known_class_source_run_counts": [
+            12,
+            28,
+            26,
+            21
+          ],
+          "diagnostic_class_counts": [
+            56,
+            4,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.1001891099918512,
+          "mean_tv_knn_to_truth": 0.04061966643863591,
+          "mean_tv_advantage_knn": 0.05956944355321533,
+          "mean_kl_truth_to_diagnostic": 0.13697934222106942,
+          "mean_posterior_overconfidence_gap": 0.06207745099312698,
+          "mean_diagnostic_confidence": 0.37510027304604504,
+          "mean_true_mass_of_diagnostic_class": 0.3130228220529181,
+          "mean_ccg_regret": 0.027433438043951753,
+          "mean_knn_regret": 0.004612259593837116,
+          "mean_regret_gap_ccg_minus_knn": 0.02282117845011463,
+          "same_selection_rate": 0.8260869565217391,
+          "different_selection_count": 16,
+          "knn_closer_to_true_class_posterior_rate": 0.31521739130434784,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 2.099548417410546,
+          "gap_contribution_per_all_condition_states": 0.0065610888044079566,
+          "fraction_of_total_signed_gap": 0.521123212105701,
+          "fraction_of_total_absolute_state_gap": 0.5253067368783575,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 92,
+              "pearson": 0.570483654605204,
+              "spearman": 0.3876387497496714
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 92,
+              "pearson": 0.6447594182912375,
+              "spearman": 0.4093904513715865
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 92,
+              "pearson": 0.5079855824394154,
+              "spearman": 0.23133381800215144
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 92,
+              "pearson": 0.3279662675515397,
+              "spearman": 0.3247011394400535
+            }
+          }
+        },
+        "budget_0": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0,
+          "mean_tv_knn_to_truth": 0.0,
+          "mean_tv_advantage_knn": 0.0,
+          "mean_kl_truth_to_diagnostic": 0.0,
+          "mean_posterior_overconfidence_gap": 0.0,
+          "mean_diagnostic_confidence": 0.25,
+          "mean_true_mass_of_diagnostic_class": 0.25,
+          "mean_ccg_regret": 0.0,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": 0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "budget_1": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            15,
+            10,
+            14,
+            25
+          ],
+          "mean_tv_diagnostic_to_truth": 0.15279621613818278,
+          "mean_tv_knn_to_truth": 0.05776323577917539,
+          "mean_tv_advantage_knn": 0.09503298035900738,
+          "mean_kl_truth_to_diagnostic": 0.15512748482019306,
+          "mean_posterior_overconfidence_gap": 0.029669838238867957,
+          "mean_diagnostic_confidence": 0.6044305101325013,
+          "mean_true_mass_of_diagnostic_class": 0.5747606718936333,
+          "mean_ccg_regret": 0.044594350819584266,
+          "mean_knn_regret": 0.0039878181660776245,
+          "mean_regret_gap_ccg_minus_knn": 0.04060653265350664,
+          "same_selection_rate": 0.59375,
+          "different_selection_count": 26,
+          "knn_closer_to_true_class_posterior_rate": 0.625,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.15625,
+          "knn_near_zero_gain_rate": 0.15625,
+          "signed_gap_sum": 2.598818089824425,
+          "gap_contribution_per_all_condition_states": 0.008121306530701328,
+          "fraction_of_total_signed_gap": 0.6450455819056663,
+          "fraction_of_total_absolute_state_gap": 0.6309246492798297,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.5550089088792686,
+              "spearman": 0.3244538330973803
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.45131055440477796,
+              "spearman": 0.4051145721524061
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.170912572679094,
+              "spearman": 0.07830401375645166
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.06966958676035578,
+              "spearman": 0.06314095507838006
+            }
+          }
+        },
+        "budget_2": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            14,
+            13,
+            19,
+            18
+          ],
+          "mean_tv_diagnostic_to_truth": 0.1371476012983294,
+          "mean_tv_knn_to_truth": 0.03894704928033348,
+          "mean_tv_advantage_knn": 0.0982005520179959,
+          "mean_kl_truth_to_diagnostic": 0.19827157944594873,
+          "mean_posterior_overconfidence_gap": 0.011488663912228678,
+          "mean_diagnostic_confidence": 0.8097388979615143,
+          "mean_true_mass_of_diagnostic_class": 0.7982502340492856,
+          "mean_ccg_regret": 0.026878002694529356,
+          "mean_knn_regret": 0.004416604491691843,
+          "mean_regret_gap_ccg_minus_knn": 0.022461398202837515,
+          "same_selection_rate": 0.328125,
+          "different_selection_count": 43,
+          "knn_closer_to_true_class_posterior_rate": 0.65625,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.34375,
+          "knn_near_zero_gain_rate": 0.34375,
+          "signed_gap_sum": 1.437529484981601,
+          "gap_contribution_per_all_condition_states": 0.004492279640567503,
+          "fraction_of_total_signed_gap": 0.35680529036534286,
+          "fraction_of_total_absolute_state_gap": 0.3649156495268953,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.5435275916096479,
+              "spearman": 0.08386726196179078
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.5650928583296405,
+              "spearman": 0.2966821873956846
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.4608284582777979,
+              "spearman": -0.06511735110724873
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.06685329374897957,
+              "spearman": 0.11562122445186908
+            }
+          }
+        },
+        "budget_4": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            13,
+            19
+          ],
+          "mean_tv_diagnostic_to_truth": 0.06296268408747784,
+          "mean_tv_knn_to_truth": 0.029623554384773897,
+          "mean_tv_advantage_knn": 0.03333912970270393,
+          "mean_kl_truth_to_diagnostic": 0.0953758125862402,
+          "mean_posterior_overconfidence_gap": 0.01221575287061764,
+          "mean_diagnostic_confidence": 0.9602313617474973,
+          "mean_true_mass_of_diagnostic_class": 0.9480156088768799,
+          "mean_ccg_regret": 0.0003932348148867832,
+          "mean_knn_regret": 0.0005283348459761358,
+          "mean_regret_gap_ccg_minus_knn": -0.00013510003108935259,
+          "same_selection_rate": 0.328125,
+          "different_selection_count": 43,
+          "knn_closer_to_true_class_posterior_rate": 0.453125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.703125,
+          "knn_near_zero_gain_rate": 0.71875,
+          "signed_gap_sum": -0.008646401989718566,
+          "gap_contribution_per_all_condition_states": -2.7020006217870517e-05,
+          "fraction_of_total_signed_gap": -0.00214609996162722,
+          "fraction_of_total_absolute_state_gap": 0.003877260706626729,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.032394618751547026,
+              "spearman": 0.21215693601160007
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.051130551305028034,
+              "spearman": 0.32903661869105155
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.0060465694776061715,
+              "spearman": -0.3453567379574184
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.04082197557500988,
+              "spearman": -0.2093460373557099
+            }
+          }
+        },
+        "budget_8": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.004179590095961817,
+          "mean_tv_knn_to_truth": 0.00898437293927853,
+          "mean_tv_advantage_knn": -0.004804782843316713,
+          "mean_kl_truth_to_diagnostic": 0.004817026369876924,
+          "mean_posterior_overconfidence_gap": -0.004179590085953717,
+          "mean_diagnostic_confidence": 0.995820407796121,
+          "mean_true_mass_of_diagnostic_class": 0.9999999978820748,
+          "mean_ccg_regret": 1.859555401376351e-05,
+          "mean_knn_regret": 1.0552898212931931e-08,
+          "mean_regret_gap_ccg_minus_knn": 1.8585001115550576e-05,
+          "same_selection_rate": 0.375,
+          "different_selection_count": 40,
+          "knn_closer_to_true_class_posterior_rate": 0.1875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.96875,
+          "knn_near_zero_gain_rate": 0.96875,
+          "signed_gap_sum": 0.0011894400713952369,
+          "gap_contribution_per_all_condition_states": 3.7170002231101154e-06,
+          "fraction_of_total_signed_gap": 0.00029522769061796566,
+          "fraction_of_total_absolute_state_gap": 0.00028244048664837797,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.993038712562241,
+              "spearman": 0.04195320609241503
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.6657444952299267,
+              "spearman": 0.20623469011144105
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.9930387124857127,
+              "spearman": -0.06659945970475081
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.9930387117009412,
+              "spearman": -0.14938282789164473
+            }
+          }
+        }
+      }
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "clean",
+      "checks": {
+        "n_states": 320,
+        "n_source_runs": 160,
+        "classes": 4,
+        "saved_diagnostic_and_true_posteriors_normalized": true,
+        "source_labels_aligned": true,
+        "same_choice_has_zero_regret_gap": true,
+        "unread_observations_remain_nan": true,
+        "k40_only_on_nonempty_context": true,
+        "all_reference_rows_on_empty_context": true
+      },
+      "strata": {
+        "all": {
+          "n_states": 320,
+          "n_source_runs": 160,
+          "known_class_state_counts": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "known_class_source_run_counts": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "diagnostic_class_counts": [
+            136,
+            57,
+            63,
+            64
+          ],
+          "mean_tv_diagnostic_to_truth": 0.02340066817638321,
+          "mean_tv_knn_to_truth": 0.022926207412612983,
+          "mean_tv_advantage_knn": 0.00047446076377022676,
+          "mean_kl_truth_to_diagnostic": 0.017621067209266972,
+          "mean_posterior_overconfidence_gap": -0.0013923453614228909,
+          "mean_diagnostic_confidence": 0.735015467200461,
+          "mean_true_mass_of_diagnostic_class": 0.7364078125618839,
+          "mean_ccg_regret": 0.0006108464547218339,
+          "mean_knn_regret": 0.0008797686689618452,
+          "mean_regret_gap_ccg_minus_knn": -0.0002689222142400112,
+          "same_selection_rate": 0.575,
+          "different_selection_count": 136,
+          "knn_closer_to_true_class_posterior_rate": 0.29375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.003125,
+          "ccg_near_zero_gain_rate": 0.465625,
+          "knn_near_zero_gain_rate": 0.4625,
+          "signed_gap_sum": -0.08605510855680358,
+          "gap_contribution_per_all_condition_states": -0.0002689222142400112,
+          "fraction_of_total_signed_gap": 1.0,
+          "fraction_of_total_absolute_state_gap": 1.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 320,
+              "pearson": -0.036886814418963236,
+              "spearman": 0.07379538348763855
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 320,
+              "pearson": 0.12977353712543688,
+              "spearman": 0.2798779299201854
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 320,
+              "pearson": -0.15802667591340758,
+              "spearman": -0.20969298409177045
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 320,
+              "pearson": -0.021919743872753736,
+              "spearman": 0.1275296169865414
+            }
+          }
+        },
+        "high_confidence_wrong": {
+          "n_states": 1,
+          "n_source_runs": 1,
+          "known_class_state_counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "known_class_source_run_counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "diagnostic_class_counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.06758350692791304,
+          "mean_tv_knn_to_truth": 0.018974622725513427,
+          "mean_tv_advantage_knn": 0.048608884202399616,
+          "mean_kl_truth_to_diagnostic": 0.021426385084533137,
+          "mean_posterior_overconfidence_gap": 0.06284176932681784,
+          "mean_diagnostic_confidence": 0.8568163908092733,
+          "mean_true_mass_of_diagnostic_class": 0.7939746214824555,
+          "mean_ccg_regret": 0.02004332360414096,
+          "mean_knn_regret": 0.004406227874497626,
+          "mean_regret_gap_ccg_minus_knn": 0.015637095729643335,
+          "same_selection_rate": 0.0,
+          "different_selection_count": 1,
+          "knn_closer_to_true_class_posterior_rate": 1.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.015637095729643335,
+          "gap_contribution_per_all_condition_states": 4.886592415513542e-05,
+          "fraction_of_total_signed_gap": -0.18171025511311212,
+          "fraction_of_total_absolute_state_gap": 0.04773866994327772,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 1,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "diagnostic_correct": {
+          "n_states": 239,
+          "n_source_runs": 155,
+          "known_class_state_counts": [
+            76,
+            50,
+            56,
+            57
+          ],
+          "known_class_source_run_counts": [
+            40,
+            38,
+            39,
+            38
+          ],
+          "diagnostic_class_counts": [
+            76,
+            50,
+            56,
+            57
+          ],
+          "mean_tv_diagnostic_to_truth": 0.022125011140896433,
+          "mean_tv_knn_to_truth": 0.018776178966164795,
+          "mean_tv_advantage_knn": 0.003348832174731639,
+          "mean_kl_truth_to_diagnostic": 0.01681171216136153,
+          "mean_posterior_overconfidence_gap": -0.007638542505005324,
+          "mean_diagnostic_confidence": 0.8635808110863588,
+          "mean_true_mass_of_diagnostic_class": 0.8712193535913642,
+          "mean_ccg_regret": 0.0005133457349161738,
+          "mean_knn_regret": 0.0006719218634262573,
+          "mean_regret_gap_ccg_minus_knn": -0.00015857612851008328,
+          "same_selection_rate": 0.4602510460251046,
+          "different_selection_count": 129,
+          "knn_closer_to_true_class_posterior_rate": 0.3472803347280335,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0041841004184100415,
+          "ccg_near_zero_gain_rate": 0.6234309623430963,
+          "knn_near_zero_gain_rate": 0.6192468619246861,
+          "signed_gap_sum": -0.0378996947139099,
+          "gap_contribution_per_all_condition_states": -0.00011843654598096845,
+          "fraction_of_total_signed_gap": 0.44041190987392603,
+          "fraction_of_total_absolute_state_gap": 0.7395249659199662,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 239,
+              "pearson": 0.08651967529385718,
+              "spearman": 0.11179364398905761
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 239,
+              "pearson": 0.18235126476188485,
+              "spearman": 0.2849707675201209
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 239,
+              "pearson": -0.15725789428820558,
+              "spearman": -0.22124815688118687
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 239,
+              "pearson": -0.05842827251900598,
+              "spearman": -0.04853549241216409
+            }
+          }
+        },
+        "diagnostic_wrong": {
+          "n_states": 81,
+          "n_source_runs": 76,
+          "known_class_state_counts": [
+            4,
+            30,
+            24,
+            23
+          ],
+          "known_class_source_run_counts": [
+            4,
+            28,
+            23,
+            21
+          ],
+          "diagnostic_class_counts": [
+            60,
+            7,
+            7,
+            7
+          ],
+          "mean_tv_diagnostic_to_truth": 0.02716464387368369,
+          "mean_tv_knn_to_truth": 0.03517135307558973,
+          "mean_tv_advantage_knn": -0.008006709201906038,
+          "mean_kl_truth_to_diagnostic": 0.02000916420246944,
+          "mean_posterior_overconfidence_gap": 0.017037791889394412,
+          "mean_diagnostic_confidence": 0.355668341413676,
+          "mean_true_mass_of_diagnostic_class": 0.3386305495242817,
+          "mean_ccg_regret": 0.0008985337637780406,
+          "mean_knn_regret": 0.0014930450457890736,
+          "mean_regret_gap_ccg_minus_knn": -0.0005945112820110331,
+          "same_selection_rate": 0.9135802469135802,
+          "different_selection_count": 7,
+          "knn_closer_to_true_class_posterior_rate": 0.13580246913580246,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": -0.04815541384289368,
+          "gap_contribution_per_all_condition_states": -0.00015048566825904275,
+          "fraction_of_total_signed_gap": 0.5595880901260739,
+          "fraction_of_total_absolute_state_gap": 0.26047503408003386,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 81,
+              "pearson": -0.3197352781187009,
+              "spearman": -0.13303905311095188
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 81,
+              "pearson": -0.04961111914967834,
+              "spearman": 0.17256024344802134
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 81,
+              "pearson": -0.15573492233124386,
+              "spearman": 0.125514926623855
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 81,
+              "pearson": -0.13921058932336444,
+              "spearman": -0.1658432031931044
+            }
+          }
+        },
+        "diagnostic_wrong_below_0p8": {
+          "n_states": 80,
+          "n_source_runs": 75,
+          "known_class_state_counts": [
+            4,
+            30,
+            23,
+            23
+          ],
+          "known_class_source_run_counts": [
+            4,
+            28,
+            22,
+            21
+          ],
+          "diagnostic_class_counts": [
+            59,
+            7,
+            7,
+            7
+          ],
+          "mean_tv_diagnostic_to_truth": 0.02665940808550582,
+          "mean_tv_knn_to_truth": 0.03537381220496569,
+          "mean_tv_advantage_knn": -0.008714404119459859,
+          "mean_kl_truth_to_diagnostic": 0.019991448941443647,
+          "mean_posterior_overconfidence_gap": 0.01646524217142662,
+          "mean_diagnostic_confidence": 0.3494039907962311,
+          "mean_true_mass_of_diagnostic_class": 0.3329387486248045,
+          "mean_ccg_regret": 0.000659223890773504,
+          "mean_knn_regret": 0.0014566302604302167,
+          "mean_regret_gap_ccg_minus_knn": -0.0007974063696567126,
+          "same_selection_rate": 0.925,
+          "different_selection_count": 6,
+          "knn_closer_to_true_class_posterior_rate": 0.125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": -0.06379250957253702,
+          "gap_contribution_per_all_condition_states": -0.00019935159241417816,
+          "fraction_of_total_signed_gap": 0.741298345239186,
+          "fraction_of_total_absolute_state_gap": 0.21273636413675612,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 80,
+              "pearson": -0.3763230669219273,
+              "spearman": -0.2239845394373769
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 80,
+              "pearson": -0.11139718355778896,
+              "spearman": 0.11399213167795076
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 80,
+              "pearson": -0.19914248156914405,
+              "spearman": 0.054807811086449235
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 80,
+              "pearson": -0.3395026463449318,
+              "spearman": -0.2785314989639224
+            }
+          }
+        },
+        "budget_0": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0,
+          "mean_tv_knn_to_truth": 0.0,
+          "mean_tv_advantage_knn": 0.0,
+          "mean_kl_truth_to_diagnostic": 0.0,
+          "mean_posterior_overconfidence_gap": 0.0,
+          "mean_diagnostic_confidence": 0.25,
+          "mean_true_mass_of_diagnostic_class": 0.25,
+          "mean_ccg_regret": 0.0,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": -0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "budget_1": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            21,
+            12,
+            14,
+            17
+          ],
+          "mean_tv_diagnostic_to_truth": 0.04646320188839163,
+          "mean_tv_knn_to_truth": 0.059675839226997415,
+          "mean_tv_advantage_knn": -0.013212637338605792,
+          "mean_kl_truth_to_diagnostic": 0.024886628920861138,
+          "mean_posterior_overconfidence_gap": 0.00942667745819213,
+          "mean_diagnostic_confidence": 0.6024502927150112,
+          "mean_true_mass_of_diagnostic_class": 0.593023615256819,
+          "mean_ccg_regret": 0.001494124087851047,
+          "mean_knn_regret": 0.0013633433709289815,
+          "mean_regret_gap_ccg_minus_knn": 0.0001307807169220658,
+          "same_selection_rate": 0.75,
+          "different_selection_count": 16,
+          "knn_closer_to_true_class_posterior_rate": 0.359375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.140625,
+          "knn_near_zero_gain_rate": 0.125,
+          "signed_gap_sum": 0.008369965883012212,
+          "gap_contribution_per_all_condition_states": 2.6156143384413163e-05,
+          "fraction_of_total_signed_gap": -0.09726285892123805,
+          "fraction_of_total_absolute_state_gap": 0.2725669398559167,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.18141340256381353,
+              "spearman": -0.4605012924231322
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.1679845191886024,
+              "spearman": -0.029264939930387996
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.03719760087704514,
+              "spearman": -0.1250699095526739
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.052549789806878244,
+              "spearman": 0.22131155886351384
+            }
+          }
+        },
+        "budget_2": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            19,
+            13,
+            17,
+            15
+          ],
+          "mean_tv_diagnostic_to_truth": 0.062296250867268345,
+          "mean_tv_knn_to_truth": 0.04102830921925295,
+          "mean_tv_advantage_knn": 0.021267941648015397,
+          "mean_kl_truth_to_diagnostic": 0.05430450825304208,
+          "mean_posterior_overconfidence_gap": -0.009692210317951505,
+          "mean_diagnostic_confidence": 0.8303345909141916,
+          "mean_true_mass_of_diagnostic_class": 0.840026801232143,
+          "mean_ccg_regret": 0.0014547221809137205,
+          "mean_knn_regret": 0.002385238966422871,
+          "mean_regret_gap_ccg_minus_knn": -0.0009305167855091503,
+          "same_selection_rate": 0.515625,
+          "different_selection_count": 31,
+          "knn_closer_to_true_class_posterior_rate": 0.484375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.015625,
+          "ccg_near_zero_gain_rate": 0.328125,
+          "knn_near_zero_gain_rate": 0.328125,
+          "signed_gap_sum": -0.05955307427258562,
+          "gap_contribution_per_all_condition_states": -0.00018610335710183006,
+          "fraction_of_total_signed_gap": 0.6920341542916723,
+          "fraction_of_total_absolute_state_gap": 0.5905953779561882,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.04819730252130529,
+              "spearman": -0.12105821526659298
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.3500913057230627,
+              "spearman": 0.31537682452407223
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.23642148905037974,
+              "spearman": 0.020930417028719568
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.08819636565617879,
+              "spearman": 0.2014073940247983
+            }
+          }
+        },
+        "budget_4": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.008229190723389256,
+          "mean_tv_knn_to_truth": 0.009630025376123869,
+          "mean_tv_advantage_knn": -0.0014008346527346123,
+          "mean_kl_truth_to_diagnostic": 0.008899569958993393,
+          "mean_posterior_overconfidence_gap": -0.006681497443918915,
+          "mean_diagnostic_confidence": 0.9923071615451033,
+          "mean_true_mass_of_diagnostic_class": 0.9989886589890223,
+          "mean_ccg_regret": 0.00010531579509650798,
+          "mean_knn_regret": 0.0006501947996961168,
+          "mean_regret_gap_ccg_minus_knn": -0.0005448790045996088,
+          "same_selection_rate": 0.234375,
+          "different_selection_count": 49,
+          "knn_closer_to_true_class_posterior_rate": 0.5,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.859375,
+          "knn_near_zero_gain_rate": 0.859375,
+          "signed_gap_sum": -0.034872256294374966,
+          "gap_contribution_per_all_condition_states": -0.00010897580091992177,
+          "fraction_of_total_signed_gap": 0.40523168094496514,
+          "fraction_of_total_absolute_state_gap": 0.13683690025438006,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.17733126636238727,
+              "spearman": 0.4740116100003282
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.020185720155328546,
+              "spearman": 0.6424860853432283
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.26855007643830553,
+              "spearman": -0.6214691645697794
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.03413346726029749,
+              "spearman": -0.5169984084729542
+            }
+          }
+        },
+        "budget_8": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 1.469740286682379e-05,
+          "mean_tv_knn_to_truth": 0.004296863240690687,
+          "mean_tv_advantage_knn": -0.0042821658378238625,
+          "mean_kl_truth_to_diagnostic": 1.4628913438239465e-05,
+          "mean_posterior_overconfidence_gap": -1.4696503436165825e-05,
+          "mean_diagnostic_confidence": 0.9999852908279989,
+          "mean_true_mass_of_diagnostic_class": 0.999999987331435,
+          "mean_ccg_regret": 7.020974789406658e-08,
+          "mean_knn_regret": 6.620776125674598e-08,
+          "mean_regret_gap_ccg_minus_knn": 4.001986637320614e-09,
+          "same_selection_rate": 0.375,
+          "different_selection_count": 40,
+          "knn_closer_to_true_class_posterior_rate": 0.125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 1.0,
+          "knn_near_zero_gain_rate": 1.0,
+          "signed_gap_sum": 2.561271447885193e-07,
+          "gap_contribution_per_all_condition_states": 8.003973274641228e-10,
+          "fraction_of_total_signed_gap": -2.976315399328721e-06,
+          "fraction_of_total_absolute_state_gap": 7.819335151048616e-07,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.0012933546376861582,
+              "spearman": 0.2113799832208012
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.02454611508389768,
+              "spearman": 0.0591791705221003
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.0012945264864496332,
+              "spearman": -0.11274979066232879
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.0012780486092884573,
+              "spearman": -0.28738953237564385
+            }
+          }
+        }
+      }
+    },
+    {
+      "graph_seed": 2026111802,
+      "quality": "perturbed",
+      "checks": {
+        "n_states": 320,
+        "n_source_runs": 160,
+        "classes": 4,
+        "saved_diagnostic_and_true_posteriors_normalized": true,
+        "source_labels_aligned": true,
+        "same_choice_has_zero_regret_gap": true,
+        "unread_observations_remain_nan": true,
+        "k40_only_on_nonempty_context": true,
+        "all_reference_rows_on_empty_context": true
+      },
+      "strata": {
+        "all": {
+          "n_states": 320,
+          "n_source_runs": 160,
+          "known_class_state_counts": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "known_class_source_run_counts": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "diagnostic_class_counts": [
+            129,
+            56,
+            60,
+            75
+          ],
+          "mean_tv_diagnostic_to_truth": 0.07522768426659494,
+          "mean_tv_knn_to_truth": 0.022926207412612983,
+          "mean_tv_advantage_knn": 0.05230147685398197,
+          "mean_kl_truth_to_diagnostic": 0.0983405337698265,
+          "mean_posterior_overconfidence_gap": 0.020227503690739744,
+          "mean_diagnostic_confidence": 0.7157624138876929,
+          "mean_true_mass_of_diagnostic_class": 0.6955349101969531,
+          "mean_ccg_regret": 0.005236547697457118,
+          "mean_knn_regret": 0.0011454824191842478,
+          "mean_regret_gap_ccg_minus_knn": 0.0040910652782728705,
+          "same_selection_rate": 0.546875,
+          "different_selection_count": 145,
+          "knn_closer_to_true_class_posterior_rate": 0.396875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.409375,
+          "knn_near_zero_gain_rate": 0.403125,
+          "signed_gap_sum": 1.3091408890473186,
+          "gap_contribution_per_all_condition_states": 0.0040910652782728705,
+          "fraction_of_total_signed_gap": 1.0,
+          "fraction_of_total_absolute_state_gap": 1.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 320,
+              "pearson": 0.29513818160702715,
+              "spearman": 0.17904175060228125
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 320,
+              "pearson": 0.25722888355917073,
+              "spearman": 0.27384031169890644
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 320,
+              "pearson": 0.09542792554908013,
+              "spearman": -0.20356566659006617
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 320,
+              "pearson": -0.06366221126383392,
+              "spearman": 0.12039373446954557
+            }
+          }
+        },
+        "high_confidence_wrong": {
+          "n_states": 3,
+          "n_source_runs": 3,
+          "known_class_state_counts": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "known_class_source_run_counts": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "diagnostic_class_counts": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "mean_tv_diagnostic_to_truth": 0.38967538149648306,
+          "mean_tv_knn_to_truth": 0.08597198040613918,
+          "mean_tv_advantage_knn": 0.3037034010903439,
+          "mean_kl_truth_to_diagnostic": 0.4044164450371322,
+          "mean_posterior_overconfidence_gap": 0.3892777718293678,
+          "mean_diagnostic_confidence": 0.836639124756562,
+          "mean_true_mass_of_diagnostic_class": 0.4473613529271942,
+          "mean_ccg_regret": 0.0037203267232478834,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0037203267232478834,
+          "same_selection_rate": 0.6666666666666666,
+          "different_selection_count": 1,
+          "knn_closer_to_true_class_posterior_rate": 1.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.01116098016974365,
+          "gap_contribution_per_all_condition_states": 3.487806303044891e-05,
+          "fraction_of_total_signed_gap": 0.008525423247505211,
+          "fraction_of_total_absolute_state_gap": 0.0075954034047537415,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 3,
+              "pearson": 0.9207986888051594,
+              "spearman": 0.8660254037844387
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 3,
+              "pearson": 0.880947848638498,
+              "spearman": 0.8660254037844387
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 3,
+              "pearson": 0.9189751442116972,
+              "spearman": 0.8660254037844387
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 3,
+              "pearson": -0.923913287687016,
+              "spearman": -0.8660254037844387
+            }
+          }
+        },
+        "diagnostic_correct": {
+          "n_states": 224,
+          "n_source_runs": 149,
+          "known_class_state_counts": [
+            68,
+            47,
+            50,
+            59
+          ],
+          "known_class_source_run_counts": [
+            40,
+            35,
+            36,
+            38
+          ],
+          "diagnostic_class_counts": [
+            68,
+            47,
+            50,
+            59
+          ],
+          "mean_tv_diagnostic_to_truth": 0.047559051763982695,
+          "mean_tv_knn_to_truth": 0.01570369646901961,
+          "mean_tv_advantage_knn": 0.03185535529496309,
+          "mean_kl_truth_to_diagnostic": 0.04635519758090434,
+          "mean_posterior_overconfidence_gap": -0.011818865298388716,
+          "mean_diagnostic_confidence": 0.857046833454976,
+          "mean_true_mass_of_diagnostic_class": 0.8688656987533648,
+          "mean_ccg_regret": 0.00458149386986787,
+          "mean_knn_regret": 0.0007390254645214287,
+          "mean_regret_gap_ccg_minus_knn": 0.0038424684053464412,
+          "same_selection_rate": 0.45535714285714285,
+          "different_selection_count": 122,
+          "knn_closer_to_true_class_posterior_rate": 0.41517857142857145,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.5848214285714286,
+          "knn_near_zero_gain_rate": 0.5758928571428571,
+          "signed_gap_sum": 0.8607129227976028,
+          "gap_contribution_per_all_condition_states": 0.0026897278837425087,
+          "fraction_of_total_signed_gap": 0.6574639368448391,
+          "fraction_of_total_absolute_state_gap": 0.6362660759223963,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 224,
+              "pearson": 0.41722621423448497,
+              "spearman": 0.19305707200115796
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 224,
+              "pearson": 0.3528210351507518,
+              "spearman": 0.24798032031673595
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 224,
+              "pearson": 0.036991310632825916,
+              "spearman": -0.31265141587741324
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 224,
+              "pearson": -0.1396195387016176,
+              "spearman": -0.06405741728738136
+            }
+          }
+        },
+        "diagnostic_wrong": {
+          "n_states": 96,
+          "n_source_runs": 85,
+          "known_class_state_counts": [
+            12,
+            33,
+            30,
+            21
+          ],
+          "known_class_source_run_counts": [
+            12,
+            28,
+            26,
+            19
+          ],
+          "diagnostic_class_counts": [
+            61,
+            9,
+            10,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.13978782677269017,
+          "mean_tv_knn_to_truth": 0.03977873294766419,
+          "mean_tv_advantage_knn": 0.10000909382502599,
+          "mean_kl_truth_to_diagnostic": 0.21963965154397816,
+          "mean_posterior_overconfidence_gap": 0.09500236466537282,
+          "mean_diagnostic_confidence": 0.38609876823069894,
+          "mean_true_mass_of_diagnostic_class": 0.2910964035653261,
+          "mean_ccg_regret": 0.006765006628498698,
+          "mean_knn_regret": 0.0020938819800641593,
+          "mean_regret_gap_ccg_minus_knn": 0.004671124648434538,
+          "same_selection_rate": 0.7604166666666666,
+          "different_selection_count": 23,
+          "knn_closer_to_true_class_posterior_rate": 0.3541666666666667,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.4484279662497157,
+          "gap_contribution_per_all_condition_states": 0.0014013373945303616,
+          "fraction_of_total_signed_gap": 0.34253606315516083,
+          "fraction_of_total_absolute_state_gap": 0.36373392407760374,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 96,
+              "pearson": 0.22440711646185568,
+              "spearman": 0.19344953445352445
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 96,
+              "pearson": 0.2167265068999581,
+              "spearman": 0.39056039095909334
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 96,
+              "pearson": 0.18967830005587916,
+              "spearman": 0.16886637210408295
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 96,
+              "pearson": 0.1516903777160253,
+              "spearman": 0.17498794759850653
+            }
+          }
+        },
+        "diagnostic_wrong_below_0p8": {
+          "n_states": 93,
+          "n_source_runs": 82,
+          "known_class_state_counts": [
+            12,
+            31,
+            29,
+            21
+          ],
+          "known_class_source_run_counts": [
+            12,
+            26,
+            25,
+            19
+          ],
+          "diagnostic_class_counts": [
+            61,
+            9,
+            9,
+            14
+          ],
+          "mean_tv_diagnostic_to_truth": 0.13172693791063234,
+          "mean_tv_knn_to_truth": 0.03828862819093919,
+          "mean_tv_advantage_knn": 0.09343830971969314,
+          "mean_kl_truth_to_diagnostic": 0.21367910981839255,
+          "mean_posterior_overconfidence_gap": 0.08550960959556653,
+          "mean_diagnostic_confidence": 0.3715652083427679,
+          "mean_true_mass_of_diagnostic_class": 0.2860555987472013,
+          "mean_ccg_regret": 0.00686322210931324,
+          "mean_knn_regret": 0.002161426560066229,
+          "mean_regret_gap_ccg_minus_knn": 0.0047017955492470115,
+          "same_selection_rate": 0.7634408602150538,
+          "different_selection_count": 22,
+          "knn_closer_to_true_class_posterior_rate": 0.3333333333333333,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.43726698607997205,
+          "gap_contribution_per_all_condition_states": 0.0013664593314999126,
+          "fraction_of_total_signed_gap": 0.3340106399076556,
+          "fraction_of_total_absolute_state_gap": 0.35613852067284996,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 93,
+              "pearson": 0.22863117197319066,
+              "spearman": 0.17753070859379472
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 93,
+              "pearson": 0.2192508867377343,
+              "spearman": 0.3921503056585389
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 93,
+              "pearson": 0.19678928581688507,
+              "spearman": 0.1473420784430219
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 93,
+              "pearson": 0.17623719105657307,
+              "spearman": 0.15159004997138067
+            }
+          }
+        },
+        "budget_0": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0,
+          "mean_tv_knn_to_truth": 0.0,
+          "mean_tv_advantage_knn": 0.0,
+          "mean_kl_truth_to_diagnostic": 0.0,
+          "mean_posterior_overconfidence_gap": 0.0,
+          "mean_diagnostic_confidence": 0.25,
+          "mean_true_mass_of_diagnostic_class": 0.25,
+          "mean_ccg_regret": 0.0,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": 0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "budget_1": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            18,
+            13,
+            12,
+            21
+          ],
+          "mean_tv_diagnostic_to_truth": 0.14074039932338392,
+          "mean_tv_knn_to_truth": 0.059675839226997415,
+          "mean_tv_advantage_knn": 0.08106456009638652,
+          "mean_kl_truth_to_diagnostic": 0.14391720502430488,
+          "mean_posterior_overconfidence_gap": 0.03544619865721847,
+          "mean_diagnostic_confidence": 0.5743002702159403,
+          "mean_true_mass_of_diagnostic_class": 0.5388540715587218,
+          "mean_ccg_regret": 0.018868523829318695,
+          "mean_knn_regret": 0.001814214201676924,
+          "mean_regret_gap_ccg_minus_knn": 0.017054309627641772,
+          "same_selection_rate": 0.453125,
+          "different_selection_count": 35,
+          "knn_closer_to_true_class_posterior_rate": 0.546875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.140625,
+          "knn_near_zero_gain_rate": 0.125,
+          "signed_gap_sum": 1.0914758161690734,
+          "gap_contribution_per_all_condition_states": 0.0034108619255283543,
+          "fraction_of_total_signed_gap": 0.8337344172049783,
+          "fraction_of_total_absolute_state_gap": 0.8141636007478513,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.35328307783779594,
+              "spearman": 0.00978364824923204
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.30037810534958054,
+              "spearman": 0.19175469799539066
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.05006795244162344,
+              "spearman": -0.12262152583537397
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.024370555897453357,
+              "spearman": 0.24091765110583258
+            }
+          }
+        },
+        "budget_2": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            11,
+            17,
+            20
+          ],
+          "mean_tv_diagnostic_to_truth": 0.1764024266685559,
+          "mean_tv_knn_to_truth": 0.04102830921925295,
+          "mean_tv_advantage_knn": 0.13537411744930294,
+          "mean_kl_truth_to_diagnostic": 0.26292450733080497,
+          "mean_posterior_overconfidence_gap": 0.04586127343284485,
+          "mean_diagnostic_confidence": 0.7980549112978769,
+          "mean_true_mass_of_diagnostic_class": 0.752193637865032,
+          "mean_ccg_regret": 0.007150354170024617,
+          "mean_knn_regret": 0.0037294068285134764,
+          "mean_regret_gap_ccg_minus_knn": 0.003420947341511141,
+          "same_selection_rate": 0.5625,
+          "different_selection_count": 28,
+          "knn_closer_to_true_class_posterior_rate": 0.671875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.296875,
+          "knn_near_zero_gain_rate": 0.296875,
+          "signed_gap_sum": 0.21894062985671303,
+          "gap_contribution_per_all_condition_states": 0.0006841894683022282,
+          "fraction_of_total_signed_gap": 0.16723992939830898,
+          "fraction_of_total_absolute_state_gap": 0.1712505176054403,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.4422206204851491,
+              "spearman": 0.14972485942704672
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.4243144730584961,
+              "spearman": 0.24223586097655403
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.3154496405528084,
+              "spearman": 0.15148874919982025
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.26708273083959044,
+              "spearman": -0.008287203091549301
+            }
+          }
+        },
+        "budget_4": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            15,
+            16,
+            15,
+            18
+          ],
+          "mean_tv_diagnostic_to_truth": 0.05812569377732302,
+          "mean_tv_knn_to_truth": 0.009630025376123869,
+          "mean_tv_advantage_knn": 0.04849566840119915,
+          "mean_kl_truth_to_diagnostic": 0.08397508202296528,
+          "mean_posterior_overconfidence_gap": 0.020699947027906007,
+          "mean_diagnostic_confidence": 0.9573268012574832,
+          "mean_true_mass_of_diagnostic_class": 0.9366268542295771,
+          "mean_ccg_regret": 0.00015581172249185877,
+          "mean_knn_regret": 0.0001789214892645536,
+          "mean_regret_gap_ccg_minus_knn": -2.3109766772694843e-05,
+          "same_selection_rate": 0.3125,
+          "different_selection_count": 44,
+          "knn_closer_to_true_class_posterior_rate": 0.578125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.640625,
+          "knn_near_zero_gain_rate": 0.625,
+          "signed_gap_sum": -0.00147902507345247,
+          "gap_contribution_per_all_condition_states": -4.621953354538969e-06,
+          "fraction_of_total_signed_gap": -0.0011297676864472383,
+          "fraction_of_total_absolute_state_gap": 0.014447415110803729,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.26225101696715136,
+              "spearman": 0.392104499567222
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.3101215439936281,
+              "spearman": 0.39716946246362334
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.45536667012457394,
+              "spearman": -0.6566255819774522
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.3175743372583266,
+              "spearman": -0.426602137952335
+            }
+          }
+        },
+        "budget_8": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0008699015637118479,
+          "mean_tv_knn_to_truth": 0.004296863240690687,
+          "mean_tv_advantage_knn": -0.003426961676978838,
+          "mean_kl_truth_to_diagnostic": 0.0008858744710573629,
+          "mean_posterior_overconfidence_gap": -0.000869900664270595,
+          "mean_diagnostic_confidence": 0.9991300866671644,
+          "mean_true_mass_of_diagnostic_class": 0.999999987331435,
+          "mean_ccg_regret": 8.04876545042122e-06,
+          "mean_knn_regret": 4.8695764662862835e-06,
+          "mean_regret_gap_ccg_minus_knn": 3.1791889841349377e-06,
+          "same_selection_rate": 0.40625,
+          "different_selection_count": 38,
+          "knn_closer_to_true_class_posterior_rate": 0.1875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.96875,
+          "knn_near_zero_gain_rate": 0.96875,
+          "signed_gap_sum": 0.000203468094984636,
+          "gap_contribution_per_all_condition_states": 6.358377968269875e-07,
+          "fraction_of_total_signed_gap": 0.00015542108315989028,
+          "fraction_of_total_absolute_state_gap": 0.0001384665359046649,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.06654120500613252,
+              "spearman": 0.25417557737334096
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.0588031689273459,
+              "spearman": 0.13449254661272245
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.06654132049609217,
+              "spearman": -0.22275719671691677
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.06653969492591848,
+              "spearman": -0.31423381278571255
+            }
+          }
+        }
+      }
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "clean",
+      "checks": {
+        "n_states": 320,
+        "n_source_runs": 160,
+        "classes": 4,
+        "saved_diagnostic_and_true_posteriors_normalized": true,
+        "source_labels_aligned": true,
+        "same_choice_has_zero_regret_gap": true,
+        "unread_observations_remain_nan": true,
+        "k40_only_on_nonempty_context": true,
+        "all_reference_rows_on_empty_context": true
+      },
+      "strata": {
+        "all": {
+          "n_states": 320,
+          "n_source_runs": 160,
+          "known_class_state_counts": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "known_class_source_run_counts": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "diagnostic_class_counts": [
+            128,
+            65,
+            60,
+            67
+          ],
+          "mean_tv_diagnostic_to_truth": 0.017702501331932442,
+          "mean_tv_knn_to_truth": 0.020653754080203663,
+          "mean_tv_advantage_knn": -0.0029512527482712216,
+          "mean_kl_truth_to_diagnostic": 0.010400879022699297,
+          "mean_posterior_overconfidence_gap": 0.007723128593259186,
+          "mean_diagnostic_confidence": 0.7424278723669498,
+          "mean_true_mass_of_diagnostic_class": 0.7347047437736907,
+          "mean_ccg_regret": 0.000984528210807839,
+          "mean_knn_regret": 0.0009449765523738922,
+          "mean_regret_gap_ccg_minus_knn": 3.9551658433946554e-05,
+          "same_selection_rate": 0.571875,
+          "different_selection_count": 137,
+          "knn_closer_to_true_class_posterior_rate": 0.284375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.465625,
+          "knn_near_zero_gain_rate": 0.465625,
+          "signed_gap_sum": 0.012656530698862897,
+          "gap_contribution_per_all_condition_states": 3.9551658433946554e-05,
+          "fraction_of_total_signed_gap": 1.0,
+          "fraction_of_total_absolute_state_gap": 1.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 320,
+              "pearson": -0.06966309639412428,
+              "spearman": 0.22795597778506468
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 320,
+              "pearson": -0.01980420434294319,
+              "spearman": 0.2549872537271762
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 320,
+              "pearson": 0.0262800525684587,
+              "spearman": -0.2799706697746986
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 320,
+              "pearson": 0.028945383151812075,
+              "spearman": 0.07249653098756786
+            }
+          }
+        },
+        "high_confidence_wrong": {
+          "n_states": 2,
+          "n_source_runs": 2,
+          "known_class_state_counts": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "known_class_source_run_counts": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "diagnostic_class_counts": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "mean_tv_diagnostic_to_truth": 0.10297394217282715,
+          "mean_tv_knn_to_truth": 0.02756765955050633,
+          "mean_tv_advantage_knn": 0.07540628262232082,
+          "mean_kl_truth_to_diagnostic": 0.06075018018814442,
+          "mean_posterior_overconfidence_gap": 0.08847031577307934,
+          "mean_diagnostic_confidence": 0.8785379753235856,
+          "mean_true_mass_of_diagnostic_class": 0.7900676595505063,
+          "mean_ccg_regret": 0.00025554157406521005,
+          "mean_knn_regret": 0.00025554157406521005,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.5,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": 0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 2,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 2,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 2,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 2,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "diagnostic_correct": {
+          "n_states": 238,
+          "n_source_runs": 154,
+          "known_class_state_counts": [
+            73,
+            56,
+            53,
+            56
+          ],
+          "known_class_source_run_counts": [
+            40,
+            39,
+            36,
+            39
+          ],
+          "diagnostic_class_counts": [
+            73,
+            56,
+            53,
+            56
+          ],
+          "mean_tv_diagnostic_to_truth": 0.013914976402181615,
+          "mean_tv_knn_to_truth": 0.01829430478254684,
+          "mean_tv_advantage_knn": -0.004379328380365223,
+          "mean_kl_truth_to_diagnostic": 0.010470213136203357,
+          "mean_posterior_overconfidence_gap": 0.0026376627331557707,
+          "mean_diagnostic_confidence": 0.8681669924415344,
+          "mean_true_mass_of_diagnostic_class": 0.8655293297083785,
+          "mean_ccg_regret": 0.0009296357005375719,
+          "mean_knn_regret": 0.0010751332446400658,
+          "mean_regret_gap_ccg_minus_knn": -0.00014549754410249396,
+          "same_selection_rate": 0.46218487394957986,
+          "different_selection_count": 128,
+          "knn_closer_to_true_class_posterior_rate": 0.3067226890756303,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.6260504201680672,
+          "knn_near_zero_gain_rate": 0.6260504201680672,
+          "signed_gap_sum": -0.03462841549639356,
+          "gap_contribution_per_all_condition_states": -0.00010821379842622988,
+          "fraction_of_total_signed_gap": -2.7360116544026307,
+          "fraction_of_total_absolute_state_gap": 0.8315364475821145,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 238,
+              "pearson": -0.12283085372923029,
+              "spearman": 0.23538333825312338
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 238,
+              "pearson": -0.02297999206305553,
+              "spearman": 0.3255811241587725
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 238,
+              "pearson": 0.0486684789851215,
+              "spearman": -0.3322087776408688
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 238,
+              "pearson": 0.082817790124703,
+              "spearman": -0.12260783221685059
+            }
+          }
+        },
+        "diagnostic_wrong": {
+          "n_states": 82,
+          "n_source_runs": 76,
+          "known_class_state_counts": [
+            7,
+            24,
+            27,
+            24
+          ],
+          "known_class_source_run_counts": [
+            7,
+            23,
+            23,
+            23
+          ],
+          "diagnostic_class_counts": [
+            55,
+            9,
+            7,
+            11
+          ],
+          "mean_tv_diagnostic_to_truth": 0.028695561493892154,
+          "mean_tv_knn_to_truth": 0.027501911797792985,
+          "mean_tv_advantage_knn": 0.0011936496960991724,
+          "mean_kl_truth_to_diagnostic": 0.01019964098594361,
+          "mean_posterior_overconfidence_gap": 0.022483383162827636,
+          "mean_diagnostic_confidence": 0.37747774336998546,
+          "mean_true_mass_of_diagnostic_class": 0.3549943602071578,
+          "mean_ccg_regret": 0.0011438503747630043,
+          "mean_knn_regret": 0.0005672046894549985,
+          "mean_regret_gap_ccg_minus_knn": 0.0005766456853080057,
+          "same_selection_rate": 0.8902439024390244,
+          "different_selection_count": 9,
+          "knn_closer_to_true_class_posterior_rate": 0.21951219512195122,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.04728494619525647,
+          "gap_contribution_per_all_condition_states": 0.00014776545686017649,
+          "fraction_of_total_signed_gap": 3.736011654402632,
+          "fraction_of_total_absolute_state_gap": 0.1684635524178857,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 82,
+              "pearson": 0.07550271182589453,
+              "spearman": 0.31867351140060957
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 82,
+              "pearson": -0.029030009011964997,
+              "spearman": -0.04636433786619694
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 82,
+              "pearson": -0.12497452291859465,
+              "spearman": -0.005630115531889421
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 82,
+              "pearson": 0.2573917752086441,
+              "spearman": 0.34868584041123923
+            }
+          }
+        },
+        "diagnostic_wrong_below_0p8": {
+          "n_states": 80,
+          "n_source_runs": 76,
+          "known_class_state_counts": [
+            7,
+            23,
+            26,
+            24
+          ],
+          "known_class_source_run_counts": [
+            7,
+            23,
+            23,
+            23
+          ],
+          "diagnostic_class_counts": [
+            54,
+            9,
+            7,
+            10
+          ],
+          "mean_tv_diagnostic_to_truth": 0.02683860197691878,
+          "mean_tv_knn_to_truth": 0.027500268103975146,
+          "mean_tv_advantage_knn": -0.0006616661270563689,
+          "mean_kl_truth_to_diagnostic": 0.00893587750588859,
+          "mean_posterior_overconfidence_gap": 0.020833709847571345,
+          "mean_diagnostic_confidence": 0.3649512375711454,
+          "mean_true_mass_of_diagnostic_class": 0.34411752772357407,
+          "mean_ccg_regret": 0.001166058094780449,
+          "mean_knn_regret": 0.0005749962673397433,
+          "mean_regret_gap_ccg_minus_knn": 0.0005910618274407059,
+          "same_selection_rate": 0.8875,
+          "different_selection_count": 9,
+          "knn_closer_to_true_class_posterior_rate": 0.2125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.04728494619525647,
+          "gap_contribution_per_all_condition_states": 0.00014776545686017649,
+          "fraction_of_total_signed_gap": 3.736011654402632,
+          "fraction_of_total_absolute_state_gap": 0.1684635524178857,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 80,
+              "pearson": 0.08702002427600468,
+              "spearman": 0.3363296760346283
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 80,
+              "pearson": -0.023212635393280646,
+              "spearman": -0.0409193063525631
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 80,
+              "pearson": -0.1266057146858654,
+              "spearman": -0.002123171556029217
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 80,
+              "pearson": 0.3061691743934675,
+              "spearman": 0.3794204078422213
+            }
+          }
+        },
+        "budget_0": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0,
+          "mean_tv_knn_to_truth": 0.0,
+          "mean_tv_advantage_knn": 0.0,
+          "mean_kl_truth_to_diagnostic": 0.0,
+          "mean_posterior_overconfidence_gap": 0.0,
+          "mean_diagnostic_confidence": 0.25,
+          "mean_true_mass_of_diagnostic_class": 0.25,
+          "mean_ccg_regret": 0.0,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": 0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "budget_1": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            14,
+            18,
+            15,
+            17
+          ],
+          "mean_tv_diagnostic_to_truth": 0.04654388691584738,
+          "mean_tv_knn_to_truth": 0.05481139449091402,
+          "mean_tv_advantage_knn": -0.008267507575066644,
+          "mean_kl_truth_to_diagnostic": 0.02380696838494651,
+          "mean_posterior_overconfidence_gap": 0.031099460296971287,
+          "mean_diagnostic_confidence": 0.628084772938297,
+          "mean_true_mass_of_diagnostic_class": 0.5969853126413257,
+          "mean_ccg_regret": 0.0027042504131486013,
+          "mean_knn_regret": 0.0035249283537053923,
+          "mean_regret_gap_ccg_minus_knn": -0.0008206779405567912,
+          "same_selection_rate": 0.6875,
+          "different_selection_count": 20,
+          "knn_closer_to_true_class_posterior_rate": 0.3125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.125,
+          "knn_near_zero_gain_rate": 0.125,
+          "signed_gap_sum": -0.05252338819563464,
+          "gap_contribution_per_all_condition_states": -0.00016413558811135824,
+          "fraction_of_total_signed_gap": -4.149904064970467,
+          "fraction_of_total_absolute_state_gap": 0.5400305441234612,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.09037429680402548,
+              "spearman": -0.11454305857957676
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.042731600717375404,
+              "spearman": -0.0926152096128711
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.1613249631035482,
+              "spearman": -0.011062709915039977
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.04202149489531093,
+              "spearman": 0.11765508907279938
+            }
+          }
+        },
+        "budget_2": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            18,
+            15,
+            14,
+            17
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0276740567949264,
+          "mean_tv_knn_to_truth": 0.029393731552584387,
+          "mean_tv_advantage_knn": -0.001719674757657989,
+          "mean_kl_truth_to_diagnostic": 0.01075883618716143,
+          "mean_posterior_overconfidence_gap": 0.01033459675235347,
+          "mean_diagnostic_confidence": 0.8538690475619379,
+          "mean_true_mass_of_diagnostic_class": 0.8435344508095846,
+          "mean_ccg_regret": 0.0020894336654825475,
+          "mean_knn_regret": 0.0006548391582185101,
+          "mean_regret_gap_ccg_minus_knn": 0.0014345945072640367,
+          "same_selection_rate": 0.4375,
+          "different_selection_count": 36,
+          "knn_closer_to_true_class_posterior_rate": 0.5,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.40625,
+          "knn_near_zero_gain_rate": 0.40625,
+          "signed_gap_sum": 0.09181404846489835,
+          "gap_contribution_per_all_condition_states": 0.00028691890145280736,
+          "fraction_of_total_signed_gap": 7.2542824451211745,
+          "fraction_of_total_absolute_state_gap": 0.33309198966390974,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.025430975376652287,
+              "spearman": 0.1258974426259959
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.016652375575950257,
+              "spearman": 0.3283181523221237
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.08559322232805609,
+              "spearman": -0.3392581387624798
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.007386715174597067,
+              "spearman": -0.13963857550441258
+            }
+          }
+        },
+        "budget_4": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            15,
+            17
+          ],
+          "mean_tv_diagnostic_to_truth": 0.014294527740468233,
+          "mean_tv_knn_to_truth": 0.014376144361353123,
+          "mean_tv_advantage_knn": -8.161662088488958e-05,
+          "mean_kl_truth_to_diagnostic": 0.017438555344882124,
+          "mean_posterior_overconfidence_gap": -0.0028183788753788196,
+          "mean_diagnostic_confidence": 0.9801855765493257,
+          "mean_true_mass_of_diagnostic_class": 0.9830039554247045,
+          "mean_ccg_regret": 0.00012895570671152734,
+          "mean_knn_regret": 0.0005451152499455587,
+          "mean_regret_gap_ccg_minus_knn": -0.00041615954323403136,
+          "same_selection_rate": 0.328125,
+          "different_selection_count": 43,
+          "knn_closer_to_true_class_posterior_rate": 0.484375,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.796875,
+          "knn_near_zero_gain_rate": 0.796875,
+          "signed_gap_sum": -0.026634210766978007,
+          "gap_contribution_per_all_condition_states": -8.323190864680628e-05,
+          "fraction_of_total_signed_gap": -2.1043847955404487,
+          "fraction_of_total_absolute_state_gap": 0.1268771808491594,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.1188602322400194,
+              "spearman": 0.4888646997041676
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.045094403630260495,
+              "spearman": 0.6881385567319095
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.15565067936383925,
+              "spearman": -0.49453696940139674
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.07878481789885874,
+              "spearman": -0.5299636843778617
+            }
+          }
+        },
+        "budget_8": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 3.520842019577333e-08,
+          "mean_tv_knn_to_truth": 0.004687499996166783,
+          "mean_tv_advantage_knn": -0.004687464787746587,
+          "mean_kl_truth_to_diagnostic": 3.519650641671603e-08,
+          "mean_posterior_overconfidence_gap": -3.5207650007224034e-08,
+          "mean_diagnostic_confidence": 0.9999999647851889,
+          "mean_true_mass_of_diagnostic_class": 0.9999999999928388,
+          "mean_ccg_regret": 1.2686965189066612e-09,
+          "mean_knn_regret": 4.2911070467695093e-19,
+          "mean_regret_gap_ccg_minus_knn": 1.2686965184775503e-09,
+          "same_selection_rate": 0.40625,
+          "different_selection_count": 38,
+          "knn_closer_to_true_class_posterior_rate": 0.125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 1.0,
+          "knn_near_zero_gain_rate": 1.0,
+          "signed_gap_sum": 8.119657718256322e-08,
+          "gap_contribution_per_all_condition_states": 2.5373930369551007e-10,
+          "fraction_of_total_signed_gap": 6.415389739453496e-06,
+          "fraction_of_total_absolute_state_gap": 2.853634696507276e-07,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.8707586662286049,
+              "spearman": 0.15378674937459205
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.012201736668675743,
+              "spearman": 0.07113553258292772
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.8707580759018618,
+              "spearman": -0.055638685473753426
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.8707635282386891,
+              "spearman": -0.15127012403482082
+            }
+          }
+        }
+      }
+    },
+    {
+      "graph_seed": 2026111803,
+      "quality": "perturbed",
+      "checks": {
+        "n_states": 320,
+        "n_source_runs": 160,
+        "classes": 4,
+        "saved_diagnostic_and_true_posteriors_normalized": true,
+        "source_labels_aligned": true,
+        "same_choice_has_zero_regret_gap": true,
+        "unread_observations_remain_nan": true,
+        "k40_only_on_nonempty_context": true,
+        "all_reference_rows_on_empty_context": true
+      },
+      "strata": {
+        "all": {
+          "n_states": 320,
+          "n_source_runs": 160,
+          "known_class_state_counts": [
+            80,
+            80,
+            80,
+            80
+          ],
+          "known_class_source_run_counts": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "diagnostic_class_counts": [
+            129,
+            63,
+            56,
+            72
+          ],
+          "mean_tv_diagnostic_to_truth": 0.07028358262821836,
+          "mean_tv_knn_to_truth": 0.020653754080203663,
+          "mean_tv_advantage_knn": 0.0496298285480147,
+          "mean_kl_truth_to_diagnostic": 0.08605543247071504,
+          "mean_posterior_overconfidence_gap": 0.027030279114188937,
+          "mean_diagnostic_confidence": 0.7263165415366396,
+          "mean_true_mass_of_diagnostic_class": 0.6992862624224508,
+          "mean_ccg_regret": 0.007330508207828176,
+          "mean_knn_regret": 0.010039397361714702,
+          "mean_regret_gap_ccg_minus_knn": -0.0027088891538865237,
+          "same_selection_rate": 0.534375,
+          "different_selection_count": 149,
+          "knn_closer_to_true_class_posterior_rate": 0.396875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.421875,
+          "knn_near_zero_gain_rate": 0.421875,
+          "signed_gap_sum": -0.8668445292436876,
+          "gap_contribution_per_all_condition_states": -0.0027088891538865237,
+          "fraction_of_total_signed_gap": 1.0,
+          "fraction_of_total_absolute_state_gap": 1.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 320,
+              "pearson": -0.1882706548372461,
+              "spearman": 0.30793414536868063
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 320,
+              "pearson": -0.04648055912450331,
+              "spearman": 0.3900801265156849
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 320,
+              "pearson": -0.25896758934137387,
+              "spearman": -0.09756013096738674
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 320,
+              "pearson": -0.04092265794672164,
+              "spearman": 0.03491002973389859
+            }
+          }
+        },
+        "high_confidence_wrong": {
+          "n_states": 3,
+          "n_source_runs": 3,
+          "known_class_state_counts": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "known_class_source_run_counts": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "diagnostic_class_counts": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "mean_tv_diagnostic_to_truth": 0.3684845411810833,
+          "mean_tv_knn_to_truth": 0.1595927817563944,
+          "mean_tv_advantage_knn": 0.20889175942468888,
+          "mean_kl_truth_to_diagnostic": 0.8379919856554291,
+          "mean_posterior_overconfidence_gap": 0.365536078493923,
+          "mean_diagnostic_confidence": 0.8924480680156477,
+          "mean_true_mass_of_diagnostic_class": 0.5269119895217247,
+          "mean_ccg_regret": 0.03849557083846319,
+          "mean_knn_regret": 0.7935948655128074,
+          "mean_regret_gap_ccg_minus_knn": -0.7550992946743443,
+          "same_selection_rate": 0.6666666666666666,
+          "different_selection_count": 1,
+          "knn_closer_to_true_class_posterior_rate": 0.6666666666666666,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": -2.265297884023033,
+          "gap_contribution_per_all_condition_states": -0.007079055887571978,
+          "fraction_of_total_signed_gap": 2.613268939932609,
+          "fraction_of_total_absolute_state_gap": 0.4573854404964447,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 3,
+              "pearson": -0.9808070259821914,
+              "spearman": -0.8660254037844387
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 3,
+              "pearson": -0.9282621915017268,
+              "spearman": -0.8660254037844387
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 3,
+              "pearson": -0.9803933462901011,
+              "spearman": -0.8660254037844387
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 3,
+              "pearson": -0.2902831110124165,
+              "spearman": 0.0
+            }
+          }
+        },
+        "diagnostic_correct": {
+          "n_states": 225,
+          "n_source_runs": 151,
+          "known_class_state_counts": [
+            70,
+            52,
+            49,
+            54
+          ],
+          "known_class_source_run_counts": [
+            40,
+            39,
+            34,
+            38
+          ],
+          "diagnostic_class_counts": [
+            70,
+            52,
+            49,
+            54
+          ],
+          "mean_tv_diagnostic_to_truth": 0.04201586885392694,
+          "mean_tv_knn_to_truth": 0.014767240210096427,
+          "mean_tv_advantage_knn": 0.02724862864383051,
+          "mean_kl_truth_to_diagnostic": 0.04328262713490383,
+          "mean_posterior_overconfidence_gap": -0.010129949288842106,
+          "mean_diagnostic_confidence": 0.8544513083315478,
+          "mean_true_mass_of_diagnostic_class": 0.8645812576203901,
+          "mean_ccg_regret": 0.004025957904068733,
+          "mean_knn_regret": 0.002082615730396943,
+          "mean_regret_gap_ccg_minus_knn": 0.0019433421736717905,
+          "same_selection_rate": 0.4577777777777778,
+          "different_selection_count": 122,
+          "knn_closer_to_true_class_posterior_rate": 0.4088888888888889,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.6,
+          "knn_near_zero_gain_rate": 0.6,
+          "signed_gap_sum": 0.43725198907615287,
+          "gap_contribution_per_all_condition_states": 0.0013664124658629778,
+          "fraction_of_total_signed_gap": -0.5044180061419439,
+          "fraction_of_total_absolute_state_gap": 0.2440296479300359,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 225,
+              "pearson": 0.2745538886638394,
+              "spearman": 0.33853163376153045
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 225,
+              "pearson": 0.3047697407921564,
+              "spearman": 0.46718465694717604
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 225,
+              "pearson": -0.026543428762908154,
+              "spearman": -0.2578072254733022
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 225,
+              "pearson": -0.016074263744826952,
+              "spearman": -0.18132594916334763
+            }
+          }
+        },
+        "diagnostic_wrong": {
+          "n_states": 95,
+          "n_source_runs": 86,
+          "known_class_state_counts": [
+            10,
+            28,
+            31,
+            26
+          ],
+          "known_class_source_run_counts": [
+            10,
+            27,
+            25,
+            24
+          ],
+          "diagnostic_class_counts": [
+            59,
+            11,
+            7,
+            18
+          ],
+          "mean_tv_diagnostic_to_truth": 0.13723343104101385,
+          "mean_tv_knn_to_truth": 0.034595497456773434,
+          "mean_tv_advantage_knn": 0.1026379335842404,
+          "mean_kl_truth_to_diagnostic": 0.18735944510816258,
+          "mean_posterior_overconfidence_gap": 0.11504134638452564,
+          "mean_diagnostic_confidence": 0.42283946228554126,
+          "mean_true_mass_of_diagnostic_class": 0.3077981159010157,
+          "mean_ccg_regret": 0.01515707471673212,
+          "mean_knn_regret": 0.02888440648851992,
+          "mean_regret_gap_ccg_minus_knn": -0.0137273317717878,
+          "same_selection_rate": 0.7157894736842105,
+          "different_selection_count": 27,
+          "knn_closer_to_true_class_posterior_rate": 0.3684210526315789,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": -1.304096518319841,
+          "gap_contribution_per_all_condition_states": -0.004075301619749503,
+          "fraction_of_total_signed_gap": 1.5044180061419445,
+          "fraction_of_total_absolute_state_gap": 0.7559703520699639,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 95,
+              "pearson": -0.24355053738960827,
+              "spearman": 0.2972568814285391
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 95,
+              "pearson": -0.07466106136535341,
+              "spearman": 0.28135983406857895
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 95,
+              "pearson": -0.31354188668988625,
+              "spearman": 0.3890112087219196
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 95,
+              "pearson": -0.20394778238869954,
+              "spearman": 0.2054742843413947
+            }
+          }
+        },
+        "diagnostic_wrong_below_0p8": {
+          "n_states": 92,
+          "n_source_runs": 85,
+          "known_class_state_counts": [
+            10,
+            27,
+            29,
+            26
+          ],
+          "known_class_source_run_counts": [
+            10,
+            27,
+            24,
+            24
+          ],
+          "diagnostic_class_counts": [
+            58,
+            11,
+            7,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.12969263397122896,
+          "mean_tv_knn_to_truth": 0.03051949905569884,
+          "mean_tv_advantage_knn": 0.09917313491553012,
+          "mean_kl_truth_to_diagnostic": 0.1661431666120561,
+          "mean_posterior_overconfidence_gap": 0.10687303990269745,
+          "mean_diagnostic_confidence": 0.4075261381856466,
+          "mean_true_mass_of_diagnostic_class": 0.30065309828294906,
+          "mean_ccg_regret": 0.01439603679971915,
+          "mean_knn_regret": 0.003948195868162714,
+          "mean_regret_gap_ccg_minus_knn": 0.010447840931556434,
+          "same_selection_rate": 0.717391304347826,
+          "different_selection_count": 26,
+          "knn_closer_to_true_class_posterior_rate": 0.358695652173913,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.961201365703192,
+          "gap_contribution_per_all_condition_states": 0.003003754267822475,
+          "fraction_of_total_signed_gap": -1.1088509337906645,
+          "fraction_of_total_absolute_state_gap": 0.2985849115735193,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 92,
+              "pearson": 0.4405451767330965,
+              "spearman": 0.3602274238633931
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 92,
+              "pearson": 0.4706598186152494,
+              "spearman": 0.3284269394677879
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 92,
+              "pearson": 0.2994792188136293,
+              "spearman": 0.45912734931243965
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 92,
+              "pearson": 0.13418989317908445,
+              "spearman": 0.27787715761891063
+            }
+          }
+        },
+        "budget_0": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            64,
+            0,
+            0,
+            0
+          ],
+          "mean_tv_diagnostic_to_truth": 0.0,
+          "mean_tv_knn_to_truth": 0.0,
+          "mean_tv_advantage_knn": 0.0,
+          "mean_kl_truth_to_diagnostic": 0.0,
+          "mean_posterior_overconfidence_gap": 0.0,
+          "mean_diagnostic_confidence": 0.25,
+          "mean_true_mass_of_diagnostic_class": 0.25,
+          "mean_ccg_regret": 0.0,
+          "mean_knn_regret": 0.0,
+          "mean_regret_gap_ccg_minus_knn": 0.0,
+          "same_selection_rate": 1.0,
+          "different_selection_count": 0,
+          "knn_closer_to_true_class_posterior_rate": 0.0,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.0,
+          "knn_near_zero_gain_rate": 0.0,
+          "signed_gap_sum": 0.0,
+          "gap_contribution_per_all_condition_states": 0.0,
+          "fraction_of_total_signed_gap": -0.0,
+          "fraction_of_total_absolute_state_gap": 0.0,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": null,
+              "spearman": null
+            }
+          }
+        },
+        "budget_1": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            14,
+            16,
+            16,
+            18
+          ],
+          "mean_tv_diagnostic_to_truth": 0.14161500897866575,
+          "mean_tv_knn_to_truth": 0.05481139449091402,
+          "mean_tv_advantage_knn": 0.08680361448775173,
+          "mean_kl_truth_to_diagnostic": 0.14753574537965225,
+          "mean_posterior_overconfidence_gap": 0.06691931740140221,
+          "mean_diagnostic_confidence": 0.625204422557889,
+          "mean_true_mass_of_diagnostic_class": 0.5582851051564868,
+          "mean_ccg_regret": 0.02303217564421377,
+          "mean_knn_regret": 0.010551457422164363,
+          "mean_regret_gap_ccg_minus_knn": 0.012480718222049408,
+          "same_selection_rate": 0.515625,
+          "different_selection_count": 31,
+          "knn_closer_to_true_class_posterior_rate": 0.578125,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.109375,
+          "knn_near_zero_gain_rate": 0.109375,
+          "signed_gap_sum": 0.7987659662111621,
+          "gap_contribution_per_all_condition_states": 0.0024961436444098815,
+          "fraction_of_total_signed_gap": -0.9214639295331041,
+          "fraction_of_total_absolute_state_gap": 0.36029361264917287,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.5414550594981307,
+              "spearman": 0.2747805055021236
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.5768650252248331,
+              "spearman": 0.33678478817865654
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.26858062557309664,
+              "spearman": 0.13876155707200752
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": 0.02763630814146379,
+              "spearman": 0.11814134914381812
+            }
+          }
+        },
+        "budget_2": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            18,
+            14,
+            10,
+            22
+          ],
+          "mean_tv_diagnostic_to_truth": 0.16831108380410015,
+          "mean_tv_knn_to_truth": 0.029393731552584387,
+          "mean_tv_advantage_knn": 0.13891735225151577,
+          "mean_kl_truth_to_diagnostic": 0.22395028886714202,
+          "mean_posterior_overconfidence_gap": 0.051894725356748043,
+          "mean_diagnostic_confidence": 0.7878754045145631,
+          "mean_true_mass_of_diagnostic_class": 0.735980679157815,
+          "mean_ccg_regret": 0.011510178748249278,
+          "mean_knn_regret": 0.038630834577252325,
+          "mean_regret_gap_ccg_minus_knn": -0.02712065582900306,
+          "same_selection_rate": 0.359375,
+          "different_selection_count": 41,
+          "knn_closer_to_true_class_posterior_rate": 0.671875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.296875,
+          "knn_near_zero_gain_rate": 0.296875,
+          "signed_gap_sum": -1.735721973056196,
+          "gap_contribution_per_all_condition_states": -0.005424131165800612,
+          "fraction_of_total_signed_gap": 2.0023451893623814,
+          "fraction_of_total_absolute_state_gap": 0.5993362068170387,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": -0.3759584302074671,
+              "spearman": 0.2980261091469048
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": -0.15749088513161408,
+              "spearman": 0.3922005140156651
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.3799776835867973,
+              "spearman": -0.025909364656105372
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.11210877432038892,
+              "spearman": -0.2477959382587741
+            }
+          }
+        },
+        "budget_4": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            17,
+            17,
+            14,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 0.04146480460772298,
+          "mean_tv_knn_to_truth": 0.014376144361353123,
+          "mean_tv_advantage_knn": 0.02708866024636985,
+          "mean_kl_truth_to_diagnostic": 0.058764093549112245,
+          "mean_posterior_overconfidence_gap": 0.016364368563397295,
+          "mean_diagnostic_confidence": 0.9685298963685105,
+          "mean_true_mass_of_diagnostic_class": 0.9521655278051133,
+          "mean_ccg_regret": 0.0021101434105325373,
+          "mean_knn_regret": 0.001014694809156811,
+          "mean_regret_gap_ccg_minus_knn": 0.0010954486013757265,
+          "same_selection_rate": 0.359375,
+          "different_selection_count": 41,
+          "knn_closer_to_true_class_posterior_rate": 0.515625,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 0.703125,
+          "knn_near_zero_gain_rate": 0.703125,
+          "signed_gap_sum": 0.0701087104880465,
+          "gap_contribution_per_all_condition_states": 0.0002190897202751453,
+          "fraction_of_total_signed_gap": -0.08087806766135512,
+          "fraction_of_total_absolute_state_gap": 0.04036962182698673,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.09168457421024034,
+              "spearman": 0.4987800961043142
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.014476087404094808,
+              "spearman": 0.6581305894105297
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": 0.09146051178914139,
+              "spearman": -0.30287392864136065
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.03716218789717536,
+              "spearman": -0.5385163906519322
+            }
+          }
+        },
+        "budget_8": {
+          "n_states": 64,
+          "n_source_runs": 64,
+          "known_class_state_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "known_class_source_run_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "diagnostic_class_counts": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "mean_tv_diagnostic_to_truth": 2.7015750602906505e-05,
+          "mean_tv_knn_to_truth": 0.004687499996166783,
+          "mean_tv_advantage_knn": -0.004660484245563877,
+          "mean_kl_truth_to_diagnostic": 2.7034557668660276e-05,
+          "mean_posterior_overconfidence_gap": -2.701575060286114e-05,
+          "mean_diagnostic_confidence": 0.999972984242236,
+          "mean_true_mass_of_diagnostic_class": 0.9999999999928388,
+          "mean_ccg_regret": 4.323614529392082e-08,
+          "mean_knn_regret": 4.669731435569794e-19,
+          "mean_regret_gap_ccg_minus_knn": 4.323614529345385e-08,
+          "same_selection_rate": 0.4375,
+          "different_selection_count": 36,
+          "knn_closer_to_true_class_posterior_rate": 0.21875,
+          "ccg_negative_gain_rate": 0.0,
+          "knn_negative_gain_rate": 0.0,
+          "ccg_near_zero_gain_rate": 1.0,
+          "knn_near_zero_gain_rate": 1.0,
+          "signed_gap_sum": 2.7671132987810464e-06,
+          "gap_contribution_per_all_condition_states": 8.64722905869077e-09,
+          "fraction_of_total_signed_gap": -3.192167921040377e-06,
+          "fraction_of_total_absolute_state_gap": 5.587068014290661e-07,
+          "associations": {
+            "regret_gap_vs_diagnostic_tv": {
+              "n_states": 64,
+              "pearson": 0.9936874405748218,
+              "spearman": 0.17345542189121313
+            },
+            "regret_gap_vs_knn_tv_advantage": {
+              "n_states": 64,
+              "pearson": 0.026856140617555497,
+              "spearman": 0.13623466782431204
+            },
+            "regret_gap_vs_posterior_overconfidence": {
+              "n_states": 64,
+              "pearson": -0.9936874405748236,
+              "spearman": -0.09288418133849315
+            },
+            "regret_gap_vs_diagnostic_confidence": {
+              "n_states": 64,
+              "pearson": -0.9936874399351742,
+              "spearman": -0.18321353137677923
+            }
+          }
+        }
+      }
+    }
+  ]
+}

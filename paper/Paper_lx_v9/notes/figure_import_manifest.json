@@ -1,0 +1,84 @@
+[
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\direct_gain_stability_trajectory\\review_bundle\\analysis\\fresh\\figures\\training_stability.pdf",
+    "destination": "figures\\fig_stable_training.pdf",
+    "sha256": "ffa639fe72a303a0092cf6e9dfe398a100d7aaeb4b29f110f4f56e3d0bb36a82",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_applicability_mechanisms\\review\\figures_final\\hydraulic_budget_gap_attribution.pdf",
+    "destination": "figures\\fig_hydraulic_budget_gap_attribution.pdf",
+    "sha256": "0af357658a0a26ad7c34662387b9e3dbf02a56bb30a43c481966f0f70f89e6d6",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_applicability_mechanisms\\review\\figures_final\\controlled_selection_changes.pdf",
+    "destination": "figures\\fig_controlled_selection_changes.pdf",
+    "sha256": "760b3cabe508526e6a7d5a5bb85126b051fc448b59910def855f8d9949d9f2e3",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_applicability_mechanisms\\review\\figures_final\\controlled_estimation_changes.pdf",
+    "destination": "figures\\fig_controlled_estimation.pdf",
+    "sha256": "f9b64d6d135bd7e3218a93e8c0f2ac39b68a15aa6bdb151adf1abf147a79086f",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_applicability_mechanisms\\review\\figures_final\\reference_support_sensitivity.pdf",
+    "destination": "figures\\fig_reference_support.pdf",
+    "sha256": "af2191b131ad85c606ba3d293e05c541154033129103935ce466bc78b7d82d38",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_applicability_mechanisms\\review\\figures_final\\scm_true_outer_probability_probe.pdf",
+    "destination": "figures\\fig_true_outer_probe.pdf",
+    "sha256": "c3527b3bc0945293783c64dc700274b854184bc1eb33997ddad7b77bcf9e1795",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_condition_confirmation\\review\\review_bundle\\figures_final\\paired_low_budget_differences.pdf",
+    "destination": "figures\\fig_condition_contrasts.pdf",
+    "sha256": "1c5ca3ffe4ac9d2747b18423f1ce74ebdc663d707e0396853324b102425f3182",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_condition_confirmation\\review\\review_bundle\\figures_final\\adaptive_diagnosis_curves.pdf",
+    "destination": "figures\\fig_condition_curves.pdf",
+    "sha256": "ff732cbc9e9350d43cd7449167cbab721f46a7257b9e06e438f2c05b4d54fac8",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_condition_confirmation\\review\\review_bundle\\figures_final\\shared_candidate_estimation_and_selection.pdf",
+    "destination": "figures\\fig_condition_shared.pdf",
+    "sha256": "8f4b20f3a684c9a4a82e9834c2133f61f7ce0ee166fab6fd95f24ba7611e1349",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\ccg_condition_confirmation\\review\\review_bundle\\figures_final\\deployment_likelihood_trajectory_probe.pdf",
+    "destination": "figures\\fig_condition_deployment.pdf",
+    "sha256": "7845259e3652714864fc855f5aeb15098bcda9cda68073ab129247a344816a6b",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\direct_gain_stability_trajectory\\review_bundle\\analysis\\fresh\\figures\\adaptive_bac_nll.pdf",
+    "destination": "figure_data\\new_experiments\\source_figures\\adaptive_bac_nll.pdf",
+    "sha256": "b2abf78271ff4eb400cf6b71bf5d5133316c867776bfbf9a9db7c9d60632a0bf",
+    "unchanged": true
+  },
+  {
+    "source": "E:\\LX_Graduate\\lx_开题\\lx_开题_PPT\\research_notes\\direct_gain_stability_trajectory\\review_bundle\\analysis\\fresh\\figures\\shared_state_gain.pdf",
+    "destination": "figure_data\\new_experiments\\source_figures\\shared_state_gain.pdf",
+    "sha256": "3337f1a48fd793e45ed401e89e91348f7d63fb6440939f25e70315ace735ef52",
+    "unchanged": true
+  },
+  {
+    "destination": "figures\\fig_stable_gain_combined.pdf",
+    "sha256": "0f5fd3d58250964d3d5ec2ea050d3525a92369a59dc0ae93bb1480b8a490d905",
+    "operation": "Vector composition only; shared top legend; bottom titles relabeled c/d; no data or axis changes",
+    "inputs": [
+      "adaptive_bac_nll.pdf",
+      "shared_state_gain.pdf"
+    ],
+    "pymupdf": "1.24.14"
+  }
+]

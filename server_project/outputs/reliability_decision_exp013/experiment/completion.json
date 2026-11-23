@@ -1,0 +1,27 @@
+{
+  "version": "decision_exp013_v1",
+  "status": "completed",
+  "completed_utc": "2026-11-18T09:00:45.798068Z",
+  "seconds": 44.64698677600245,
+  "primary": "joint_gate",
+  "scm": {
+    "conditions": 6,
+    "unique_source_runs": 960,
+    "states_across_conditions": 3840,
+    "state_method_rows": 34560,
+    "candidate_rows": 34560,
+    "no_refitting": true
+  },
+  "tep": {
+    "requested": 560,
+    "runs": 560,
+    "excluded": 0,
+    "methods": 8,
+    "budget_metric_rows": 144,
+    "same_full41_endpoint": true,
+    "old_seed_disjoint": true,
+    "no_replacements": true
+  },
+  "scope": "independent_run_confirmation",
+  "source_files": 702
+}

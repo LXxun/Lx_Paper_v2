@@ -1,0 +1,226 @@
+\section{Methodology}
+\label{sec:method}
+
+The proposed framework estimates the value of an unread channel for a fixed diagnostic model. Cross-fitted contextual gain (\ccg) first uses historical runs to estimate class-conditional gains in the current observed context. Its extension, \ccgg, learns a state-dependent mixture of diagnostic and neighborhood class weights from held-out acquisition outcomes. The two components address different sources of error: estimating what a channel would contribute within each class, and deciding how much weight to assign to those classes when selecting a channel.
+
+\subsection{Problem formulation}
+\label{sec:method_state}
+
+Let $X=(X_1,\ldots,X_D)$ contain the features of $D$ physical channels, with $X_j\in\mathbb R^{p_j}$, and let $Y\in\{1,\ldots,C\}$ be the fault class. A complete labeled training set $\mathcal D_{\mathrm{tr}}=\{(x_i,y_i)\}_{i=1}^{N}$ is available offline. During diagnosis, the state is $s=(S,x_S,q)$, where $S\subseteq\{1,\ldots,D\}$ is the set of acquired channels, $x_S$ contains their features, and $q$ is the current class distribution. Reading a channel reveals all its $p_j$ features together at unit cost. Given a budget $B\leq D$, an acquisition policy selects distinct channels and returns the diagnostic distribution after $B$ reads. Neither the query label nor its unread values is an input to that policy. At depth $t=|S|$, an action is permitted only if $t<B$. A candidate estimate remains mathematically defined whenever $t<D$, including a terminal state $t=B<D$; evaluating that estimate does not authorize a further action under budget $B$.
+
+We first describe the scalar-channel implementation used for TEP and the controlled mechanisms, where $p_j=1$. Its diagnostic model is a Gaussian classifier with conditional independence between channels and a uniform class prior. For class $c$, channel $j$, and observed value $v$, define
+\begin{align}
+\ell_{cj}(v)
+ &= -\frac{1}{2}\left[\log(2\pi\sigma_{cj}^{2})
+       +\frac{(v-\mu_{cj})^{2}}{\sigma_{cj}^{2}}\right],
+       \label{eq:diagnostic_likelihood}\\
+q_c(S,x_S)
+ &=\frac{\pi_c\exp\!\left(\sum_{k\in S}\ell_{ck}(x_k)\right)}
+          {\sum_{d=1}^{C}\pi_d\exp\!\left(\sum_{k\in S}\ell_{dk}(x_k)\right)},
+       \qquad \pi_c=1/C.
+       \label{eq:diagnostic_posterior}
+\end{align}
+The means $\mu_{cj}$ and positive variances $\sigma_{cj}^{2}$ are fitted from training data and then frozen. Reading $j\notin S$ with value $v$ multiplies $q_c$ by $\exp\ell_{cj}(v)$ and normalizes across classes. Its change in the log probability assigned to class $c$ is
+\begin{equation}
+\delta_j(c,v;q)
+ =\ell_{cj}(v)-\log\sum_{d=1}^{C}q_d\exp\ell_{dj}(v).
+\label{eq:diagnostic_increment}
+\end{equation}
+
+For a fixed fitted model, the desired one-step acquisition value is
+\begin{equation}
+g_j(s)=\mathbb E_{P}\!\left[\delta_j(Y,X_j;q)\mid X_S=x_S\right],
+\qquad j\notin S,
+\label{eq:true_gain_objective}
+\end{equation}
+where $P$ denotes the data-generating distribution. Thus, $g_j(s)$ measures the expected improvement in the model's true-class log score, in nats. It can be negative when additional evidence reinforces a model error. This target concerns the usefulness of the fixed diagnostic update, rather than information gain calculated under the assumption that the diagnostic model is correct. Since $P$ is unavailable in deployment, the policy estimates $g_j(s)$ and greedily selects its largest value at each step. The budget counts channels, irrespective of the time samples or statistics used to represent each channel. Section~\ref{sec:method_grouped} gives the grouped-channel implementation.
+
+\subsection{Overall framework}
+\label{sec:method_framework}
+
+Figure~\ref{fig:overview} separates offline estimation from online acquisition. Offline, cross-fitting produces fold-excluded diagnostic fits for the historical reference bank; the scalar implementation precomputes their reference likelihoods. For CCG-G, a second, nested construction produces partially observed training states together with the realized gain of every unread candidate. These outcomes train a small gate that combines two sources of class weights: the frozen diagnostic posterior and an empirical distribution obtained from neighboring historical runs.
+
+Online, the observed values determine class-specific context weights over the reference bank. Combining these weights with reference likelihoods yields a table $H(s)\in\mathbb R^{C\times D}$ of candidate gains conditional on each class. \ccg\ averages this table using $q$. \ccgg\ instead uses learned outer weights $r(s)$, while retaining $q$ inside the gain calculation. The selected channel is read, the original diagnostic model is updated, and the procedure repeats. Consequently, the extension changes evidence acquisition without changing the classifier or the within-class gain estimator at a shared state. A separate stopping analysis examines whether these acquisition scores also identify when another read is worthwhile.
+
+\input{figures/method_overview}
+
+\subsection{Cross-fitted contextual gain estimation}
+\label{sec:method_ccg}
+
+The reference bank retains all training runs. Five stratified folds provide, for each reference $i$, log likelihoods $\ell^{\mathrm{oof}}_{icj}$ obtained from a model fitted without the fold containing that reference. Each fit estimates its own preprocessing and diagnostic parameters. Fold-excluded fits supply the reference likelihoods, whereas a full-training fit supplies online diagnostic updates. The reference increments are therefore held-out surrogates for the deployed model's diagnostic gain.
+
+To condition historical outcomes on the currently observed measurements, let $I_c=\{i:y_i=c\}$ and $n_c=|I_c|$. For a nonempty observed set, define the within-class distance and normalized kernel weight by
+\begin{equation}
+d_{ic}(s)=\frac{1}{|S|}\sum_{k\in S}
+       \frac{(x_k-x_{ik})^2}{\sigma_{ck}^{2}},
+\qquad
+w_{ic}(s)=\frac{\exp[-d_{ic}(s)/(2h^2)]}
+                  {\sum_{l\in I_c}\exp[-d_{lc}(s)/(2h^2)]}.
+\label{eq:context_kernel}
+\end{equation}
+Query and reference values use the same coordinates, and the denominator in the distance uses the fixed diagnostic variance. Averaging over $S$ prevents distance from increasing solely because more channels have been acquired. Only observed query coordinates enter this calculation; unread values come exclusively from historical references.
+
+A concentrated kernel may base its estimate on very few runs. We therefore compute the effective sample size $E_c$ and shrink the kernel toward uniform class-wise weights:
+\begin{equation}
+E_c=\left(\sum_{i\in I_c}w_{ic}^{2}\right)^{-1},\qquad
+\rho_c=\frac{E_c}{E_c+\kappa},\qquad
+\widetilde w_{ic}=\rho_c w_{ic}+\frac{1-\rho_c}{n_c}.
+\label{eq:ess_shrinkage}
+\end{equation}
+A smaller effective sample size increases the contribution of the class-wide reference average, moderating reliance on a concentrated neighborhood. Appendix~\ref{app:ess-diagnostic} evaluates this shrinkage separately. If $S=\varnothing$, the weights are uniform within each class. The frozen experiments use bandwidth $h=0.5$ and shrinkage parameter $\kappa=8$.
+
+The class-conditional gain table is then
+\begin{equation}
+H_{cj}(s)=\sum_{i\in I_c}\widetilde w_{ic}(s)
+ \left[\ell^{\mathrm{oof}}_{icj}
+ -\log\sum_{d=1}^{C}q_d\exp\ell^{\mathrm{oof}}_{idj}\right],
+\qquad j\notin S.
+\label{eq:conditional_gain_table}
+\end{equation}
+For any class-weight vector $r$ on the probability simplex, write
+\begin{equation}
+G_j(r;s)=\sum_{c=1}^{C}r_cH_{cj}(s),
+\qquad
+G^{\mathrm{CCG}}_j(s)=G_j(q;s).
+\label{eq:ccg_outer_aggregation}
+\end{equation}
+Context weights identify relevant reference outcomes within each class, whereas the outer weights determine the relative contribution of the classes. Historical runs retain the correspondence between observed context and candidate outcomes even though the diagnostic likelihood factorizes across channels. After every acquisition, both the context weights and the mixture denominator in Eq.~\eqref{eq:conditional_gain_table} are recomputed for the new state. These operations produce a contextual empirical estimate of the acquisition target in Eq.~\eqref{eq:true_gain_objective}.
+
+\subsection{Grouped channels and conditional diagnostic updates}
+\label{sec:method_grouped}
+
+The hydraulic tasks use $p_j=16$ statistics per physical channel and a shared-covariance Gaussian diagnostic model. Let $z$ concatenate the training-standardized features, let $O=O(S)$ index the coordinates of the observed channels, and let $J_j$ index candidate channel $j$. The frozen model is $z\mid Y=c\sim\mathcal N(\mu_c,\Sigma)$ with uniform class priors. The current posterior is calculated from the Gaussian marginal on $O$. For an unread channel, the conditional mean and covariance are
+\begin{align}
+ m_{cj\mid O}(s)&=\mu_{c,J_j}+\Sigma_{J_jO}\Sigma_{OO}^{-1}(z_O-\mu_{c,O}),
+ \label{eq:grouped_mean}\\
+ V_{j\mid O}&=\Sigma_{J_jJ_j}-\Sigma_{J_jO}\Sigma_{OO}^{-1}\Sigma_{OJ_j}.
+ \label{eq:grouped_covariance}
+\end{align}
+At $O=\varnothing$, these reduce to the marginal parameters. Replacing $\ell_{cj}(v)$ by the conditional log density
+\begin{equation}
+ \ell_{cj}(v;s)=\log\mathcal N(v;m_{cj\mid O}(s),V_{j\mid O})
+ \label{eq:grouped_likelihood}
+\end{equation}
+in Eq.~\eqref{eq:diagnostic_increment} gives the exact log-score increment of revealing the entire channel. Here $v$ is expressed in the corresponding fit's standardized coordinates. Updating with this density agrees with recomputing the joint posterior on $O\cup J_j$.
+
+CCG retains the class-conditional table and outer aggregation in Eqs.~\eqref{eq:conditional_gain_table}--\eqref{eq:ccg_outer_aggregation}. Each reference's fold-excluded model now evaluates its candidate value conditional on the query's observed state. That fit's scaler transforms both the observed query and the reference candidate. The resulting reference likelihoods depend on the state and are calculated online from frozen parameters. Context distance averages squared differences over the observed channels and their features, using the class-wise empirical diagonal variances with the original variance floor. These kernel scales are distinct from the diagnostic covariance $\Sigma$; $h$ and $\kappa$ remain unchanged. Thus, the adaptation incorporates within-channel feature groups and conditional diagnostic updates while retaining CCG's reference-weighting mechanism. All hydraulic acquisition controls use the same fitted diagnostic backend.
+
+\subsection{Gain-supervised class weighting}
+\label{sec:method_gate}
+
+Using $q$ in both the diagnostic update and the outer expectation ties acquisition to the model's current class belief. We introduce an alternative class distribution from the observed reference neighborhood and learn how much it should influence acquisition. Neighbors are selected by mean squared distance over observed channels, with each channel standardized using the eligible training pool. Among the $k=40$ nearest eligible references, let $m_c$ be the class counts, $N_c$ the eligible class counts, and $k_s$ the number of selected neighbors. Frequency correction aligns the neighborhood with the uniform diagnostic prior, and a total pseudocount of one gives
+\begin{equation}
+v_c=\frac{m_c/N_c}{\sum_d m_d/N_d},\qquad
+p^{\mathrm{NN}}_c(s)=\frac{k_s v_c+1/C}{k_s+1}.
+\label{eq:neighbor_distribution}
+\end{equation}
+At the empty state, $p^{\mathrm{NN}}$ is uniform and no neighbor search is performed. This distribution provides acquisition weights; it is not a replacement diagnostic output.
+
+The gate uses seven state features:
+\begin{equation}
+\phi(s)=\left[
+ \frac{|S|}{D},\,
+ \frac{\mathcal H(q)}{\log C},\,
+ \frac{\mathcal H(p^{\mathrm{NN}})}{\log C},\,
+ \frac{\|q-p^{\mathrm{NN}}\|_1}{2},\,
+ \max_cq_c,\,
+ \max_cp^{\mathrm{NN}}_c,\,
+ \log(1+\overline d_{\mathrm{NN}})
+ \right]^{\!\top},
+\label{eq:gate_features}
+\end{equation}
+where $\mathcal H(p)=-\sum_cp_c\log p_c$ and $\overline d_{\mathrm{NN}}$ is the mean squared distance of the selected neighbors, set to zero at the empty state. The features encode acquisition depth, distribution concentration, disagreement, and neighborhood distance. Weighted training-state means and standard deviations transform $\phi(s)$ into standardized features $z(s)$. With intercept $\beta_0$ and slopes $\beta\in\mathbb R^7$, the gate is
+\begin{align}
+\alpha_\beta(s)&=\frac{1}{1+\exp[-\beta_0-\beta^{\top}z(s)]},
+\qquad
+r_\beta(s)=(1-\alpha_\beta(s))q+\alpha_\beta(s)p^{\mathrm{NN}}(s),
+\label{eq:outer_gate}\\
+G^{\text{CCG-G}}_j(s)&=\sum_{c=1}^{C}r_{\beta,c}(s)H_{cj}(s).
+\label{eq:gated_gain}
+\end{align}
+One scalar $\alpha_\beta(s)$ applies to every candidate in the state. Equivalently, the gate interpolates between two candidate-score vectors:
+\begin{equation}
+G^{\text{CCG-G}}_j(s)
+=G_j(q;s)+\alpha_\beta(s)\big[G_j(p^{\mathrm{NN}};s)-G_j(q;s)\big].
+\label{eq:score_interpolation}
+\end{equation}
+Setting $\alpha=0$ recovers \ccg, while $\alpha=1$ uses neighborhood weights with the same gain table. Throughout this interpolation, $q$ remains the distribution in the logarithmic denominator of Eq.~\eqref{eq:conditional_gain_table} and in the diagnostic update. The training target is therefore whether the changed weights predict useful diagnostic increments, rather than whether the mixture alone better predicts the class label.
+
+\subsection{Nested outcome supervision and acquisition algorithm}
+\label{sec:method_training}
+
+Complete training runs provide the outcomes needed to supervise gain prediction. For a query in outer fold $f$, its diagnostic fit, preprocessing, reference bank, and neighborhood pool exclude every run in $f$. A reference belonging to another fold $g$ receives likelihood terms from a fit excluding both $f$ and $g$. Excluding the reference fold alone would still allow the query to influence that likelihood fit. Five outer fits and ten distinct unordered fold-pair fits implement this nested construction without using evaluation trajectories or the conditional oracle.
+
+Fixed random channel masks generate partially observed states at several budgets for each training run. Let $u$ index a resulting state, $y_u$ its source run's class, and $J_u$ its unread candidates. After the allowed observations have formed $q_u$, $H(s_u)$, and $p^{\mathrm{NN}}(s_u)$, the complete historical run supplies the target
+\begin{equation}
+\Delta_{uj}=\ell^{(-f)}_{y_u j}(x_{uj})
+ -\log\sum_{c=1}^{C}q^{(-f)}_{u,c}
+                   \exp\ell^{(-f)}_{cj}(x_{uj}),
+\qquad j\in J_u,
+\label{eq:training_gain_target}
+\end{equation}
+where $(-f)$ denotes the outer diagnostic fit. This is the realized true-class log-score increment of the held-out training query. Its label and unread values are used only to construct offline outcomes; every candidate, including those with negative increments, contributes to supervision.
+
+Define $e_{uj}=G_j(r_\beta;s_u)-\Delta_{uj}$ and the candidate mean error $\overline e_u=|J_u|^{-1}\sum_{j\in J_u}e_{uj}$. We separate the within-state error into centered and level components:
+\begin{equation}
+R_u=\frac{1}{|J_u|}\sum_{j\in J_u}(e_{uj}-\overline e_u)^2,
+\qquad Z_u=\overline e_u^{\,2},
+\qquad
+R_u+Z_u=\frac{1}{|J_u|}\sum_{j\in J_u}e_{uj}^{2}.
+\label{eq:gain_error_decomposition}
+\end{equation}
+The centered component captures error in relative candidate gains, while the level component retains their shared displacement. The \ccgg\ objective is the normalized candidate mean squared error with slope regularization:
+\begin{align}
+\mathcal L(\beta_0,\beta)
+ &=\sum_u\omega_u\frac{R_u+Z_u}{s_\Delta^2}
+   +\frac{0.01}{2}\|\beta\|_2^2,
+\label{eq:gain_training_objective}\\
+s_\Delta^2
+ &=\max\!\left\{\sum_u\omega_u
+       \frac{\sum_{j\in J_u}\Delta_{uj}^{2}}{|J_u|},10^{-8}\right\}.
+\label{eq:gain_target_scale}
+\end{align}
+The normalized weights $\omega_u$ give equal total weight to classes, equal weight to runs within each class, and equal weight to states within each run. Candidates receive equal weight within a state, and the intercept is unpenalized. All four sigmoid gates in the original objective comparison use identical training states and feature standardization. Centered-only, level-only, and class-NLL variants compare training objectives at matched gate capacity and under the prespecified regularization settings; a constant mixture under the joint objective tests the role of state dependence. The common scale $s_\Delta^2$ is calculated from training targets and reused by all gain-objective variants. Optimization details and exact state budgets are given in Appendix~\ref{app:gate_training_details}. The TEP training grid includes $t=16$, whereas the recorded deployment policy is capped at 16 reads. These terminal-grid states supervise a general candidate estimator; action-level claims within that cap concern $t<16$.
+
+\label{sec:method_online}
+Algorithm~\ref{alg:ccgg} gives the scalar-channel fixed-budget procedure after the diagnostic parameters, reference bank, and gate have been frozen. CCG uses $r=q$ and omits the gate step; its grouped-channel version uses the conditional likelihood in Eq.~\eqref{eq:grouped_likelihood}. Ties use the smallest channel index. The acquisition scorer exposes only observed query entries and represents unread entries by NaN, checked at the interface. The direct regression control replaces these missing entries by zero after applying the observed mask and includes that mask as an input.
+
+\begin{algorithm}[t]
+\caption{Fixed-budget acquisition with \ccgg}
+\label{alg:ccgg}
+\begin{algorithmic}[1]
+\Require Frozen diagnostic parameters, reference bank, gate parameters, budget $B\leq D$
+\State $S\gets\varnothing$; $q_c\gets1/C$ for $c=1,\ldots,C$
+\For{$t=0,\ldots,B-1$}
+  \State Form context weights $\widetilde w(s)$ and gain table $H(s)$ using Eqs.~\eqref{eq:context_kernel}--\eqref{eq:conditional_gain_table}
+  \State Compute $p^{\mathrm{NN}}(s)$, $z(s)$, and outer weights $r_\beta(s)$ using Eqs.~\eqref{eq:neighbor_distribution}--\eqref{eq:outer_gate}
+  \State $j^*\gets\operatorname*{arg\,max}_{j\notin S}\sum_c r_{\beta,c}(s)H_{cj}(s)$
+  \State Acquire $x_{j^*}$; $S\gets S\cup\{j^*\}$
+  \State $\widetilde q_c\gets q_c\exp\ell_{cj^*}(x_{j^*})$ for each class $c$
+  \State $q_c\gets\widetilde q_c/\sum_d\widetilde q_d$ for each class $c$
+\EndFor
+\State \Return Diagnostic distribution $q$, observed set $S$, and acquisition order
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Method properties and computational cost}
+\label{sec:method_properties}
+
+The separation between diagnostic probabilities and acquisition weights makes the effect of the correction explicit. For any two outer distributions $r$ and $r'$ at a shared state,
+\begin{equation}
+G_j(r;s)-G_j(r';s)=(r-r')^{\top}H_{:j}(s),
+\label{eq:gain_projection}
+\end{equation}
+where $H_{:j}$ is the class-wise gain vector for candidate $j$. Thus, the effect of a class-weight change depends on its projection onto each candidate's gain vector. A reduction in class-probability error alone does not establish a reduction in gain-prediction error, which motivates training the gate on acquisition outcomes.
+
+The centered loss also has a direct pairwise interpretation. Writing $m_u=|J_u|$,
+\begin{equation}
+R_u=\frac{1}{2m_u^2}\sum_{j\in J_u}\sum_{k\in J_u}
+\left[\big(G_j-G_k\big)-\big(\Delta_{uj}-\Delta_{uk}\big)\right]^2,
+\label{eq:pairwise_error_identity}
+\end{equation}
+where both estimated gains are evaluated at $s_u$. This identity relates centered regression error to errors in candidate gain differences. Adding a common constant to all candidate scores leaves their maximizer unchanged but can change whether the maximum exceeds a stopping threshold. Retaining $Z_u$ therefore preserves a quantity relevant to stopping that centered supervision would discard. The joint objective is ordinary candidate MSE, retaining both relative differences and absolute gain levels.
+
+These distinctions motivate evaluating selection and stopping separately. A zero-threshold probe stops when the largest estimated gain becomes nonpositive, after at least one read and subject to a finite cap. An auxiliary ridge model instead calibrates the already selected candidate's gain on development runs while retaining its acquisition path. Appendix~\ref{app:stopping_calibration} specifies that calibration and its cost-matched controls. Neither stopping variant changes the \ccgg\ ranking rule. Independently of acquisition order, the full-channel diagnostic endpoint is identical: scalar updates sum the same channel likelihoods, while conditional grouped updates recover the same joint posterior.
+
+For the scalar, conditionally independent implementation with $N$ references, $C$ classes, and $D$ channels, the stored likelihood tensor requires $O(NCD)$ memory. The implemented gain computation evaluates all $D$ channels and reduces likelihoods across classes and references, costing $O(NCD)$ per state. Context distances cost $O(ND)$, and neighborhood lookup uses a stable full sort costing $O(N\log N)$. Outer aggregation costs $O(CD)$; the seven-feature scalar gate adds constant parameter dimension. Total acquisition cost is therefore $O\!\left(B[NCD+N\log N]\right)$ for $B$ reads, excluding offline model fitting. A GPU batch of $L$ states can use $O(LNCD)$ temporary memory, whereas the NumPy implementation processes candidate channels sequentially. The grouped implementation additionally solves conditional-covariance systems and evaluates multivariate reference likelihoods, caching factorizations by observed mask and fitted model. During gate training, Eq.~\eqref{eq:score_interpolation} permits the candidate losses to be reduced to per-state quadratic coefficients in $\alpha$; after this preprocessing, one gate objective and gradient evaluation costs $O(MF)$ for $M$ training states and $F=7$ features.

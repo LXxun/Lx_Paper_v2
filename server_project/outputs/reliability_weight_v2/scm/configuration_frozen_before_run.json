@@ -1,0 +1,50 @@
+{
+  "version": "outer_weight_shared_state_v2",
+  "started_utc": "2026-11-18T07:41:03.786231Z",
+  "primary_method": "gate",
+  "source_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_confirmation_v1/scm",
+  "source_version": "shared_state_mechanism_gain_v1",
+  "evaluation_reuses_exp007": true,
+  "graph_seeds": [
+    2026111801,
+    2026111802,
+    2026111803
+  ],
+  "qualities": [
+    "clean",
+    "perturbed"
+  ],
+  "single_factor_methods": [
+    "q",
+    "neighbor",
+    "half",
+    "global",
+    "temperature",
+    "gate",
+    "true_weight_probe"
+  ],
+  "background_method": "background_knn_full",
+  "fixed_diagnostic_member": 0,
+  "h": 0.5,
+  "kappa": 8.0,
+  "calibration_base_seed": 2026111809,
+  "calibration_seed_derivation": "SeedSequence([base,graph_seed,quality_index]).uint64",
+  "bootstrap_draws": 2000,
+  "negative_gain_tolerance": 0.002,
+  "kl_definition": "KL(true conditional class posterior || outer weight), metric-only floor",
+  "kl_probability_floor": 1e-300,
+  "code_sha256": {
+    "run_weight_scm_v2.py": "398ff771fac64fef3904d2e0de0908c15d9931649171f1b770f7cdf4797fd441",
+    "reliability_weight_core.py": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+    "reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0"
+  },
+  "protocol_sha256": "436f0b79e53d840fc2d4004bcbcf7089bd7b9ca635dbc54b755383e005bd339c",
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "device": "cuda:0",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8"
+  }
+}

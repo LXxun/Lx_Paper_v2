@@ -1,0 +1,209 @@
+{
+  "status": "completed",
+  "experiment": "EXP-014",
+  "created_utc": "2026-11-18T09:47:38.050839+00:00",
+  "protocol_sha256": "0b95ba458e8ba49db1c8ec8e858339ab2a41901bbdf061d3315a4768049dd44d",
+  "stopping_lock_sha256": "f12004576b831142994c5c3ea93fb8c90adfe6345f8c32cacc1ca6da182770e4",
+  "core_and_driver_tests_passed": 19,
+  "independent_checks": {
+    "checks_passed": true,
+    "training_models": 3,
+    "fold_models": 60,
+    "development_runs": 278,
+    "policy_families": 7,
+    "locked_budget_policies": 42,
+    "confirmation_conditions": 3,
+    "independent_confirmation_runs": 560,
+    "deployment_rows": 228,
+    "same_cost_comparisons": 180,
+    "bootstrap_draws_per_statistic": 2000,
+    "all_cost_identities_passed": true,
+    "all_metrics_and_intervals_independently_reproduced": true,
+    "all_neighbor_features_observed_only_reconstructed": true,
+    "source_files_unchanged": true
+  },
+  "server_independent_report": {
+    "checks_passed": true,
+    "completed_utc": "2026-11-18T09:37:35.795942+00:00",
+    "source_dir": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014/experiment",
+    "script_sha256": "eb9e7bb48ae98bbf63dff160170b84e8457ca4b4fd9f85ec334194ba163fa044",
+    "helper_sha256": "3eb06dfe63a1254ab837932e006a9b155007ef0601511c70d949df72a371db5c",
+    "checks": {
+      "training_models": 3,
+      "fold_models": 60,
+      "development_runs": 278,
+      "policy_families": 7,
+      "locked_budget_policies": 42,
+      "confirmation_conditions": 3,
+      "independent_confirmation_runs": 560,
+      "deployment_rows": 228,
+      "same_cost_comparisons": 180,
+      "bootstrap_draws_per_statistic": 2000,
+      "all_cost_identities_passed": true,
+      "all_metrics_and_intervals_independently_reproduced": true,
+      "all_neighbor_features_observed_only_reconstructed": true,
+      "source_files_unchanged": true
+    }
+  },
+  "development": {
+    "version": "stopping_exp014_v1",
+    "status": "completed",
+    "completed_utc": "2026-11-18T09:32:19.603718Z",
+    "seconds": 1.845002988993656,
+    "phase": "development",
+    "source_files": 68,
+    "result": {
+      "models": 3,
+      "families": 7,
+      "validation_runs": 278
+    }
+  },
+  "confirmation": {
+    "version": "stopping_exp014_v1",
+    "status": "completed",
+    "completed_utc": "2026-11-18T09:36:23.245718Z",
+    "seconds": 44.54152549299761,
+    "phase": "evaluate",
+    "source_files": 666,
+    "result": {
+      "input_audit": {
+        "requested": 560,
+        "accepted": 560,
+        "excluded": [],
+        "counts_by_fault": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 20,
+          "6": 20,
+          "7": 20,
+          "8": 20,
+          "9": 20,
+          "10": 20,
+          "11": 20,
+          "12": 20,
+          "13": 20,
+          "14": 20,
+          "15": 20,
+          "16": 20,
+          "17": 20,
+          "18": 20,
+          "19": 20,
+          "20": 20,
+          "21": 20,
+          "22": 20,
+          "23": 20,
+          "24": 20,
+          "25": 20,
+          "26": 20,
+          "27": 20,
+          "28": 20
+        },
+        "prior_records": 3360,
+        "prior_unique_actual_seeds": 3360,
+        "all_actual_seeds_unique_and_disjoint": true,
+        "no_replacements": true,
+        "extractor_split_ignored": true
+      },
+      "conditions": [
+        "clean",
+        "noise_005",
+        "noise_010"
+      ],
+      "policies_per_condition": 76,
+      "comparisons_per_condition": 60,
+      "primary": {
+        "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+        "target_policy": "joint_calibrated_B8",
+        "comparator": "joint_raw_gain",
+        "budget": 8,
+        "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+        "target_metrics": {
+          "bac": 0.45357142857142857,
+          "nll": 1.7189475501997196,
+          "cost": 7.416071428571429
+        },
+        "matched_metrics": {
+          "bac": 0.4545683511499838,
+          "nll": 1.7301219229142633,
+          "cost": 7.416071428571429
+        },
+        "differences": {
+          "bac": {
+            "mean": -0.000996922578555215,
+            "ci95": [
+              -0.010979628013822252,
+              0.008928827430840025
+            ]
+          },
+          "nll": {
+            "mean": -0.01117437271454369,
+            "ci95": [
+              -0.024565234105776195,
+              0.0030693104969897324
+            ]
+          },
+          "cost": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "no_refitting": true
+    }
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "device": "cuda:0",
+    "threads": 2,
+    "phase": "evaluate",
+    "threadpools_at_start": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 2,
+        "prefix": "libscipy_openblas",
+        "filepath": "/home/ubuntu/lx_project/industrial_fault_evidence/.venv_torch/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "Haswell"
+      }
+    ],
+    "started_utc": "2026-11-18T09:35:38.756644Z",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_memory_free_before_bytes": 24721883136,
+    "cuda_peak_allocated_bytes": 370358784,
+    "cuda_memory_free_after_bytes": 24275189760,
+    "seconds": 44.54152549299761
+  },
+  "report_preview_files": 24,
+  "complete_archive": {
+    "status": "completed",
+    "archive": "/home/ubuntu/lx_project/industrial_fault_evidence/outputs/reliability_stopping_exp014_bundle.zip",
+    "sha256": "bbbd6f83bb8ac2a36ccc0720d13cd5e4c06875c57d2547355fd64354a8dea680",
+    "bytes": 135226874,
+    "payload_files": 1457,
+    "zip_members": 1458,
+    "all_payload_members_verified": true,
+    "all_inputs_unchanged": true,
+    "http_range_caches_included": false,
+    "experiment_sources": 666,
+    "report_external_sources": 666,
+    "tep_inventory": {
+      "requested": 560,
+      "included": 560,
+      "excluded": 0,
+      "metadata_files": 560
+    }
+  },
+  "local_archive_verification_sha256": "fbded2065a0cfc60e59e0ab649b62491b3d86f047e298a9f5720e7169eebf624",
+  "claim_review_receipt_sha256": "059177e60e7d91feae9d3a018e5dd43ea05b5b79da7a82c7070db82a8dfb34c1",
+  "visual_review_receipt_sha256": "9fa01e11a7e54181778a9651f10d8463fbf51e153bcf48a3a034e9c0bf6057d8",
+  "independent_local_check_log_sha256": "2e368b30c70e89478fba8af46c0ba4ae0f1f089706f638a7e05bec157a1652a2"
+}

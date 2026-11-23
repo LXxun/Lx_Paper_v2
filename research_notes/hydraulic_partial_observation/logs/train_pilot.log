@@ -1,0 +1,25 @@
+{"event": "shared_states_complete", "task": "cooler", "seconds": 2.224264813994523}
+{"event": "pilot_rollout", "task": "cooler", "method": "ccg", "bac_auc_0_4": 0.90625, "seconds": 0.9983409359992947}
+{"event": "pilot_rollout", "task": "cooler", "method": "oof_global", "bac_auc_0_4": 0.90625, "seconds": 0.7321908180019818}
+{"event": "pilot_rollout", "task": "cooler", "method": "knn_empirical_gain", "bac_auc_0_4": 0.9166666666666666, "seconds": 0.34274578001350164}
+{"event": "pilot_rollout", "task": "cooler", "method": "plugin_eig", "bac_auc_0_4": 0.9166666666666666, "seconds": 6.3610665230080485}
+{"event": "pilot_rollout", "task": "cooler", "method": "posterior_mean_separation", "bac_auc_0_4": 0.8333333333333333, "seconds": 0.04626304600969888}
+{"event": "shared_states_complete", "task": "valve", "seconds": 3.1087177690060344}
+{"event": "pilot_rollout", "task": "valve", "method": "ccg", "bac_auc_0_4": 0.90625, "seconds": 1.115994211024372}
+{"event": "pilot_rollout", "task": "valve", "method": "oof_global", "bac_auc_0_4": 0.90625, "seconds": 0.9059168180101551}
+{"event": "pilot_rollout", "task": "valve", "method": "knn_empirical_gain", "bac_auc_0_4": 0.90625, "seconds": 0.3783680039923638}
+{"event": "pilot_rollout", "task": "valve", "method": "plugin_eig", "bac_auc_0_4": 0.90625, "seconds": 9.696931890997803}
+{"event": "pilot_rollout", "task": "valve", "method": "posterior_mean_separation", "bac_auc_0_4": 0.8854166666666667, "seconds": 0.03863885800819844}
+{"event": "shared_states_complete", "task": "pump", "seconds": 2.234721922024619}
+{"event": "pilot_rollout", "task": "pump", "method": "ccg", "bac_auc_0_4": 0.859375, "seconds": 0.9237905500049237}
+{"event": "pilot_rollout", "task": "pump", "method": "oof_global", "bac_auc_0_4": 0.859375, "seconds": 0.6874378120119218}
+{"event": "pilot_rollout", "task": "pump", "method": "knn_empirical_gain", "bac_auc_0_4": 0.8854166666666667, "seconds": 0.3618264640099369}
+{"event": "pilot_rollout", "task": "pump", "method": "plugin_eig", "bac_auc_0_4": 0.8854166666666667, "seconds": 6.190203313017264}
+{"event": "pilot_rollout", "task": "pump", "method": "posterior_mean_separation", "bac_auc_0_4": 0.7395833333333333, "seconds": 0.03906667197588831}
+{"event": "shared_states_complete", "task": "accumulator", "seconds": 3.063915500009898}
+{"event": "pilot_rollout", "task": "accumulator", "method": "ccg", "bac_auc_0_4": 0.6614583333333333, "seconds": 1.0543865759973414}
+{"event": "pilot_rollout", "task": "accumulator", "method": "oof_global", "bac_auc_0_4": 0.6197916666666666, "seconds": 0.7975046219944488}
+{"event": "pilot_rollout", "task": "accumulator", "method": "knn_empirical_gain", "bac_auc_0_4": 0.578125, "seconds": 0.39811088901478797}
+{"event": "pilot_rollout", "task": "accumulator", "method": "plugin_eig", "bac_auc_0_4": 0.671875, "seconds": 8.956948214006843}
+{"event": "pilot_rollout", "task": "accumulator", "method": "posterior_mean_separation", "bac_auc_0_4": 0.484375, "seconds": 0.0577310039952863}
+{"event": "complete", "output": "/home/ubuntu/lx_project/industrial_fault_evidence/experiments/hydraulic_partial_observation/results/train_pilot_v1", "seconds": 50.88750165098463, "macro_bac_auc": {"ccg": 0.8333333333333333, "oof_global": 0.8229166666666666, "knn_empirical_gain": 0.8216145833333333, "plugin_eig": 0.8450520833333333, "posterior_mean_separation": 0.7356770833333333}}

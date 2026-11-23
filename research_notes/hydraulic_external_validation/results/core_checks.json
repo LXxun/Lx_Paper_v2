@@ -1,0 +1,128 @@
+{
+  "scope": "synthetic numerical/unit checks only; no real-data evaluation",
+  "host": "ubuntu",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "numpy": "2.3.5",
+  "version": "hydraulic_grouped_ccg_v1",
+  "source_sha256": {
+    "outputs/sci_minimal/scripts/reliability_core.py": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+    "outputs/sci_minimal/scripts/run_reliability_v1.py": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9"
+  },
+  "implementation_sha256": "95ebea2d3ed72173416ad38815cc979f4e0e208c7e18e7165eb10cecb288029c",
+  "test_sha256": "59ca0eaa07b899893659b960fb2b7986b88fff8cf6a8088444838c5399965a0f",
+  "checks": {
+    "scalar_equivalence_to_original": {
+      "passed": true,
+      "max_parameter_differences": {
+        "X": 0.0,
+        "means": 0.0,
+        "variances": 0.0,
+        "scaler_mean": 0.0,
+        "scaler_scale": 0.0,
+        "oof_terms": 0.0
+      },
+      "max_finite_score_differences": {
+        "ccg": 5.551115123125783e-17,
+        "oof_global": 2.0816681711721685e-17,
+        "knn_empirical_gain": 6.938893903907228e-17,
+        "posterior_mean_separation": 2.7755575615628914e-17
+      },
+      "atol": 1e-10
+    },
+    "atomic_group_updates": {
+      "passed": true,
+      "group_size": 4,
+      "max_step_differences": [
+        0.0,
+        5.329070518200751e-15,
+        5.329070518200751e-15,
+        5.329070518200751e-15,
+        9.769962616701378e-15
+      ],
+      "final_flat_difference": 1.0658141036401503e-14,
+      "cost_unit": "one physical group, all four scalar statistics revealed together"
+    },
+    "oof_training_isolation": {
+      "passed": true,
+      "mutated_heldout_rows": 36,
+      "unchanged": [
+        "fold scaler mean",
+        "fold scaler scale",
+        "fold Gaussian means",
+        "fold Gaussian variances"
+      ]
+    },
+    "query_isolation_and_candidate_masks": {
+      "ccg": {
+        "unread_values_rejected": true,
+        "hidden_input_invariant": true,
+        "read_groups_negative_infinity": true,
+        "unread_scores_finite": true
+      },
+      "oof_global": {
+        "unread_values_rejected": true,
+        "hidden_input_invariant": true,
+        "read_groups_negative_infinity": true,
+        "unread_scores_finite": true
+      },
+      "knn_empirical_gain": {
+        "unread_values_rejected": true,
+        "hidden_input_invariant": true,
+        "read_groups_negative_infinity": true,
+        "unread_scores_finite": true
+      },
+      "plugin_eig": {
+        "unread_values_rejected": true,
+        "hidden_input_invariant": true,
+        "read_groups_negative_infinity": true,
+        "unread_scores_finite": true
+      },
+      "posterior_mean_separation": {
+        "unread_values_rejected": true,
+        "hidden_input_invariant": true,
+        "read_groups_negative_infinity": true,
+        "unread_scores_finite": true
+      }
+    },
+    "joint_plugin_integration": {
+      "passed": true,
+      "reference": "64x64 Gauss-Hermite product quadrature, diagonal 2D Gaussian per class",
+      "convergence": [
+        {
+          "samples_per_class": 64,
+          "max_absolute_error_nats": 0.007448380539538224
+        },
+        {
+          "samples_per_class": 256,
+          "max_absolute_error_nats": 0.0013702332562391256
+        },
+        {
+          "samples_per_class": 1024,
+          "max_absolute_error_nats": 0.0010524169109738073
+        },
+        {
+          "samples_per_class": 4096,
+          "max_absolute_error_nats": 0.00017967664044137369
+        }
+      ],
+      "final_tolerance_nats": 0.002,
+      "common_random_number_prefixes_equal": true,
+      "reference_eig_nats": [
+        [
+          0.27033882275457805,
+          0.12996830881545346
+        ],
+        [
+          0.18556839968260397,
+          0.0853375814066369
+        ],
+        [
+          0.061648484727808504,
+          0.028611847832894208
+        ]
+      ]
+    }
+  },
+  "status": "passed",
+  "elapsed_seconds": 0.23649863598984666
+}

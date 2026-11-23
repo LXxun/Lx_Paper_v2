@@ -1,0 +1,24 @@
+% Source: research_notes/hydraulic_final_test/report_tables/primary_metrics.csv
+% HYD-005: original 423 final-test cycles, 63 contiguous-setpoint proxy groups.
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Hydraulic final-test low-budget BAC-AUC (\%; higher is better). The normalized trapezoidal area covers integer channel budgets zero through four; the final column weights the four tasks equally.}
+\label{tab:hydraulic-final}
+\begin{tabular}{lrrrrr}
+\toprule
+Acquisition rule & Cooler & Valve & Pump & Accumulator & Mean \\
+\midrule
+CCG & 87.2100 & 90.4636 & 89.2018 & 49.3527 & 79.0570 \\
+Global OOF gain & 87.5218 & 90.4636 & 89.2621 & 46.0703 & 78.3295 \\
+kNN empirical gain & 91.6667 & 90.4930 & 89.6596 & 59.5212 & 82.8351 \\
+Plug-in EIG & 91.6667 & 90.5663 & 90.0979 & 65.1432 & 84.3685 \\
+Posterior separation & 91.6100 & 83.4878 & 90.1539 & 49.7916 & 78.7608 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+Each channel reveals 16 statistics at unit cost. The primary CCG-minus-Global OOF mean difference is 0.7276 percentage points (paired 95\% CI: 0.0359 to 1.4230); per-task and other method comparisons are secondary.
+\end{minipage}
+\end{table}

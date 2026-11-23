@@ -1,0 +1,125 @@
+{
+  "schema_version": "sci_evidence_register_v1",
+  "generated_by": "build_experiment_register.py",
+  "created_utc": "2026-11-18T06:07:22.572331+00:00",
+  "passed": true,
+  "no_training_or_tuning_performed": true,
+  "source_files_unchanged_before_after": true,
+  "referenced_source_count": 169,
+  "all_referenced_sources_covered_by_matching_original_manifest": true,
+  "byte_identical_copied_table_count": 11,
+  "all_copied_tables_identical": true,
+  "experiment_count": 4,
+  "engineering_check_count": 1,
+  "finding_count": 5,
+  "scm_test_metric_rows": 216,
+  "scm_policy_condition_summary_rows": 36,
+  "tep_metric_rows": 84,
+  "mlp_metric_rows": 6,
+  "diagnostic_conditions": 6,
+  "mlp_means_and_sample_sd_recomputed": true,
+  "scm_primary_delta_recomputed": true,
+  "tep_split_counts": {
+    "train": 1157,
+    "validation": 278,
+    "test": 245
+  },
+  "generated_files": [
+    {
+      "path": "evidence_index.json",
+      "sha256": "78bb3d62dec8adcff5e95ccbffd0cc2fbd57d5933934bba722c81e9a49ef87b1",
+      "bytes": 56734
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "d9cd7050555570e6fd46fc2d4c2f500446c4f6e2c75722c9bf5a8f2082546fe5",
+      "bytes": 149954
+    },
+    {
+      "path": "tables/exp-001_aggregated_test_metrics.csv",
+      "sha256": "b8b2d349e05eec77081d7c95e0dda25220c652b66691d1eac6cf65f573a74fef",
+      "bytes": 8752
+    },
+    {
+      "path": "tables/exp-001_aggregated_test_summary.csv",
+      "sha256": "82596f134b0f6c540e69c397e5ea8daabba35e757cf9eb06a26758e8b9250e19",
+      "bytes": 1961
+    },
+    {
+      "path": "tables/exp-001_selected_lambdas.csv",
+      "sha256": "5beb0ad0c84035ccf24c013fda34ec293eaba8b317910ac0dff426c2f40e771e",
+      "bytes": 570
+    },
+    {
+      "path": "tables/exp-001_test_metrics.csv",
+      "sha256": "8098234e4dc20688b48998dfa77ce386c4548f2de0dc0f95f26ef3ee150cf0a4",
+      "bytes": 15837
+    },
+    {
+      "path": "tables/exp-001_test_summary.csv",
+      "sha256": "051d8aed647859bae3298342ede285952b5acfd8c56299f76309ac04bfc0ec85",
+      "bytes": 4588
+    },
+    {
+      "path": "tables/exp-001_validation_metrics.csv",
+      "sha256": "e90a30adb79878c4419878e3666d68db9293628b3737b29231570b7630ad188d",
+      "bytes": 1311
+    },
+    {
+      "path": "tables/exp-002_metrics.csv",
+      "sha256": "6045abe53661ff24203678fa031d66493e54e8184486fee7eb690fb9d07b2fa7",
+      "bytes": 11535
+    },
+    {
+      "path": "tables/exp-003_actions.csv",
+      "sha256": "4f53fcc96c86f6207af2071d3c62fe3a9d759c0efbb9b6d00e50bd60a09f8996",
+      "bytes": 1856223
+    },
+    {
+      "path": "tables/exp-003_channel_metrics.csv",
+      "sha256": "65dc50f357c1cd4bccf1abf0418f6cc048ebb5f0559a090e6f42722da0373dc3",
+      "bytes": 54032
+    },
+    {
+      "path": "tables/exp-003_state_metrics.csv",
+      "sha256": "a3ac7e86e148ad10f1a56f9113d612776eb1165cab73bc4ddee9635811379ce8",
+      "bytes": 1080527
+    },
+    {
+      "path": "tables/exp-004_metrics.csv",
+      "sha256": "8c214809cfee7e32fa696e7df868bee6b676fedff14ae5519c22dfcc2cabf9e9",
+      "bytes": 1156
+    },
+    {
+      "path": "tables/f01_strategy_comparison.csv",
+      "sha256": "539a2ed4ef83ddbb663486a65fcde2a6dc7e0082595733b3d613071a29f21ca7",
+      "bytes": 331
+    },
+    {
+      "path": "tables/f02_budget_tradeoff.csv",
+      "sha256": "339ede98c8c3bb7315092a48b6824991a9646bd2a931fc3e7a123afa1e787ef2",
+      "bytes": 339
+    },
+    {
+      "path": "tables/f03_budget_changes.csv",
+      "sha256": "502d04f69c8156c81f105eaead3ff9dd4b2efde76ccf77a2fbfe65797f45146c",
+      "bytes": 369
+    },
+    {
+      "path": "tables/f03_posterior_budget_curve.csv",
+      "sha256": "5f093b4a633fc8708929b8a27c2fbb72f21da740bad6eb5688ca09c5479a899d",
+      "bytes": 2000
+    },
+    {
+      "path": "tables/f04_all_associations.csv",
+      "sha256": "293dbadc49b89c42342cfbe98f2175dbe79f087284a99a219d6e88d8f644902a",
+      "bytes": 15136
+    },
+    {
+      "path": "tables/f05_full_feature_models.csv",
+      "sha256": "587f29a76ee7228cff9cd2b2a72a059dc290fa0eb5095ca253a5c4702ede5615",
+      "bytes": 2214
+    }
+  ],
+  "note": "Validation file excludes its own hash to avoid recursive hashing. No new significance tests or performance claims are generated."
+}

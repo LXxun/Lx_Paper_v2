@@ -1,0 +1,34 @@
+{
+  "method": "finite Gauss-Hermite quadrature, not exact MI",
+  "checks": {
+    "identical_classes_zero_D": true,
+    "identical_models_zero_U": true,
+    "separated_classes_positive_D": true,
+    "class_model_exchange_chain_rule": true,
+    "fixed_moderate_state_quadrature_sensitivity_below_0_005": true,
+    "posterior_normalized": true,
+    "predict_normalized": true,
+    "finite_outputs": true,
+    "moderate_example_nonnegative_with_numerical_tolerance": true,
+    "batch_invariance": true,
+    "single_model_slice_renormalization_and_zero_U": true
+  },
+  "identical_classes_max_abs_D": 0.0,
+  "separated_classes_D": [
+    0.5265230683602783,
+    0.019610173194857403
+  ],
+  "identical_models_max_abs_U": 2.0604070544114476e-16,
+  "class_model_exchange_max_error": 1.1102230246251565e-16,
+  "quadrature_11_vs_21_max_abs_D": 0.00010306844130356096,
+  "quadrature_11_vs_21_max_abs_U": 0.00010345265967282025,
+  "quadrature_21_vs_41_max_abs_D": 5.182667797393181e-06,
+  "quadrature_21_vs_41_max_abs_U": 5.112140098573192e-06,
+  "limitations": [
+    "Accuracy checks concern fixed moderate synthetic states only; sharp mixtures require sensitivity audits.",
+    "Conditional independence is a model assumption, not a verified property of TEP or arbitrary SCMs.",
+    "Utilities do not mask acquired channels and cannot prevent repeated acquisition by the caller.",
+    "Negative numerical estimates are returned unchanged, not silently clipped."
+  ],
+  "passed": true
+}
