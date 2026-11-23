@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "deduplicated restore, idempotence, no-network verification",
+      "status": "PASS"
+    },
+    {
+      "name": "verify-only missing files: no writes",
+      "status": "PASS"
+    },
+    {
+      "name": "different existing result is preserved",
+      "status": "PASS"
+    },
+    {
+      "name": "tampered archive rejected before restoring outputs",
+      "status": "PASS"
+    },
+    {
+      "name": "archive protection: symlink",
+      "status": "PASS"
+    },
+    {
+      "name": "archive protection: traversal",
+      "status": "PASS"
+    },
+    {
+      "name": "archive protection: bad-object",
+      "status": "PASS"
+    },
+    {
+      "name": "archive protection: missing",
+      "status": "PASS"
+    },
+    {
+      "name": "manifest traversal rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "cross-host redirect strips token and disables netrc",
+      "status": "PASS"
+    },
+    {
+      "name": "untrusted and insecure download destinations refused",
+      "status": "PASS"
+    },
+    {
+      "name": "repository privacy verified before asset access",
+      "status": "PASS"
+    }
+  ],
+  "tool": "E:\\LX_Graduate\\lx_\u5f00\u9898\\lx_\u5f00\u9898_PPT\\Lx_Paper_v2\\tools\\restore_artifacts.py",
+  "tool_sha256": "aa42b9be76b228a2163f902b6f44d409207fe039678a7770975f766506a5507f",
+  "network_used": false,
+  "research_data_used": false,
+  "original_files_modified": false
+}

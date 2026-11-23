@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "verified_utc": "2026-11-23T09:12:51.157899+00:00",
+  "repository": "LXxun/Lx_Paper_v2",
+  "code_commit": "8d2a6e1d2198e3507c8a92e52d0366105e10b19e",
+  "fresh_clone_tracked_files": 4999,
+  "fresh_clone_tracked_bytes": 494840062,
+  "restored_result_files": 961,
+  "release_binary_assets": 7,
+  "release_total_assets": 9,
+  "restored_bytes": 1226672411,
+  "release_archive_bytes": 1078040609,
+  "checks": [
+    "Fresh GitHub clone tracked files match the prepared archive",
+    "All binary result/model paths restored from the same seven hash-verified Release payloads",
+    "GitHub-reported SHA256 digests equal local uploaded archive digests",
+    "Every restored file size and SHA256 matches the committed manifest"
+  ],
+  "network_download_scope": "Git clone fetched from GitHub. Binary restore reused local copies of the payloads whose GitHub server digests were verified.",
+  "training_or_evaluation_run": false,
+  "original_project_changed": false
+}
