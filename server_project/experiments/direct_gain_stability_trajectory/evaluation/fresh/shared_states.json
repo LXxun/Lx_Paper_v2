@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T04:58:20.218253+00:00",
+  "input_fingerprint": "f87bdd9167dba501f6ddba3232f82e206cdce0e4803955b35624d31adf5a15c4",
+  "npz_sha256": "75f8dce99d15ea60859448199d40fd49d1838ff0a2e988f8d300bf49bcff8967",
+  "n_sources": 560,
+  "n_states": 3920,
+  "n_primary_states": 3360,
+  "mask_seed_if_new": 2026112302,
+  "reused_states": null,
+  "primary_range": "t < 16",
+  "supplementary_range": "t = 16",
+  "scoring_seconds": {
+    "CCG": 1.2141423670109361,
+    "Global_OOF": 0.8411285619949922,
+    "DGR_original": 0.002700583077967167,
+    "DGR_seed_2026112311": 0.0024709160206839442,
+    "DGR_seed_2026112312": 0.002600354957394302,
+    "DGR_seed_2026112313": 0.0025076640304178,
+    "DGR_seed_2026112314": 0.002618407947011292,
+    "DGR_seed_2026112315": 0.0021815269719809294
+  },
+  "wall_seconds": 2.6000332389958203,
+  "peak_allocated_bytes": 405828608,
+  "peak_reserved_bytes": 555745280,
+  "checks": {
+    "unread_feature_mutation_invariance": true,
+    "target_max_abs_reconstruction_error": 0.0,
+    "original_prediction_max_abs_errors": {},
+    "same_states_posteriors_candidates_targets_for_all_methods": true
+  },
+  "sampling_unit": "source run; model seeds are repeated fits, not independent observations"
+}

@@ -1,0 +1,26 @@
+method,task,development_n,development_bac_auc_0_4,final_test_n,final_test_bac_auc_0_4,comparison_type
+ccg,cooler,422,0.8890563459528976,423,0.872100278960505,separate cohort descriptions; not a paired gain
+ccg,valve,422,0.90625,423,0.9046361502347418,separate cohort descriptions; not a paired gain
+ccg,pump,422,0.8946155432850976,423,0.8920177045177045,separate cohort descriptions; not a paired gain
+ccg,accumulator,422,0.5506148413700498,423,0.4935272873989589,separate cohort descriptions; not a paired gain
+ccg,four_task_equal_mean,422,0.8101341826520112,423,0.7905703552779775,separate cohort descriptions; not a paired gain
+oof_global,cooler,422,0.8902057712402539,423,0.8752181927927045,separate cohort descriptions; not a paired gain
+oof_global,valve,422,0.9061025943396226,423,0.9046361502347418,separate cohort descriptions; not a paired gain
+oof_global,pump,422,0.8950161843107387,423,0.8926209372637943,separate cohort descriptions; not a paired gain
+oof_global,accumulator,422,0.5198390151515151,423,0.4607034656717192,separate cohort descriptions; not a paired gain
+oof_global,four_task_equal_mean,422,0.8027908912605326,423,0.7832946864907399,separate cohort descriptions; not a paired gain
+knn_empirical_gain,cooler,422,0.9163793103448276,423,0.9166666666666666,separate cohort descriptions; not a paired gain
+knn_empirical_gain,valve,422,0.90625,423,0.9049295774647887,separate cohort descriptions; not a paired gain
+knn_empirical_gain,pump,422,0.8909502729119065,423,0.896596459096459,separate cohort descriptions; not a paired gain
+knn_empirical_gain,accumulator,422,0.6209084896584897,423,0.5952122577206489,separate cohort descriptions; not a paired gain
+knn_empirical_gain,four_task_equal_mean,422,0.833622018228806,423,0.8283512402371408,separate cohort descriptions; not a paired gain
+plugin_eig,cooler,422,0.9160919540229885,423,0.9166666666666666,separate cohort descriptions; not a paired gain
+plugin_eig,valve,422,0.90625,423,0.9056631455399061,separate cohort descriptions; not a paired gain
+plugin_eig,pump,422,0.898562452399086,423,0.9009789813361241,separate cohort descriptions; not a paired gain
+plugin_eig,accumulator,422,0.6852461244388327,423,0.6514322635203984,separate cohort descriptions; not a paired gain
+plugin_eig,four_task_equal_mean,422,0.8515376327152269,423,0.8436852642657737,separate cohort descriptions; not a paired gain
+posterior_mean_separation,cooler,422,0.9166666666666666,423,0.9160997732426304,separate cohort descriptions; not a paired gain
+posterior_mean_separation,valve,422,0.8337727425876011,423,0.8348780181086519,separate cohort descriptions; not a paired gain
+posterior_mean_separation,pump,422,0.890962173140391,423,0.9015386068957497,separate cohort descriptions; not a paired gain
+posterior_mean_separation,accumulator,422,0.578558777256694,423,0.4979158186111644,separate cohort descriptions; not a paired gain
+posterior_mean_separation,four_task_equal_mean,422,0.8049900899128382,423,0.7876080542145492,separate cohort descriptions; not a paired gain

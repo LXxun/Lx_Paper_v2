@@ -1,0 +1,98 @@
+{
+  "version": "stopping_exp014_v1",
+  "status": "completed",
+  "completed_utc": "2026-11-18T09:36:23.245718Z",
+  "seconds": 44.54152549299761,
+  "phase": "evaluate",
+  "source_files": 666,
+  "result": {
+    "input_audit": {
+      "requested": 560,
+      "accepted": 560,
+      "excluded": [],
+      "counts_by_fault": {
+        "1": 20,
+        "2": 20,
+        "3": 20,
+        "4": 20,
+        "5": 20,
+        "6": 20,
+        "7": 20,
+        "8": 20,
+        "9": 20,
+        "10": 20,
+        "11": 20,
+        "12": 20,
+        "13": 20,
+        "14": 20,
+        "15": 20,
+        "16": 20,
+        "17": 20,
+        "18": 20,
+        "19": 20,
+        "20": 20,
+        "21": 20,
+        "22": 20,
+        "23": 20,
+        "24": 20,
+        "25": 20,
+        "26": 20,
+        "27": 20,
+        "28": 20
+      },
+      "prior_records": 3360,
+      "prior_unique_actual_seeds": 3360,
+      "all_actual_seeds_unique_and_disjoint": true,
+      "no_replacements": true,
+      "extractor_split_ignored": true
+    },
+    "conditions": [
+      "clean",
+      "noise_005",
+      "noise_010"
+    ],
+    "policies_per_condition": 76,
+    "comparisons_per_condition": 60,
+    "primary": {
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_raw_gain",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45357142857142857,
+        "nll": 1.7189475501997196,
+        "cost": 7.416071428571429
+      },
+      "matched_metrics": {
+        "bac": 0.4545683511499838,
+        "nll": 1.7301219229142633,
+        "cost": 7.416071428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.000996922578555215,
+          "ci95": [
+            -0.010979628013822252,
+            0.008928827430840025
+          ]
+        },
+        "nll": {
+          "mean": -0.01117437271454369,
+          "ci95": [
+            -0.024565234105776195,
+            0.0030693104969897324
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "no_refitting": true
+  }
+}

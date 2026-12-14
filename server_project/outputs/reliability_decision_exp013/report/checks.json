@@ -1,0 +1,20 @@
+{
+  "scope": "independent_run_confirmation; fixed graphs, training sets and fitted models",
+  "frozen_models_and_prior_fit_verified": true,
+  "scm_unique_new_source_runs": 960,
+  "scm_conditions": 6,
+  "scm_condition_states": 3840,
+  "scm_state_method_rows": 34560,
+  "scm_all_metrics_and_bootstrap_recomputed": true,
+  "scm_perturbed_macro_all_distributions_recomputed": true,
+  "scm_quality_bootstrap_paired_and_graph_substreams_independent": true,
+  "tep_requested_runs": 560,
+  "tep_included_runs": 560,
+  "tep_methods": 8,
+  "tep_budget_rows": 144,
+  "tep_all_trajectory_metrics_and_bootstrap_recomputed": true,
+  "stopping_policies": 16,
+  "own_cost_matching_exact_in_every_draw": true,
+  "stop_analysis_descriptive_only": true,
+  "source_files_unchanged": true
+}

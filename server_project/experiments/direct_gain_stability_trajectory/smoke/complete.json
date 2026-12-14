@@ -1,0 +1,113 @@
+{
+  "status": "complete",
+  "utc": "2026-11-23T04:42:12.140845+00:00",
+  "input_fingerprint": "41041465ac927d1cd8181705384e51900d336f554d72246a88b1c8be75c696c3",
+  "n_sources": 8,
+  "method_names": [
+    "CCG",
+    "Global_OOF",
+    "DGR_original"
+  ],
+  "trajectory_metadata": {
+    "CCG": {
+      "status": "complete",
+      "utc": "2026-11-23T04:42:11.994705+00:00",
+      "input_fingerprint": "41041465ac927d1cd8181705384e51900d336f554d72246a88b1c8be75c696c3",
+      "npz_sha256": "808e7e647a832ace86e71146219e76964c20126f5299a73eafe3d3c490271333",
+      "method": "CCG",
+      "n_sources": 8,
+      "reading_limit": 16,
+      "scoring_seconds": 0.20002953766379505,
+      "wall_seconds": 0.20536771998740733,
+      "peak_allocated_bytes": 193172992,
+      "peak_reserved_bytes": 207618048,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 0.0,
+        "max_observed_posterior_error": 9.094947017729282e-12,
+        "max_full_endpoint_error": 1.2732925824820995e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "Global_OOF": {
+      "status": "complete",
+      "utc": "2026-11-23T04:42:12.045306+00:00",
+      "input_fingerprint": "41041465ac927d1cd8181705384e51900d336f554d72246a88b1c8be75c696c3",
+      "npz_sha256": "ff5ff615d6cb02ac25cd00746ff9cfbd120ac2d21aa2e167e6d95f3b08f7718e",
+      "method": "Global_OOF",
+      "n_sources": 8,
+      "reading_limit": 16,
+      "scoring_seconds": 0.04583870293572545,
+      "wall_seconds": 0.05027762707322836,
+      "peak_allocated_bytes": 190062592,
+      "peak_reserved_bytes": 207618048,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 0.0,
+        "max_observed_posterior_error": 9.094947017729282e-12,
+        "max_full_endpoint_error": 1.2732925824820995e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    },
+    "DGR_original": {
+      "status": "complete",
+      "utc": "2026-11-23T04:42:12.087644+00:00",
+      "input_fingerprint": "41041465ac927d1cd8181705384e51900d336f554d72246a88b1c8be75c696c3",
+      "npz_sha256": "07673e7845cfa13d0ec9195442c4de9baeffd7875927fa37d289e1b0a95d98d8",
+      "method": "DGR_original",
+      "n_sources": 8,
+      "reading_limit": 16,
+      "scoring_seconds": 0.03688625700306147,
+      "wall_seconds": 0.04206562601029873,
+      "peak_allocated_bytes": 46548992,
+      "peak_reserved_bytes": 209715200,
+      "checks": {
+        "unread_input_isolation": true,
+        "legal_actions": true,
+        "max_selected_gain_identity_error": 5.551115123125783e-17,
+        "max_observed_posterior_error": 3.637978807091713e-12,
+        "max_full_endpoint_error": 1.2732925824820995e-11,
+        "tie_break": "smallest channel index",
+        "labels_seen_by_policy": false
+      },
+      "full_endpoint_note": "Remaining channels appended only to verify endpoint; primary trajectory ends at 16."
+    }
+  },
+  "shared_metadata": {
+    "status": "complete",
+    "utc": "2026-11-23T04:42:12.133327+00:00",
+    "input_fingerprint": "41041465ac927d1cd8181705384e51900d336f554d72246a88b1c8be75c696c3",
+    "npz_sha256": "84ba757a209bec74337d9f884a5031b9fe76dc46df37f5cad18b773c12db44c6",
+    "n_sources": 8,
+    "n_states": 56,
+    "n_primary_states": 48,
+    "mask_seed_if_new": 2026112302,
+    "reused_states": null,
+    "primary_range": "t < 16",
+    "supplementary_range": "t = 16",
+    "scoring_seconds": {
+      "CCG": 0.02079315099399537,
+      "Global_OOF": 0.014110535965301096,
+      "DGR_original": 0.006413809023797512
+    },
+    "wall_seconds": 0.045461436035111547,
+    "peak_allocated_bytes": 405106688,
+    "peak_reserved_bytes": 553648128,
+    "checks": {
+      "unread_feature_mutation_invariance": true,
+      "target_max_abs_reconstruction_error": 0.0,
+      "original_prediction_max_abs_errors": {},
+      "same_states_posteriors_candidates_targets_for_all_methods": true
+    },
+    "sampling_unit": "source run; model seeds are repeated fits, not independent observations"
+  },
+  "input_hashes_unchanged": true,
+  "scope": "training-only smoke",
+  "statistics_note": "Paired inference must cluster source runs within classes and retain five fits together."
+}

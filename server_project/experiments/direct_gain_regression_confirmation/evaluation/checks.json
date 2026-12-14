@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "manifest_hash_matches_mask_freeze",
+      "passed": true
+    },
+    {
+      "name": "original_560_confirmation_run_order",
+      "passed": true
+    },
+    {
+      "name": "560_unique_sources_and_28_classes_each20",
+      "passed": true
+    },
+    {
+      "name": "confirmation_array_shape_finite",
+      "passed": true
+    },
+    {
+      "name": "mask_shape_dtype_budget",
+      "passed": true
+    },
+    {
+      "name": "masks_reproduce_label_independent_frozen_generator",
+      "passed": true
+    },
+    {
+      "name": "observed_input_isolation",
+      "passed": true
+    },
+    {
+      "name": "frozen_training_scale",
+      "passed": true,
+      "s2": 0.4013049101207052
+    },
+    {
+      "name": "network_architecture",
+      "passed": true,
+      "parameters": 36009
+    },
+    {
+      "name": "unread_values_cannot_change_network_features",
+      "passed": true
+    },
+    {
+      "name": "unread_values_cannot_change_network_predictions",
+      "passed": true,
+      "max_abs_error": 0.0
+    },
+    {
+      "name": "all_actions_are_unread_candidates",
+      "passed": true
+    },
+    {
+      "name": "legal_targets_and_metrics_finite",
+      "passed": true
+    },
+    {
+      "name": "signed_target_retained",
+      "passed": true,
+      "negative_target_count": 38047
+    },
+    {
+      "name": "gain_target_equals_log_posterior_improvement",
+      "passed": true,
+      "max_abs_error": 1.3322676295501878e-15
+    },
+    {
+      "name": "candidate_loss_ignores_read_channels",
+      "passed": true
+    },
+    {
+      "name": "CCG_float64_cpu_cuda_identity",
+      "passed": true,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    {
+      "name": "Global_OOF_float64_cpu_cuda_identity",
+      "passed": true,
+      "max_abs_error": 2.220446049250313e-16
+    }
+  ]
+}

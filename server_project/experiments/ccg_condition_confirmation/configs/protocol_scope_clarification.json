@@ -1,0 +1,16 @@
+{
+  "experiment": "COND-001",
+  "protocol_sha256": "bd23e1f1b0fd556d729cd81a4cee9bfd5995c703910cfb0232d4c4ef8710b778",
+  "type": "Chronology clarification for an inherited protocol field; no experimental change",
+  "inherited_field": "prior_signal_value_inspection=false",
+  "scope_of_inherited_field": "This value describes the original source-selection freeze, whose protocol SHA is 8da0981ec801161bdc180d65b8e048e7c496dd2ec14ef5e70c9feb3e2dccabb8. It does not assert that no signal bytes were inspected before the later timestamp-alignment correction.",
+  "actual_chronology": [
+    "Both source manifests were frozen using metadata only, before signal windows were accessed.",
+    "The first extraction accessed signal blocks and checked time grids; it produced no diagnostic or acquisition-policy evaluation.",
+    "Two failed windows were inspected for timestamp origin, finiteness and slice consistency.",
+    "The aligned protocol was frozen before formal diagnostic or acquisition-policy evaluation; source manifests, physical window, methods, parameters and endpoints remained unchanged."
+  ],
+  "source_selection_hashes_unchanged": true,
+  "method_performance_used_for_alignment": false,
+  "frozen_protocol_file_preserved": true
+}

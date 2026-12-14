@@ -1,0 +1,1324 @@
+{
+  "all": {
+    "states": 320,
+    "source_runs": 160,
+    "methods": {
+      "q": {
+        "regret": 0.0037209301154997043,
+        "gain": 0.3847758748158352,
+        "candidate_mae": 0.02536602651007517,
+        "weight_tv": 0.021567233926312553,
+        "weight_kl": 0.02260900702617912,
+        "negative": 0.0,
+        "raw_negative": 0.178125,
+        "near_zero": 0.4625,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.007355345308839349,
+        "gain": 0.38114145962249557,
+        "candidate_mae": 0.17733770561347367,
+        "weight_tv": 0.03762757652539657,
+        "weight_kl": 0.029715653219936123,
+        "negative": 0.003125,
+        "raw_negative": 0.23125,
+        "near_zero": 0.496875,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.004712254038965916,
+        "gain": 0.383784550892369,
+        "candidate_mae": 0.09957121206854905,
+        "weight_tv": 0.026577568888113356,
+        "weight_kl": 0.021639575009710168,
+        "negative": 0.0,
+        "raw_negative": 0.225,
+        "near_zero": 0.490625,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.003121891915395216,
+        "gain": 0.3853749130159397,
+        "candidate_mae": 0.04171731492781907,
+        "weight_tv": 0.02187616272104849,
+        "weight_kl": 0.02000224097821629,
+        "negative": 0.0,
+        "raw_negative": 0.215625,
+        "near_zero": 0.475,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.004009321823240495,
+        "gain": 0.38448748310809444,
+        "candidate_mae": 0.025034773239471293,
+        "weight_tv": 0.021497151041907782,
+        "weight_kl": 0.02271229182884132,
+        "negative": 0.0,
+        "raw_negative": 0.178125,
+        "near_zero": 0.4625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.0030501006992898114,
+        "gain": 0.3854467042320451,
+        "candidate_mae": 0.03677035106226338,
+        "weight_tv": 0.020987314850082706,
+        "weight_kl": 0.01835212637722001,
+        "negative": 0.0,
+        "raw_negative": 0.2125,
+        "near_zero": 0.471875,
+        "alpha": 0.11952351137301256,
+        "alpha_quantiles_p10_p50_p90": [
+          0.06857798618099153,
+          0.08554637443751671,
+          0.1781016655886832
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.0010244435213462673,
+        "gain": 0.38747236140998864,
+        "candidate_mae": 0.011486974364247152,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.115625,
+        "near_zero": 0.459375,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.0033186759225817737,
+        "gain": 0.38517812900875315,
+        "candidate_mae": 0.043688506313733104,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.14375,
+        "near_zero": 0.46875,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "diagnostic_correct": {
+    "states": 234,
+    "source_runs": 156,
+    "methods": {
+      "q": {
+        "regret": 0.004427213905230004,
+        "gain": 0.18866295602733169,
+        "candidate_mae": 0.020171997554200717,
+        "weight_tv": 0.015976968484658585,
+        "weight_kl": 0.01542125288939356,
+        "negative": 0.0,
+        "raw_negative": 0.24358974358974358,
+        "near_zero": 0.6324786324786325,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.008106122674333952,
+        "gain": 0.18498404725822776,
+        "candidate_mae": 0.22755661206026415,
+        "weight_tv": 0.03733894138909923,
+        "weight_kl": 0.03157213891156327,
+        "negative": 0.004273504273504274,
+        "raw_negative": 0.3162393162393162,
+        "near_zero": 0.6794871794871795,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.005220824064561725,
+        "gain": 0.18786934586799997,
+        "candidate_mae": 0.12211090114132164,
+        "weight_tv": 0.024465336903306975,
+        "weight_kl": 0.019542629133883865,
+        "negative": 0.0,
+        "raw_negative": 0.3076923076923077,
+        "near_zero": 0.6709401709401709,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.003967936260336848,
+        "gain": 0.18912223367222486,
+        "candidate_mae": 0.042875578954396074,
+        "weight_tv": 0.01730733164120741,
+        "weight_kl": 0.013775626266365828,
+        "negative": 0.0,
+        "raw_negative": 0.2948717948717949,
+        "near_zero": 0.6495726495726496,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.004329389791054889,
+        "gain": 0.1887607801415068,
+        "candidate_mae": 0.01964295627306985,
+        "weight_tv": 0.01568152437729669,
+        "weight_kl": 0.01527783696282656,
+        "negative": 0.0,
+        "raw_negative": 0.24358974358974358,
+        "near_zero": 0.6324786324786325,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.003869760238312363,
+        "gain": 0.18922040969424933,
+        "candidate_mae": 0.03641959370043617,
+        "weight_tv": 0.01678307185340932,
+        "weight_kl": 0.013213156168258943,
+        "negative": 0.0,
+        "raw_negative": 0.2905982905982906,
+        "near_zero": 0.6452991452991453,
+        "alpha": 0.09874651499157268,
+        "alpha_quantiles_p10_p50_p90": [
+          0.06822746643142553,
+          0.07844212937093795,
+          0.17800080254910133
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.0008104625488747872,
+        "gain": 0.1922797073836869,
+        "candidate_mae": 0.00803333687904661,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.1581196581196581,
+        "near_zero": 0.6282051282051282,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.003087168898055449,
+        "gain": 0.19000300103450624,
+        "candidate_mae": 0.04772845582946739,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.19658119658119658,
+        "near_zero": 0.6410256410256411,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "high_confidence_wrong": {
+    "states": 1,
+    "source_runs": 1,
+    "methods": {
+      "q": {
+        "regret": 0.08422125512843781,
+        "gain": 1.9246440708829144,
+        "candidate_mae": 1.0806412409370791,
+        "weight_tv": 0.865576457734704,
+        "weight_kl": 2.005514063054091,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.0,
+        "gain": 2.0088653260113523,
+        "candidate_mae": 0.7652132096028785,
+        "weight_tv": 0.554500228836037,
+        "weight_kl": 0.8059767288692363,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.0,
+        "gain": 2.0088653260113523,
+        "candidate_mae": 0.9082187090269294,
+        "weight_tv": 0.7100383432853705,
+        "weight_kl": 1.2356192486106647,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.0,
+        "gain": 2.0088653260113523,
+        "candidate_mae": 1.0337641652943783,
+        "weight_tv": 0.8301154408242836,
+        "weight_kl": 1.770907439911395,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.08422125512843781,
+        "gain": 1.9246440708829144,
+        "candidate_mae": 1.0874521090809903,
+        "weight_tv": 0.8717975141451662,
+        "weight_kl": 2.0530148297256026,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.0,
+        "gain": 2.0088653260113523,
+        "candidate_mae": 0.9823261227638765,
+        "weight_tv": 0.7906403302424041,
+        "weight_kl": 1.561650990836228,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.24089313335706675,
+        "alpha_quantiles_p10_p50_p90": [
+          0.24089313335706675,
+          0.24089313335706675,
+          0.24089313335706675
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 3.0291392598691402e-06,
+        "gain": 2.0088622968720924,
+        "candidate_mae": 0.16638524824583606,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.08422125512843781,
+        "gain": 1.9246440708829144,
+        "candidate_mae": 0.7037364331569744,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "gate_alpha_low": {
+    "states": 319,
+    "source_runs": 160,
+    "methods": {
+      "q": {
+        "regret": 0.002978340728013741,
+        "gain": 0.3839301274519181,
+        "candidate_mae": 0.024522305508041322,
+        "weight_tv": 0.021152237131980375,
+        "weight_kl": 0.022452639382275534,
+        "negative": 0.0,
+        "raw_negative": 0.1786833855799373,
+        "near_zero": 0.46394984326018807,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.007378402817644489,
+        "gain": 0.3795300653622874,
+        "candidate_mae": 0.17635749253143965,
+        "weight_tv": 0.03664414672830356,
+        "weight_kl": 0.028987340184290084,
+        "negative": 0.003134796238244514,
+        "raw_negative": 0.23197492163009403,
+        "near_zero": 0.49843260188087773,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.004727025995200919,
+        "gain": 0.382181442184731,
+        "candidate_mae": 0.09893665310581923,
+        "weight_tv": 0.02635149469892282,
+        "weight_kl": 0.021638467973175556,
+        "negative": 0.0,
+        "raw_negative": 0.22570532915360503,
+        "near_zero": 0.49216300940438873,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.0031316784104278034,
+        "gain": 0.3837767897695041,
+        "candidate_mae": 0.04099041985481555,
+        "weight_tv": 0.02164270072544312,
+        "weight_kl": 0.019984223390377143,
+        "negative": 0.0,
+        "raw_negative": 0.21630094043887146,
+        "near_zero": 0.47648902821316613,
+        "alpha": 0.11399462130541635,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.003267636484995097,
+        "gain": 0.38364083169493685,
+        "candidate_mae": 0.024181463358500667,
+        "weight_tv": 0.02105974049061276,
+        "weight_kl": 0.022532105107875018,
+        "negative": 0.0,
+        "raw_negative": 0.1786833855799373,
+        "near_zero": 0.46394984326018807,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.003059662143488213,
+        "gain": 0.3838488060364437,
+        "candidate_mae": 0.03596508094200314,
+        "weight_tv": 0.020785152695326478,
+        "weight_kl": 0.01835650032268571,
+        "negative": 0.0,
+        "raw_negative": 0.21316614420062696,
+        "near_zero": 0.47335423197492166,
+        "alpha": 0.11841279970808186,
+        "alpha_quantiles_p10_p50_p90": [
+          0.06857185693225763,
+          0.08443532786335946,
+          0.1781016655886832
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.0010276549430432774,
+        "gain": 0.3858808132368886,
+        "candidate_mae": 0.01074771128353767,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.11598746081504702,
+        "near_zero": 0.4608150470219436,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.0033290792953798365,
+        "gain": 0.38357938888455206,
+        "candidate_mae": 0.042440847897898065,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.14420062695924765,
+        "near_zero": 0.4702194357366771,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "gate_alpha_mid": {
+    "states": 1,
+    "source_runs": 1,
+    "methods": {
+      "q": {
+        "regret": 0.24060694472352218,
+        "gain": 0.6545692839053827,
+        "candidate_mae": 0.29451302615886976,
+        "weight_tv": 0.15395121131827716,
+        "weight_kl": 0.07249028543142197,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.0,
+        "gain": 0.8951762286289049,
+        "candidate_mae": 0.49002567878232894,
+        "weight_tv": 0.351341681798067,
+        "weight_kl": 0.26204751159102435,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.0,
+        "gain": 0.8951762286289049,
+        "candidate_mae": 0.3019955211793659,
+        "weight_tv": 0.09869523523989494,
+        "weight_kl": 0.021992719664251745,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.0,
+        "gain": 0.8951762286289049,
+        "candidate_mae": 0.27359684321593963,
+        "weight_tv": 0.09635053931916128,
+        "weight_kl": 0.025749851498904595,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.24060694472352218,
+        "gain": 0.6545692839053827,
+        "candidate_mae": 0.2972406252690996,
+        "weight_tv": 0.16103111690501956,
+        "weight_kl": 0.08019185581709211,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.0,
+        "gain": 0.8951762286289049,
+        "candidate_mae": 0.29365151942528184,
+        "weight_tv": 0.08547704221731955,
+        "weight_kl": 0.016956837773659958,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.47384053248591435,
+        "alpha_quantiles_p10_p50_p90": [
+          0.47384053248591435,
+          0.47384053248591435,
+          0.47384053248591435
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.0,
+        "gain": 0.8951762286289049,
+        "candidate_mae": 0.247311897110572,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.0,
+        "gain": 0.8951762286289049,
+        "candidate_mae": 0.4416915409651123,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "gate_alpha_high": {
+    "states": 0,
+    "source_runs": 0,
+    "methods": {
+      "q": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "neighbor": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "half": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "global": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "temperature": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "true_weight_probe": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": null,
+        "gain": null,
+        "candidate_mae": null,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": null,
+        "raw_negative": null,
+        "near_zero": null,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "budget_0": {
+    "states": 64,
+    "source_runs": 64,
+    "methods": {
+      "q": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": 0.17810166558868318,
+        "alpha_quantiles_p10_p50_p90": [
+          0.1781016655886832,
+          0.1781016655886832,
+          0.1781016655886832
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.014214891195466674,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.0,
+        "gain": 1.0063291733258977,
+        "candidate_mae": 0.006751866573113524,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.0,
+        "near_zero": 0.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "budget_1": {
+    "states": 64,
+    "source_runs": 64,
+    "methods": {
+      "q": {
+        "regret": 0.007838061077797685,
+        "gain": 0.597176065453741,
+        "candidate_mae": 0.03624946073628098,
+        "weight_tv": 0.037897050253984,
+        "weight_kl": 0.012268809986219105,
+        "negative": 0.0,
+        "raw_negative": 0.015625,
+        "near_zero": 0.15625,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.014223091127157672,
+        "gain": 0.590791035404381,
+        "candidate_mae": 0.09299867925471506,
+        "weight_tv": 0.062252056139709126,
+        "weight_kl": 0.028247291326295446,
+        "negative": 0.0,
+        "raw_negative": 0.09375,
+        "near_zero": 0.171875,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.006735570990033614,
+        "gain": 0.5982785555415051,
+        "candidate_mae": 0.05914585989018082,
+        "weight_tv": 0.03881540100193611,
+        "weight_kl": 0.01215243146969952,
+        "negative": 0.0,
+        "raw_negative": 0.078125,
+        "near_zero": 0.15625,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.004153331448347431,
+        "gain": 0.6008607950831912,
+        "candidate_mae": 0.03990433480406987,
+        "weight_tv": 0.03544711865123448,
+        "weight_kl": 0.010313283893099993,
+        "negative": 0.0,
+        "raw_negative": 0.078125,
+        "near_zero": 0.15625,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.009280019616501631,
+        "gain": 0.595734106915037,
+        "candidate_mae": 0.03584504917794992,
+        "weight_tv": 0.03817024569953319,
+        "weight_kl": 0.012331880094273504,
+        "negative": 0.0,
+        "raw_negative": 0.015625,
+        "near_zero": 0.15625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.003777745655599363,
+        "gain": 0.6012363808759393,
+        "candidate_mae": 0.0391300445534817,
+        "weight_tv": 0.034123476199340474,
+        "weight_kl": 0.00967861592174514,
+        "negative": 0.0,
+        "raw_negative": 0.078125,
+        "near_zero": 0.15625,
+        "alpha": 0.15440785087158806,
+        "alpha_quantiles_p10_p50_p90": [
+          0.08376778035464388,
+          0.15302065520832375,
+          0.2083672889121753
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.004956219870575644,
+        "gain": 0.600057906660963,
+        "candidate_mae": 0.02262979632458546,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.015625,
+        "near_zero": 0.15625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.00453764834063202,
+        "gain": 0.6004764781909067,
+        "candidate_mae": 0.04508955807116897,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.015625,
+        "near_zero": 0.15625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "budget_2": {
+    "states": 64,
+    "source_runs": 64,
+    "methods": {
+      "q": {
+        "regret": 0.009434849953406751,
+        "gain": 0.23016408763890306,
+        "candidate_mae": 0.03347808123313966,
+        "weight_tv": 0.0330104584117903,
+        "weight_kl": 0.02715434625100944,
+        "negative": 0.0,
+        "raw_negative": 0.140625,
+        "near_zero": 0.390625,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.021070248436716905,
+        "gain": 0.21852868915559293,
+        "candidate_mae": 0.1563758150989169,
+        "weight_tv": 0.052274092032717226,
+        "weight_kl": 0.04094013029289878,
+        "negative": 0.015625,
+        "raw_negative": 0.28125,
+        "near_zero": 0.5,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.01565801338911342,
+        "gain": 0.22394092420319642,
+        "candidate_mae": 0.09200285501233608,
+        "weight_tv": 0.03880224767122842,
+        "weight_kl": 0.03056557510994406,
+        "negative": 0.0,
+        "raw_negative": 0.265625,
+        "near_zero": 0.484375,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.010864160310430422,
+        "gain": 0.2287347772818794,
+        "candidate_mae": 0.0457997106730679,
+        "weight_tv": 0.03282336436015839,
+        "weight_kl": 0.02662274094676793,
+        "negative": 0.0,
+        "raw_negative": 0.21875,
+        "near_zero": 0.421875,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.009434849953406751,
+        "gain": 0.23016408763890306,
+        "candidate_mae": 0.032449730479223365,
+        "weight_tv": 0.03243756144885669,
+        "weight_kl": 0.026324306702256134,
+        "negative": 0.0,
+        "raw_negative": 0.140625,
+        "near_zero": 0.390625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.010880790022651469,
+        "gain": 0.22871814756965836,
+        "candidate_mae": 0.042394709370682765,
+        "weight_tv": 0.032708582788911846,
+        "weight_kl": 0.026342382736503328,
+        "negative": 0.0,
+        "raw_negative": 0.203125,
+        "near_zero": 0.40625,
+        "alpha": 0.10778027888755151,
+        "alpha_quantiles_p10_p50_p90": [
+          0.07951148903365544,
+          0.08555718022349246,
+          0.1535972734753617
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 0.00016595040585264614,
+        "gain": 0.2394329871864572,
+        "candidate_mae": 0.012051962907610795,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.109375,
+        "near_zero": 0.375,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.010186001170855604,
+        "gain": 0.22941293642145422,
+        "candidate_mae": 0.05170401447583957,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.125,
+        "near_zero": 0.390625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "budget_4": {
+    "states": 64,
+    "source_runs": 64,
+    "methods": {
+      "q": {
+        "regret": 0.0013317099646338682,
+        "gain": 0.09020842924650634,
+        "candidate_mae": 0.04288181144925862,
+        "weight_tv": 0.03692703026518079,
+        "weight_kl": 0.07362024238108417,
+        "negative": 0.0,
+        "raw_negative": 0.21875,
+        "near_zero": 0.765625,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 0.001481840556869778,
+        "gain": 0.09005829865427042,
+        "candidate_mae": 0.2661170480503867,
+        "weight_tv": 0.04655380974321344,
+        "weight_kl": 0.051196194541628645,
+        "negative": 0.0,
+        "raw_negative": 0.34375,
+        "near_zero": 0.8125,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 0.001166139392230155,
+        "gain": 0.09037399981891003,
+        "candidate_mae": 0.15399852479056225,
+        "weight_tv": 0.041740419074109185,
+        "weight_kl": 0.051684282340022855,
+        "negative": 0.0,
+        "raw_negative": 0.34375,
+        "near_zero": 0.8125,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 0.0005904213947458343,
+        "gain": 0.09094971781639437,
+        "candidate_mae": 0.06796849196950791,
+        "weight_tv": 0.03802442969804405,
+        "weight_kl": 0.059976099651894405,
+        "negative": 0.0,
+        "raw_negative": 0.34375,
+        "near_zero": 0.796875,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 0.0013317099646338682,
+        "gain": 0.09020842924650634,
+        "candidate_mae": 0.04265975186164919,
+        "weight_tv": 0.03687673331590937,
+        "weight_kl": 0.07490405061297029,
+        "negative": 0.0,
+        "raw_negative": 0.21875,
+        "near_zero": 0.765625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 0.0005904213947458343,
+        "gain": 0.09094971781639437,
+        "candidate_mae": 0.05949090414338691,
+        "weight_tv": 0.03579809312468664,
+        "weight_kl": 0.053418681755323494,
+        "negative": 0.0,
+        "raw_negative": 0.34375,
+        "near_zero": 0.796875,
+        "alpha": 0.08697587811315777,
+        "alpha_quantiles_p10_p50_p90": [
+          0.07434333001415631,
+          0.0768676667536915,
+          0.11521097806342745
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 4.7330300938316924e-08,
+        "gain": 0.09154009188083927,
+        "candidate_mae": 0.008537413679378216,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.078125,
+        "near_zero": 0.765625,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 0.0018697301014212473,
+        "gain": 0.08967040910971896,
+        "candidate_mae": 0.04961741021763247,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.203125,
+        "near_zero": 0.796875,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  },
+  "budget_8": {
+    "states": 64,
+    "source_runs": 64,
+    "methods": {
+      "q": {
+        "regret": 2.9581660218468982e-08,
+        "gain": 1.618414128023516e-06,
+        "candidate_mae": 5.887936229886707e-06,
+        "weight_tv": 1.6307006076613029e-06,
+        "weight_kl": 1.6365125828612983e-06,
+        "negative": 0.0,
+        "raw_negative": 0.515625,
+        "near_zero": 1.0,
+        "alpha": 0.0,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "neighbor": {
+        "regret": 1.5464234523934117e-06,
+        "gain": 1.0157233584857336e-07,
+        "candidate_mae": 0.356982094467883,
+        "weight_tv": 0.02705792471134308,
+        "weight_kl": 0.028194649938857744,
+        "negative": 0.0,
+        "raw_negative": 0.4375,
+        "near_zero": 1.0,
+        "alpha": 1.0,
+        "alpha_quantiles_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "half": {
+        "regret": 1.5464234523934117e-06,
+        "gain": 1.0157233584857336e-07,
+        "candidate_mae": 0.17849392945419945,
+        "weight_tv": 0.013529776693293073,
+        "weight_kl": 0.01379558612888441,
+        "negative": 0.0,
+        "raw_negative": 0.4375,
+        "near_zero": 1.0,
+        "alpha": 0.5,
+        "alpha_quantiles_p10_p50_p90": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "global": {
+        "regret": 1.5464234523934117e-06,
+        "gain": 1.0157233584857336e-07,
+        "candidate_mae": 0.040699145996982974,
+        "weight_tv": 0.0030859008958055182,
+        "weight_kl": 0.0030990803993191326,
+        "negative": 0.0,
+        "raw_negative": 0.4375,
+        "near_zero": 1.0,
+        "alpha": 0.11399462130541638,
+        "alpha_quantiles_p10_p50_p90": [
+          0.11399462130541638,
+          0.11399462130541638,
+          0.11399462130541638
+        ]
+      },
+      "temperature": {
+        "regret": 2.9581660218468982e-08,
+        "gain": 1.618414128023516e-06,
+        "candidate_mae": 4.443483067293134e-06,
+        "weight_tv": 1.2147452396699477e-06,
+        "weight_kl": 1.221734706672105e-06,
+        "negative": 0.0,
+        "raw_negative": 0.515625,
+        "near_zero": 1.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "gate": {
+        "regret": 1.5464234523934117e-06,
+        "gain": 1.0157233584857336e-07,
+        "candidate_mae": 0.02862120604829886,
+        "weight_tv": 0.002306422137474567,
+        "weight_kl": 0.0023209514725280817,
+        "negative": 0.0,
+        "raw_negative": 0.4375,
+        "near_zero": 1.0,
+        "alpha": 0.07035188340408238,
+        "alpha_quantiles_p10_p50_p90": [
+          0.0665128208282326,
+          0.06861973532416547,
+          0.06981252237825639
+        ]
+      },
+      "true_weight_probe": {
+        "regret": 2.107623685324904e-15,
+        "gain": 1.6479957861343613e-06,
+        "candidate_mae": 8.077141946200162e-07,
+        "weight_tv": 0.0,
+        "weight_kl": 0.0,
+        "negative": 0.0,
+        "raw_negative": 0.375,
+        "near_zero": 1.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      },
+      "background_knn_full": {
+        "regret": 3.8797043714266644e-19,
+        "gain": 1.647995788241597e-06,
+        "candidate_mae": 0.06527968223091099,
+        "weight_tv": null,
+        "weight_kl": null,
+        "negative": 0.0,
+        "raw_negative": 0.375,
+        "near_zero": 1.0,
+        "alpha": null,
+        "alpha_quantiles_p10_p50_p90": null
+      }
+    }
+  }
+}

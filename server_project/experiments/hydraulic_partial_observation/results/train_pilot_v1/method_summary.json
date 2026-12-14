@@ -1,0 +1,1842 @@
+[
+  {
+    "task": "cooler",
+    "method": "ccg",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.90625,
+    "bac_auc_0_4_percent": 90.625,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.3799387840740577e-08,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1403796096393367e-49,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.9983409359992947,
+    "scorer_seconds": 0.9712949160020798,
+    "max_sequential_vs_recomputed_posterior_error": 2.9558577807620168e-12,
+    "max_gain_telescope_error": 1.1102230246251565e-15,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "cooler",
+    "method": "oof_global",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.90625,
+    "bac_auc_0_4_percent": 90.625,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.3799381622335158e-08,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1403796096393367e-49,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.7321908180019818,
+    "scorer_seconds": 0.7060333360277582,
+    "max_sequential_vs_recomputed_posterior_error": 4.661160346586257e-12,
+    "max_gain_telescope_error": 1.1102230246251565e-15,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "cooler",
+    "method": "knn_empirical_gain",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.9166666666666666,
+    "bac_auc_0_4_percent": 91.66666666666666,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.3877787837090187e-16,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.272421011263739e-49,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.34274578001350164,
+    "scorer_seconds": 0.3249529469758272,
+    "max_sequential_vs_recomputed_posterior_error": 6.252776074688882e-12,
+    "max_gain_telescope_error": 2.220446049250313e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "cooler",
+    "method": "plugin_eig",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.9166666666666666,
+    "bac_auc_0_4_percent": 91.66666666666666,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 5.6099088409331815e-28,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.2724210112651676e-49,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 6.3610665230080485,
+    "scorer_seconds": 6.348759463959141,
+    "max_sequential_vs_recomputed_posterior_error": 3.069544618483633e-12,
+    "max_gain_telescope_error": 0.0,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "cooler",
+    "method": "posterior_mean_separation",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.8333333333333333,
+    "bac_auc_0_4_percent": 83.33333333333333,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 6.567688758792453e-27,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.272421011264354e-49,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.04626304600969888,
+    "scorer_seconds": 0.03393219306599349,
+    "max_sequential_vs_recomputed_posterior_error": 5.6843418860808015e-12,
+    "max_gain_telescope_error": 2.4424906541753444e-15,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "valve",
+    "method": "ccg",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.90625,
+    "bac_auc_0_4_percent": 90.625,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1250259982868252e-14,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1881634928684553e-175,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 1.115994211024372,
+    "scorer_seconds": 1.0796942030428909,
+    "max_sequential_vs_recomputed_posterior_error": 1.0913936421275139e-11,
+    "max_gain_telescope_error": 0.0,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "valve",
+    "method": "oof_global",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.90625,
+    "bac_auc_0_4_percent": 90.625,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.3322676295501878e-14,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1881634928673903e-175,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 0.9059168180101551,
+    "scorer_seconds": 0.8676737619971391,
+    "max_sequential_vs_recomputed_posterior_error": 1.000444171950221e-11,
+    "max_gain_telescope_error": 0.0,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "valve",
+    "method": "knn_empirical_gain",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.90625,
+    "bac_auc_0_4_percent": 90.625,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": -0.0,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1881634928684438e-175,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 0.3783680039923638,
+    "scorer_seconds": 0.35509450497920625,
+    "max_sequential_vs_recomputed_posterior_error": 7.275957614183426e-12,
+    "max_gain_telescope_error": 0.0,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "valve",
+    "method": "plugin_eig",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.90625,
+    "bac_auc_0_4_percent": 90.625,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": -0.0,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1881634928681565e-175,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 9.696931890997803,
+    "scorer_seconds": 9.681297142087715,
+    "max_sequential_vs_recomputed_posterior_error": 7.275957614183426e-12,
+    "max_gain_telescope_error": 0.0,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "valve",
+    "method": "posterior_mean_separation",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.8854166666666667,
+    "bac_auc_0_4_percent": 88.54166666666667,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 0.02469294949271883,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 1.1881634928707516e-175,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 0.03863885800819844,
+    "scorer_seconds": 0.026626782055245712,
+    "max_sequential_vs_recomputed_posterior_error": 9.094947017729282e-12,
+    "max_gain_telescope_error": 0.0,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "pump",
+    "method": "ccg",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.859375,
+    "bac_auc_0_4_percent": 85.9375,
+    "budget4": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.1503064133734606,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 2.892406129421469e-10,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.9237905500049237,
+    "scorer_seconds": 0.8979117910203058,
+    "max_sequential_vs_recomputed_posterior_error": 6.366462912410498e-12,
+    "max_gain_telescope_error": 2.220446049250313e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "pump",
+    "method": "oof_global",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.859375,
+    "bac_auc_0_4_percent": 85.9375,
+    "budget4": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.15008912837197488,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 2.892406869570152e-10,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.6874378120119218,
+    "scorer_seconds": 0.6625411759887356,
+    "max_sequential_vs_recomputed_posterior_error": 7.929656931082718e-12,
+    "max_gain_telescope_error": 4.440892098500626e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "pump",
+    "method": "knn_empirical_gain",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.8854166666666667,
+    "bac_auc_0_4_percent": 88.54166666666667,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 0.015432983165216739,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 2.892407794756006e-10,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.3618264640099369,
+    "scorer_seconds": 0.33914399496279657,
+    "max_sequential_vs_recomputed_posterior_error": 6.59383658785373e-12,
+    "max_gain_telescope_error": 2.220446049250313e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "pump",
+    "method": "plugin_eig",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.8854166666666667,
+    "bac_auc_0_4_percent": 88.54166666666667,
+    "budget4": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 0.0001125620360625805,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 2.8924074123940397e-10,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 6.190203313017264,
+    "scorer_seconds": 6.177761491941055,
+    "max_sequential_vs_recomputed_posterior_error": 5.6559201766503975e-12,
+    "max_gain_telescope_error": 4.440892098500626e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "pump",
+    "method": "posterior_mean_separation",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.7395833333333333,
+    "bac_auc_0_4_percent": 73.95833333333333,
+    "budget4": {
+      "bac": 0.9166666666666666,
+      "bac_percent": 91.66666666666666,
+      "nll_nats": 0.16541329260456922,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 1.0,
+      "bac_percent": 100.0,
+      "nll_nats": 2.892407597431211e-10,
+      "n_cycles": 24,
+      "class_counts": [
+        8,
+        8,
+        8
+      ],
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    "total_seconds": 0.03906667197588831,
+    "scorer_seconds": 0.02755492812138982,
+    "max_sequential_vs_recomputed_posterior_error": 5.144329406903125e-12,
+    "max_gain_telescope_error": 2.220446049250313e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "accumulator",
+    "method": "ccg",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.6614583333333333,
+    "bac_auc_0_4_percent": 66.14583333333333,
+    "budget4": {
+      "bac": 0.7916666666666666,
+      "bac_percent": 79.16666666666666,
+      "nll_nats": 0.5910169483403908,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          4
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.0781432755787,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 1.0543865759973414,
+    "scorer_seconds": 1.022172668017447,
+    "max_sequential_vs_recomputed_posterior_error": 2.255973186038318e-12,
+    "max_gain_telescope_error": 8.881784197001252e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "accumulator",
+    "method": "oof_global",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.6197916666666666,
+    "bac_auc_0_4_percent": 61.979166666666664,
+    "budget4": {
+      "bac": 0.625,
+      "bac_percent": 62.5,
+      "nll_nats": 0.8281995761711705,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.07814327557869992,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 0.7975046219944488,
+    "scorer_seconds": 0.7670182180299889,
+    "max_sequential_vs_recomputed_posterior_error": 2.4158453015843406e-12,
+    "max_gain_telescope_error": 4.440892098500626e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "accumulator",
+    "method": "knn_empirical_gain",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.578125,
+    "bac_auc_0_4_percent": 57.8125,
+    "budget4": {
+      "bac": 0.7916666666666666,
+      "bac_percent": 79.16666666666666,
+      "nll_nats": 0.547437892696955,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.07814327557868929,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 0.39811088901478797,
+    "scorer_seconds": 0.3700189880328253,
+    "max_sequential_vs_recomputed_posterior_error": 1.1937117960769683e-12,
+    "max_gain_telescope_error": 2.220446049250313e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "accumulator",
+    "method": "plugin_eig",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.671875,
+    "bac_auc_0_4_percent": 67.1875,
+    "budget4": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.0928187293469997,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.0781432755786882,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 8.956948214006843,
+    "scorer_seconds": 8.941039013967384,
+    "max_sequential_vs_recomputed_posterior_error": 1.1866063687193673e-12,
+    "max_gain_telescope_error": 4.440892098500626e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  },
+  {
+    "task": "accumulator",
+    "method": "posterior_mean_separation",
+    "n_queries": 24,
+    "max_reads": 14,
+    "bac_auc_0_4": 0.484375,
+    "bac_auc_0_4_percent": 48.4375,
+    "budget4": {
+      "bac": 0.7916666666666667,
+      "bac_percent": 79.16666666666667,
+      "nll_nats": 0.7016028720304206,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "full14": {
+      "bac": 0.9583333333333334,
+      "bac_percent": 95.83333333333334,
+      "nll_nats": 0.07814327557869599,
+      "n_cycles": 24,
+      "class_counts": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    "total_seconds": 0.0577310039952863,
+    "scorer_seconds": 0.041519526013871655,
+    "max_sequential_vs_recomputed_posterior_error": 2.8919089345436078e-12,
+    "max_gain_telescope_error": 6.661338147750939e-16,
+    "cache_snapshot": {
+      "_matrix_cache": {
+        "type": "OrderedDict",
+        "entries": 128
+      },
+      "_reference_cache": {
+        "type": "OrderedDict",
+        "entries": 32
+      },
+      "_sobol_cache": {
+        "type": "dict",
+        "entries": 1
+      }
+    }
+  }
+]

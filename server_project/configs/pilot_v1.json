@@ -1,0 +1,19 @@
+{
+  "protocol_id": "sci_minimal_pilot_v1",
+  "status": "exploratory_protocol_frozen_before_candidate_results",
+  "seeds": [11, 23, 47],
+  "scenarios": ["clean", "perturbed"],
+  "budgets": [0, 1, 2, 4, 6, 12],
+  "primary_auc_max_budget": 6,
+  "lambda_grid": [0.0, 0.1, 0.3, 1.0],
+  "lambda_selection": "maximum validation balanced_accuracy_auc_0_6; ties choose smaller lambda",
+  "policies": ["random", "fixed", "single_cmi", "ensemble_cmi", "mean_separation", "penalized_cmi"],
+  "quadrature_nodes": 641,
+  "bootstrap_repetitions": 2000,
+  "bootstrap_seed": 8675309,
+  "primary_comparison": "penalized_cmi minus ensemble_cmi in perturbed scenario",
+  "external_missing_fraction": 0.0,
+  "per_channel_cost": 1,
+  "test_tuning_prohibited": true,
+  "no_test_effect_size_threshold_selection": true
+}

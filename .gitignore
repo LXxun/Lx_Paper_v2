@@ -1,0 +1,21 @@
+# Local environments, caches and files produced by experiments
+.env
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.matplotlib_cache/
+*.pt
+*.pth
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.tar.gz
+*.zip
+*.log
+*.pid
+*.exit
+/artifacts/cache/
+/server_project/data/

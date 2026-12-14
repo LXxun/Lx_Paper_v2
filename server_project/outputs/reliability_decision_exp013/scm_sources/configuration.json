@@ -1,0 +1,28 @@
+{
+  "version": "decision_exp013_independent_scm_v1",
+  "started_utc": "2026-11-18T08:55:36.008097Z",
+  "graph_seeds": [
+    2026111801,
+    2026111802,
+    2026111803
+  ],
+  "runs_per_class": 80,
+  "states_per_run": 2,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "state_namespace": 1301,
+  "mask_namespace": 1302,
+  "oracle_tolerance_nats": 0.002,
+  "max_reference_nodes": 1024,
+  "no_model_fit_or_acquisition_scores": true,
+  "fixed_diagnostic_member": 0,
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "threads": 2
+}

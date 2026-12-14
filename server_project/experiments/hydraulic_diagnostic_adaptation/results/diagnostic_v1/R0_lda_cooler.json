@@ -1,0 +1,476 @@
+{
+  "representation": "R0",
+  "model": "lda",
+  "task": "cooler",
+  "feature_shape": [
+    14,
+    4
+  ],
+  "oof": {
+    "n": 1360,
+    "bac": 0.9797725481768035,
+    "bac_present_classes": 0.9797725481768035,
+    "complete_class_coverage": true,
+    "class_support": [
+      440,
+      450,
+      470
+    ],
+    "confusion_matrix": [
+      [
+        419,
+        20,
+        1
+      ],
+      [
+        2,
+        448,
+        0
+      ],
+      [
+        0,
+        4,
+        466
+      ]
+    ],
+    "nll_nats": 2.4509410881317906,
+    "accuracy": 0.9801470588235294
+  },
+  "mean_fold_train_bac": 0.9991660248181429,
+  "mean_fold_train_nll_nats": 0.02967739363127144,
+  "folds": [
+    {
+      "fold": 0,
+      "n_fit": 1030,
+      "n_held": 330,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1030,
+        "bac": 0.9991228070175439,
+        "bac_present_classes": 0.9991228070175439,
+        "complete_class_coverage": true,
+        "class_support": [
+          380,
+          380,
+          270
+        ],
+        "confusion_matrix": [
+          [
+            380,
+            0,
+            0
+          ],
+          [
+            1,
+            379,
+            0
+          ],
+          [
+            0,
+            0,
+            270
+          ]
+        ],
+        "nll_nats": 0.025480772581540793,
+        "accuracy": 0.9990291262135922
+      },
+      "oof_held": {
+        "n": 330,
+        "bac": 0.9933333333333333,
+        "bac_present_classes": 0.9933333333333333,
+        "complete_class_coverage": true,
+        "class_support": [
+          60,
+          70,
+          200
+        ],
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            70,
+            0
+          ],
+          [
+            0,
+            4,
+            196
+          ]
+        ],
+        "nll_nats": 3.477125575638069,
+        "accuracy": 0.9878787878787879
+      },
+      "solver": "lsqr",
+      "shrinkage": "auto",
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.008241670991992578,
+      "prediction_seconds_train_and_held": 0.0004581219982355833,
+      "total_seconds": 0.008699792990228161,
+      "warnings": []
+    },
+    {
+      "fold": 1,
+      "n_fit": 1030,
+      "n_held": 330,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1030,
+        "bac": 0.9991666666666666,
+        "bac_present_classes": 0.9991666666666666,
+        "complete_class_coverage": true,
+        "class_support": [
+          380,
+          250,
+          400
+        ],
+        "confusion_matrix": [
+          [
+            380,
+            0,
+            0
+          ],
+          [
+            0,
+            250,
+            0
+          ],
+          [
+            0,
+            1,
+            399
+          ]
+        ],
+        "nll_nats": 0.05377064827431077,
+        "accuracy": 0.9990291262135922
+      },
+      "oof_held": {
+        "n": 330,
+        "bac": 0.9966666666666667,
+        "bac_present_classes": 0.9966666666666667,
+        "complete_class_coverage": true,
+        "class_support": [
+          60,
+          200,
+          70
+        ],
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0
+          ],
+          [
+            2,
+            198,
+            0
+          ],
+          [
+            0,
+            0,
+            70
+          ]
+        ],
+        "nll_nats": 0.16777629431589697,
+        "accuracy": 0.9939393939393939
+      },
+      "solver": "lsqr",
+      "shrinkage": "auto",
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.002534484985517338,
+      "prediction_seconds_train_and_held": 0.0003755140060093254,
+      "total_seconds": 0.0029099989915266633,
+      "warnings": []
+    },
+    {
+      "fold": 2,
+      "n_fit": 1180,
+      "n_held": 180,
+      "fit_group_count": 60,
+      "held_group_count": 18,
+      "train_resubstitution": {
+        "n": 1180,
+        "bac": 0.9991869918699187,
+        "bac_present_classes": 0.9991869918699187,
+        "complete_class_coverage": true,
+        "class_support": [
+          390,
+          380,
+          410
+        ],
+        "confusion_matrix": [
+          [
+            390,
+            0,
+            0
+          ],
+          [
+            0,
+            380,
+            0
+          ],
+          [
+            0,
+            1,
+            409
+          ]
+        ],
+        "nll_nats": 0.03304614941803698,
+        "accuracy": 0.9991525423728813
+      },
+      "oof_held": {
+        "n": 180,
+        "bac": 1.0,
+        "bac_present_classes": 1.0,
+        "complete_class_coverage": true,
+        "class_support": [
+          50,
+          70,
+          60
+        ],
+        "confusion_matrix": [
+          [
+            50,
+            0,
+            0
+          ],
+          [
+            0,
+            70,
+            0
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ],
+        "nll_nats": 1.6184584536757837e-15,
+        "accuracy": 1.0
+      },
+      "solver": "lsqr",
+      "shrinkage": "auto",
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.0026568250032141805,
+      "prediction_seconds_train_and_held": 0.0003637709887698293,
+      "total_seconds": 0.0030205959919840097,
+      "warnings": []
+    },
+    {
+      "fold": 3,
+      "n_fit": 1020,
+      "n_held": 340,
+      "fit_group_count": 64,
+      "held_group_count": 14,
+      "train_resubstitution": {
+        "n": 1020,
+        "bac": 0.9991666666666666,
+        "bac_present_classes": 0.9991666666666666,
+        "complete_class_coverage": true,
+        "class_support": [
+          230,
+          400,
+          390
+        ],
+        "confusion_matrix": [
+          [
+            230,
+            0,
+            0
+          ],
+          [
+            1,
+            399,
+            0
+          ],
+          [
+            0,
+            0,
+            390
+          ]
+        ],
+        "nll_nats": 0.0026708965879194543,
+        "accuracy": 0.9990196078431373
+      },
+      "oof_held": {
+        "n": 340,
+        "bac": 0.9666666666666667,
+        "bac_present_classes": 0.9666666666666667,
+        "complete_class_coverage": true,
+        "class_support": [
+          210,
+          50,
+          80
+        ],
+        "confusion_matrix": [
+          [
+            189,
+            20,
+            1
+          ],
+          [
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            80
+          ]
+        ],
+        "nll_nats": 6.266065478748312,
+        "accuracy": 0.9382352941176471
+      },
+      "solver": "lsqr",
+      "shrinkage": "auto",
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.002474196022376418,
+      "prediction_seconds_train_and_held": 0.00036457899841479957,
+      "total_seconds": 0.0028387750207912177,
+      "warnings": []
+    },
+    {
+      "fold": 4,
+      "n_fit": 1180,
+      "n_held": 180,
+      "fit_group_count": 60,
+      "held_group_count": 18,
+      "train_resubstitution": {
+        "n": 1180,
+        "bac": 0.9991869918699187,
+        "bac_present_classes": 0.9991869918699187,
+        "complete_class_coverage": true,
+        "class_support": [
+          380,
+          390,
+          410
+        ],
+        "confusion_matrix": [
+          [
+            380,
+            0,
+            0
+          ],
+          [
+            0,
+            390,
+            0
+          ],
+          [
+            0,
+            1,
+            409
+          ]
+        ],
+        "nll_nats": 0.03341850129454922,
+        "accuracy": 0.9991525423728813
+      },
+      "oof_held": {
+        "n": 180,
+        "bac": 1.0,
+        "bac_present_classes": 1.0,
+        "complete_class_coverage": true,
+        "class_support": [
+          60,
+          60,
+          60
+        ],
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0
+          ],
+          [
+            0,
+            60,
+            0
+          ],
+          [
+            0,
+            0,
+            60
+          ]
+        ],
+        "nll_nats": 9.86864910777917e-18,
+        "accuracy": 1.0
+      },
+      "solver": "lsqr",
+      "shrinkage": "auto",
+      "uniform_class_prior": true,
+      "fit_seconds_including_scaler": 0.002642581006512046,
+      "prediction_seconds_train_and_held": 0.00035605498123914003,
+      "total_seconds": 0.002998635987751186,
+      "warnings": []
+    }
+  ],
+  "stable_flag_strata": {
+    "0": {
+      "n": 750,
+      "bac": 1.0,
+      "bac_present_classes": 1.0,
+      "complete_class_coverage": true,
+      "class_support": [
+        230,
+        250,
+        270
+      ],
+      "confusion_matrix": [
+        [
+          230,
+          0,
+          0
+        ],
+        [
+          0,
+          250,
+          0
+        ],
+        [
+          0,
+          0,
+          270
+        ]
+      ],
+      "nll_nats": 3.907985046680551e-16,
+      "accuracy": 1.0
+    },
+    "1": {
+      "n": 610,
+      "bac": 0.9566666666666667,
+      "bac_present_classes": 0.9566666666666667,
+      "complete_class_coverage": true,
+      "class_support": [
+        210,
+        200,
+        200
+      ],
+      "confusion_matrix": [
+        [
+          189,
+          20,
+          1
+        ],
+        [
+          2,
+          198,
+          0
+        ],
+        [
+          0,
+          4,
+          196
+        ]
+      ],
+      "nll_nats": 5.464393245670877,
+      "accuracy": 0.9557377049180328
+    }
+  },
+  "elapsed_seconds": 0.025968456990085542
+}

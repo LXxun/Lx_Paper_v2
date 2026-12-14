@@ -1,0 +1,53 @@
+{
+  "split": "test",
+  "selected_bandwidth": 0.5,
+  "selected_knn_k": 40,
+  "knn_baseline_identity": "AACO-inspired nearest-neighbor empirical gain; not an official AACO reproduction",
+  "method_summaries": {
+    "ccg": {
+      "normalized_bac_auc_0_8": 0.35305059523809523,
+      "nll_at_8": 1.71414498252823,
+      "bac_at_8": 0.45069444444444445
+    },
+    "posterior_mean_separation": {
+      "normalized_bac_auc_0_8": 0.32323288690476193,
+      "nll_at_8": 1.8146733354342832,
+      "bac_at_8": 0.40603741496598644
+    },
+    "mean_separation_fixed": {
+      "normalized_bac_auc_0_8": 0.22836858701814056,
+      "nll_at_8": 2.384315704560108,
+      "bac_at_8": 0.2939058956916099
+    },
+    "posterior_fisher": {
+      "normalized_bac_auc_0_8": 0.306374893707483,
+      "nll_at_8": 1.8963061398884888,
+      "bac_at_8": 0.40246598639455783
+    },
+    "plugin_eig": {
+      "normalized_bac_auc_0_8": 0.34016617063492066,
+      "nll_at_8": 1.8462272320793023,
+      "bac_at_8": 0.4161139455782313
+    },
+    "oof_global": {
+      "normalized_bac_auc_0_8": 0.35291772959183676,
+      "nll_at_8": 1.7622935023064281,
+      "bac_at_8": 0.4432539682539682
+    },
+    "oof_fixed": {
+      "normalized_bac_auc_0_8": 0.26123423327664397,
+      "nll_at_8": 2.1603217995225164,
+      "bac_at_8": 0.3160289115646258
+    },
+    "insample_contextual": {
+      "normalized_bac_auc_0_8": 0.3550081490929705,
+      "nll_at_8": 1.7339574309271242,
+      "bac_at_8": 0.43088151927437635
+    },
+    "knn_empirical_gain": {
+      "normalized_bac_auc_0_8": 0.3604485544217687,
+      "nll_at_8": 1.7189823207596702,
+      "bac_at_8": 0.43706065759637186
+    }
+  }
+}

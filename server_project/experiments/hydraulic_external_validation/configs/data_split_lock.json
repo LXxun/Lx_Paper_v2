@@ -1,0 +1,54 @@
+{
+  "locked_utc": "2026-11-19T04:54:17.890919+00:00",
+  "seed": 2026111901,
+  "inputs_sha256": {
+    "splits/cycle_manifest.csv": "105086c837e5581cbb070f9ad580d3bea7f4b66ec054ad1ab01775f5441066b0",
+    "splits/segment_manifest.csv": "15f9aa5113afee1a50293fb608f3198e728665d4aa94c39327f533c85d97630a",
+    "data/processed/train.npz": "d88927ad61336c301a79b8dea35141766835d9fd7b66cf0876b167e72dcb0555",
+    "data/processed/validation.npz": "9144eeb0e52abdfd1c72c26a00e151c8c394a13ed49d49fcfba05c83cf39da07",
+    "data/processed/test.npz": "6ae874260495feba741d525941cbacb20da258d82d1d71b99f7ec1025fe61fec"
+  },
+  "prepare_script_sha256": "e08184b4234ad21681157cb112b9d215cd51233014da75618616f5e8f6cc8aad",
+  "archive_sha256": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "grouping": "Maximal consecutive rows with identical four component setpoints; exact duplicate physical cycles join groups if needed. Stable flag does not split groups.",
+  "split_algorithm": {
+    "seed": 2026111901,
+    "target_fractions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "objective": 0.08260661032959585,
+    "greedy_passes": 1,
+    "local_move_passes": 3,
+    "model_performance_used": false,
+    "group_counts": [
+      78,
+      53,
+      63
+    ]
+  },
+  "train_oof_algorithm": {
+    "seed": 2026111902,
+    "target_fractions": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "objective": 0.8142469272489863,
+    "greedy_passes": 1,
+    "local_move_passes": 2,
+    "model_performance_used": false,
+    "group_counts": [
+      14,
+      14,
+      18,
+      14,
+      18
+    ]
+  },
+  "performance_not_used": true,
+  "test_evaluation_authorized": false
+}

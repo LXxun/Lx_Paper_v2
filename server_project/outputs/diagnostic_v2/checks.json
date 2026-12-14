@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "integrity_passed": true,
+  "numerical_bounds_passed": true,
+  "conditions_complete": true,
+  "independent_run_count": 960,
+  "same_cohort_reused_across_prior_scenarios": true,
+  "cohorts": [
+    {
+      "seed": 11,
+      "runs": 320,
+      "class_counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "cohort_sha256": "d9191f9df0cc410acc39ea82800995584a964864ce5ac49c28c80f008e9223b7",
+      "exact_feature_recomputation": true,
+      "npz_readback_exact": true,
+      "new_namespace_seed_disjointness": true
+    },
+    {
+      "seed": 23,
+      "runs": 320,
+      "class_counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "cohort_sha256": "205409464e114bbb3dcb073e442bcf4492b41a1debff23474a54b107e34a2d5f",
+      "exact_feature_recomputation": true,
+      "npz_readback_exact": true,
+      "new_namespace_seed_disjointness": true
+    },
+    {
+      "seed": 47,
+      "runs": 320,
+      "class_counts": [
+        80,
+        80,
+        80,
+        80
+      ],
+      "cohort_sha256": "01dc8a9407b5e1eb4a40095e407a2bef17536213487986710ca2c13ed3eaa4f1",
+      "exact_feature_recomputation": true,
+      "npz_readback_exact": true,
+      "new_namespace_seed_disjointness": true
+    }
+  ],
+  "inputs_unchanged": true,
+  "scripts_unchanged_during_run": true,
+  "runtime_loaded_v1_array_keys": [
+    "truth_A",
+    "mu_clean",
+    "var_clean",
+    "mu_perturbed",
+    "var_perturbed"
+  ],
+  "old_run_or_performance_arrays_read": false,
+  "numerical_bound_warning_count": 0,
+  "probability_clipping_count": 0,
+  "lambda0_equals_CMI": true,
+  "contexts_independently_rebuilt": true,
+  "candidate_reveals_independent_from_fixed_context": true,
+  "mechanism_MSE_decomposition_checked": true,
+  "oracle_and_labels_not_passed_to_scoring_or_action_function": true
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "graph_seed": 2026111801,
+    "quality": "clean",
+    "source_runs": 160,
+    "states": 320,
+    "budget_counts": {
+      "0": 64,
+      "1": 64,
+      "2": 64,
+      "4": 64,
+      "8": 64
+    },
+    "source_seeds_disjoint_from_fault_and_normal_training": true,
+    "unread_observations_are_nan": true,
+    "all_unread_scores_and_oracle_gains_finite": true,
+    "true_conditional_class_posteriors_normalized": true,
+    "oracle_and_plugin_numerical_audit_passed": true
+  },
+  {
+    "graph_seed": 2026111801,
+    "quality": "perturbed",
+    "source_runs": 160,
+    "states": 320,
+    "budget_counts": {
+      "0": 64,
+      "1": 64,
+      "2": 64,
+      "4": 64,
+      "8": 64
+    },
+    "source_seeds_disjoint_from_fault_and_normal_training": true,
+    "unread_observations_are_nan": true,
+    "all_unread_scores_and_oracle_gains_finite": true,
+    "true_conditional_class_posteriors_normalized": true,
+    "oracle_and_plugin_numerical_audit_passed": true
+  },
+  {
+    "graph_seed": 2026111802,
+    "quality": "clean",
+    "source_runs": 160,
+    "states": 320,
+    "budget_counts": {
+      "0": 64,
+      "1": 64,
+      "2": 64,
+      "4": 64,
+      "8": 64
+    },
+    "source_seeds_disjoint_from_fault_and_normal_training": true,
+    "unread_observations_are_nan": true,
+    "all_unread_scores_and_oracle_gains_finite": true,
+    "true_conditional_class_posteriors_normalized": true,
+    "oracle_and_plugin_numerical_audit_passed": true
+  },
+  {
+    "graph_seed": 2026111802,
+    "quality": "perturbed",
+    "source_runs": 160,
+    "states": 320,
+    "budget_counts": {
+      "0": 64,
+      "1": 64,
+      "2": 64,
+      "4": 64,
+      "8": 64
+    },
+    "source_seeds_disjoint_from_fault_and_normal_training": true,
+    "unread_observations_are_nan": true,
+    "all_unread_scores_and_oracle_gains_finite": true,
+    "true_conditional_class_posteriors_normalized": true,
+    "oracle_and_plugin_numerical_audit_passed": true
+  },
+  {
+    "graph_seed": 2026111803,
+    "quality": "clean",
+    "source_runs": 160,
+    "states": 320,
+    "budget_counts": {
+      "0": 64,
+      "1": 64,
+      "2": 64,
+      "4": 64,
+      "8": 64
+    },
+    "source_seeds_disjoint_from_fault_and_normal_training": true,
+    "unread_observations_are_nan": true,
+    "all_unread_scores_and_oracle_gains_finite": true,
+    "true_conditional_class_posteriors_normalized": true,
+    "oracle_and_plugin_numerical_audit_passed": true
+  },
+  {
+    "graph_seed": 2026111803,
+    "quality": "perturbed",
+    "source_runs": 160,
+    "states": 320,
+    "budget_counts": {
+      "0": 64,
+      "1": 64,
+      "2": 64,
+      "4": 64,
+      "8": 64
+    },
+    "source_seeds_disjoint_from_fault_and_normal_training": true,
+    "unread_observations_are_nan": true,
+    "all_unread_scores_and_oracle_gains_finite": true,
+    "true_conditional_class_posteriors_normalized": true,
+    "oracle_and_plugin_numerical_audit_passed": true
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "split_isolation": true,
+  "full_evidence_invariance": true,
+  "selector_has_no_hidden_table_or_labels": true,
+  "lambda_zero_equivalence": [
+    {
+      "seed": 11,
+      "scenario": "clean",
+      "passed": true
+    },
+    {
+      "seed": 23,
+      "scenario": "clean",
+      "passed": true
+    },
+    {
+      "seed": 23,
+      "scenario": "perturbed",
+      "passed": true
+    },
+    {
+      "seed": 47,
+      "scenario": "clean",
+      "passed": true
+    },
+    {
+      "seed": 47,
+      "scenario": "perturbed",
+      "passed": true
+    }
+  ],
+  "timing_scope": "actual selection time for first six queries; warm shared cache; not cold-start speed benchmark",
+  "quadrature_audit": [
+    {
+      "seed": 11,
+      "scenario": "clean",
+      "nodes": 641,
+      "higher_nodes": 1281,
+      "max_abs_D_difference": 2.232248959677108e-06,
+      "max_abs_U_difference": 4.423544863740858e-17,
+      "argmax_D_agreement": 1.0,
+      "min_D": 1.3434600546125908e-43,
+      "min_U": 0.0005813197751844777
+    },
+    {
+      "seed": 11,
+      "scenario": "perturbed",
+      "nodes": 641,
+      "higher_nodes": 1281,
+      "max_abs_D_difference": 1.9003732280586938e-05,
+      "max_abs_U_difference": 4.6373785200781725e-07,
+      "argmax_D_agreement": 1.0,
+      "min_D": 1.0026961570625234e-43,
+      "min_U": 0.0009265529143542624
+    },
+    {
+      "seed": 23,
+      "scenario": "clean",
+      "nodes": 641,
+      "higher_nodes": 1281,
+      "max_abs_D_difference": 4.3812281425026356e-07,
+      "max_abs_U_difference": 4.5102810375396984e-17,
+      "argmax_D_agreement": 1.0,
+      "min_D": 9.208156133300586e-57,
+      "min_U": 0.0017411196357179116
+    },
+    {
+      "seed": 23,
+      "scenario": "perturbed",
+      "nodes": 641,
+      "higher_nodes": 1281,
+      "max_abs_D_difference": 5.889890182886326e-05,
+      "max_abs_U_difference": 8.910831683639486e-09,
+      "argmax_D_agreement": 1.0,
+      "min_D": 1.0795155702068552e-56,
+      "min_U": 0.002559418528480455
+    },
+    {
+      "seed": 47,
+      "scenario": "clean",
+      "nodes": 641,
+      "higher_nodes": 1281,
+      "max_abs_D_difference": 1.875187268796097e-07,
+      "max_abs_U_difference": 4.85722573273506e-17,
+      "argmax_D_agreement": 0.75,
+      "min_D": -2.222499118094865e-16,
+      "min_U": 0.0008006463585883614
+    },
+    {
+      "seed": 47,
+      "scenario": "perturbed",
+      "nodes": 641,
+      "higher_nodes": 1281,
+      "max_abs_D_difference": 5.3403804871954286e-05,
+      "max_abs_U_difference": 4.321975005661116e-08,
+      "argmax_D_agreement": 0.875,
+      "min_D": -2.2113491994548977e-16,
+      "min_U": 0.0008006463585883614
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "training": [
+    {
+      "dataset": "tep",
+      "runs": 1157,
+      "states": 8099,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        12,
+        16
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    },
+    {
+      "dataset": "scm",
+      "graph_seed": 2026111801,
+      "quality": "clean",
+      "runs": 480,
+      "states": 2400,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    },
+    {
+      "dataset": "scm",
+      "graph_seed": 2026111801,
+      "quality": "perturbed",
+      "runs": 480,
+      "states": 2400,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    },
+    {
+      "dataset": "scm",
+      "graph_seed": 2026111802,
+      "quality": "clean",
+      "runs": 480,
+      "states": 2400,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    },
+    {
+      "dataset": "scm",
+      "graph_seed": 2026111802,
+      "quality": "perturbed",
+      "runs": 480,
+      "states": 2400,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    },
+    {
+      "dataset": "scm",
+      "graph_seed": 2026111803,
+      "quality": "clean",
+      "runs": 480,
+      "states": 2400,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    },
+    {
+      "dataset": "scm",
+      "graph_seed": 2026111803,
+      "quality": "perturbed",
+      "runs": 480,
+      "states": 2400,
+      "budgets": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "input_mask_passed": true,
+      "class_run_weights_passed": true,
+      "query_fold_excluded_from_neighbors": true
+    }
+  ],
+  "scm": {
+    "conditions": 6,
+    "state_method_rows": 17280,
+    "candidate_rows": 17280
+  },
+  "tep": {
+    "runs": 278,
+    "methods": 8,
+    "budget_metric_rows": 144,
+    "old_validation_reproduction": [
+      {
+        "method": "q",
+        "old_method": "q",
+        "same_paths": true,
+        "max_logp_error": 0.0
+      },
+      {
+        "method": "legacy_gate",
+        "old_method": "gate",
+        "same_paths": true,
+        "max_logp_error": 0.0
+      }
+    ],
+    "same_full41_endpoint": true,
+    "opened_validation_run_archives": 278
+  },
+  "sources_unchanged": true,
+  "fit_lock_unchanged": true,
+  "training_artifacts_unchanged": true,
+  "no_test_or_confirmation_evaluation": true
+}

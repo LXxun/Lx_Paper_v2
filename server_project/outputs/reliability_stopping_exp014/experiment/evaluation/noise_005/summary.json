@@ -1,0 +1,6268 @@
+{
+  "scope": "independent_run_confirmation",
+  "bootstrap_seed": 2026111814,
+  "bootstrap_resamples": 2000,
+  "runs": 560,
+  "deployment": [
+    {
+      "policy_id": "joint_calibrated_B1",
+      "path": "joint_gate",
+      "family": "joint_calibrated",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "joint_calibrated_B4",
+      "path": "joint_gate",
+      "family": "joint_calibrated",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.0675916075201281
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.0675916075201281
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4357142857142858,
+          "ci95": [
+            0.4125000000000001,
+            0.4607142857142856
+          ]
+        },
+        "nll": {
+          "mean": 1.7874598286613788,
+          "ci95": [
+            1.7181146270287189,
+            1.8631444215421527
+          ]
+        },
+        "cost": {
+          "mean": 4.142857142857143,
+          "ci95": [
+            4.0642410714285715,
+            4.230401785714285
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        5.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_calibrated_B8",
+      "path": "joint_gate",
+      "family": "joint_calibrated",
+      "budget": 8,
+      "probability_high": 0.25000000000001543,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.003998465695199932
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.003997645171808553
+        },
+        "probability_high": 0.25000000000001543,
+        "development_low_cost": 8.007194244604317,
+        "development_high_cost": 7.97841726618705,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4625000000000001,
+          "ci95": [
+            0.43928571428571445,
+            0.4874999999999999
+          ]
+        },
+        "nll": {
+          "mean": 1.7395390113991958,
+          "ci95": [
+            1.6655308160077305,
+            1.8190433677474218
+          ]
+        },
+        "cost": {
+          "mean": 7.694196428571429,
+          "ci95": [
+            7.474095982142857,
+            7.9227678571428575
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        5.0,
+        8.0,
+        9.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_calibrated_B12",
+      "path": "joint_gate",
+      "family": "joint_calibrated",
+      "budget": 12,
+      "probability_high": 0.1111111111111233,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.0074008458710803846
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.007379135017083262
+        },
+        "probability_high": 0.1111111111111233,
+        "development_low_cost": 12.003597122302159,
+        "development_high_cost": 11.971223021582734,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4571428571428572,
+          "ci95": [
+            0.43571428571428567,
+            0.48035714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.7466158988291,
+          "ci95": [
+            1.673787931100435,
+            1.8260813696465081
+          ]
+        },
+        "cost": {
+          "mean": 13.433928571428572,
+          "ci95": [
+            13.223169642857144,
+            13.648214285714285
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_calibrated_B14",
+      "path": "joint_gate",
+      "family": "joint_calibrated",
+      "budget": 14,
+      "probability_high": 0.8333333333333196,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.008897762012228815
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.008881862502281125
+        },
+        "probability_high": 0.8333333333333196,
+        "development_low_cost": 14.017985611510792,
+        "development_high_cost": 13.996402877697841,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.45714285714285724,
+          "ci95": [
+            0.43566964285714277,
+            0.48035714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.747845312543069,
+          "ci95": [
+            1.6747428997041773,
+            1.8279846520969822
+          ]
+        },
+        "cost": {
+          "mean": 14.29375,
+          "ci95": [
+            14.099977678571427,
+            14.484843750000001
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        5.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_calibrated_B16",
+      "path": "joint_gate",
+      "family": "joint_calibrated",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465588729121624,
+          "ci95": [
+            1.6730757094591642,
+            1.8261743278042013
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_calibrated_B1",
+      "path": "q",
+      "family": "q_calibrated",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "q_calibrated_B4",
+      "path": "q",
+      "family": "q_calibrated",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.06758969526000302
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.06758969526000302
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4357142857142858,
+          "ci95": [
+            0.4125000000000001,
+            0.4607142857142856
+          ]
+        },
+        "nll": {
+          "mean": 1.7874598286613788,
+          "ci95": [
+            1.7181146270287189,
+            1.8631444215421527
+          ]
+        },
+        "cost": {
+          "mean": 4.142857142857143,
+          "ci95": [
+            4.0642410714285715,
+            4.230401785714285
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        5.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_calibrated_B8",
+      "path": "q",
+      "family": "q_calibrated",
+      "budget": 8,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.003962962326422546
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.003962962326422546
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 8.0,
+        "development_high_cost": 8.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4625000000000001,
+          "ci95": [
+            0.43928571428571445,
+            0.4874999999999999
+          ]
+        },
+        "nll": {
+          "mean": 1.7406662775010857,
+          "ci95": [
+            1.6656399249480143,
+            1.820737001961733
+          ]
+        },
+        "cost": {
+          "mean": 7.691071428571429,
+          "ci95": [
+            7.4713392857142855,
+            7.921473214285714
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        5.0,
+        8.0,
+        9.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_calibrated_B12",
+      "path": "q",
+      "family": "q_calibrated",
+      "budget": 12,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.007323300234832597
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.007323300234832597
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 12.0,
+        "development_high_cost": 12.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4571428571428572,
+          "ci95": [
+            0.43571428571428567,
+            0.48035714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.746986477101434,
+          "ci95": [
+            1.6740944043354347,
+            1.8261655951183764
+          ]
+        },
+        "cost": {
+          "mean": 13.408928571428572,
+          "ci95": [
+            13.196339285714286,
+            13.62861607142857
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_calibrated_B14",
+      "path": "q",
+      "family": "q_calibrated",
+      "budget": 14,
+      "probability_high": 0.45454545454547085,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.008929523882375216
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.008919742355936693
+        },
+        "probability_high": 0.45454545454547085,
+        "development_low_cost": 14.017985611510792,
+        "development_high_cost": 13.978417266187051,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.45714285714285724,
+          "ci95": [
+            0.43566964285714277,
+            0.48035714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.747845068354372,
+          "ci95": [
+            1.6747426795658806,
+            1.8279843379508152
+          ]
+        },
+        "cost": {
+          "mean": 14.476785714285715,
+          "ci95": [
+            14.316071428571428,
+            14.633928571428571
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        6.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_calibrated_B16",
+      "path": "q",
+      "family": "q_calibrated",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465589041000253,
+          "ci95": [
+            1.6730758530496854,
+            1.8261740272352769
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_affine_B1",
+      "path": "joint_gate",
+      "family": "joint_affine",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "joint_affine_B4",
+      "path": "joint_gate",
+      "family": "joint_affine",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.07066290678043546
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.07066290678043546
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4357142857142858,
+          "ci95": [
+            0.4125000000000001,
+            0.4607142857142856
+          ]
+        },
+        "nll": {
+          "mean": 1.7896986240358688,
+          "ci95": [
+            1.7200645318449772,
+            1.8661638690521862
+          ]
+        },
+        "cost": {
+          "mean": 4.151785714285714,
+          "ci95": [
+            4.073169642857144,
+            4.237544642857142
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        5.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_affine_B8",
+      "path": "joint_gate",
+      "family": "joint_affine",
+      "budget": 8,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.00502103639053875
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.00502103639053875
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 8.0,
+        "development_high_cost": 8.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4339285714285715,
+            0.4785714285714286
+          ]
+        },
+        "nll": {
+          "mean": 1.7468449089128593,
+          "ci95": [
+            1.6753104553333809,
+            1.8302777383204338
+          ]
+        },
+        "cost": {
+          "mean": 7.939285714285714,
+          "ci95": [
+            7.7785714285714285,
+            8.114285714285714
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        5.0,
+        9.0,
+        10.0,
+        12.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_affine_B12",
+      "path": "joint_gate",
+      "family": "joint_affine",
+      "budget": 12,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.006392481530784219
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.006392481530784219
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 12.0,
+        "development_high_cost": 12.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285714,
+          "ci95": [
+            0.4375,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7478989747033413,
+          "ci95": [
+            1.6700504189543475,
+            1.8326503461887638
+          ]
+        },
+        "cost": {
+          "mean": 8.969642857142857,
+          "ci95": [
+            8.79642857142857,
+            9.144642857142857
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        6.0,
+        10.0,
+        11.0,
+        14.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_affine_B14",
+      "path": "joint_gate",
+      "family": "joint_affine",
+      "budget": 14,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.008264188154000509
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.008264188154000509
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 14.0,
+        "development_high_cost": 14.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4607142857142858,
+          "ci95": [
+            0.43750000000000006,
+            0.4839285714285716
+          ]
+        },
+        "nll": {
+          "mean": 1.7434842498263587,
+          "ci95": [
+            1.671552952640414,
+            1.82131278184169
+          ]
+        },
+        "cost": {
+          "mean": 15.694642857142858,
+          "ci95": [
+            15.635714285714286,
+            15.751785714285715
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        11.0,
+        15.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_affine_B16",
+      "path": "joint_gate",
+      "family": "joint_affine",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "selected-lambda OOF scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465588729121624,
+          "ci95": [
+            1.6730757094591642,
+            1.8261743278042013
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_raw_gain_B1",
+      "path": "joint_gate",
+      "family": "joint_raw_gain",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "joint_raw_gain_B4",
+      "path": "joint_gate",
+      "family": "joint_raw_gain",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.08255794559924483
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.08255794559924483
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4357142857142858,
+          "ci95": [
+            0.4125000000000001,
+            0.4607142857142856
+          ]
+        },
+        "nll": {
+          "mean": 1.7898340426344046,
+          "ci95": [
+            1.7201072728379847,
+            1.8663539555223236
+          ]
+        },
+        "cost": {
+          "mean": 4.1553571428571425,
+          "ci95": [
+            4.075,
+            4.2429017857142854
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_raw_gain_B8",
+      "path": "joint_gate",
+      "family": "joint_raw_gain",
+      "budget": 8,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.0019296257894626044
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.0019296257894626044
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 8.0,
+        "development_high_cost": 8.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4339285714285715,
+            0.47857142857142865
+          ]
+        },
+        "nll": {
+          "mean": 1.7493565217065976,
+          "ci95": [
+            1.67609483370875,
+            1.8347913912053349
+          ]
+        },
+        "cost": {
+          "mean": 8.132142857142858,
+          "ci95": [
+            7.9678571428571425,
+            8.31080357142857
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        6.0,
+        9.0,
+        10.0,
+        12.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_raw_gain_B12",
+      "path": "joint_gate",
+      "family": "joint_raw_gain",
+      "budget": 12,
+      "probability_high": 0.3333333333333333,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 6.2581831099708405e-06
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 6.263382078079544e-06
+        },
+        "probability_high": 0.3333333333333333,
+        "development_low_cost": 12.003597122302159,
+        "development_high_cost": 11.992805755395683,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.46964285714285714,
+          "ci95": [
+            0.44642857142857134,
+            0.4946428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7553559370400416,
+          "ci95": [
+            1.6765845680930143,
+            1.841230320800107
+          ]
+        },
+        "cost": {
+          "mean": 12.280357142857143,
+          "ci95": [
+            12.128571428571428,
+            12.442857142857143
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        3.0,
+        9.0,
+        10.0,
+        12.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_raw_gain_B14",
+      "path": "joint_gate",
+      "family": "joint_raw_gain",
+      "budget": 14,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.0005082435591975272
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.0005082435591975272
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 14.0,
+        "development_high_cost": 14.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.45892857142857146,
+          "ci95": [
+            0.43571428571428583,
+            0.48392857142857126
+          ]
+        },
+        "nll": {
+          "mean": 1.7621885037105645,
+          "ci95": [
+            1.6826616541665071,
+            1.8526195078836356
+          ]
+        },
+        "cost": {
+          "mean": 14.360714285714286,
+          "ci95": [
+            14.2375,
+            14.483973214285713
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        9.0,
+        11.0,
+        13.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_raw_gain_B16",
+      "path": "joint_gate",
+      "family": "joint_raw_gain",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465588729121624,
+          "ci95": [
+            1.6730757094591642,
+            1.8261743278042013
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_raw_gain_B1",
+      "path": "q",
+      "family": "q_raw_gain",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "q_raw_gain_B4",
+      "path": "q",
+      "family": "q_raw_gain",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.08255702020132662
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.08255702020132662
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4357142857142858,
+          "ci95": [
+            0.4125000000000001,
+            0.4607142857142856
+          ]
+        },
+        "nll": {
+          "mean": 1.7898340426344046,
+          "ci95": [
+            1.7201072728379847,
+            1.8663539555223236
+          ]
+        },
+        "cost": {
+          "mean": 4.1553571428571425,
+          "ci95": [
+            4.075,
+            4.2429017857142854
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_raw_gain_B8",
+      "path": "q",
+      "family": "q_raw_gain",
+      "budget": 8,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.0019297479393498504
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.0019297479393498504
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 8.0,
+        "development_high_cost": 8.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4339285714285715,
+            0.47857142857142865
+          ]
+        },
+        "nll": {
+          "mean": 1.7505516791315914,
+          "ci95": [
+            1.6771117114419383,
+            1.8356673034595135
+          ]
+        },
+        "cost": {
+          "mean": 8.126785714285715,
+          "ci95": [
+            7.964285714285714,
+            8.303571428571429
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        6.0,
+        9.0,
+        10.0,
+        12.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_raw_gain_B12",
+      "path": "q",
+      "family": "q_raw_gain",
+      "budget": 12,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 1.333097505092736e-42
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 1.333097505092736e-42
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 12.0,
+        "development_high_cost": 12.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.46964285714285714,
+          "ci95": [
+            0.44642857142857134,
+            0.4946428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7552648695839896,
+          "ci95": [
+            1.6763088300503957,
+            1.8412730456123438
+          ]
+        },
+        "cost": {
+          "mean": 12.257142857142858,
+          "ci95": [
+            12.1,
+            12.414285714285715
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        2.0,
+        8.0,
+        10.0,
+        12.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_raw_gain_B14",
+      "path": "q",
+      "family": "q_raw_gain",
+      "budget": 14,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": -0.000509005939355362
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": -0.000509005939355362
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 14.0,
+        "development_high_cost": 14.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.45892857142857146,
+          "ci95": [
+            0.43571428571428583,
+            0.48392857142857126
+          ]
+        },
+        "nll": {
+          "mean": 1.7621885348984268,
+          "ci95": [
+            1.6826618656000338,
+            1.852619485277306
+          ]
+        },
+        "cost": {
+          "mean": 14.360714285714286,
+          "ci95": [
+            14.2375,
+            14.483973214285713
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        9.0,
+        11.0,
+        13.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_raw_gain_B16",
+      "path": "q",
+      "family": "q_raw_gain",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465589041000253,
+          "ci95": [
+            1.6730758530496854,
+            1.8261740272352769
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_confidence_B1",
+      "path": "joint_gate",
+      "family": "joint_confidence",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "joint_confidence_B4",
+      "path": "joint_gate",
+      "family": "joint_confidence",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.912629700180698
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.912629700180698
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.32857142857142857,
+          "ci95": [
+            0.3017857142857143,
+            0.35357142857142854
+          ]
+        },
+        "nll": {
+          "mean": 2.1752037863253673,
+          "ci95": [
+            2.107181534735922,
+            2.2463501541342166
+          ]
+        },
+        "cost": {
+          "mean": 3.25,
+          "ci95": [
+            3.0982142857142856,
+            3.4071874999999996
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        2.5,
+        4.0,
+        7.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_confidence_B8",
+      "path": "joint_gate",
+      "family": "joint_confidence",
+      "budget": 8,
+      "probability_high": 0.7142857142856941,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.8853868734702826
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.8854748274389026
+        },
+        "probability_high": 0.7142857142856941,
+        "development_low_cost": 8.017985611510792,
+        "development_high_cost": 7.992805755395683,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.3780612244897959,
+          "ci95": [
+            0.35000000000000003,
+            0.405612244897959
+          ]
+        },
+        "nll": {
+          "mean": 2.0811546403505097,
+          "ci95": [
+            2.0053742102994057,
+            2.164510709207656
+          ]
+        },
+        "cost": {
+          "mean": 6.548979591836735,
+          "ci95": [
+            6.221664540816327,
+            6.866428571428572
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        4.0,
+        11.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_confidence_B12",
+      "path": "joint_gate",
+      "family": "joint_confidence",
+      "budget": 12,
+      "probability_high": 0.5,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.001723501679020023
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.0017731784249996885
+        },
+        "probability_high": 0.5,
+        "development_low_cost": 12.003597122302159,
+        "development_high_cost": 11.996402877697841,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7466483238826847,
+          "ci95": [
+            1.6731546271044846,
+            1.826277210289922
+          ]
+        },
+        "cost": {
+          "mean": 12.000892857142857,
+          "ci95": [
+            11.8625,
+            12.148214285714285
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        5.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_confidence_B14",
+      "path": "joint_gate",
+      "family": "joint_confidence",
+      "budget": 14,
+      "probability_high": 0.25000000000003086,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 5.329070518200751e-15
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 6.217248937900877e-15
+        },
+        "probability_high": 0.25000000000003086,
+        "development_low_cost": 14.003597122302159,
+        "development_high_cost": 13.989208633093526,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465588729121626,
+          "ci95": [
+            1.6730757094591642,
+            1.8261743278042015
+          ]
+        },
+        "cost": {
+          "mean": 13.807142857142857,
+          "ci95": [
+            13.682142857142857,
+            13.933928571428572
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        2.0,
+        3.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_confidence_B16",
+      "path": "joint_gate",
+      "family": "joint_confidence",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465588729121624,
+          "ci95": [
+            1.6730757094591642,
+            1.8261743278042013
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_confidence_B1",
+      "path": "q",
+      "family": "q_confidence",
+      "budget": 1,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 1.0,
+        "low": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_stop",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 1.0,
+        "development_high_cost": 1.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 1.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "q_confidence_B4",
+      "path": "q",
+      "family": "q_confidence",
+      "budget": 4,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 4.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.912629700180698
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.912629700180698
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 4.0,
+        "development_high_cost": 4.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 4.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.32857142857142857,
+          "ci95": [
+            0.3017857142857143,
+            0.35357142857142854
+          ]
+        },
+        "nll": {
+          "mean": 2.1752037863253673,
+          "ci95": [
+            2.107181534735922,
+            2.2463501541342166
+          ]
+        },
+        "cost": {
+          "mean": 3.25,
+          "ci95": [
+            3.0982142857142856,
+            3.4071874999999996
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        2.5,
+        4.0,
+        7.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_confidence_B8",
+      "path": "q",
+      "family": "q_confidence",
+      "budget": 8,
+      "probability_high": 0.7142857142856941,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 8.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.8853868734702826
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.8854748274389026
+        },
+        "probability_high": 0.7142857142856941,
+        "development_low_cost": 8.017985611510792,
+        "development_high_cost": 7.992805755395683,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 8.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.3780612244897959,
+          "ci95": [
+            0.35000000000000003,
+            0.405612244897959
+          ]
+        },
+        "nll": {
+          "mean": 2.0811546403505097,
+          "ci95": [
+            2.0053742102994057,
+            2.164510709207656
+          ]
+        },
+        "cost": {
+          "mean": 6.548979591836735,
+          "ci95": [
+            6.221664540816327,
+            6.866428571428572
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        4.0,
+        11.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_confidence_B12",
+      "path": "q",
+      "family": "q_confidence",
+      "budget": 12,
+      "probability_high": 0.5,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 12.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 0.001723501679020023
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 0.0017731784249996885
+        },
+        "probability_high": 0.5,
+        "development_low_cost": 12.003597122302159,
+        "development_high_cost": 11.996402877697841,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 12.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7466483238826847,
+          "ci95": [
+            1.6731546271044846,
+            1.826277210289922
+          ]
+        },
+        "cost": {
+          "mean": 12.000892857142857,
+          "ci95": [
+            11.8625,
+            12.148214285714285
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        3.0,
+        5.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_confidence_B14",
+      "path": "q",
+      "family": "q_confidence",
+      "budget": 14,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 14.0,
+        "low": {
+          "rule": "score_leq",
+          "threshold": 1.865174681370263e-14
+        },
+        "high": {
+          "rule": "score_leq",
+          "threshold": 1.865174681370263e-14
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 14.0,
+        "development_high_cost": 14.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 14.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.746558904100026,
+          "ci95": [
+            1.6730758530496859,
+            1.8261740272352773
+          ]
+        },
+        "cost": {
+          "mean": 13.928571428571429,
+          "ci95": [
+            13.814285714285715,
+            14.04642857142857
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        2.0,
+        3.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_confidence_B16",
+      "path": "q",
+      "family": "q_confidence",
+      "budget": 16,
+      "probability_high": 0.0,
+      "policy": {
+        "version": "winner_state_stopping_exp014_v1",
+        "target_budget": 16.0,
+        "low": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "high": {
+          "rule": "always_continue",
+          "threshold": null
+        },
+        "probability_high": 0.0,
+        "development_low_cost": 16.0,
+        "development_high_cost": 16.0,
+        "development_runs": 278,
+        "calibrated_from": "frozen original development scores",
+        "randomization": "one threshold choice per run; not independent choices at each state",
+        "threshold_interpretation": "signed budget-control cutoff in the supplied score units",
+        "development_expected_cost": 16.0
+      },
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465589041000253,
+          "ci95": [
+            1.6730758530496854,
+            1.8261740272352769
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_1",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 1,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_2",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 2,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.3160714285714285,
+          "ci95": [
+            0.29285714285714276,
+            0.34107142857142847
+          ]
+        },
+        "nll": {
+          "mean": 2.219278177849223,
+          "ci95": [
+            2.159338063698399,
+            2.2827004489887104
+          ]
+        },
+        "cost": {
+          "mean": 2.0,
+          "ci95": [
+            2.0,
+            2.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_3",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 3,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.36607142857142855,
+          "ci95": [
+            0.3428571428571429,
+            0.38928571428571435
+          ]
+        },
+        "nll": {
+          "mean": 1.9833087748547784,
+          "ci95": [
+            1.92056139436427,
+            2.0497405668520705
+          ]
+        },
+        "cost": {
+          "mean": 3.0,
+          "ci95": [
+            3.0,
+            3.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_4",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 4,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4089285714285715,
+          "ci95": [
+            0.3839285714285715,
+            0.43218749999999984
+          ]
+        },
+        "nll": {
+          "mean": 1.8640954257742204,
+          "ci95": [
+            1.797737270834283,
+            1.9352272232479923
+          ]
+        },
+        "cost": {
+          "mean": 4.0,
+          "ci95": [
+            4.0,
+            4.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_5",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 5,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4410714285714286,
+          "ci95": [
+            0.41785714285714287,
+            0.46428571428571436
+          ]
+        },
+        "nll": {
+          "mean": 1.7868672846286504,
+          "ci95": [
+            1.7171253920085998,
+            1.8647048092489826
+          ]
+        },
+        "cost": {
+          "mean": 5.0,
+          "ci95": [
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_6",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 6,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.44642857142857145,
+          "ci95": [
+            0.4249553571428571,
+            0.46964285714285714
+          ]
+        },
+        "nll": {
+          "mean": 1.7590986436185254,
+          "ci95": [
+            1.6885734394197043,
+            1.837231353731406
+          ]
+        },
+        "cost": {
+          "mean": 6.0,
+          "ci95": [
+            6.0,
+            6.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_7",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 7,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4517857142857143,
+          "ci95": [
+            0.4303124999999999,
+            0.47500000000000003
+          ]
+        },
+        "nll": {
+          "mean": 1.74248465226558,
+          "ci95": [
+            1.6741225579538712,
+            1.8187478591456567
+          ]
+        },
+        "cost": {
+          "mean": 7.0,
+          "ci95": [
+            7.0,
+            7.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_8",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 8,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.46071428571428574,
+          "ci95": [
+            0.43750000000000006,
+            0.48392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 1.7351444383612138,
+          "ci95": [
+            1.6676294750017393,
+            1.8114291336668038
+          ]
+        },
+        "cost": {
+          "mean": 8.0,
+          "ci95": [
+            8.0,
+            8.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_9",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 9,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.45892857142857146,
+          "ci95": [
+            0.4375,
+            0.48214285714285715
+          ]
+        },
+        "nll": {
+          "mean": 1.7501999610536256,
+          "ci95": [
+            1.6807977735802275,
+            1.8286362024158724
+          ]
+        },
+        "cost": {
+          "mean": 9.0,
+          "ci95": [
+            9.0,
+            9.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_10",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 10,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.45535714285714285,
+          "ci95": [
+            0.4321428571428573,
+            0.4803571428571428
+          ]
+        },
+        "nll": {
+          "mean": 1.7518114447403417,
+          "ci95": [
+            1.6817899263234888,
+            1.8321776832802603
+          ]
+        },
+        "cost": {
+          "mean": 10.0,
+          "ci95": [
+            10.0,
+            10.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_11",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 11,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4339285714285714,
+            0.4785714285714286
+          ]
+        },
+        "nll": {
+          "mean": 1.7523022561579709,
+          "ci95": [
+            1.6783459671417333,
+            1.8394357547297264
+          ]
+        },
+        "cost": {
+          "mean": 11.0,
+          "ci95": [
+            11.0,
+            11.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_12",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 12,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.45714285714285713,
+          "ci95": [
+            0.4339285714285715,
+            0.48035714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.7427372383352067,
+          "ci95": [
+            1.6769507328159448,
+            1.8127208417464606
+          ]
+        },
+        "cost": {
+          "mean": 12.0,
+          "ci95": [
+            12.0,
+            12.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_13",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 13,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4571428571428572,
+          "ci95": [
+            0.43571428571428567,
+            0.4803571428571428
+          ]
+        },
+        "nll": {
+          "mean": 1.7405973341569552,
+          "ci95": [
+            1.6732196187095896,
+            1.8136565250523218
+          ]
+        },
+        "cost": {
+          "mean": 13.0,
+          "ci95": [
+            13.0,
+            13.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_14",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 14,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4321428571428572,
+            0.4785714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.7421990927769302,
+          "ci95": [
+            1.671114845133345,
+            1.817631837341598
+          ]
+        },
+        "cost": {
+          "mean": 14.0,
+          "ci95": [
+            14.0,
+            14.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_15",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 15,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4625,
+          "ci95": [
+            0.4392857142857144,
+            0.48749999999999993
+          ]
+        },
+        "nll": {
+          "mean": 1.743912270129379,
+          "ci95": [
+            1.6712730652920895,
+            1.8231490534014314
+          ]
+        },
+        "cost": {
+          "mean": 15.0,
+          "ci95": [
+            15.0,
+            15.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "policy_id": "q_fixed_16",
+      "path": "q",
+      "family": "q_fixed",
+      "budget": 16,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465589041000253,
+          "ci95": [
+            1.6730758530496854,
+            1.8261740272352769
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "q_tau0",
+      "path": "q",
+      "family": "q_tau0",
+      "budget": null,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.46964285714285714,
+          "ci95": [
+            0.44642857142857134,
+            0.4946428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7552648695839896,
+          "ci95": [
+            1.6763088300503957,
+            1.8412730456123438
+          ]
+        },
+        "cost": {
+          "mean": 13.344642857142857,
+          "ci95": [
+            13.210669642857143,
+            13.471517857142857
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        8.0,
+        10.0,
+        11.0,
+        13.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_1",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 1,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.21607142857142855,
+          "ci95": [
+            0.1982142857142857,
+            0.23392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 2.6155277515625,
+          "ci95": [
+            2.57609872911402,
+            2.6578833098834727
+          ]
+        },
+        "cost": {
+          "mean": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_2",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 2,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.3160714285714285,
+          "ci95": [
+            0.29285714285714276,
+            0.34107142857142847
+          ]
+        },
+        "nll": {
+          "mean": 2.2192781778585666,
+          "ci95": [
+            2.1593380637083213,
+            2.2827004490183205
+          ]
+        },
+        "cost": {
+          "mean": 2.0,
+          "ci95": [
+            2.0,
+            2.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_3",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 3,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.36607142857142855,
+          "ci95": [
+            0.3428571428571429,
+            0.38928571428571435
+          ]
+        },
+        "nll": {
+          "mean": 1.9833087748547777,
+          "ci95": [
+            1.9205613943642705,
+            2.0497405668520705
+          ]
+        },
+        "cost": {
+          "mean": 3.0,
+          "ci95": [
+            3.0,
+            3.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_4",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 4,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4089285714285715,
+          "ci95": [
+            0.3839285714285715,
+            0.43218749999999984
+          ]
+        },
+        "nll": {
+          "mean": 1.864095424676548,
+          "ci95": [
+            1.7977372704673402,
+            1.935227223058922
+          ]
+        },
+        "cost": {
+          "mean": 4.0,
+          "ci95": [
+            4.0,
+            4.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_5",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 5,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4410714285714286,
+          "ci95": [
+            0.41785714285714287,
+            0.46428571428571436
+          ]
+        },
+        "nll": {
+          "mean": 1.7868672833810544,
+          "ci95": [
+            1.717125393646845,
+            1.864704809897509
+          ]
+        },
+        "cost": {
+          "mean": 5.0,
+          "ci95": [
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_6",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 6,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.44642857142857145,
+          "ci95": [
+            0.4249553571428571,
+            0.46964285714285714
+          ]
+        },
+        "nll": {
+          "mean": 1.7590986413659124,
+          "ci95": [
+            1.688573437093003,
+            1.8372313520302725
+          ]
+        },
+        "cost": {
+          "mean": 6.0,
+          "ci95": [
+            6.0,
+            6.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_7",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 7,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4517857142857143,
+          "ci95": [
+            0.4303124999999999,
+            0.47500000000000003
+          ]
+        },
+        "nll": {
+          "mean": 1.7424846192307335,
+          "ci95": [
+            1.6741225463014267,
+            1.8187478593413469
+          ]
+        },
+        "cost": {
+          "mean": 7.0,
+          "ci95": [
+            7.0,
+            7.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0,
+        7.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_8",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 8,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.46071428571428574,
+          "ci95": [
+            0.43750000000000006,
+            0.48392857142857143
+          ]
+        },
+        "nll": {
+          "mean": 1.7351444410399117,
+          "ci95": [
+            1.6676294333185855,
+            1.8114289999777635
+          ]
+        },
+        "cost": {
+          "mean": 8.0,
+          "ci95": [
+            8.0,
+            8.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_9",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 9,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.45892857142857146,
+          "ci95": [
+            0.4375,
+            0.48214285714285715
+          ]
+        },
+        "nll": {
+          "mean": 1.750200218288584,
+          "ci95": [
+            1.680798074423648,
+            1.828636527240018
+          ]
+        },
+        "cost": {
+          "mean": 9.0,
+          "ci95": [
+            9.0,
+            9.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_10",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 10,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.45535714285714285,
+          "ci95": [
+            0.4321428571428573,
+            0.4803571428571428
+          ]
+        },
+        "nll": {
+          "mean": 1.7518115334032742,
+          "ci95": [
+            1.6817904491544544,
+            1.8321776578073465
+          ]
+        },
+        "cost": {
+          "mean": 10.0,
+          "ci95": [
+            10.0,
+            10.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_11",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 11,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4339285714285714,
+            0.4785714285714286
+          ]
+        },
+        "nll": {
+          "mean": 1.752307075502087,
+          "ci95": [
+            1.678350613718914,
+            1.8394403491291402
+          ]
+        },
+        "cost": {
+          "mean": 11.0,
+          "ci95": [
+            11.0,
+            11.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0,
+        11.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_12",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 12,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.45714285714285713,
+          "ci95": [
+            0.4339285714285715,
+            0.48035714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.742736104940971,
+          "ci95": [
+            1.6769472366167741,
+            1.8127185041804423
+          ]
+        },
+        "cost": {
+          "mean": 12.0,
+          "ci95": [
+            12.0,
+            12.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_13",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 13,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4571428571428572,
+          "ci95": [
+            0.43571428571428567,
+            0.4803571428571428
+          ]
+        },
+        "nll": {
+          "mean": 1.7405977007370743,
+          "ci95": [
+            1.6732203517402995,
+            1.8136568748622683
+          ]
+        },
+        "cost": {
+          "mean": 13.0,
+          "ci95": [
+            13.0,
+            13.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0,
+        13.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_14",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 14,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4553571428571429,
+          "ci95": [
+            0.4321428571428572,
+            0.4785714285714287
+          ]
+        },
+        "nll": {
+          "mean": 1.742199122341592,
+          "ci95": [
+            1.671114941347563,
+            1.8176318621079008
+          ]
+        },
+        "cost": {
+          "mean": 14.0,
+          "ci95": [
+            14.0,
+            14.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0,
+        14.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_15",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 15,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4625,
+          "ci95": [
+            0.4392857142857144,
+            0.48749999999999993
+          ]
+        },
+        "nll": {
+          "mean": 1.7439122966073572,
+          "ci95": [
+            1.6712731804460597,
+            1.8231490691482841
+          ]
+        },
+        "cost": {
+          "mean": 15.0,
+          "ci95": [
+            15.0,
+            15.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0,
+        15.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_fixed_16",
+      "path": "joint_gate",
+      "family": "joint_gate_fixed",
+      "budget": 16,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.4589285714285715,
+          "ci95": [
+            0.4374553571428571,
+            0.4821428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7465588729121624,
+          "ci95": [
+            1.6730757094591642,
+            1.8261743278042013
+          ]
+        },
+        "cost": {
+          "mean": 16.0,
+          "ci95": [
+            16.0,
+            16.0
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    },
+    {
+      "policy_id": "joint_gate_tau0",
+      "path": "joint_gate",
+      "family": "joint_gate_tau0",
+      "budget": null,
+      "probability_high": 0.0,
+      "metrics": {
+        "bac": {
+          "mean": 0.46964285714285714,
+          "ci95": [
+            0.44642857142857134,
+            0.4946428571428572
+          ]
+        },
+        "nll": {
+          "mean": 1.7552648383961267,
+          "ci95": [
+            1.6763089082182503,
+            1.8412730950841607
+          ]
+        },
+        "cost": {
+          "mean": 13.54642857142857,
+          "ci95": [
+            13.4125,
+            13.675044642857143
+          ]
+        }
+      },
+      "expected_cost_quantiles": [
+        8.0,
+        10.0,
+        11.0,
+        14.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "joint_calibrated_B1_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "q_calibrated",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_joint_affine",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "joint_affine",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "joint_raw_gain",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "q_raw_gain",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "joint_confidence",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_q_confidence",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "q_confidence",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_q_fixed",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "q_fixed",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_q_dev_hull",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "q_dev_hull",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_joint_gate_fixed",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "joint_gate_fixed",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B1_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B1",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 1,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "matched_metrics": {
+        "bac": 0.21607142857142855,
+        "nll": 2.6155277515625,
+        "cost": 1.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "q_calibrated",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_joint_affine",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_affine",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.4350920679886686,
+        "nll": 1.7920380833206466,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0006222177256171579,
+          "ci95": [
+            -3.499670619235284e-05,
+            0.0016769253433080828
+          ]
+        },
+        "nll": {
+          "mean": -0.004578254659267866,
+          "ci95": [
+            -0.010236512525151542,
+            -0.0005244653843124004
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_raw_gain",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.43484416686878496,
+        "nll": 1.7931050420472494,
+        "cost": 4.142857142857142
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0008701188455008113,
+          "ci95": [
+            -1.5926858035568425e-05,
+            0.0019924759713378665
+          ]
+        },
+        "nll": {
+          "mean": -0.005645213385870651,
+          "ci95": [
+            -0.01142759951932668,
+            -0.0009603019486541895
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "q_raw_gain",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.43484416686878496,
+        "nll": 1.7931050420472494,
+        "cost": 4.142857142857142
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0008701188455008113,
+          "ci95": [
+            -1.596904197832677e-05,
+            0.0019924759713378665
+          ]
+        },
+        "nll": {
+          "mean": -0.005645213385870651,
+          "ci95": [
+            -0.01142759951932668,
+            -0.0009633217904434546
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_confidence",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.34196566656356325,
+        "nll": 2.149749718051937,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.09374861915072252,
+          "ci95": [
+            0.0721103302385208,
+            0.11704902486050862
+          ]
+        },
+        "nll": {
+          "mean": -0.3622898893905582,
+          "ci95": [
+            -0.4261336937749904,
+            -0.30056889612760124
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_q_confidence",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "q_confidence",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.34196566656356325,
+        "nll": 2.149749718051937,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.09374861915072252,
+          "ci95": [
+            0.0721103302385208,
+            0.11704902486050862
+          ]
+        },
+        "nll": {
+          "mean": -0.3622898893905582,
+          "ci95": [
+            -0.4261336937749904,
+            -0.30056889612760124
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_q_fixed",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "q_fixed",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.41352040816326535,
+        "nll": 1.8530628341819961,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.022193877551020424,
+          "ci95": [
+            0.0115724649234694,
+            0.033742028061224484
+          ]
+        },
+        "nll": {
+          "mean": -0.06560300552061737,
+          "ci95": [
+            -0.0983856015066418,
+            -0.03317568293835632
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_q_dev_hull",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "q_dev_hull",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.41352040816326535,
+        "nll": 1.8530628341819961,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.022193877551020424,
+          "ci95": [
+            0.0115724649234694,
+            0.033742028061224484
+          ]
+        },
+        "nll": {
+          "mean": -0.06560300552061737,
+          "ci95": [
+            -0.0983856015066418,
+            -0.03317568293835632
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_joint_gate_fixed",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_gate_fixed",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.41352040816326535,
+        "nll": 1.8530628330629062,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.022193877551020424,
+          "ci95": [
+            0.0115724649234694,
+            0.033742028061224484
+          ]
+        },
+        "nll": {
+          "mean": -0.06560300440152744,
+          "ci95": [
+            -0.09838560033778221,
+            -0.03317568271592218
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B4_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B4",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 4,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4357142857142858,
+        "nll": 1.7874598286613788,
+        "cost": 4.142857142857143
+      },
+      "matched_metrics": {
+        "bac": 0.41352040816326535,
+        "nll": 1.8530628330629062,
+        "cost": 4.142857142857143
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.022193877551020424,
+          "ci95": [
+            0.0115724649234694,
+            0.033742028061224484
+          ]
+        },
+        "nll": {
+          "mean": -0.06560300440152744,
+          "ci95": [
+            -0.09838560033778221,
+            -0.03317568271592218
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_calibrated",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.4624970721424111,
+        "nll": 1.7406697317013669,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 2.9278575889857272e-06,
+          "ci95": [
+            -2.2710942247634867e-05,
+            0.0002527200689317533
+          ]
+        },
+        "nll": {
+          "mean": -0.0011307203021710954,
+          "ci95": [
+            -0.0046376055016545846,
+            0.0008385951226647865
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_joint_affine",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_affine",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.4540860527379269,
+        "nll": 1.749617974636873,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.008413947262073174,
+          "ci95": [
+            -0.003182529717670629,
+            0.020737460758791907
+          ]
+        },
+        "nll": {
+          "mean": -0.010078963237677208,
+          "ci95": [
+            -0.02610346230907935,
+            0.00554932568564992
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_raw_gain",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.45319395888126246,
+        "nll": 1.7538141382344579,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.009306041118737618,
+          "ci95": [
+            -0.0018692852679365213,
+            0.021591267810030203
+          ]
+        },
+        "nll": {
+          "mean": -0.014275126835262109,
+          "ci95": [
+            -0.03114405593401064,
+            0.0021210984071920757
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_raw_gain",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.4532175375770812,
+        "nll": 1.754830524706482,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.009282462422918858,
+          "ci95": [
+            -0.0018692852679365213,
+            0.02153561691595163
+          ]
+        },
+        "nll": {
+          "mean": -0.015291513307286175,
+          "ci95": [
+            -0.03213197746134392,
+            0.0009125445879783671
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_confidence",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.3950480404477258,
+        "nll": 2.01088898369547,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.06745195955227429,
+          "ci95": [
+            0.04552553548063093,
+            0.09223968355818205
+          ]
+        },
+        "nll": {
+          "mean": -0.2713499722962742,
+          "ci95": [
+            -0.3338619548849255,
+            -0.2119987495487217
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_q_confidence",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_confidence",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.3950480404477258,
+        "nll": 2.01088898369547,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.06745195955227429,
+          "ci95": [
+            0.04552553548063093,
+            0.09223968355818205
+          ]
+        },
+        "nll": {
+          "mean": -0.2713499722962742,
+          "ci95": [
+            -0.3338619548849255,
+            -0.2119987495487217
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_q_fixed",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_fixed",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.45798389668367345,
+        "nll": 1.7373891019882186,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.004516103316326625,
+          "ci95": [
+            -0.010914959343112188,
+            0.020307497608418303
+          ]
+        },
+        "nll": {
+          "mean": 0.0021499094109771466,
+          "ci95": [
+            -0.044352420432930306,
+            0.04556531317581917
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_q_dev_hull",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "q_dev_hull",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.45426498724489794,
+        "nll": 1.7451626221685737,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.008235012755102133,
+          "ci95": [
+            -0.008479023836096923,
+            0.02509570312500003
+          ]
+        },
+        "nll": {
+          "mean": -0.005623610769377896,
+          "ci95": [
+            -0.05122062952580579,
+            0.035921006180587425
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_fixed",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_gate_fixed",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.45798389668367345,
+        "nll": 1.7373890937455871,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.004516103316326625,
+          "ci95": [
+            -0.010914959343112188,
+            0.020307497608418303
+          ]
+        },
+        "nll": {
+          "mean": 0.002149917653608613,
+          "ci95": [
+            -0.04435245661839139,
+            0.0455652351518945
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B8_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B8",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 8,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4625000000000001,
+        "nll": 1.7395390113991958,
+        "cost": 7.694196428571429
+      },
+      "matched_metrics": {
+        "bac": 0.45426498724489794,
+        "nll": 1.7451626898858579,
+        "cost": 7.694196428571429
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.008235012755102133,
+          "ci95": [
+            -0.008479023836096923,
+            0.02509570312500003
+          ]
+        },
+        "nll": {
+          "mean": -0.00562367848666212,
+          "ci95": [
+            -0.05122095001076796,
+            0.03592088963919736
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "q_calibrated",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7470065778999977,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            -0.00012627222068707506,
+            0.00017885806117078065
+          ]
+        },
+        "nll": {
+          "mean": -0.000390679070897626,
+          "ci95": [
+            -0.001172915167861477,
+            6.70738055760788e-06
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_joint_affine",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "joint_affine",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.46011398983385177,
+        "nll": 1.744968328874224,
+        "cost": 13.43392857142857
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.0029711326909945823,
+          "ci95": [
+            -0.012517818464918666,
+            0.006447464742171801
+          ]
+        },
+        "nll": {
+          "mean": 0.001647569954876138,
+          "ci95": [
+            -0.01679566745433339,
+            0.014796106455133321
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "joint_raw_gain",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4637017167381975,
+        "nll": 1.7591446392453274,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.006558859595340305,
+          "ci95": [
+            -0.018872358101984274,
+            0.005477140599290145
+          ]
+        },
+        "nll": {
+          "mean": -0.012528740416227313,
+          "ci95": [
+            -0.06230954566923373,
+            0.017014832176112313
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "q_raw_gain",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4636490419597381,
+        "nll": 1.7591381254772105,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.006506184816880922,
+          "ci95": [
+            -0.01868403161771752,
+            0.005486126232179005
+          ]
+        },
+        "nll": {
+          "mean": -0.012522226648110424,
+          "ci95": [
+            -0.06230151340614413,
+            0.017072926947788766
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "joint_confidence",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465773556139315,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.0017857142857143349,
+          "ci95": [
+            -0.007142857142857175,
+            0.0035714285714286143
+          ]
+        },
+        "nll": {
+          "mean": 3.854321516860715e-05,
+          "ci95": [
+            -0.008718480470535589,
+            0.007265746147206086
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_q_confidence",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "q_confidence",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465818492411067,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.0017857142857143349,
+          "ci95": [
+            -0.007142857142857175,
+            0.0035714285714286143
+          ]
+        },
+        "nll": {
+          "mean": 3.404958799335667e-05,
+          "ci95": [
+            -0.008723102714142039,
+            0.007261726626109565
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_q_fixed",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "q_fixed",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4563679846938776,
+        "nll": 1.7412923829866944,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0007748724489795578,
+          "ci95": [
+            -0.011730070153061158,
+            0.01325079719387756
+          ]
+        },
+        "nll": {
+          "mean": 0.005323515842405646,
+          "ci95": [
+            -0.010162615480026555,
+            0.01976389877741628
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_q_dev_hull",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "q_dev_hull",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4553571428571429,
+        "nll": 1.743559412228895,
+        "cost": 13.43392857142857
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0017857142857142794,
+          "ci95": [
+            -0.00972520727040812,
+            0.013415557238520434
+          ]
+        },
+        "nll": {
+          "mean": 0.003056486600204966,
+          "ci95": [
+            -0.013466221160756815,
+            0.01883195112984232
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_joint_gate_fixed",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "joint_gate_fixed",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4563679846938776,
+        "nll": 1.7412926033261775,
+        "cost": 13.433928571428572
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0007748724489795578,
+          "ci95": [
+            -0.011730070153061158,
+            0.01325079719387756
+          ]
+        },
+        "nll": {
+          "mean": 0.005323295502922543,
+          "ci95": [
+            -0.010162698817165593,
+            0.019763683745055865
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B12_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B12",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 12,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4571428571428572,
+        "nll": 1.7466158988291,
+        "cost": 13.433928571428572
+      },
+      "matched_metrics": {
+        "bac": 0.4553571428571429,
+        "nll": 1.7435594501570175,
+        "cost": 13.43392857142857
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0017857142857142794,
+          "ci95": [
+            -0.00972520727040812,
+            0.013415557238520434
+          ]
+        },
+        "nll": {
+          "mean": 0.0030564486720825457,
+          "ci95": [
+            -0.013466199508024562,
+            0.01883188762622604
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "q_calibrated",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.7476979017934586,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            -0.0009269503091745262,
+            0.0009136585490428999
+          ]
+        },
+        "nll": {
+          "mean": 0.00014741074961044376,
+          "ci95": [
+            -0.0010350865433830848,
+            0.0017483065198719554
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_joint_affine",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "joint_affine",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4603423014187088,
+        "nll": 1.744403886487536,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.0031994442758515595,
+          "ci95": [
+            -0.010355347913878866,
+            0.0037514316717789024
+          ]
+        },
+        "nll": {
+          "mean": 0.0034414260555331033,
+          "ci95": [
+            -0.007745198482019716,
+            0.011839645145193306
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "joint_raw_gain",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.45927345187001845,
+        "nll": 1.7619685713070068,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.002130594727161206,
+          "ci95": [
+            -0.01282055851124949,
+            0.008536353082496664
+          ]
+        },
+        "nll": {
+          "mean": -0.014123258763937718,
+          "ci95": [
+            -0.06380930113143371,
+            0.015030414308661274
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "q_raw_gain",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4592696458889159,
+        "nll": 1.7619681295934255,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.00212678874605865,
+          "ci95": [
+            -0.01280187477607821,
+            0.008545982284785227
+          ]
+        },
+        "nll": {
+          "mean": -0.014122817050356451,
+          "ci95": [
+            -0.06381978706095232,
+            0.015013214692986818
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "joint_confidence",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121626,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.0017857142857142794,
+          "ci95": [
+            -0.005357142857142894,
+            5.551115123125783e-17
+          ]
+        },
+        "nll": {
+          "mean": 0.0012864396309064663,
+          "ci95": [
+            -8.778085409174574e-05,
+            0.0035594374382874826
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_q_confidence",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "q_confidence",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.45892857142857146,
+        "nll": 1.746558904100026,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.0017857142857142239,
+          "ci95": [
+            -0.005357142857142894,
+            5.551115123125783e-17
+          ]
+        },
+        "nll": {
+          "mean": 0.0012864084430430633,
+          "ci95": [
+            -8.781459941693548e-05,
+            0.0035593339676833146
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_q_fixed",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "q_fixed",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4574553571428572,
+        "nll": 1.742702338624212,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.00031249999999993783,
+          "ci95": [
+            -0.009893016581632778,
+            0.008881138392857186
+          ]
+        },
+        "nll": {
+          "mean": 0.005142973918857097,
+          "ci95": [
+            -0.006036104238903278,
+            0.015844677476463953
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_q_dev_hull",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "q_dev_hull",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4574553571428572,
+        "nll": 1.742702338624212,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.00031249999999993783,
+          "ci95": [
+            -0.009893016581632778,
+            0.008881138392857186
+          ]
+        },
+        "nll": {
+          "mean": 0.005142973918857097,
+          "ci95": [
+            -0.006036104238903278,
+            0.015844677476463953
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_joint_gate_fixed",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "joint_gate_fixed",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4574553571428572,
+        "nll": 1.7427023672821604,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.00031249999999993783,
+          "ci95": [
+            -0.009893016581632778,
+            0.008881138392857186
+          ]
+        },
+        "nll": {
+          "mean": 0.005142945260908638,
+          "ci95": [
+            -0.006036106923215529,
+            0.015844723285123243
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B14_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B14",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 14,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.45714285714285724,
+        "nll": 1.747845312543069,
+        "cost": 14.29375
+      },
+      "matched_metrics": {
+        "bac": 0.4574553571428572,
+        "nll": 1.7427023672821604,
+        "cost": 14.29375
+      },
+      "differences": {
+        "bac": {
+          "mean": -0.00031249999999993783,
+          "ci95": [
+            -0.009893016581632778,
+            0.008881138392857186
+          ]
+        },
+        "nll": {
+          "mean": 0.005142945260908638,
+          "ci95": [
+            -0.006036106923215529,
+            0.015844723285123243
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_q_calibrated",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "q_calibrated",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465589041000253,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": -3.1187862958859114e-08,
+          "ci95": [
+            -4.2502077742812003e-07,
+            2.897793873468667e-07
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_joint_affine",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "joint_affine",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_joint_raw_gain",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "joint_raw_gain",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_q_raw_gain",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "q_raw_gain",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465589041000253,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": -3.1187862958859114e-08,
+          "ci95": [
+            -4.2502077742812003e-07,
+            2.897793873468667e-07
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_joint_confidence",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "joint_confidence",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_q_confidence",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "q_confidence",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465589041000253,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": -3.1187862958859114e-08,
+          "ci95": [
+            -4.2502077742812003e-07,
+            2.897793873468667e-07
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_q_fixed",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "q_fixed",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465589041000253,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": -3.1187862958859114e-08,
+          "ci95": [
+            -4.2502077742812003e-07,
+            2.897793873468667e-07
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_q_dev_hull",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "q_dev_hull",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465589041000253,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": -3.1187862958859114e-08,
+          "ci95": [
+            -4.2502077742812003e-07,
+            2.897793873468667e-07
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_joint_gate_fixed",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "joint_gate_fixed",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "comparison_id": "joint_calibrated_B16_vs_joint_gate_dev_hull",
+      "target_policy": "joint_calibrated_B16",
+      "comparator": "joint_gate_dev_hull",
+      "budget": 16,
+      "direction": "joint_calibrated minus matched comparator; negative NLL favors calibration",
+      "target_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "matched_metrics": {
+        "bac": 0.4589285714285715,
+        "nll": 1.7465588729121624,
+        "cost": 16.0
+      },
+      "differences": {
+        "bac": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "nll": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "cost": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  ],
+  "winner_gain_diagnostics": {
+    "joint_calibrated": {
+      "weighted_rmse": 0.3919765669260191,
+      "weighted_bias": -0.006385818483667545,
+      "run_mean_rmse": 0.3919765669260192,
+      "run_mean_bias": -0.006385818483667545,
+      "actual_gain_near_zero_count": 2584,
+      "actual_gain_exact_zero_count": 1194,
+      "actual_gain_sum": 486.6225720441888,
+      "states": 8400
+    },
+    "q_calibrated": {
+      "weighted_rmse": 0.391976434061992,
+      "weighted_bias": -0.006400731543108088,
+      "run_mean_rmse": 0.39197643406199206,
+      "run_mean_bias": -0.006400731543108086,
+      "actual_gain_near_zero_count": 2586,
+      "actual_gain_exact_zero_count": 1105,
+      "actual_gain_sum": 486.62255457898567,
+      "states": 8400
+    },
+    "joint_affine": {
+      "weighted_rmse": 0.39191190905307133,
+      "weighted_bias": -0.006432961271163273,
+      "run_mean_rmse": 0.39191190905307133,
+      "run_mean_bias": -0.006432961271163273,
+      "actual_gain_near_zero_count": 2584,
+      "actual_gain_exact_zero_count": 1194,
+      "actual_gain_sum": 486.6225720441888,
+      "states": 8400
+    },
+    "joint_raw_gain": {
+      "weighted_rmse": 0.39184549345515335,
+      "weighted_bias": 0.00440465220335908,
+      "run_mean_rmse": 0.39184549345515335,
+      "run_mean_bias": 0.0044046522033590815,
+      "actual_gain_near_zero_count": 2584,
+      "actual_gain_exact_zero_count": 1194,
+      "actual_gain_sum": 486.6225720441888,
+      "states": 8400
+    },
+    "q_raw_gain": {
+      "weighted_rmse": 0.39184543949909356,
+      "weighted_bias": 0.004366180671611843,
+      "run_mean_rmse": 0.39184543949909356,
+      "run_mean_bias": 0.004366180671611845,
+      "actual_gain_near_zero_count": 2586,
+      "actual_gain_exact_zero_count": 1105,
+      "actual_gain_sum": 486.62255457898567,
+      "states": 8400
+    }
+  },
+  "cost_matching_all_draws_passed": true,
+  "noise_sigma": 0.05
+}

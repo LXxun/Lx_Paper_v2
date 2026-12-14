@@ -1,0 +1,2894 @@
+{
+  "metrics": [
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.4062094805525524,
+      "ci95_low": 0.36021423249621043,
+      "ci95_high": 0.4632743646365437,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.3882910333315372,
+      "ci95_low": 0.3423037831475153,
+      "ci95_high": 0.44659969679509964,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.3886499521504402,
+      "ci95_low": 0.34301268558120296,
+      "ci95_high": 0.4468667013880648,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.6373456523367461,
+      "ci95_low": 0.6001785002133329,
+      "ci95_high": 0.6806426115077734,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.6231300292326933,
+      "ci95_low": 0.5850673317882458,
+      "ci95_high": 0.6682811509683286,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.6234179594384816,
+      "ci95_low": 0.5856728444192137,
+      "ci95_high": 0.668480890448225,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.27387598440243693,
+      "ci95_low": 0.22286886798390307,
+      "ci95_high": 0.3227611873166084,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.30857139896630736,
+      "ci95_low": 0.2578625999134654,
+      "ci95_high": 0.35687818290522877,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.3143592333938084,
+      "ci95_low": 0.2631387771015766,
+      "ci95_high": 0.36150318415545923,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.3518135544135645,
+      "ci95_low": 0.05581532933954937,
+      "ci95_high": 0.9156108958232249,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.3490783551758761,
+      "ci95_low": 0.052508771703181904,
+      "ci95_high": 0.915447180362381,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.3493648173407313,
+      "ci95_low": 0.0529054098030434,
+      "ci95_high": 0.9157422042637029,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.5931387311696686,
+      "ci95_low": 0.23625268035918662,
+      "ci95_high": 0.956875568602873,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.5908285328044645,
+      "ci95_low": 0.2291479129244621,
+      "ci95_high": 0.9567900383787928,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.5910709072021151,
+      "ci95_low": 0.23001174235296537,
+      "ci95_high": 0.9569441992472723,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.1615836400310641,
+      "ci95_low": 0.08506230260453228,
+      "ci95_high": 0.24751610192017548,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.1483593047727271,
+      "ci95_low": 0.07647000970147752,
+      "ci95_high": 0.22513964259324792,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.14981139404093347,
+      "ci95_low": 0.07664215744006442,
+      "ci95_high": 0.2315016616443246,
+      "unit": "nats"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.3984386339612687,
+      "ci95_low": 0.31910714262346307,
+      "ci95_high": 0.524641021573269,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.3826892221664426,
+      "ci95_low": 0.30409043420991616,
+      "ci95_high": 0.5105959602466407,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.3830377900347673,
+      "ci95_low": 0.30433875065038907,
+      "ci95_high": 0.5109477716700825,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.631219956878162,
+      "ci95_low": 0.5648956917897736,
+      "ci95_high": 0.7243210758938105,
+      "unit": "nats"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.6186188019826447,
+      "ci95_low": 0.551443953623836,
+      "ci95_high": 0.7145599726374874,
+      "unit": "nats"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.6189004686011857,
+      "ci95_low": 0.5516690589679124,
+      "ci95_high": 0.7148061062736178,
+      "unit": "nats"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.25783422092081226,
+      "ci95_low": 0.21035197798387728,
+      "ci95_high": 0.3055200585867257,
+      "unit": "nats"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.2856839569386532,
+      "ci95_low": 0.2385108998236691,
+      "ci95_high": 0.33264707301361907,
+      "unit": "nats"
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.29085239920054085,
+      "ci95_low": 0.24289239428743317,
+      "ci95_high": 0.33596210332177173,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 1.0314040786180356,
+      "ci95_low": 1.0040292434964013,
+      "ci95_high": 1.0571841219158071,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 1.031717899426843,
+      "ci95_low": 1.0043192465504074,
+      "ci95_high": 1.0573987724013085,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 1.031717899426843,
+      "ci95_low": 1.0043192465504074,
+      "ci95_high": 1.0573987724013085,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 1.0155806608133278,
+      "ci95_low": 1.0020125964538364,
+      "ci95_high": 1.0281945934073138,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 1.0157351522059492,
+      "ci95_low": 1.0021572963074112,
+      "ci95_high": 1.0282989702619845,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 1.0157351522059492,
+      "ci95_low": 1.0021572963074112,
+      "ci95_high": 1.0282989702619845,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.6901031802704632,
+      "ci95_low": 0.6310886242465961,
+      "ci95_high": 0.7462012481299372,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.6901031802704632,
+      "ci95_low": 0.6310886242465961,
+      "ci95_high": 0.7462012481299372,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_0",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.6901031802704632,
+      "ci95_low": 0.6310886242465961,
+      "ci95_high": 0.7462012481299372,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.5002355275354864,
+      "ci95_low": 0.4129705487075458,
+      "ci95_high": 0.5911723313174578,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.44273758655784046,
+      "ci95_low": 0.3676711434430702,
+      "ci95_high": 0.5190068645985542,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.4433999778548847,
+      "ci95_low": 0.36918548718226235,
+      "ci95_high": 0.5197773840525756,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.7072733046959191,
+      "ci95_low": 0.6426278334660269,
+      "ci95_high": 0.7688773186819575,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.6653852918105723,
+      "ci95_low": 0.6063589199944582,
+      "ci95_high": 0.7204213103747913,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.6658828559550731,
+      "ci95_low": 0.6076063483388174,
+      "ci95_high": 0.7209558819131142,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.29850024082922594,
+      "ci95_low": 0.2165135575109852,
+      "ci95_high": 0.38508099980648286,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.3743022215234536,
+      "ci95_low": 0.2884248620979204,
+      "ci95_high": 0.4614480973678824,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_1",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.3969489553974182,
+      "ci95_low": 0.31180753824087926,
+      "ci95_high": 0.4818661939823065,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.30295050818660213,
+      "ci95_low": 0.2111950848212736,
+      "ci95_high": 0.40705513132946175,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.2641554836872907,
+      "ci95_low": 0.1879550660012965,
+      "ci95_high": 0.3522157864142245,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.2641868681842559,
+      "ci95_low": 0.1879184968521523,
+      "ci95_high": 0.3516325697926119,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.5504094005252836,
+      "ci95_low": 0.4595596617127179,
+      "ci95_high": 0.6380087175215994,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.5139605857332746,
+      "ci95_low": 0.43353784670597045,
+      "ci95_high": 0.5934777041520964,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.5139911168339935,
+      "ci95_low": 0.4334956710059536,
+      "ci95_high": 0.5929861412492299,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.21577520149664298,
+      "ci95_low": 0.11637245212773203,
+      "ci95_high": 0.30744090838976273,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.24810828340773441,
+      "ci95_low": 0.16587653746788972,
+      "ci95_high": 0.3286294692300927,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_2",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.2604923718755809,
+      "ci95_low": 0.18045383543992438,
+      "ci95_high": 0.33813668836367805,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.20309041780388812,
+      "ci95_low": 0.13753737408472752,
+      "ci95_high": 0.2823234256030663,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.19485218494964332,
+      "ci95_low": 0.13057182364673134,
+      "ci95_high": 0.2741553622492095,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.19557897540091154,
+      "ci95_low": 0.13141876355129772,
+      "ci95_high": 0.2745054107955309,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.4506555422979819,
+      "ci95_low": 0.3708602909288486,
+      "ci95_high": 0.5313411574525634,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.44142064400030423,
+      "ci95_low": 0.3613472341586377,
+      "ci95_high": 0.5235984733203906,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.4422431179802706,
+      "ci95_low": 0.36251725963824033,
+      "ci95_high": 0.5239326370195463,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.18552079581992967,
+      "ci95_low": 0.1021914865830725,
+      "ci95_high": 0.27221611159749043,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.21757212959510636,
+      "ci95_low": 0.13782160838591084,
+      "ci95_high": 0.29882352601126466,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_4",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.21786534165427757,
+      "ci95_low": 0.13741045043274594,
+      "ci95_high": 0.2984652394921942,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.13706649570474863,
+      "ci95_low": 0.07256620978117426,
+      "ci95_high": 0.23409626146878096,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.13399053072952322,
+      "ci95_low": 0.07025366497135618,
+      "ci95_high": 0.23074122281915602,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.13427514221233766,
+      "ci95_low": 0.07110939521114705,
+      "ci95_high": 0.23153311897598788,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.37022492582854094,
+      "ci95_low": 0.2693811542023414,
+      "ci95_high": 0.4838349355151285,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.36604717008812293,
+      "ci95_low": 0.2650540788628697,
+      "ci95_high": 0.48035530475113924,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.36643572725968965,
+      "ci95_low": 0.26666341691770484,
+      "ci95_high": 0.48117888457263597,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.15103363869752842,
+      "ci95_low": 0.06942393063890992,
+      "ci95_high": 0.23364712497745824,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.1790556191985166,
+      "ci95_low": 0.08955055139566476,
+      "ci95_high": 0.26712550961903586,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_8",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.16595103881453616,
+      "ci95_low": 0.07302546098418698,
+      "ci95_high": 0.2558899646430842,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.26250985546655514,
+      "ci95_low": 0.09953106388178481,
+      "ci95_high": 0.4788006998136507,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.2622925146380819,
+      "ci95_low": 0.09910023719903666,
+      "ci95_high": 0.48072112161811004,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.2627408498234078,
+      "ci95_low": 0.09927801002730825,
+      "ci95_high": 0.48134484935257255,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.5123571561582361,
+      "ci95_low": 0.31548543959094777,
+      "ci95_high": 0.6919542565892423,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.5121450132902613,
+      "ci95_low": 0.3148018191767064,
+      "ci95_high": 0.6933405369675582,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.5125825297680441,
+      "ci95_low": 0.3150841312541037,
+      "ci95_high": 0.6937901833494522,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.10232284930083047,
+      "ci95_low": 0.039981343365363464,
+      "ci95_high": 0.1672369451710298,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.14228695980256986,
+      "ci95_low": 0.07811988628911194,
+      "ci95_high": 0.20591310341839314,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_12",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.15479451235057579,
+      "ci95_low": 0.08668126209619502,
+      "ci95_high": 0.22287144894594016,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.3518135544135645,
+      "ci95_low": 0.05581532933954937,
+      "ci95_high": 0.9156108958232249,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.3490783551758761,
+      "ci95_low": 0.052508771703181904,
+      "ci95_high": 0.915447180362381,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.3493648173407313,
+      "ci95_low": 0.0529054098030434,
+      "ci95_high": 0.9157422042637029,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.5931387311696686,
+      "ci95_low": 0.23625268035918662,
+      "ci95_high": 0.956875568602873,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.5908285328044645,
+      "ci95_low": 0.2291479129244621,
+      "ci95_high": 0.9567900383787928,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.5910709072021151,
+      "ci95_low": 0.23001174235296537,
+      "ci95_high": 0.9569441992472723,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.1615836400310641,
+      "ci95_low": 0.08506230260453228,
+      "ci95_high": 0.24751610192017548,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.1483593047727271,
+      "ci95_low": 0.07647000970147752,
+      "ci95_high": 0.22513964259324792,
+      "unit": "nats"
+    },
+    {
+      "scope": "budget_16",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.14981139404093347,
+      "ci95_low": 0.07664215744006442,
+      "ci95_high": 0.2315016616443246,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.471286059703521,
+      "ci95_low": 0.4179240309328896,
+      "ci95_high": 0.5341867225383465,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.4533585859489539,
+      "ci95_low": 0.4002268833126676,
+      "ci95_high": 0.5178210780149466,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.45372270761144445,
+      "ci95_low": 0.4004438079174279,
+      "ci95_high": 0.5181326476994633,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.6865027747238324,
+      "ci95_low": 0.6464704408673089,
+      "ci95_high": 0.7308807854347992,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.6733190818244749,
+      "ci95_low": 0.6326348735271927,
+      "ci95_high": 0.7195978583255724,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.6735894206498826,
+      "ci95_low": 0.6328062955901183,
+      "ci95_high": 0.7198143140004285,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.31886578046246855,
+      "ci95_low": 0.25538412079674616,
+      "ci95_high": 0.3773448476160923,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.34624493433303605,
+      "ci95_low": 0.28490330861440444,
+      "ci95_high": 0.40515147025135345,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.35489644436065415,
+      "ci95_low": 0.29177866243585826,
+      "ci95_high": 0.41261356052149073,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.3746476093712952,
+      "ci95_low": 0.24470566192515486,
+      "ci95_high": 0.519484100796939,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.31513316508979883,
+      "ci95_low": 0.208430005841717,
+      "ci95_high": 0.43148889580896077,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.3157940368521853,
+      "ci95_low": 0.21054145922171946,
+      "ci95_high": 0.43280272663952546,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.6120846423259574,
+      "ci95_low": 0.4946773283104336,
+      "ci95_high": 0.7207524535840963,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.5613672283717663,
+      "ci95_low": 0.4565413496004297,
+      "ci95_high": 0.656878141441495,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.5619555470428114,
+      "ci95_low": 0.4588479647837734,
+      "ci95_high": 0.6578774397874281,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.23572309476830436,
+      "ci95_low": 0.047758323687063335,
+      "ci95_high": 0.41865304022102523,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.4957657140407461,
+      "ci95_low": 0.36231409669578124,
+      "ci95_high": 0.6410673790351078,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.4659343455024638,
+      "ci95_low": 0.32027875551874085,
+      "ci95_high": 0.620220660748514,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "value": 0.0035703942709210054,
+      "ci95_low": 0.0017980554941525674,
+      "ci95_high": 0.0058244071749267295,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "value": 0.00042175567893681443,
+      "ci95_low": 0.0002593838351573883,
+      "ci95_high": 0.0006159258387519467,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_mse",
+      "method": "Global_OOF",
+      "value": 0.000640791091569441,
+      "ci95_low": 0.00041332656750036494,
+      "ci95_high": 0.0008732748711969391,
+      "unit": "nats_squared"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "value": 0.059752776261199826,
+      "ci95_low": 0.042403477756141256,
+      "ci95_high": 0.0763178017715401,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "value": 0.02053669104156788,
+      "ci95_low": 0.016105397674258903,
+      "ci95_high": 0.02481785256469108,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_rmse",
+      "method": "Global_OOF",
+      "value": 0.025313851772684477,
+      "ci95_low": 0.020330434483765487,
+      "ci95_high": 0.029551224277691513,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "value": 0.0012939561891349303,
+      "ci95_low": 0.0006071062702453432,
+      "ci95_high": 0.0019612504523807165,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "value": 0.0028064733948325793,
+      "ci95_low": 0.001789858690950002,
+      "ci95_high": 0.003895815983479538,
+      "unit": "nats"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "selected_realized_gain",
+      "method": "Global_OOF",
+      "value": 0.002983486354166407,
+      "ci95_low": 0.001997261565844308,
+      "ci95_high": 0.004036929647657146,
+      "unit": "nats"
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.01791844722101521,
+      "ci95_low": 0.010884843938199305,
+      "ci95_high": 0.025314782771751913,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": true,
+      "relative_difference_percent": 4.614695082519657,
+      "relative_ci95_low_percent": 2.7812079685825304,
+      "relative_ci95_high_percent": 6.719459866601442
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.017559528402112223,
+      "ci95_low": 0.010530482162884455,
+      "ci95_high": 0.025106636324643803,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 4.518083253311507,
+      "relative_ci95_low_percent": 2.647382605323807,
+      "relative_ci95_high_percent": 6.636999269406275
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0003589188189029868,
+      "ci95_low": -0.0008137204301183782,
+      "ci95_high": 2.848595490729102e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.09235015131664163,
+      "relative_ci95_low_percent": -0.21502793525161332,
+      "relative_ci95_high_percent": 0.006282889681571652
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.014215623104052777,
+      "ci95_low": 0.008747959394893551,
+      "ci95_high": 0.020214235208653626,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.013927692898264565,
+      "ci95_low": 0.008358936223966213,
+      "ci95_high": 0.01998267871426706,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0002879302057882116,
+      "ci95_low": -0.0006607704272361459,
+      "ci95_high": 2.084226016031955e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.03469541456387043,
+      "ci95_low": -0.05913280913297654,
+      "ci95_high": -0.01001957327842146,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.04048324899137146,
+      "ci95_low": -0.0659557831836975,
+      "ci95_high": -0.01531201021456764,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.005787834427501026,
+      "ci95_low": -0.017503172243458168,
+      "ci95_high": 0.005855149761995222,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.0027351992376883905,
+      "ci95_low": 2.12388131915431e-05,
+      "ci95_high": 0.005522298053572337,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 0.7835487927374688,
+      "relative_ci95_low_percent": 0.002397314810480757,
+      "relative_ci95_high_percent": 7.781400362275449
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0024487370728331626,
+      "ci95_low": -0.00032653785239577235,
+      "ci95_high": 0.005334410042256427,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 0.7009111826062722,
+      "relative_ci95_low_percent": -0.048506087935471745,
+      "relative_ci95_high_percent": 7.2959296901806425
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0002864621648552279,
+      "ci95_low": -0.0006839553982980667,
+      "ci95_high": 2.7441848622394406e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.08199513821560481,
+      "relative_ci95_low_percent": -0.8144770097245807,
+      "relative_ci95_high_percent": 0.008130839175978457
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.0023101983652041858,
+      "ci95_low": 1.1282194307310487e-05,
+      "ci95_high": 0.009758517449449552,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0020678239675535615,
+      "ci95_low": -0.0002069442980320163,
+      "ci95_high": 0.009343670851114391,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0002423743976506243,
+      "ci95_low": -0.0010739789070470269,
+      "ci95_high": 2.3372892845765704e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.013224335258336994,
+      "ci95_low": -0.07300011817429954,
+      "ci95_high": 0.09697126369764124,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.011772245990130631,
+      "ci95_low": -0.07257551942420097,
+      "ci95_high": 0.09728812509935982,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_eq16",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0014520892682063635,
+      "ci95_low": -0.0339930086007588,
+      "ci95_high": 0.03757317486816187,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.01574941179482614,
+      "ci95_low": 0.009713057754540856,
+      "ci95_high": 0.022167286346599143,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 4.115457369211267,
+      "relative_ci95_low_percent": 2.2931946610271923,
+      "relative_ci95_high_percent": 6.593684308324116
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.015400843926501429,
+      "ci95_low": 0.009335844939939825,
+      "ci95_high": 0.02189018930328586,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 4.020711357253689,
+      "relative_ci95_low_percent": 2.2115892203551066,
+      "relative_ci95_high_percent": 6.442178694635959
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00034856786832471176,
+      "ci95_low": -0.0007605216460637373,
+      "ci95_high": 3.0308188518304313e-06,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.09100090836809423,
+      "relative_ci95_low_percent": -0.2148620988826789,
+      "relative_ci95_high_percent": 0.0006859700650809584
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.012601154895517275,
+      "ci95_low": 0.007577602384582457,
+      "ci95_high": 0.0183875022718586,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.012319488276976265,
+      "ci95_low": 0.007291486605032265,
+      "ci95_high": 0.018154101479865382,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00028166661854100994,
+      "ci95_low": -0.000640234611071322,
+      "ci95_high": 2.3932662923803167e-06,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.027849736017840965,
+      "ci95_low": -0.054207784343213126,
+      "ci95_high": -0.0014185853219323172,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.03301817827972858,
+      "ci95_low": -0.05885448542749298,
+      "ci95_high": -0.006504101441336157,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "all_budgets",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.005168442261887618,
+      "ci95_low": -0.01658548424156111,
+      "ci95_high": 0.007689456728026314,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.0003138208088073746,
+      "ci95_low": -0.0005587455211522984,
+      "ci95_high": -6.821681857091538e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.03041730777199015,
+      "relative_ci95_low_percent": -0.054220355498335586,
+      "relative_ci95_high_percent": -0.006670839547709135
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.0003138208088073746,
+      "ci95_low": -0.0005587455211522984,
+      "ci95_high": -6.821681857091538e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.03041730777199015,
+      "relative_ci95_low_percent": -0.054220355498335586,
+      "relative_ci95_high_percent": -0.006670839547709135
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 0.0,
+      "relative_ci95_low_percent": 0.0,
+      "relative_ci95_high_percent": 0.0
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.00015449139262146971,
+      "ci95_low": -0.00027395458174044875,
+      "ci95_high": -3.386308493332217e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.00015449139262146971,
+      "ci95_low": -0.00027395458174044875,
+      "ci95_high": -3.386308493332217e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_0",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_0",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_0",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_0",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.057497940977645934,
+      "ci95_low": 0.031072571418430447,
+      "ci95_high": 0.08634379760254907,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 12.986912049793686,
+      "relative_ci95_low_percent": 7.205089041169305,
+      "relative_ci95_high_percent": 19.137887854213783
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.05683554968060167,
+      "ci95_low": 0.030283563400925688,
+      "ci95_high": 0.08573925459883038,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 12.818121903290379,
+      "relative_ci95_low_percent": 7.046900508577832,
+      "relative_ci95_high_percent": 19.004285987627274
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0006623912970442625,
+      "ci95_low": -0.001888458207191375,
+      "ci95_high": 0.0003935861431530962,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.14938911369568197,
+      "relative_ci95_low_percent": -0.44226240943607287,
+      "relative_ci95_high_percent": 0.08666944970943145
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.041888012885346826,
+      "ci95_low": 0.02367587376451122,
+      "ci95_high": 0.06072418437355868,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.041390448740845964,
+      "ci95_low": 0.022805724482798544,
+      "ci95_high": 0.060373819223448894,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_1",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0004975641445008616,
+      "ci95_low": -0.0014287045924392533,
+      "ci95_high": 0.00029376285901525887,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_1",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.07580198069422767,
+      "ci95_low": -0.16835007982305467,
+      "ci95_high": 0.021504741901105986,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_1",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.09844871456819226,
+      "ci95_low": -0.18729493330053126,
+      "ci95_high": -0.007039694103080748,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_1",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.022646733873964597,
+      "ci95_low": -0.07292722346092904,
+      "ci95_high": 0.024819905778550366,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.03879502449931144,
+      "ci95_low": 0.011943238996442812,
+      "ci95_high": 0.07491610813061562,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 14.686435412121629,
+      "relative_ci95_low_percent": 5.057318714191845,
+      "relative_ci95_high_percent": 28.709625008717204
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.03876364000234622,
+      "ci95_low": 0.011606307465316209,
+      "ci95_high": 0.07515765162836682,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 14.672811055586116,
+      "relative_ci95_low_percent": 4.968105044097371,
+      "relative_ci95_high_percent": 28.715503265922656
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -3.138449696521439e-05,
+      "ci95_low": -0.0010372447504735892,
+      "ci95_high": 0.0009838676670010553,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.011879658205920145,
+      "relative_ci95_low_percent": -0.4487454859870428,
+      "relative_ci95_high_percent": 0.3278184939324635
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.03644881479200901,
+      "ci95_low": 0.012196403365684234,
+      "ci95_high": 0.0673140343758385,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.03641828369129019,
+      "ci95_low": 0.011823340968489362,
+      "ci95_high": 0.06707530380842347,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_2",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -3.053110071882248e-05,
+      "ci95_low": -0.0010700315482939982,
+      "ci95_high": 0.0008830489058614719,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_2",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.03233308191109144,
+      "ci95_low": -0.09984473321486266,
+      "ci95_high": 0.03564926053790525,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_2",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.04471717037893791,
+      "ci95_low": -0.1197458332844531,
+      "ci95_high": 0.028001086517796772,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_2",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.012384088467846471,
+      "ci95_low": -0.057461530457516105,
+      "ci95_high": 0.024823829115901332,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.008238232854244798,
+      "ci95_low": 0.0033389097523188666,
+      "ci95_high": 0.013418473085772365,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 4.227939684830246,
+      "relative_ci95_low_percent": 1.6504699731313233,
+      "relative_ci95_high_percent": 7.787264985516179
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.007511442402976576,
+      "ci95_low": 0.002064475191953987,
+      "ci95_high": 0.01304525182712552,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 3.840618546844871,
+      "relative_ci95_low_percent": 1.0931310229888194,
+      "relative_ci95_high_percent": 7.461213203965361
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0007267904512682222,
+      "ci95_low": -0.0015862770421869962,
+      "ci95_high": 6.673564918450363e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.3716097038438799,
+      "relative_ci95_low_percent": -0.9659647954934194,
+      "relative_ci95_high_percent": 0.034581680546018054
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.009234898297677652,
+      "ci95_low": 0.0037900524071523265,
+      "ci95_high": 0.01561129912647019,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.008412424317711276,
+      "ci95_low": 0.0024242679007783928,
+      "ci95_high": 0.015064464568075532,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_4",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0008224739799663761,
+      "ci95_low": -0.0019236941552562225,
+      "ci95_high": 7.432807599858752e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_4",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.03205133377517669,
+      "ci95_low": -0.09913785686749027,
+      "ci95_high": 0.03604265192699242,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_4",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.0323445458343479,
+      "ci95_low": -0.09968863172877317,
+      "ci95_high": 0.03691276553892529,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_4",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0002932120591712106,
+      "ci95_low": -0.007704819370993319,
+      "ci95_high": 0.00981561560050775,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.003075964975225415,
+      "ci95_low": 0.00037127156809781993,
+      "ci95_high": 0.006204481111132084,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 2.295658475623653,
+      "relative_ci95_low_percent": 0.3577229667763936,
+      "relative_ci95_high_percent": 5.704379555667162
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0027913534924109695,
+      "ci95_low": -0.0006070991532067568,
+      "ci95_high": 0.006606852662427465,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 2.0788311569961535,
+      "relative_ci95_low_percent": -0.5183584458571372,
+      "relative_ci95_high_percent": 5.80639638254942
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00028461148281444526,
+      "ci95_low": -0.0014036523472911737,
+      "ci95_high": 0.001009534963630409,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.21196140858623808,
+      "relative_ci95_low_percent": -1.4818760048334259,
+      "relative_ci95_high_percent": 0.8370781710080483
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.00417775574041801,
+      "ci95_low": 0.0005949995466105779,
+      "ci95_high": 0.008621751995301241,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.003789198568851293,
+      "ci95_low": -0.000936316978392282,
+      "ci95_high": 0.009141063100379291,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_8",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0003885571715667169,
+      "ci95_low": -0.0021714228114714184,
+      "ci95_high": 0.0014289682302995182,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_8",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.02802198050098817,
+      "ci95_low": -0.08231465041709704,
+      "ci95_high": 0.025804615581145503,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_8",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.014917400117007734,
+      "ci95_low": -0.07013968100442798,
+      "ci95_high": 0.04210879629951172,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_8",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": 0.013104580383980435,
+      "ci95_low": 0.0002934325954495401,
+      "ci95_high": 0.030397084476153042,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.00021734082847324476,
+      "ci95_low": -0.0035483826873236907,
+      "ci95_high": 0.0038388492797595975,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 0.08286200190391912,
+      "relative_ci95_low_percent": -1.2691020382065221,
+      "relative_ci95_high_percent": 2.4551911987520394
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.0002309943568526429,
+      "ci95_low": -0.004569350687959145,
+      "ci95_high": 0.00390309055471469,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.08791718417897249,
+      "relative_ci95_low_percent": -1.737042718473721,
+      "relative_ci95_high_percent": 2.4088718462742293
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0004483351853258877,
+      "ci95_low": -0.0012343435571881682,
+      "ci95_high": 0.00029581343391741374,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.17063779219227643,
+      "relative_ci95_low_percent": -0.6640404555131525,
+      "relative_ci95_high_percent": 0.15224600214425868
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.00021214286797477389,
+      "ci95_low": -0.0033008021797633277,
+      "ci95_high": 0.0045505189990804815,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.00022537360980801058,
+      "ci95_low": -0.004274772542561707,
+      "ci95_high": 0.00465889900703139,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_12",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00043751647778278446,
+      "ci95_low": -0.0013341519098399493,
+      "ci95_high": 0.0003474583157117083,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_12",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.0399641105017394,
+      "ci95_low": -0.09701615667997944,
+      "ci95_high": 0.02558214511130777,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_12",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.05247166304974532,
+      "ci95_low": -0.11621787628897243,
+      "ci95_high": 0.01605947076028947,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_12",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.012507552548005924,
+      "ci95_low": -0.042218567895845036,
+      "ci95_high": 0.004982196565485161,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.0027351992376883905,
+      "ci95_low": 2.12388131915431e-05,
+      "ci95_high": 0.005522298053572337,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 0.7835487927374688,
+      "relative_ci95_low_percent": 0.002397314810480757,
+      "relative_ci95_high_percent": 7.781400362275449
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0024487370728331626,
+      "ci95_low": -0.00032653785239577235,
+      "ci95_high": 0.005334410042256427,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 0.7009111826062722,
+      "relative_ci95_low_percent": -0.048506087935471745,
+      "relative_ci95_high_percent": 7.2959296901806425
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0002864621648552279,
+      "ci95_low": -0.0006839553982980667,
+      "ci95_high": 2.7441848622394406e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.08199513821560481,
+      "relative_ci95_low_percent": -0.8144770097245807,
+      "relative_ci95_high_percent": 0.008130839175978457
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.0023101983652041858,
+      "ci95_low": 1.1282194307310487e-05,
+      "ci95_high": 0.009758517449449552,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0020678239675535615,
+      "ci95_low": -0.0002069442980320163,
+      "ci95_high": 0.009343670851114391,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_16",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0002423743976506243,
+      "ci95_low": -0.0010739789070470269,
+      "ci95_high": 2.3372892845765704e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.013224335258336994,
+      "ci95_low": -0.07300011817429954,
+      "ci95_high": 0.09697126369764124,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_16",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.011772245990130631,
+      "ci95_low": -0.07257551942420097,
+      "ci95_high": 0.09728812509935982,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "budget_16",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0014520892682063635,
+      "ci95_low": -0.0339930086007588,
+      "ci95_high": 0.03757317486816187,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.017927473754567103,
+      "ci95_low": 0.010201130485521893,
+      "ci95_high": 0.026620266535765748,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 3.954369523418633,
+      "relative_ci95_low_percent": 2.1775742533383653,
+      "relative_ci95_high_percent": 6.060560052921385
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.017563352092076545,
+      "ci95_low": 0.009790355984706862,
+      "ci95_high": 0.026320200198345165,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 3.8709440363997194,
+      "relative_ci95_low_percent": 2.076645898929938,
+      "relative_ci95_high_percent": 5.994151409207838
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00036412166249055744,
+      "ci95_low": -0.0007474668442008628,
+      "ci95_high": -2.5237872304799498e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.08025202538515686,
+      "relative_ci95_low_percent": -0.16302836915577662,
+      "relative_ci95_high_percent": -0.005734087028054394
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.013183692899357502,
+      "ci95_low": 0.007413059964552199,
+      "ci95_high": 0.019736871701769163,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.012913354073949779,
+      "ci95_low": 0.007169965990518434,
+      "ci95_high": 0.01944888551956264,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00027033882540772325,
+      "ci95_low": -0.0005560924635223646,
+      "ci95_high": -1.930372490802377e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.027379153870567496,
+      "ci95_low": -0.05320003655239472,
+      "ci95_high": 0.0005551565034900061,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.0360306638981856,
+      "ci95_low": -0.062485769601327686,
+      "ci95_high": -0.008259498903265373,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.008651510027618103,
+      "ci95_low": -0.022586943934354196,
+      "ci95_high": 0.004951635893777796,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.05951444428149638,
+      "ci95_low": 0.017010743095350393,
+      "ci95_high": 0.1144495697136204,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 18.88549060348422,
+      "relative_ci95_low_percent": 5.9980763282249026,
+      "relative_ci95_high_percent": 35.30285348706718
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.05885357251910989,
+      "ci95_low": 0.01428814547624022,
+      "ci95_high": 0.11602631672199981,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 18.636695330209058,
+      "relative_ci95_low_percent": 4.733688102475217,
+      "relative_ci95_high_percent": 35.608553890402106
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0006608717623864946,
+      "ci95_low": -0.006825770017231099,
+      "ci95_high": 0.00555309217850762,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -0.20927303408703402,
+      "relative_ci95_low_percent": -2.232889757371087,
+      "relative_ci95_high_percent": 1.7996735634414411
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.05071741395419105,
+      "ci95_low": 0.0160206433517218,
+      "ci95_high": 0.08946303272234148,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.05012909528314602,
+      "ci95_low": 0.013206763263640604,
+      "ci95_high": 0.09027561446893063,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.0005883186710450294,
+      "ci95_low": -0.006034628686599236,
+      "ci95_high": 0.004892555426063986,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.26004261927244177,
+      "ci95_low": -0.4795948514013993,
+      "ci95_high": -0.060548665195586826,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.23021125073415946,
+      "ci95_low": -0.46769542104694106,
+      "ci95_high": -0.010808886780809029,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": 0.029831368538282277,
+      "ci95_low": -0.024414812894538365,
+      "ci95_high": 0.09321734828045143,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.003148638591984191,
+      "ci95_low": 0.0013585908533075661,
+      "ci95_high": 0.005413882667250621,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 746.5551145443867,
+      "relative_ci95_low_percent": 277.2702725755192,
+      "relative_ci95_high_percent": 1632.9682346889517
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_mse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.0029296031793515642,
+      "ci95_low": 0.0011271705491671209,
+      "ci95_high": 0.005178147283493749,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": 457.1853788067355,
+      "relative_ci95_low_percent": 160.56009238191572,
+      "relative_ci95_high_percent": 983.2087092314987
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_mse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00021903541263262655,
+      "ci95_low": -0.0003358670629217305,
+      "ci95_high": -9.831352671766931e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false,
+      "relative_difference_percent": -34.18203147864614,
+      "relative_ci95_low_percent": -48.74562674972803,
+      "relative_ci95_high_percent": -18.824974917527975
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": 0.03921608521963195,
+      "ci95_low": 0.021093878939800335,
+      "ci95_high": 0.05710390746628387,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_rmse",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": 0.03443892448851535,
+      "ci95_low": 0.01639580201335872,
+      "ci95_high": 0.052191342923463564,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "candidate_rmse",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.004777160731116597,
+      "ci95_low": -0.007190546781322257,
+      "ci95_high": -0.0023359199428282,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "difference": -0.001512517205697649,
+      "ci95_low": -0.002175194697570046,
+      "ci95_high": -0.000907417215003682,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "selected_realized_gain",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "difference": -0.0016895301650314768,
+      "ci95_low": -0.0024143308466276214,
+      "ci95_high": -0.001051660331468289,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "metric": "selected_realized_gain",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "difference": -0.00017701295933382792,
+      "ci95_low": -0.0006575088565557078,
+      "ci95_high": 9.3037100677163e-05,
+      "valid_bootstrap_draws": 2000,
+      "prespecified_primary": false
+    }
+  ],
+  "coverage": [
+    {
+      "scope": "decision_budget_lt16",
+      "n_states": 1668,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.8571428571428572,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_eq16",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "all_budgets",
+      "n_states": 1946,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 1.0,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_0",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_1",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_2",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714288,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_4",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_8",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_12",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "budget_16",
+      "n_states": 278,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.14285714285714285,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": false,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "n_states": 1358,
+      "n_sources": 278,
+      "n_classes": 28,
+      "original_weight_mass": 0.7066951755727267,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": true,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "n_states": 79,
+      "n_sources": 56,
+      "n_classes": 15,
+      "original_weight_mass": 0.03930937260018893,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": true,
+      "weighting": "original fixed state weights conditioned on scope"
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "n_states": 231,
+      "n_sources": 83,
+      "n_classes": 10,
+      "original_weight_mass": 0.11113830896994163,
+      "valid_bootstrap_draws": 2000,
+      "exploratory_confidence_stratum": true,
+      "weighting": "original fixed state weights conditioned on scope"
+    }
+  ],
+  "selection_changes": [
+    {
+      "scope": "decision_budget_lt16",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.3874667825560683
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.388555475609047
+    },
+    {
+      "scope": "decision_budget_lt16",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.10331976224833365
+    },
+    {
+      "scope": "budget_eq16",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.47378613450042023
+    },
+    {
+      "scope": "budget_eq16",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.46597588919017496
+    },
+    {
+      "scope": "budget_eq16",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.10346320346320348
+    },
+    {
+      "scope": "all_budgets",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.3997981185481186
+    },
+    {
+      "scope": "all_budgets",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.39961553469206534
+    },
+    {
+      "scope": "all_budgets",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.10334025385045792
+    },
+    {
+      "scope": "budget_0",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.0
+    },
+    {
+      "scope": "budget_0",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.0
+    },
+    {
+      "scope": "budget_0",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.0
+    },
+    {
+      "scope": "budget_1",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.6209349182563468
+    },
+    {
+      "scope": "budget_1",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.6294254356754356
+    },
+    {
+      "scope": "budget_1",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.21204192632764063
+    },
+    {
+      "scope": "budget_2",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.45478113156684574
+    },
+    {
+      "scope": "budget_2",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.45154726226154795
+    },
+    {
+      "scope": "budget_2",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.14248162551733978
+    },
+    {
+      "scope": "budget_4",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.3786421911421911
+    },
+    {
+      "scope": "budget_4",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.3786421911421911
+    },
+    {
+      "scope": "budget_4",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.09935064935064936
+    },
+    {
+      "scope": "budget_8",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.4394226804941091
+    },
+    {
+      "scope": "budget_8",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.437892068249211
+    },
+    {
+      "scope": "budget_8",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.08416950113378686
+    },
+    {
+      "scope": "budget_12",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.4310197738769167
+    },
+    {
+      "scope": "budget_12",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.43382589632589635
+    },
+    {
+      "scope": "budget_12",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.08187487116058545
+    },
+    {
+      "scope": "budget_16",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.47378613450042023
+    },
+    {
+      "scope": "budget_16",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.46597588919017496
+    },
+    {
+      "scope": "budget_16",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.10346320346320348
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.2627897678010996
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.2632330477957849
+    },
+    {
+      "scope": "decision_low_confidence_lt0.5",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.06795430629906361
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.9206826864444904
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.9128539645870634
+    },
+    {
+      "scope": "decision_mid_confidence_0.5_to0.95",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.27905561180258337
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "method": "direct_gain_regression",
+      "reference": "CCG",
+      "weighted_action_disagreement": 0.9916532490607038
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "method": "direct_gain_regression",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 1.0
+    },
+    {
+      "scope": "decision_high_confidence_ge0.95",
+      "method": "CCG",
+      "reference": "Global_OOF",
+      "weighted_action_disagreement": 0.2660407113031849
+    }
+  ],
+  "bootstrap": {
+    "seed": 2026111907,
+    "resamples": 2000,
+    "method": "paired percentile bootstrap, source-run clusters within fault class",
+    "refits_model": false,
+    "same_draws_for_all_methods_and_budgets": true
+  },
+  "experiment": "DGR-002",
+  "status": "PASS",
+  "scope": "exploratory development; historical hyperparameter development runs",
+  "n_sources": 278,
+  "n_states": 1946,
+  "n_primary_states": 1668,
+  "n_budget16_states": 278,
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    12,
+    16
+  ],
+  "method_names": [
+    "direct_gain_regression",
+    "CCG",
+    "Global_OOF"
+  ],
+  "primary_endpoint": "candidate MSE, direct_gain_regression minus CCG, t<16",
+  "weighting": "mean over legal candidates per state; equal budgets and runs within class; equal 28 classes",
+  "selected_gain_interpretation": "realized signed log-score gain on shared states; no conditional oracle",
+  "budget16_interpretation": "estimator diagnostic; proposed next action would exceed original 16-read limit",
+  "model_checkpoint_sha256": "1db6417b30c44ff20f573019127e01ac4d35b32fd65357349d562be3dcd263bd",
+  "training_selected_epoch": 197,
+  "s2": 0.4013049101207052,
+  "mask_sha256": "0acb68eef5c7da9f23f9f7553773281b30887414d6e11961e4d9b0a5ffd9e5da",
+  "fit_or_selection_using_development": false,
+  "diagnostician_fitted_in_evaluation": false,
+  "reference_bank_fitted_in_evaluation": false,
+  "independent_confirmation_evaluated": false,
+  "timing": {
+    "direct_gain_regression_inference_seconds": 0.04378272200119682,
+    "CCG_inference_seconds": 0.7021230700192973,
+    "Global_OOF_inference_seconds": 0.4161024689965416
+  },
+  "precision_checks": {
+    "CCG_cpu_cuda_max_abs_error": 1.249000902703301e-16,
+    "Global_OOF_cpu_cuda_max_abs_error": 1.1102230246251565e-16
+  },
+  "posterior_max_abs_error": 3.637978807091713e-12,
+  "target_identity_max_abs_error": 1.3322676295501878e-15,
+  "runtime": {
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cpu_threads": 2,
+    "cuda_memory_fraction": 0.3,
+    "peak_cuda_allocated_bytes": 405106688
+  },
+  "elapsed_seconds": 2.2035893559805118,
+  "completed_utc": "2026-11-19T07:18:59.359683+00:00"
+}

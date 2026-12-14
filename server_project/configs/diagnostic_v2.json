@@ -1,0 +1,23 @@
+{
+  "protocol_id": "scm_independent_diagnostic_v2",
+  "protocol_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+  "generator_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+  "seeds": [11, 23, 47],
+  "scenarios": ["clean", "perturbed"],
+  "cohort_namespace": 205,
+  "runs_per_class": 80,
+  "classes": 4,
+  "contexts": [
+    {"name": "initial", "observed_channels": []},
+    {"name": "observed_0", "observed_channels": [0]},
+    {"name": "observed_0_1", "observed_channels": [0, 1]}
+  ],
+  "quadrature_nodes": 641,
+  "lambdas": [0.0, 0.1, 0.3, 1.0],
+  "allowed_v1_npz_keys": ["truth_A", "mu_clean", "var_clean", "mu_perturbed", "var_perturbed"],
+  "numerical_bound_tolerance": 1e-8,
+  "correlation_near_constant_rtol": 1e-12,
+  "no_parameter_selection": true,
+  "no_accuracy_or_selected_action_gain_comparison": true,
+  "device": "CPU"
+}

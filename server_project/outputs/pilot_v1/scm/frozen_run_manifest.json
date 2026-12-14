@@ -1,0 +1,69 @@
+{
+  "started_utc": "2026-11-18T05:04:06.948462+00:00",
+  "config": {
+    "protocol_id": "sci_minimal_pilot_v1",
+    "status": "exploratory_protocol_frozen_before_candidate_results",
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "scenarios": [
+      "clean",
+      "perturbed"
+    ],
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      12
+    ],
+    "primary_auc_max_budget": 6,
+    "lambda_grid": [
+      0.0,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "lambda_selection": "maximum validation balanced_accuracy_auc_0_6; ties choose smaller lambda",
+    "policies": [
+      "random",
+      "fixed",
+      "single_cmi",
+      "ensemble_cmi",
+      "mean_separation",
+      "penalized_cmi"
+    ],
+    "quadrature_nodes": 641,
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 8675309,
+    "primary_comparison": "penalized_cmi minus ensemble_cmi in perturbed scenario",
+    "external_missing_fraction": 0.0,
+    "per_channel_cost": 1,
+    "test_tuning_prohibited": true,
+    "no_test_effect_size_threshold_selection": true
+  },
+  "config_sha256": "f6842cb0db5d7a80176e306ecd53c2905127a0435f06d5cdea98aa1314814491",
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "device": "CPU",
+  "scripts_sha256": {
+    "profile_workorders.py": "00271369ec3d977cd71bdd6410060a72730681040bd9c73a3b2bda3b896f0fb5",
+    "acquisition_core.py": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e",
+    "audit_scm_quadrature.py": "f5741fc0d36e70eec0dd62a3e0937db2f82b5ff6098fe67b96fab08409666353",
+    "tep_window_subset.py": "fc1d09bde84498ec0c02b6a51a4ae903163d8c8a7b27181c53d0b3d4d61db6a8",
+    "verify_data.py": "f3bb8c1d0ae78cb923cdfca7e9cf27ed721ed2f20bf426dc354d01357aa3ae01",
+    "tep_baselines.py": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+    "tep_range_subset.py": "3010d60d0e17277c1d9012a2a1fa9c155914bd1f1096fce59247e45cfb4beaea",
+    "scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+    "run_scm_pilot.py": "f45eab31395dc8d0b7f5ba8f1dad211c6f05acdd7dcf73725ae9e8ef15bd2de8"
+  },
+  "data_sha256": {
+    "11": "dcc23c359c12f563538c2988279486fd20ddf33464f8b7c4bbe78c23c7d9e847",
+    "23": "1ada6e0d5e47cc0154087ab6203ae75747e002cf45df65aac948c11ab582172a",
+    "47": "b64e891ebfd0d41085ace9ad9660e3b1cdb82c0d947e5b1885b5d29caeb6ffab"
+  }
+}

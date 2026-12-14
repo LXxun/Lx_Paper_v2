@@ -1,0 +1,121 @@
+{
+  "model": {
+    "version": "reliability_outer_weight_v2",
+    "seed": 495156508325772344,
+    "k": 40,
+    "total_pseudocount": 1.0,
+    "state_budgets": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "classes": 4,
+    "dimensions": 12,
+    "temperature": 0.9715258504140204,
+    "global_alpha": 0.11399462130541638,
+    "gate_intercept": -2.0691020539314655,
+    "gate_slopes": [
+      -0.07710765543824634,
+      0.13538824142013328,
+      0.06293092954893549,
+      0.2282902815545661,
+      -0.10993448047593526,
+      -0.05564743550684082,
+      -0.06400032598167832
+    ],
+    "feature_names": [
+      "budget_fraction",
+      "q_entropy_normalized",
+      "neighbor_entropy_normalized",
+      "q_neighbor_total_variation",
+      "max_q",
+      "max_neighbor",
+      "log1p_mean_squared_neighbor_distance"
+    ],
+    "feature_mean": [
+      0.24999999999999917,
+      0.36215277057926265,
+      0.41438404655885375,
+      0.04054560472490714,
+      0.7278204858417799,
+      0.7160060975609728,
+      0.06150892116218354
+    ],
+    "feature_scale": [
+      0.23570226039551412,
+      0.40738703297736806,
+      0.37250610648432336,
+      0.06565782138950918,
+      0.31258539274731506,
+      0.3010836673413838,
+      0.11597445709198771
+    ],
+    "feature_standardization": "class/run-balanced training OOF-state weighted mean/std",
+    "slope_l2": 0.01,
+    "intercept_penalized": false,
+    "neighbor_rule": "v_c proportional to neighbor_count_c/eligible_class_count_c; (k_eff*v_c+1/C)/(k_eff+1)",
+    "training_scope": "OOF training references only; neighbor pool and scaler exclude the query's entire fold",
+    "diagnostic_update": "frozen original q; temperature and gate modify outer class weights only",
+    "optimization": {
+      "temperature": {
+        "success": true,
+        "message": "Solution found.",
+        "bounds": [
+          0.25,
+          8.0
+        ],
+        "training_nll": 0.4998370482454174
+      },
+      "global": {
+        "success": true,
+        "message": "Solution found.",
+        "bounds": [
+          0.0,
+          1.0
+        ],
+        "training_nll": 0.499305855674652
+      },
+      "gate": {
+        "success": true,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "iterations": 14,
+        "function_evaluations": 16,
+        "max_iterations": 500,
+        "initial_alpha": 0.11399462130541638,
+        "initial_objective": 0.499305855674652,
+        "final_objective": 0.49807985620055784,
+        "unpenalized_training_nll": 0.49758170325160817,
+        "gradient_inf_norm": 2.928247383503571e-09
+      },
+      "q_training_nll": 0.499868584134867,
+      "neighbor_training_nll": 0.5110383433560273
+    }
+  },
+  "seed": 495156508325772344,
+  "graph_seed": 2026111801,
+  "quality": "clean",
+  "training_source_sha256": "bf02b4b73d8d7dc3c12f0322a254cc02803e296bdf747b80e87ba31c91b4385b",
+  "frozen_utc": "2026-11-18T07:41:04.015519Z",
+  "training_audit": {
+    "states": 2400,
+    "source_training_runs": 480,
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "held_out_fold_neighbors": 0,
+    "q_reproduced_from_frozen_oof": true,
+    "unread_values_all_nan": true,
+    "balanced_class_mass": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  }
+}

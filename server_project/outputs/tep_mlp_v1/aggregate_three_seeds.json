@@ -1,0 +1,66 @@
+[
+  {
+    "split": "validation",
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "n_seeds": 3,
+    "interpretation": "initialization/training-order variation on one fixed data split; not a confidence interval",
+    "metrics": {
+      "balanced_accuracy_observed_classes": {
+        "mean": 0.3794109990538561,
+        "sample_sd": 0.013324084367510536
+      },
+      "macro_f1_observed_classes": {
+        "mean": 0.369964437125385,
+        "sample_sd": 0.012560863368660637
+      },
+      "macro_f1_fixed_28_zero_for_unsupported": {
+        "mean": 0.369964437125385,
+        "sample_sd": 0.012560863368660637
+      },
+      "nll_all_28_classes": {
+        "mean": 2.0372760415847875,
+        "sample_sd": 0.004275607153662753
+      },
+      "accuracy": {
+        "mean": 0.3788968824940048,
+        "sample_sd": 0.014537596706213593
+      }
+    }
+  },
+  {
+    "split": "test",
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "n_seeds": 3,
+    "interpretation": "initialization/training-order variation on one fixed data split; not a confidence interval",
+    "metrics": {
+      "balanced_accuracy_observed_classes": {
+        "mean": 0.39016439909297046,
+        "sample_sd": 0.020876403563828787
+      },
+      "macro_f1_observed_classes": {
+        "mean": 0.3778180049627728,
+        "sample_sd": 0.012238170358249477
+      },
+      "macro_f1_fixed_28_zero_for_unsupported": {
+        "mean": 0.3778180049627728,
+        "sample_sd": 0.012238170358249477
+      },
+      "nll_all_28_classes": {
+        "mean": 1.8755176618009717,
+        "sample_sd": 0.01214766454281549
+      },
+      "accuracy": {
+        "mean": 0.40952380952380957,
+        "sample_sd": 0.012469593727771004
+      }
+    }
+  }
+]

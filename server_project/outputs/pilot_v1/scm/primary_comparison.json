@@ -1,0 +1,34 @@
+{
+  "clean": {
+    "comparison": "penalized_cmi minus ensemble_cmi",
+    "metric": "balanced_accuracy_auc_0_6",
+    "seed_differences": {
+      "11": 0.0,
+      "23": 0.0,
+      "47": 0.0
+    },
+    "mean_difference": 0.0,
+    "paired_run_bootstrap_95_percentile_ci": [
+      0.0,
+      0.0
+    ],
+    "conditional_on_fixed_trained_models": true,
+    "repetitions": 2000
+  },
+  "perturbed": {
+    "comparison": "penalized_cmi minus ensemble_cmi",
+    "metric": "balanced_accuracy_auc_0_6",
+    "seed_differences": {
+      "11": -0.0015625,
+      "23": 0.0,
+      "47": 0.0
+    },
+    "mean_difference": -0.0005208333333333333,
+    "paired_run_bootstrap_95_percentile_ci": [
+      -0.0013020833333333333,
+      0.0
+    ],
+    "conditional_on_fixed_trained_models": true,
+    "repetitions": 2000
+  }
+}

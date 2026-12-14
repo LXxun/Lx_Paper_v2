@@ -1,0 +1,43 @@
+{
+  "draws": 2000,
+  "seed": 8306198714399791201,
+  "unit": "source run, retaining both observed states",
+  "sampling": "within true fault class; paired methods; condition-specific fixed fitted models",
+  "comparisons": {
+    "oof_global": {
+      "mean_regret_reduction_baseline_minus_ccg": 0.004867355698028704,
+      "percentile_95_ci": [
+        -0.00036492220237364573,
+        0.013615616800983263
+      ]
+    },
+    "insample_contextual": {
+      "mean_regret_reduction_baseline_minus_ccg": -2.7400332169779863e-05,
+      "percentile_95_ci": [
+        -0.00022012859323077252,
+        9.271004621205362e-05
+      ]
+    },
+    "plugin_eig": {
+      "mean_regret_reduction_baseline_minus_ccg": 0.005642005482504812,
+      "percentile_95_ci": [
+        -5.054717808412588e-05,
+        0.01478811851865629
+      ]
+    },
+    "knn_empirical_gain": {
+      "mean_regret_reduction_baseline_minus_ccg": -0.00040225419291793076,
+      "percentile_95_ci": [
+        -0.0024411050932411672,
+        0.001144421261301507
+      ]
+    },
+    "posterior_mean_separation": {
+      "mean_regret_reduction_baseline_minus_ccg": 0.09538212412733574,
+      "percentile_95_ci": [
+        0.07795033288055332,
+        0.1135926446962054
+      ]
+    }
+  }
+}

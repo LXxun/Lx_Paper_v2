@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "validation",
+    "runs": 278,
+    "same_full41_endpoint": true,
+    "q_identity_max_absolute_error": 4.440892098500626e-16
+  },
+  {
+    "dataset": "old_test",
+    "runs": 245,
+    "same_full41_endpoint": true,
+    "q_identity_max_absolute_error": 5.551115123125783e-16
+  },
+  {
+    "dataset": "confirmation_v1",
+    "runs": 560,
+    "same_full41_endpoint": true,
+    "q_identity_max_absolute_error": 4.440892098500626e-16
+  },
+  {
+    "dataset": "confirmation_v2",
+    "runs": 560,
+    "same_full41_endpoint": true,
+    "q_identity_max_absolute_error": 4.440892098500626e-16
+  }
+]

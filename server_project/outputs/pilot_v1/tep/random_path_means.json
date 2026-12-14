@@ -1,0 +1,146 @@
+[
+  {
+    "split": "validation",
+    "budget": 0,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.03571428571428571,
+    "macro_f1_observed_classes": 0.001998001998001998,
+    "nll_all_28_classes": 3.332204510175204
+  },
+  {
+    "split": "validation",
+    "budget": 1,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.1602709459852317,
+    "macro_f1_observed_classes": 0.1381115923999769,
+    "nll_all_28_classes": 2.807023430917685
+  },
+  {
+    "split": "validation",
+    "budget": 2,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.20450065807208662,
+    "macro_f1_observed_classes": 0.18795869644294497,
+    "nll_all_28_classes": 2.6312085715218476
+  },
+  {
+    "split": "validation",
+    "budget": 4,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.24695608624180052,
+    "macro_f1_observed_classes": 0.2367676661025465,
+    "nll_all_28_classes": 2.444292341207316
+  },
+  {
+    "split": "validation",
+    "budget": 8,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.2845548300905444,
+    "macro_f1_observed_classes": 0.27892406571857786,
+    "nll_all_28_classes": 2.3296992919987987
+  },
+  {
+    "split": "validation",
+    "budget": 16,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.33349434956577806,
+    "macro_f1_observed_classes": 0.3293267181448745,
+    "nll_all_28_classes": 2.2695492524380136
+  },
+  {
+    "split": "validation",
+    "budget": 32,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.37978648335791193,
+    "macro_f1_observed_classes": 0.37971911815904386,
+    "nll_all_28_classes": 2.344283794407638
+  },
+  {
+    "split": "validation",
+    "budget": 41,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.4174555603127031,
+    "macro_f1_observed_classes": 0.4227270506083883,
+    "nll_all_28_classes": 2.375350702327008
+  },
+  {
+    "split": "test",
+    "budget": 0,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.03571428571428571,
+    "macro_f1_observed_classes": 0.0035991140642303433,
+    "nll_all_28_classes": 3.3322045101752025
+  },
+  {
+    "split": "test",
+    "budget": 1,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.17856938035509465,
+    "macro_f1_observed_classes": 0.15296898808759726,
+    "nll_all_28_classes": 2.741164525872572
+  },
+  {
+    "split": "test",
+    "budget": 2,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.22307728647014358,
+    "macro_f1_observed_classes": 0.20302885245592547,
+    "nll_all_28_classes": 2.5208613763232197
+  },
+  {
+    "split": "test",
+    "budget": 4,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.25863610595753456,
+    "macro_f1_observed_classes": 0.2422641290705819,
+    "nll_all_28_classes": 2.3715633131815745
+  },
+  {
+    "split": "test",
+    "budget": 8,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.29003727753727754,
+    "macro_f1_observed_classes": 0.2875157306599803,
+    "nll_all_28_classes": 2.2789090797009144
+  },
+  {
+    "split": "test",
+    "budget": 16,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.34405277262420125,
+    "macro_f1_observed_classes": 0.3389532150323835,
+    "nll_all_28_classes": 2.207674684323998
+  },
+  {
+    "split": "test",
+    "budget": 32,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.38869992441421014,
+    "macro_f1_observed_classes": 0.38829155625226686,
+    "nll_all_28_classes": 2.234795208592673
+  },
+  {
+    "split": "test",
+    "budget": 41,
+    "method": "random_three_paths_mean",
+    "number_of_paths": 3,
+    "balanced_accuracy_observed_classes": 0.42519841269841274,
+    "macro_f1_observed_classes": 0.43035852129318547,
+    "nll_all_28_classes": 2.2685059717470724
+  }
+]

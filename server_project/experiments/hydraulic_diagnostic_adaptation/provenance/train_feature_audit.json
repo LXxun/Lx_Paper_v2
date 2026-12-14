@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "scope": "training physical channels only",
+  "no_new_cycle_samples": true,
+  "training_shape": [
+    1360,
+    14,
+    16
+  ],
+  "channel_audits": [
+    {
+      "channel": "PS1",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.4248377819894813
+    },
+    {
+      "channel": "PS2",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.40591140900505707
+    },
+    {
+      "channel": "PS3",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.3974879030138254
+    },
+    {
+      "channel": "PS4",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.3766920600028243
+    },
+    {
+      "channel": "PS5",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.4063371139927767
+    },
+    {
+      "channel": "PS6",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.40619173500454053
+    },
+    {
+      "channel": "EPS1",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 6000,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.40074667101725936
+    },
+    {
+      "channel": "FS1",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 600,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.10307160799857229
+    },
+    {
+      "channel": "FS2",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 600,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.10358928900677711
+    },
+    {
+      "channel": "TS1",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 60,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.07005944399861619
+    },
+    {
+      "channel": "TS2",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 60,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.07000509099452756
+    },
+    {
+      "channel": "TS3",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 60,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.06987920199753717
+    },
+    {
+      "channel": "TS4",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 60,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.06993086700094864
+    },
+    {
+      "channel": "VS1",
+      "parsed_training_rows": 1360,
+      "samples_per_cycle": 60,
+      "base_max_abs_error": 0.0,
+      "seconds": 0.06973147700773552
+    }
+  ],
+  "total_seconds": 3.712913309020223,
+  "output_sha256": "a78d594957f921d9dd273434474c1f42a885406e05995bc72413bcb7aa21c91e",
+  "training_npz_sha256": "d88927ad61336c301a79b8dea35141766835d9fd7b66cf0876b167e72dcb0555",
+  "protocol_sha256": "3143d55e8d97c4701c81bcc1719f27a98300bc7728e03d27c2f8152664724a8f",
+  "numeric_data_read": [
+    "source data/processed/train.npz",
+    "raw sensor rows whose IDs occur in training"
+  ],
+  "validation_test_npz_loaded": false
+}

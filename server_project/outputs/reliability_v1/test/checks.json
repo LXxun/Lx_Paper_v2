@@ -1,0 +1,123 @@
+{
+  "all_full_feature_endpoints_equal_within_tolerance": true,
+  "full_endpoint_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-09
+  },
+  "all_paths_permutations": true,
+  "unread_query_values_masked_with_nan": true,
+  "all_1157_oof_references_retained": true,
+  "completed_utc": "2026-11-18T06:33:21.928324Z",
+  "prior_baseline_reproduction": {
+    "passed": true,
+    "tolerance": 1e-10,
+    "checks": [
+      {
+        "budget": 0,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 0,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 0,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 1,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 1,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 1,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 2,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 2,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 2,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 4,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 4,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 4,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 8,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 8,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 8,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 16,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 16,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 16,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 41,
+        "metric": "balanced_accuracy_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 41,
+        "metric": "macro_f1_observed_classes",
+        "absolute_difference": 0.0
+      },
+      {
+        "budget": 41,
+        "metric": "nll_all_28_classes",
+        "absolute_difference": 4.440892098500626e-16
+      }
+    ],
+    "reference_sha256": "193aaca5e23d03fcdeaa1e6d9805b06c2e6d89001a4cc38b04ee301baa9d4713"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "started_utc": "2026-11-18T05:40:33.543212+00:00",
+  "protocol_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+  "config_sha256": "3e481e128139a1d7dabe5a4964dfdd0c6832e9adf08cbf07a29241e85c4b8839",
+  "config": {
+    "protocol_id": "scm_independent_diagnostic_v2",
+    "protocol_sha256": "4a2a3b160b761ae096f8a2ca651c626a9f11ca9a60dbdd9675dec608ea3cfc29",
+    "generator_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "scenarios": [
+      "clean",
+      "perturbed"
+    ],
+    "cohort_namespace": 205,
+    "runs_per_class": 80,
+    "classes": 4,
+    "contexts": [
+      {
+        "name": "initial",
+        "observed_channels": []
+      },
+      {
+        "name": "observed_0",
+        "observed_channels": [
+          0
+        ]
+      },
+      {
+        "name": "observed_0_1",
+        "observed_channels": [
+          0,
+          1
+        ]
+      }
+    ],
+    "quadrature_nodes": 641,
+    "lambdas": [
+      0.0,
+      0.1,
+      0.3,
+      1.0
+    ],
+    "allowed_v1_npz_keys": [
+      "truth_A",
+      "mu_clean",
+      "var_clean",
+      "mu_perturbed",
+      "var_perturbed"
+    ],
+    "numerical_bound_tolerance": 1e-08,
+    "correlation_near_constant_rtol": 1e-12,
+    "no_parameter_selection": true,
+    "no_accuracy_or_selected_action_gain_comparison": true,
+    "device": "CPU"
+  },
+  "script_sha256": {
+    "diagnose_scm_v2.py": "dab64e3598a69e9c19ce937679397781b497c72dec5a71f38ba52475a721ba20",
+    "scm_generate.py": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+    "acquisition_core.py": "d5895fa8291b1c7846e19b24898a6f6669088deb80274f134aa6253522ac019e"
+  },
+  "v1_parameter_archive_sha256": {
+    "11": "dcc23c359c12f563538c2988279486fd20ddf33464f8b7c4bbe78c23c7d9e847",
+    "23": "1ada6e0d5e47cc0154087ab6203ae75747e002cf45df65aac948c11ab582172a",
+    "47": "b64e891ebfd0d41085ace9ad9660e3b1cdb82c0d947e5b1885b5d29caeb6ffab"
+  },
+  "allowed_npz_keys": [
+    "truth_A",
+    "mu_clean",
+    "var_clean",
+    "mu_perturbed",
+    "var_perturbed"
+  ],
+  "python": "3.13.9",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "device": "CPU",
+  "v1_run_arrays_loaded": false,
+  "parameter_fitting_performed": false,
+  "diagnostic_cohort_used_for_tuning": false,
+  "analytic_helper_self_checks": {
+    "passed": true,
+    "checks": {
+      "average_rank_ties": true,
+      "near_constant_is_undefined": true,
+      "uniform_posterior_entropies": true,
+      "single_component_nll_matches_analytic_gaussian": true,
+      "single_class_log_probability_gain_zero": true,
+      "candidate_reveal_does_not_mutate_context": true,
+      "lambda_zero_mask_and_lowest_index_tie_rule": true
+    },
+    "scope": "analytic software checks only; no diagnostic cohort generated"
+  }
+}

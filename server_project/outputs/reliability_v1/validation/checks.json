@@ -1,0 +1,11 @@
+{
+  "all_full_feature_endpoints_equal_within_tolerance": true,
+  "full_endpoint_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-09
+  },
+  "all_paths_permutations": true,
+  "unread_query_values_masked_with_nan": true,
+  "all_1157_oof_references_retained": true,
+  "completed_utc": "2026-11-18T06:32:52.640692Z"
+}

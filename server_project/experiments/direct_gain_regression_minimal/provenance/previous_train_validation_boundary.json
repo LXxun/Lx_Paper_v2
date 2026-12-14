@@ -1,0 +1,321 @@
+{
+  "status": "PASS",
+  "boundary_pass": true,
+  "scope": "Exploratory development holdout, not independent confirmation",
+  "train_runs": 1157,
+  "training_states": 8099,
+  "validation_runs": 278,
+  "validation_classes": 28,
+  "source_id_intersection": [],
+  "seed_intersection": [],
+  "source_paths": {
+    "bank": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_v1/reference_bank.npz",
+    "validation": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/tep/validation/validation_arrays.npz",
+    "original_arrays": "outputs/sci_minimal/results/reliability_weight_v2_snapshot/data/tep/mode1_minimal_v1/baseline_arrays.npz",
+    "nested": "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_decision_exp012/experiment/training/tep/nested_arrays.npz",
+    "fold_manifest": "outputs/sci_minimal/results/reliability_v1/experiment/fold_manifest.json"
+  },
+  "exact_original_validation_arrays": true,
+  "native_training_reconstruction_max_abs": 1.1102230246251565e-16,
+  "training_bank_coordinate_max_abs": 0.0,
+  "validation_raw_window_mean_max_abs": 0.0,
+  "frozen_parameter_moment_checks": {
+    "deployment": {
+      "scaler_mean_max_abs": 0.0,
+      "scaler_scale_max_abs": 0.0,
+      "means_max_abs": 0.0,
+      "variances_max_abs": 0.0,
+      "variance_floor_max_abs": 0.0
+    },
+    "outer": [
+      {
+        "fold": 0,
+        "fit_count": 925,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 1,
+        "fit_count": 925,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 2,
+        "fit_count": 926,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 3,
+        "fit_count": 926,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "fold": 4,
+        "fit_count": 926,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      }
+    ],
+    "pair": [
+      {
+        "excluded_folds": [
+          0,
+          1
+        ],
+        "fit_count": 693,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          2
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          3
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          0,
+          4
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          2
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          3
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          1,
+          4
+        ],
+        "fit_count": 694,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          2,
+          3
+        ],
+        "fit_count": 695,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          2,
+          4
+        ],
+        "fit_count": 695,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      },
+      {
+        "excluded_folds": [
+          3,
+          4
+        ],
+        "fit_count": 695,
+        "validation_intersection": 0,
+        "scaler_mean_max_abs": 0.0,
+        "scaler_scale_max_abs": 0.0,
+        "means_max_abs": 0.0,
+        "variances_max_abs": 0.0,
+        "variance_floor_max_abs": 0.0
+      }
+    ]
+  },
+  "oof_class_contrast_max_abs": [
+    7.105427357601002e-15,
+    3.552713678800501e-15,
+    1.3642420526593924e-12,
+    5.329070518200751e-15,
+    1.8189894035458565e-12
+  ],
+  "training_feature_standardization": {
+    "mean_max_abs": 0.0,
+    "scale_max_abs": 0.0
+  },
+  "all_training_sources_preserved": true,
+  "nested_outer_and_inner_exclusion_verified": true,
+  "neighbor_query_fold_exclusion_verified": true,
+  "all_fitted_artifact_locks_match": true,
+  "current_and_frozen_code": [
+    {
+      "name": "package_decision_exp012.py",
+      "frozen_sha256": "bd151ec45ca40b5a28e61cb6bb3c14d72105be2f8180a8aad97832c8de4e8287",
+      "current_sha256": "bd151ec45ca40b5a28e61cb6bb3c14d72105be2f8180a8aad97832c8de4e8287",
+      "identical": true
+    },
+    {
+      "name": "reliability_core.py",
+      "frozen_sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "current_sha256": "4b1ad16946c1352f3337681928ba20ab318a6dd7bb89c3c2327a4124e84105e0",
+      "identical": true
+    },
+    {
+      "name": "reliability_decision_core.py",
+      "frozen_sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "current_sha256": "a5e102946ee59e1983f92c99534aa583bfe501e2657548a00c4231d6c0c3978c",
+      "identical": true
+    },
+    {
+      "name": "reliability_weight_core.py",
+      "frozen_sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "current_sha256": "9854a19f418e20207351ff4df80804bd52656e342862ddd6a0822fa796af5d68",
+      "identical": true
+    },
+    {
+      "name": "run_decision_exp012.py",
+      "frozen_sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "current_sha256": "3f1f4e55e69d5571e47d10c265e111b8c12b45d4a7f13b478dc821305184daec",
+      "identical": true
+    },
+    {
+      "name": "run_reliability_v1.py",
+      "frozen_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "current_sha256": "e179d61099d37c135a25d33abb3f78136e6a53c2491b1416faee92868cd967a9",
+      "identical": true
+    },
+    {
+      "name": "scm_generate.py",
+      "frozen_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "current_sha256": "8b3d46578089a5972c163a1953b408d01445cb1aa43c8ce97a51a2bb49f8ee09",
+      "identical": true
+    },
+    {
+      "name": "summarize_decision_exp012.py",
+      "frozen_sha256": "3eb06dfe63a1254ab837932e006a9b155007ef0601511c70d949df72a371db5c",
+      "current_sha256": "3eb06dfe63a1254ab837932e006a9b155007ef0601511c70d949df72a371db5c",
+      "identical": true
+    },
+    {
+      "name": "tep_baselines.py",
+      "frozen_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "current_sha256": "7dc354438112680cc34b35833104b0f27bf4bcdaaafb94bd46b37802557a4834",
+      "identical": true
+    },
+    {
+      "name": "test_decision_core.py",
+      "frozen_sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "current_sha256": "e2b00d1d1c9cc4a1b487a4450f43511dee9615c2bc7dd3c20511ce40592fd535",
+      "identical": true
+    },
+    {
+      "name": "test_decision_driver.py",
+      "frozen_sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "current_sha256": "4bdd3de67b5d5809e1b02b2aa433710d1161fef4ccdc742441a9219f5c545e5a",
+      "identical": true
+    },
+    {
+      "name": "validate_shared_state_gain.py",
+      "frozen_sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "current_sha256": "c877d7fd55f13a2a088082dc9d822a6cf981b4fbdee9cdf70cad64b694871063",
+      "identical": true
+    }
+  ],
+  "development_reuse": {
+    "previous_validation_use": "Bandwidth h=0.5 and empirical k=40 selected on original278 validation; EXP012 gate trajectory development also used them",
+    "evidence": [
+      "outputs/sci_minimal/results/reliability_v1/experiment/validation_candidates.json",
+      "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/outputs/reliability_v1/selection_lock_before_test.json",
+      "outputs/sci_minimal/results/reliability_decision_exp012_snapshot/docs/reliability_decision_exp012/protocol.md"
+    ]
+  },
+  "diagnostic_dependency_roles": {
+    "training_states": "Each query uses its saved outer-fold-excluded diagnostic/scaler and nested reference likelihoods",
+    "development_validation_states": "Uses full1157training-fitted deployment diagnostic/scaler and frozen1157OOF referencebank",
+    "interpretation": "Different training-vs-deployment diagnostic fits are the original nested cross-fitting design; validation is absent from both, not a dependency failure"
+  },
+  "no_new_diagnostic_fit": true,
+  "moment_check_note": "Only checked fixed saved moments against recorded source rows; no fitter invoked and no model replaced",
+  "input_files_hashed": 467,
+  "utc": "2026-11-18T12:55:30.516352+00:00"
+}

@@ -1,0 +1,252 @@
+{
+  "records_requested": 560,
+  "records_manifest": 560,
+  "included": 560,
+  "excluded": 0,
+  "unique_seeds": 560,
+  "counts_fault_split_status": {
+    "1/train/included": 13,
+    "1/validation/included": 2,
+    "1/test/included": 5,
+    "2/train/included": 15,
+    "2/test/included": 2,
+    "2/validation/included": 3,
+    "3/train/included": 15,
+    "3/validation/included": 3,
+    "3/test/included": 2,
+    "4/train/included": 14,
+    "4/test/included": 4,
+    "4/validation/included": 2,
+    "5/train/included": 13,
+    "5/test/included": 5,
+    "5/validation/included": 2,
+    "6/test/included": 4,
+    "6/train/included": 11,
+    "6/validation/included": 5,
+    "7/train/included": 15,
+    "7/validation/included": 3,
+    "7/test/included": 2,
+    "8/train/included": 11,
+    "8/test/included": 6,
+    "8/validation/included": 3,
+    "9/train/included": 13,
+    "9/validation/included": 3,
+    "9/test/included": 4,
+    "10/train/included": 17,
+    "10/validation/included": 2,
+    "10/test/included": 1,
+    "11/train/included": 16,
+    "11/test/included": 2,
+    "11/validation/included": 2,
+    "12/test/included": 6,
+    "12/train/included": 12,
+    "12/validation/included": 2,
+    "13/train/included": 12,
+    "13/validation/included": 6,
+    "13/test/included": 2,
+    "14/train/included": 16,
+    "14/test/included": 3,
+    "14/validation/included": 1,
+    "15/train/included": 16,
+    "15/test/included": 3,
+    "15/validation/included": 1,
+    "16/train/included": 17,
+    "16/validation/included": 3,
+    "17/train/included": 16,
+    "17/validation/included": 2,
+    "17/test/included": 2,
+    "18/train/included": 12,
+    "18/validation/included": 6,
+    "18/test/included": 2,
+    "19/test/included": 4,
+    "19/train/included": 14,
+    "19/validation/included": 2,
+    "20/train/included": 16,
+    "20/validation/included": 2,
+    "20/test/included": 2,
+    "21/train/included": 18,
+    "21/test/included": 1,
+    "21/validation/included": 1,
+    "22/train/included": 20,
+    "23/train/included": 11,
+    "23/validation/included": 4,
+    "23/test/included": 5,
+    "24/train/included": 17,
+    "24/validation/included": 2,
+    "24/test/included": 1,
+    "25/train/included": 16,
+    "25/test/included": 2,
+    "25/validation/included": 2,
+    "26/train/included": 15,
+    "26/validation/included": 3,
+    "26/test/included": 2,
+    "27/validation/included": 4,
+    "27/train/included": 15,
+    "27/test/included": 1,
+    "28/train/included": 15,
+    "28/test/included": 3,
+    "28/validation/included": 2
+  },
+  "included_class_split_counts": {
+    "1": {
+      "train": 13,
+      "validation": 2,
+      "test": 5
+    },
+    "2": {
+      "train": 15,
+      "validation": 3,
+      "test": 2
+    },
+    "3": {
+      "train": 15,
+      "validation": 3,
+      "test": 2
+    },
+    "4": {
+      "train": 14,
+      "validation": 2,
+      "test": 4
+    },
+    "5": {
+      "train": 13,
+      "validation": 2,
+      "test": 5
+    },
+    "6": {
+      "train": 11,
+      "validation": 5,
+      "test": 4
+    },
+    "7": {
+      "train": 15,
+      "validation": 3,
+      "test": 2
+    },
+    "8": {
+      "train": 11,
+      "validation": 3,
+      "test": 6
+    },
+    "9": {
+      "train": 13,
+      "validation": 3,
+      "test": 4
+    },
+    "10": {
+      "train": 17,
+      "validation": 2,
+      "test": 1
+    },
+    "11": {
+      "train": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "12": {
+      "train": 12,
+      "validation": 2,
+      "test": 6
+    },
+    "13": {
+      "train": 12,
+      "validation": 6,
+      "test": 2
+    },
+    "14": {
+      "train": 16,
+      "validation": 1,
+      "test": 3
+    },
+    "15": {
+      "train": 16,
+      "validation": 1,
+      "test": 3
+    },
+    "16": {
+      "train": 17,
+      "validation": 3,
+      "test": 0
+    },
+    "17": {
+      "train": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "18": {
+      "train": 12,
+      "validation": 6,
+      "test": 2
+    },
+    "19": {
+      "train": 14,
+      "validation": 2,
+      "test": 4
+    },
+    "20": {
+      "train": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "21": {
+      "train": 18,
+      "validation": 1,
+      "test": 1
+    },
+    "22": {
+      "train": 20,
+      "validation": 0,
+      "test": 0
+    },
+    "23": {
+      "train": 11,
+      "validation": 4,
+      "test": 5
+    },
+    "24": {
+      "train": 17,
+      "validation": 2,
+      "test": 1
+    },
+    "25": {
+      "train": 16,
+      "validation": 2,
+      "test": 2
+    },
+    "26": {
+      "train": 15,
+      "validation": 3,
+      "test": 2
+    },
+    "27": {
+      "train": 15,
+      "validation": 4,
+      "test": 1
+    },
+    "28": {
+      "train": 15,
+      "validation": 2,
+      "test": 3
+    }
+  },
+  "class_splits_with_zero_included": [
+    {
+      "fault_id": 16,
+      "split": "test"
+    },
+    {
+      "fault_id": 22,
+      "split": "validation"
+    },
+    {
+      "fault_id": 22,
+      "split": "test"
+    }
+  ],
+  "seed_cross_partition_violations": 0,
+  "all_requested_runs_accounted_for": true,
+  "array_rows_match_included_manifest_order": true,
+  "selection_bias_note": "Runs without a full [30,35) h observation window are excluded; quantify by fault.",
+  "source_full_file_md5_verified": false,
+  "protocol_sha256": "d6087e09687c83398f1682d7c36cbcea1a37d68f98c79c9d6be35abb54d88a36"
+}
