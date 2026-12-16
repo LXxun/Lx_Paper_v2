@@ -2,7 +2,9 @@
 
 This anonymous review package contains the sensor selection code, experiment configurations, and saved numerical results. Cross-fitted contextual gain (CCG) estimates how each unread sensor would change the log probability of the true fault. CCG-G learns how to weight fault classes for sensor selection while keeping the diagnostic update fixed.
 
-[Supplementary Material (PDF)](./Supplementary_Material.pdf) includes method details, proofs, extended results, and case studies.
+[Supplementary Material (PDF)](https://anonymous.4open.science/api/repo/CCG-G-Sensor-Selection/file/Supplementary_Material.pdf) includes method details, proofs, extended results, and case studies.
+
+> If the embedded PDF preview displays only the first six pages, please click [**Raw**](https://anonymous.4open.science/api/repo/CCG-G-Sensor-Selection/file/Supplementary_Material.pdf) or [**Download**](https://anonymous.4open.science/api/repo/CCG-G-Sensor-Selection/file/Supplementary_Material.pdf?download=true) to access the complete 32-page Supplementary Material.
 
 ## Verify the package and run offline checks
 
