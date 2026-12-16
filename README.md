@@ -2,6 +2,8 @@
 
 This anonymous review package contains the sensor selection code, experiment configurations, and saved numerical results. Cross-fitted contextual gain (CCG) estimates how each unread sensor would change the log probability of the true fault. CCG-G learns how to weight fault classes for sensor selection while keeping the diagnostic update fixed.
 
+[Supplementary Material (PDF)](./Supplementary_Material.pdf) includes method details, proofs, extended results, and case studies.
+
 ## Verify the package and run offline checks
 
 Start at the repository root. Use a fresh Python 3.11 or 3.12 environment. The first command checks the SHA-256 digest of each distributed file except the checksum index itself. Install the scientific packages once before running the offline examples.
